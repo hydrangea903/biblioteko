@@ -478,6 +478,7 @@ html, body {
 .reader-book {
   writing-mode: vertical-rl;
   -webkit-writing-mode: vertical-rl;
+  width: max-content;
   height: 100dvh;
   padding: 64px 24px 88px;
   font-size: var(--reader-font-size);
