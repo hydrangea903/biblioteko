@@ -450,7 +450,7 @@ html, body {
 }
 
 /* =========================================
-   読書リーダー（縦書き・横開きページめくり）
+   読書リーダー（縦書き・右→左横めくり）
    ========================================= */
 .reader-overlay {
   position: fixed;
@@ -470,7 +470,6 @@ html, body {
   height: 100dvh;
   overflow-x: auto;
   overflow-y: hidden;
-  scroll-snap-type: x mandatory;
   -webkit-overflow-scrolling: touch;
   scrollbar-width: none;
   z-index: 51;
@@ -500,8 +499,6 @@ html, body {
   writing-mode: vertical-rl;
   height: calc(100dvh - 152px);
   width: calc(100vw - 48px);
-  scroll-snap-align: start;
-  scroll-snap-stop: always;
   text-align: center;
   border-left: 1px solid var(--border-gothic);
   padding-left: 24px;
@@ -558,7 +555,7 @@ html, body {
   color: #cbb8c0;
 }
 
-/* 上下バー（操作時に最前面へ） */
+/* 上下バー */
 .reader-bar {
   position: fixed;
   left: 0;
