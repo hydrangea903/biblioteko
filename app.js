@@ -14,6 +14,7 @@
   const state = {
     currentView: "view-home",
     selectedCountryId: null,
+    selectedAuthorId: null,
     shelfTab: "favorites",
     activeWorkId: null,
     activeMode: "jp",
@@ -24,6 +25,33 @@
     progress: loadJSON(STORAGE_KEYS.PROGRESS, {}),
     fontSize: localStorage.getItem(STORAGE_KEYS.FONT_SIZE) || "md"
   };
+
+  function ensureAuthorDetailView() {
+    let view = document.getElementById("view-author-detail");
+    if (view) return view;
+
+    const mainView = document.querySelector(".main-view");
+    if (!mainView) return null;
+
+    view = document.createElement("section");
+    view.id = "view-author-detail";
+    view.className = "view";
+    view.innerHTML = `
+      <header class="sub-header">
+        <div class="sub-header-top">
+          <button type="button" id="back-to-authors-btn" class="ghost-btn">← 作者一覧へ</button>
+        </div>
+        <p id="author-detail-sub" class="gothic-sub">AUTHOR</p>
+        <h2 id="author-detail-name" class="sub-title">作家名</h2>
+        <p id="author-detail-meta" class="author-sub"></p>
+      </header>
+      <div id="author-detail-works" class="card-list"></div>
+    `;
+    mainView.appendChild(view);
+    return view;
+  }
+
+  ensureAuthorDetailView();
 
   const els = {
     searchInput: document.getElementById("search-input"),
@@ -39,10 +67,14 @@
     authorsSub: document.getElementById("authors-sub"),
     backToCountriesBtn: document.getElementById("back-to-countries-btn"),
     showAllAuthorsBtn: document.getElementById("show-all-authors-btn"),
+    backToAuthorsBtn: document.getElementById("back-to-authors-btn"),
+    authorDetailSub: document.getElementById("author-detail-sub"),
+    authorDetailName: document.getElementById("author-detail-name"),
+    authorDetailMeta: document.getElementById("author-detail-meta"),
+    authorDetailWorks: document.getElementById("author-detail-works"),
     shelfFavoritesList: document.getElementById("shelf-favorites-list"),
     shelfHistoryList: document.getElementById("shelf-history-list"),
     navBtns: document.querySelectorAll(".nav-btn"),
-    views: document.querySelectorAll(".view"),
 
     readerOverlay: document.getElementById("reader-overlay"),
     readerViewport: document.getElementById("reader-viewport"),
@@ -65,6 +97,10 @@
     tocCloseBtn: document.getElementById("toc-close-btn")
   };
 
+  function getAllViews() {
+    return document.querySelectorAll(".view");
+  }
+
   function loadJSON(key, fallback) {
     try {
       const raw = localStorage.getItem(key);
@@ -78,7 +114,7 @@
     try {
       localStorage.setItem(key, JSON.stringify(val));
     } catch {
-      // ストレージ容量制限時は無視
+      // 容量制限時は無視
     }
   }
 
@@ -108,6 +144,10 @@
       .replace(/</g, "&lt;")
       .replace(/>/g, "&gt;");
     return escaped.replace(/｜([^《\n]+)《([^》\n]+)》/g, "<ruby>$1<rt>$2</rt></ruby>");
+  }
+
+  function stripRuby(text) {
+    return String(text || "").replace(/｜([^《\n]+)《[^》\n]+》/g, "$1");
   }
 
   function escapeAttr(str) {
@@ -269,9 +309,9 @@
     });
   }
 
+  // 作者一覧は名前（＋原語名・国・生没年）だけを表示し、タップで作者ページへ遷移
   function renderAuthors() {
     const authors = getAuthorsData();
-    const works = getWorksData();
     const country = state.selectedCountryId ? getCountry(state.selectedCountryId) : null;
     const filteredAuthors = country
       ? authors.filter((a) => a.countryId === country.id)
@@ -295,30 +335,44 @@
     }
 
     els.authorsList.innerHTML = filteredAuthors.map((author) => {
-      const authorWorks = works.filter((w) => w.authorId === author.id);
-      const worksHTML = authorWorks.length
-        ? authorWorks
-            .map(
-              (w) => `
-              <div class="author-work-link">
-                <span>${parseRuby(w.title)} <small style="color:var(--text-muted)">(${w.originalTitle})</small></span>
-                ${renderModeButtonsHTML(w)}
-              </div>
-            `
-            )
-            .join("")
-        : `<div style="font-size:0.82rem;color:var(--text-dim);">作品準備中</div>`;
-
+      const c = getCountry(author.countryId);
+      const lifeText = author.lifespan ? ` · ${author.lifespan}` : "";
       return `
-        <article class="author-card">
-          <h3 class="author-name">${author.name}</h3>
-          <p class="author-sub">${author.origName}${author.lifespan ? ` (${author.lifespan})` : ""}</p>
-          <div class="author-works">${worksHTML}</div>
-        </article>
+        <button type="button" class="author-item-btn" data-author-id="${escapeAttr(author.id)}">
+          <span class="author-item-main">
+            <span class="author-name">${parseRuby(author.name)}</span>
+            <span class="author-sub">${c.name} · ${author.origName}${lifeText}</span>
+          </span>
+          <span class="author-item-arrow">›</span>
+        </button>
       `;
     }).join("");
 
-    bindModeButtons(els.authorsList);
+    els.authorsList.querySelectorAll(".author-item-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        state.selectedAuthorId = btn.dataset.authorId;
+        switchView("view-author-detail");
+      });
+    });
+  }
+
+  // 作者専用ページ（プロフィール＋作品一覧＋3モードボタン）
+  function renderAuthorDetail() {
+    const author = getAuthor(state.selectedAuthorId);
+    const country = getCountry(author.countryId);
+    const works = getWorksData().filter((w) => w.authorId === state.selectedAuthorId);
+
+    els.authorDetailSub.textContent = country.en;
+    els.authorDetailName.innerHTML = parseRuby(author.name);
+    els.authorDetailMeta.textContent = `${country.name} · ${author.origName}${author.lifespan ? ` (${author.lifespan})` : ""}`;
+
+    if (!state.selectedAuthorId || works.length === 0) {
+      els.authorDetailWorks.innerHTML = `<div class="empty-msg">この作家の収録作品はまだありません。</div>`;
+      return;
+    }
+
+    els.authorDetailWorks.innerHTML = works.map((w) => createWorkCardHTML(w)).join("");
+    bindWorkCards(els.authorDetailWorks);
   }
 
   function renderBookshelf() {
@@ -390,16 +444,21 @@
 
   function switchView(targetId) {
     state.currentView = targetId;
-    els.views.forEach((v) => v.classList.toggle("active", v.id === targetId));
-    els.navBtns.forEach((b) => b.classList.toggle("active", b.dataset.target === targetId));
+    getAllViews().forEach((v) => v.classList.toggle("active", v.id === targetId));
+    els.navBtns.forEach((b) => {
+      const target = b.dataset.target;
+      const isActive = target === targetId || (target === "view-authors" && targetId === "view-author-detail");
+      b.classList.toggle("active", isActive);
+    });
 
     if (targetId === "view-home") renderHome();
     if (targetId === "view-countries") renderCountries();
     if (targetId === "view-authors") renderAuthors();
+    if (targetId === "view-author-detail") renderAuthorDetail();
     if (targetId === "view-bookshelf") renderBookshelf();
   }
 
-  // 読書リーダー制御（外部txt読込・跳ね返りなしtranslateX方式）
+  // 読書リーダー制御（外部txt読込・右から左の横めくりtranslateX方式）
   let chapterAnchors = [];
 
   function getPageWidth() {
@@ -422,6 +481,7 @@
     applyPageTransform(state.currentPage, false);
     updatePageIndicator();
   }
+
   function applyPageTransform(pageNum, animate = true) {
     const pageW = getPageWidth();
     const bookW = Math.max(pageW, els.readerBook.scrollWidth);
@@ -511,7 +571,7 @@
     const country = getCountry(work.countryId);
     const modeLabel = MODE_LABELS[chosenMode] || "訳文";
 
-    els.readerHeaderTitle.textContent = `${work.title}【${modeLabel}】`;
+    els.readerHeaderTitle.textContent = `${stripRuby(work.title)}【${modeLabel}】`;
     els.readerHeaderAuthor.textContent = `${author.name} · ${work.originalTitle}`;
     updateBookmarkButton();
 
@@ -589,6 +649,7 @@
     closeTOC();
     els.readerOverlay.classList.add("hidden");
     if (state.currentView === "view-home") renderHome();
+    if (state.currentView === "view-author-detail") renderAuthorDetail();
     if (state.currentView === "view-bookshelf") renderBookshelf();
   }
 
@@ -675,6 +736,10 @@
       state.selectedCountryId = null;
       renderAuthors();
     });
+
+    if (els.backToAuthorsBtn) {
+      els.backToAuthorsBtn.addEventListener("click", () => switchView("view-authors"));
+    }
 
     document.querySelectorAll(".shelf-tab").forEach((tab) => {
       tab.addEventListener("click", () => {
