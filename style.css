@@ -759,3 +759,42 @@ html, body {
   border-color: var(--crimson-bright);
   background: var(--bg-elevated);
 }
+/* 読書モード選択ボタン（訳文・原語・対訳） */
+.work-card-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  border-top: 1px solid var(--border-subtle);
+  padding-top: 8px;
+  margin-top: 8px;
+}
+
+.mode-btn-group {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.mode-btn {
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-gothic);
+  color: var(--text-main);
+  font-family: var(--font-jp);
+  font-size: 0.74rem;
+  padding: 4px 8px;
+  border-radius: 4px;
+  cursor: pointer;
+  line-height: 1.2;
+}
+
+.mode-btn:active {
+  background: var(--crimson-deep);
+  border-color: var(--crimson-bright);
+  color: #ff8fa3;
+}
+
+.mode-btn:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
