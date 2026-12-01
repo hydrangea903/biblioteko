@@ -5,11 +5,18 @@
     FONT_SIZE: "nocturne_fontsize_v1"
   };
 
+  const MODE_LABELS = {
+    jp: "訳文",
+    orig: "原語",
+    bilingual: "対訳"
+  };
+
   const state = {
     currentView: "view-home",
     selectedCountryId: null,
     shelfTab: "favorites",
     activeWorkId: null,
+    activeMode: "jp",
     barsVisible: true,
     currentPage: 1,
     totalPages: 1,
@@ -71,7 +78,7 @@
     try {
       localStorage.setItem(key, JSON.stringify(val));
     } catch {
-      // ストレージ容量制限時は無視
+      // 容量制限時は無視
     }
   }
 
@@ -95,6 +102,41 @@
     return String(str).replace(/"/g, "&quot;");
   }
 
+  function getProgressKey(workId, mode) {
+    return `${workId}__${mode || "jp"}`;
+  }
+
+  function getFirstAvailableMode(work) {
+    const modes = work.modes || {};
+    if (modes.jp) return "jp";
+    if (modes.orig) return "orig";
+    if (modes.bilingual) return "bilingual";
+    return "jp";
+  }
+
+  function renderModeButtonsHTML(work) {
+    const modes = work.modes || {};
+    const order = ["jp", "orig", "bilingual"];
+    return `
+      <div class="mode-btn-group">
+        ${order
+          .map((modeKey) => {
+            const hasUrl = Boolean(modes[modeKey]);
+            return `
+              <button
+                type="button"
+                class="mode-btn"
+                data-work-id="${escapeAttr(work.id)}"
+                data-mode="${modeKey}"
+                ${hasUrl ? "" : "disabled"}
+              >${MODE_LABELS[modeKey]}</button>
+            `;
+          })
+          .join("")}
+      </div>
+    `;
+  }
+
   function createWorkCardHTML(work, extraBadge = "") {
     const author = getAuthor(work.authorId);
     const country = getCountry(work.countryId);
@@ -104,9 +146,9 @@
         <div class="work-card-meta">${country.name} · ${author.name}</div>
         <h3 class="work-card-title">${parseRuby(work.title)}</h3>
         <p class="work-card-orig">${work.originalTitle}</p>
-        <div class="work-card-footer">
+        <div class="work-card-actions">
           <span>${extraBadge || (isFav ? '<span class="badge-crimson">♥ 本棚登録済</span>' : "収録作品")}</span>
-          <span>読む →</span>
+          ${renderModeButtonsHTML(work)}
         </div>
       </article>
     `;
@@ -120,12 +162,18 @@
       .sort((a, b) => (b[1].updatedAt || 0) - (a[1].updatedAt || 0));
 
     if (historyEntries.length > 0) {
-      const [latestId, prog] = historyEntries[0];
-      const latestWork = WORKS.find((w) => w.id === latestId);
+      const [latestKey, prog] = historyEntries[0];
+      const latestWorkId = prog.workId || latestKey.split("__")[0];
+      const latestMode = prog.mode || latestKey.split("__")[1] || "jp";
+      const latestWork = WORKS.find((w) => w.id === latestWorkId);
       if (latestWork) {
         els.continueSection.classList.remove("hidden");
-        const pageInfo = prog.totalPages ? `${prog.page || 1} / ${prog.totalPages} 頁` : "読書中";
-        els.continueCard.innerHTML = createWorkCardHTML(latestWork, `<span class="badge-crimson">栞：${pageInfo}</span>`);
+        const modeLabel = MODE_LABELS[latestMode] || "訳文";
+        const pageInfo = prog.totalPages ? `${modeLabel} ${prog.page || 1}/${prog.totalPages}頁` : modeLabel;
+        els.continueCard.innerHTML = createWorkCardHTML(
+          latestWork,
+          `<span class="badge-crimson">栞：${pageInfo}</span>`
+        );
       } else {
         els.continueSection.classList.add("hidden");
       }
@@ -222,9 +270,9 @@
         ? works
             .map(
               (w) => `
-              <div class="author-work-link" data-work-id="${escapeAttr(w.id)}">
+              <div class="author-work-link">
                 <span>${parseRuby(w.title)} <small style="color:var(--text-muted)">(${w.originalTitle})</small></span>
-                <span>→</span>
+                ${renderModeButtonsHTML(w)}
               </div>
             `
             )
@@ -240,9 +288,7 @@
       `;
     }).join("");
 
-    els.authorsList.querySelectorAll(".author-work-link").forEach((el) => {
-      el.addEventListener("click", () => openReader(el.dataset.workId));
-    });
+    bindModeButtons(els.authorsList);
   }
 
   function renderBookshelf() {
@@ -253,24 +299,32 @@
     if (favWorks.length === 0) {
       els.shelfFavoritesList.innerHTML = `<div class="empty-msg">お気に入り登録された作品はありません。<br>読書画面の「♡」から追加できます。</div>`;
     } else {
-      els.shelfFavoritesList.innerHTML = favWorks.map((w) => createWorkCardHTML(w, '<span class="badge-crimson">♥ お気に入り</span>')).join("");
+      els.shelfFavoritesList.innerHTML = favWorks
+        .map((w) => createWorkCardHTML(w, '<span class="badge-crimson">♥ お気に入り</span>'))
+        .join("");
       bindWorkCards(els.shelfFavoritesList);
     }
 
-    const historyIds = Object.entries(state.progress)
-      .sort((a, b) => (b[1].updatedAt || 0) - (a[1].updatedAt || 0))
-      .map(([id]) => id);
+    const historyEntries = Object.entries(state.progress)
+      .sort((a, b) => (b[1].updatedAt || 0) - (a[1].updatedAt || 0));
 
-    const historyWorks = historyIds
-      .map((id) => ({ work: WORKS.find((w) => w.id === id), prog: state.progress[id] }))
+    const historyItems = historyEntries
+      .map(([key, prog]) => {
+        const wId = prog.workId || key.split("__")[0];
+        const mode = prog.mode || key.split("__")[1] || "jp";
+        return { work: WORKS.find((w) => w.id === wId), mode, prog };
+      })
       .filter((item) => Boolean(item.work));
 
-    if (historyWorks.length === 0) {
+    if (historyItems.length === 0) {
       els.shelfHistoryList.innerHTML = `<div class="empty-msg">まだ読書履歴がありません。</div>`;
     } else {
-      els.shelfHistoryList.innerHTML = historyWorks
-        .map(({ work, prog }) => {
-          const badge = prog.totalPages ? `栞：${prog.page || 1} / ${prog.totalPages} 頁` : "読書中";
+      els.shelfHistoryList.innerHTML = historyItems
+        .map(({ work, mode, prog }) => {
+          const modeLabel = MODE_LABELS[mode] || "訳文";
+          const badge = prog.totalPages
+            ? `栞：${modeLabel} ${prog.page || 1} / ${prog.totalPages} 頁`
+            : `${modeLabel} 読書中`;
           return createWorkCardHTML(work, badge);
         })
         .join("");
@@ -282,9 +336,24 @@
     els.shelfHistoryList.classList.toggle("hidden", showFav);
   }
 
+  function bindModeButtons(container) {
+    container.querySelectorAll(".mode-btn").forEach((btn) => {
+      btn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        if (btn.disabled) return;
+        openReader(btn.dataset.workId, btn.dataset.mode);
+      });
+    });
+  }
+
   function bindWorkCards(container) {
+    bindModeButtons(container);
     container.querySelectorAll(".work-card").forEach((card) => {
-      card.addEventListener("click", () => openReader(card.dataset.workId));
+      card.addEventListener("click", () => {
+        const work = WORKS.find((w) => w.id === card.dataset.workId);
+        if (!work) return;
+        openReader(work.id, getFirstAvailableMode(work));
+      });
     });
   }
 
@@ -300,7 +369,7 @@
   }
 
   // =========================================
-  // 読書リーダー制御（跳ね返りなし・translateX方式）
+  // 読書リーダー制御（外部txt読込・translateX方式）
   // =========================================
   let chapterAnchors = [];
 
@@ -329,9 +398,6 @@
     const pageW = getPageWidth();
     const bookW = Math.max(pageW, els.readerBook.scrollWidth);
     const maxShift = Math.max(0, bookW - pageW);
-
-    // 1ページ目は右端が見える状態(0px)。ページが進むと左へ(正のtranslateXで右へ送る＝右端コンテンツを画面内に引き込む)
-    // vertical-rl では要素の右端が基準になるため、左のページへ進むには +X 方向へシフトする
     const offset = Math.min(maxShift, (pageNum - 1) * pageW);
 
     if (!animate) {
@@ -365,7 +431,10 @@
 
   function saveProgress(page, totalPages) {
     if (!state.activeWorkId) return;
-    state.progress[state.activeWorkId] = {
+    const key = getProgressKey(state.activeWorkId, state.activeMode);
+    state.progress[key] = {
+      workId: state.activeWorkId,
+      mode: state.activeMode,
       page,
       totalPages,
       updatedAt: Date.now()
@@ -373,15 +442,13 @@
     saveJSON(STORAGE_KEYS.PROGRESS, state.progress);
   }
 
-  function rebuildChapterAnchors(pageW, bookW) {
+  function rebuildChapterAnchors(pageW) {
     const pw = pageW || getPageWidth();
-    const bw = bookW || Math.max(pw, els.readerBook.scrollWidth);
     const headings = els.readerBook.querySelectorAll(".reader-chapter-heading");
     const bookRect = els.readerBook.getBoundingClientRect();
 
     chapterAnchors = Array.from(headings).map((h) => {
       const hRect = h.getBoundingClientRect();
-      // 要素が全体のどの位置にあるかからページ番号を算出
       const distFromStart = Math.max(0, bookRect.right - hRect.right);
       const page = Math.min(state.totalPages, Math.max(1, Math.floor(distFromStart / pw) + 1));
       return { id: h.id, page };
@@ -402,27 +469,60 @@
     }
   }
 
-  function openReader(workId) {
+  async function openReader(workId, mode = "jp") {
     const work = WORKS.find((w) => w.id === workId);
     if (!work) return;
 
+    const chosenMode = (work.modes && work.modes[mode]) ? mode : getFirstAvailableMode(work);
+    const fileUrl = work.modes && work.modes[chosenMode];
+
     state.activeWorkId = work.id;
+    state.activeMode = chosenMode;
+
     const author = getAuthor(work.authorId);
     const country = getCountry(work.countryId);
+    const modeLabel = MODE_LABELS[chosenMode] || "訳文";
 
-    els.readerHeaderTitle.textContent = work.title;
+    els.readerHeaderTitle.textContent = `${work.title}【${modeLabel}】`;
     els.readerHeaderAuthor.textContent = `${author.name} · ${work.originalTitle}`;
     updateBookmarkButton();
 
-    const lines = work.body
-      .split(/\n+/)
+    els.readerOverlay.classList.remove("hidden");
+    setBarsVisible(true);
+    els.readerBook.classList.add("no-anim");
+    els.readerBook.style.transform = "translateX(0px)";
+    els.readerBook.innerHTML = `<p class="reader-paragraph">本文を読み込んでいます…</p>`;
+
+    let rawText = "";
+    if (fileUrl) {
+      try {
+        const res = await fetch(fileUrl);
+        if (!res.ok) {
+          throw new Error(`HTTP ${res.status}`);
+        }
+        rawText = await res.text();
+      } catch (err) {
+        els.readerBook.innerHTML = `<p class="reader-paragraph">テキストファイル（${fileUrl}）を読み込めませんでした。</p>`;
+        renderTOC([]);
+        return;
+      }
+    } else if (work.body) {
+      rawText = work.body;
+    } else {
+      els.readerBook.innerHTML = `<p class="reader-paragraph">このモードの本文はまだ登録されていません。</p>`;
+      renderTOC([]);
+      return;
+    }
+
+    const lines = rawText
+      .split(/\r?\n+/)
       .map((l) => l.trim())
       .filter(Boolean);
 
     const chapters = [];
     let bodyHTML = `
       <section class="reader-cover">
-        <div class="cover-country-author">${country.name}　${author.name}</div>
+        <div class="cover-country-author">${country.name}　${author.name}（${modeLabel}）</div>
         <h1 class="cover-title">${parseRuby(work.title)}</h1>
         <div class="cover-orig">${work.originalTitle}</div>
       </section>
@@ -442,11 +542,8 @@
     els.readerBook.innerHTML = bodyHTML;
     renderTOC(chapters);
 
-    const saved = state.progress[work.id];
+    const saved = state.progress[getProgressKey(work.id, chosenMode)];
     state.currentPage = saved && saved.page ? Math.max(1, saved.page) : 1;
-
-    els.readerOverlay.classList.remove("hidden");
-    setBarsVisible(true);
 
     requestAnimationFrame(() => {
       requestAnimationFrame(() => {
@@ -572,7 +669,6 @@
     els.btnNextPage.addEventListener("click", () => goToPage(state.currentPage + 1, true));
     els.btnPrevPage.addEventListener("click", () => goToPage(state.currentPage - 1, true));
 
-    // 指の横スワイプ（またはタップ）で1ページずつ確実に移動
     let startX = 0;
     let startY = 0;
     let isDragging = false;
@@ -607,7 +703,6 @@
       const diffX = endX - startX;
       const w = getPageWidth();
 
-      // 30px以上の横スワイプで1ページ移動
       if (Math.abs(diffX) >= 30) {
         if (diffX < 0) {
           goToPage(state.currentPage + 1, true);
@@ -617,7 +712,6 @@
         return;
       }
 
-      // 動いていなければタップ判定（左25%次頁 / 右25%前頁 / 中央メニュー）
       if (!isDragging) {
         if (endX < w * 0.25) {
           goToPage(state.currentPage + 1, true);
