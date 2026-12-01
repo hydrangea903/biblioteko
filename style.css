@@ -450,7 +450,7 @@ html, body {
 }
 
 /* =========================================
-   読書リーダー（縦書き・右→左横めくり）
+   読書リーダー（跳ね返り防止・縦書き横めくり）
    ========================================= */
 .reader-overlay {
   position: fixed;
@@ -462,33 +462,34 @@ html, body {
   display: flex;
   flex-direction: column;
   overflow: hidden;
+  touch-action: pan-y;
 }
 
+/* ブラウザの慣性・弾力スクロールを止め、JSの transform で1ページずつ動かす */
 .reader-viewport {
   position: relative;
   width: 100%;
   height: 100dvh;
-  overflow-x: auto;
-  overflow-y: hidden;
-  -webkit-overflow-scrolling: touch;
-  scrollbar-width: none;
+  overflow: hidden;
+  touch-action: pan-y;
   z-index: 51;
-}
-
-.reader-viewport::-webkit-scrollbar {
-  display: none;
 }
 
 .reader-book {
   writing-mode: vertical-rl;
   -webkit-writing-mode: vertical-rl;
   height: 100dvh;
-  min-width: 100vw;
   padding: 64px 24px 88px;
   font-size: var(--reader-font-size);
   line-height: 1.9;
   letter-spacing: 0.04em;
   color: var(--text-main);
+  will-change: transform;
+  transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.reader-book.no-anim {
+  transition: none;
 }
 
 .reader-cover {
