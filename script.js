@@ -480,3 +480,93 @@ renderCountries();
 renderBookshelf();
 
 console.log("BIBLIOTEKO Library Ready!");
+// =====================================
+// BIBLIOTEKO - EPUB READER
+// =====================================
+
+let epubBook = null;
+let epubRendition = null;
+let readerFontSize = 18;
+
+function openReader(book) {
+  const room = document.getElementById("reading-room");
+  const title = document.getElementById("reader-title");
+  const author = document.getElementById("reader-author");
+  const viewer = document.getElementById("epub-viewer");
+
+  if (!room || !viewer || !window.ePub) {
+    alert("読書画面を読み込めませんでした。");
+    return;
+  }
+
+  title.textContent = book.japanese;
+  author.textContent = book.author;
+
+  room.hidden = false;
+  viewer.innerHTML = "本を読み込んでいます...";
+
+  const url = new URL(book.epub, document.baseURI).href;
+
+  if (epubBook) {
+    epubBook.destroy();
+  }
+
+  epubBook = ePub(url);
+
+  epubRendition = epubBook.renderTo(viewer, {
+    width: "100%",
+    height: "100%",
+    flow: "scrolled-doc",
+    spread: "none"
+  });
+
+  epubRendition.themes.default({
+    body: {
+      color: "#F2E9DF !important",
+      background: "#120D10 !important",
+      "font-family": "serif",
+      "line-height": "2 !important",
+      padding: "1rem !important"
+    },
+    p: {
+      color: "#F2E9DF !important",
+      "line-height": "2 !important"
+    },
+    h1: { color: "#C5A46D !important" },
+    h2: { color: "#C5A46D !important" },
+    h3: { color: "#C5A46D !important" }
+  });
+
+  epubRendition.themes.fontSize(`${readerFontSize}px`);
+
+  epubRendition.display()
+    .then(() => {
+      room.scrollIntoView({ behavior: "smooth" });
+    })
+    .catch(error => {
+      viewer.textContent =
+        "本を読み込めませんでした。EPUBファイルの場所を確認してください。";
+      console.error(error);
+    });
+}
+
+// 図書館へ戻る
+document.getElementById("close-reader")?.addEventListener("click", () => {
+  const room = document.getElementById("reading-room");
+  room.hidden = true;
+
+  document.querySelector(".library-section")
+    ?.scrollIntoView({ behavior: "smooth" });
+});
+
+// 文字を大きくする
+document.getElementById("font-increase")?.addEventListener("click", () => {
+  readerFontSize = Math.min(readerFontSize + 2, 32);
+  epubRendition?.themes.fontSize(`${readerFontSize}px`);
+});
+
+// 文字を小さくする
+document.getElementById("font-decrease")?.addEventListener("click", () => {
+  readerFontSize = Math.max(readerFontSize - 2, 12);
+  epubRendition?.themes.fontSize(`${readerFontSize}px`);
+});
