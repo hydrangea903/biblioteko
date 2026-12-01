@@ -20,7 +20,6 @@
   --reader-font-size: 1.15rem;
 }
 
-/* 文字サイズ4段階 */
 body.font-size-sm { --reader-font-size: 0.98rem; }
 body.font-size-md { --reader-font-size: 1.15rem; }
 body.font-size-lg { --reader-font-size: 1.35rem; }
@@ -56,7 +55,6 @@ html, body {
   border-right: 1px solid var(--border-subtle);
 }
 
-/* メインビュー */
 .main-view {
   flex: 1;
   overflow-y: auto;
@@ -78,7 +76,6 @@ html, body {
   to { opacity: 1; transform: translateY(0); }
 }
 
-/* ヘッダー装飾 */
 .gothic-header {
   text-align: center;
   padding: 12px 0 18px;
@@ -142,7 +139,6 @@ html, body {
   letter-spacing: 0.08em;
 }
 
-/* 検索バー */
 .search-box-wrap {
   position: relative;
   margin-bottom: 22px;
@@ -183,7 +179,6 @@ html, body {
   cursor: pointer;
 }
 
-/* セクション＆カード */
 .section-block {
   margin-bottom: 26px;
 }
@@ -251,14 +246,45 @@ html, body {
   color: #c89ea6;
 }
 
-.work-card-footer {
+.work-card-actions {
   display: flex;
-  justify-content: space-between;
   align-items: center;
+  justify-content: space-between;
+  gap: 8px;
   font-size: 0.78rem;
   color: var(--text-muted);
   border-top: 1px solid var(--border-subtle);
   padding-top: 8px;
+  margin-top: 8px;
+}
+
+.mode-btn-group {
+  display: flex;
+  gap: 5px;
+  flex-wrap: wrap;
+}
+
+.mode-btn {
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-gothic);
+  color: var(--text-main);
+  font-family: var(--font-jp);
+  font-size: 0.72rem;
+  padding: 3px 8px;
+  border-radius: 4px;
+  cursor: pointer;
+  line-height: 1.25;
+}
+
+.mode-btn:active {
+  background: var(--crimson-deep);
+  border-color: var(--crimson-bright);
+  color: #ff8fa3;
+}
+
+.mode-btn:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
 }
 
 .badge-crimson {
@@ -266,7 +292,6 @@ html, body {
   font-weight: 500;
 }
 
-/* 国別グリッド */
 .country-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -307,61 +332,62 @@ html, body {
   color: var(--text-muted);
 }
 
-/* 作者リスト */
+/* 作者一覧（名前だけスッキリ並べてタップで作者ページへ） */
 .author-list {
   display: flex;
   flex-direction: column;
-  gap: 14px;
+  gap: 10px;
 }
 
-.author-card {
-  background: var(--bg-card);
+.author-item-btn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  background: linear-gradient(135deg, var(--bg-card) 0%, #120b0f 100%);
   border: 1px solid var(--border-gothic);
+  border-left: 3px solid var(--crimson);
   border-radius: 6px;
   padding: 14px 16px;
+  text-align: left;
+  cursor: pointer;
+  transition: transform 0.15s ease, border-color 0.2s ease, background 0.2s ease;
+}
+
+.author-item-btn:active {
+  transform: scale(0.99);
+  border-color: var(--crimson-bright);
+  background: var(--bg-elevated);
+}
+
+.author-item-main {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
 }
 
 .author-name {
   margin: 0;
-  font-size: 1.1rem;
+  font-size: 1.08rem;
   font-weight: 700;
   color: var(--text-main);
 }
 
 .author-sub {
-  margin: 2px 0 10px;
+  margin: 2px 0 0;
   font-family: var(--font-en);
   font-style: italic;
   font-size: 0.88rem;
   color: var(--text-muted);
 }
 
-.author-works {
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
-  border-top: 1px solid var(--border-subtle);
-  padding-top: 10px;
+.author-item-arrow {
+  color: var(--crimson-bright);
+  font-size: 1.1rem;
+  flex-shrink: 0;
 }
 
-.author-work-link {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 8px 10px;
-  background: var(--bg-surface);
-  border: 1px solid var(--border-subtle);
-  border-radius: 4px;
-  color: var(--text-main);
-  font-size: 0.92rem;
-  cursor: pointer;
-}
-
-.author-work-link:active {
-  border-color: var(--crimson-bright);
-}
-
-/* 本棚タブ */
 .shelf-tabs {
   display: flex;
   gap: 8px;
@@ -407,7 +433,6 @@ html, body {
   border-radius: 6px;
 }
 
-/* 下部ナビゲーション */
 .bottom-nav {
   position: fixed;
   bottom: 0;
@@ -449,9 +474,7 @@ html, body {
   font-size: 0.72rem;
 }
 
-/* =========================================
-   読書リーダー（跳ね返り防止・縦書き横めくり）
-   ========================================= */
+/* 読書リーダー（右から左の縦書き・横めくり） */
 .reader-overlay {
   position: fixed;
   inset: 0;
@@ -465,7 +488,6 @@ html, body {
   touch-action: pan-y;
 }
 
-/* ブラウザの慣性・弾力スクロールを止め、JSの transform で1ページずつ動かす */
 .reader-viewport {
   position: relative;
   width: 100%;
@@ -557,7 +579,6 @@ html, body {
   color: #cbb8c0;
 }
 
-/* 上下バー */
 .reader-bar {
   position: fixed;
   left: 0;
@@ -692,7 +713,6 @@ html, body {
   color: var(--text-muted);
 }
 
-/* 目次ドロワー */
 .toc-backdrop {
   position: fixed;
   inset: 0;
@@ -759,43 +779,4 @@ html, body {
 .toc-item-btn:active {
   border-color: var(--crimson-bright);
   background: var(--bg-elevated);
-}
-/* 読書モード選択ボタン（訳文・原語・対訳） */
-.work-card-actions {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 8px;
-  border-top: 1px solid var(--border-subtle);
-  padding-top: 8px;
-  margin-top: 8px;
-}
-
-.mode-btn-group {
-  display: flex;
-  gap: 6px;
-  flex-wrap: wrap;
-}
-
-.mode-btn {
-  background: var(--bg-elevated);
-  border: 1px solid var(--border-gothic);
-  color: var(--text-main);
-  font-family: var(--font-jp);
-  font-size: 0.74rem;
-  padding: 4px 8px;
-  border-radius: 4px;
-  cursor: pointer;
-  line-height: 1.2;
-}
-
-.mode-btn:active {
-  background: var(--crimson-deep);
-  border-color: var(--crimson-bright);
-  color: #ff8fa3;
-}
-
-.mode-btn:disabled {
-  opacity: 0.35;
-  cursor: not-allowed;
 }
