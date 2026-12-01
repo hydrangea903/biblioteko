@@ -1,0 +1,288 @@
+
+/* ========================================
+   BIBLIOTEKO - Wine & Gold Edition
+   ======================================== */
+
+:root {
+  --background: #120D10;
+  --surface: #21171C;
+  --surface-light: #302128;
+  --wine: #782D3D;
+  --wine-light: #963F50;
+  --gold: #C5A46D;
+  --text: #F2E9DF;
+  --muted: #C2B3AA;
+  --border: #59404A;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--text);
+  font-family: Georgia, "Yu Mincho", "Hiragino Mincho ProN",
+    "Noto Serif JP", serif;
+  line-height: 1.8;
+}
+
+/* HEADER */
+
+.header {
+  min-height: 76px;
+  padding: 16px 6%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #120D10;
+  border-bottom: 1px solid var(--border);
+}
+
+.logo {
+  color: var(--gold);
+  text-decoration: none;
+  font-size: 23px;
+  font-weight: bold;
+  letter-spacing: 4px;
+}
+
+.menu-button {
+  color: var(--gold);
+  background: transparent;
+  border: 1px solid var(--gold);
+  border-radius: 4px;
+  padding: 6px 12px;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+/* HERO */
+
+.hero {
+  min-height: 650px;
+  padding: 90px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+
+  background-image:
+    linear-gradient(
+      rgba(18, 8, 13, 0.78),
+      rgba(18, 8, 13, 0.88)
+    ),
+    url("https://images.unsplash.com/photo-1507842217343-583bb7270b66?w=1400");
+
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.subtitle {
+  color: var(--gold);
+  font-size: 12px;
+  letter-spacing: 3px;
+  line-height: 2;
+  max-width: 600px;
+}
+
+.hero h1 {
+  color: #FFF7ED;
+  font-size: clamp(38px, 10vw, 66px);
+  font-weight: normal;
+  letter-spacing: 5px;
+  margin: 28px 0;
+  text-shadow: 0 3px 18px #000;
+}
+
+.hero-description {
+  color: #F2E9DF;
+  font-size: 17px;
+  letter-spacing: 3px;
+  margin: 10px 0 42px;
+  text-shadow: 0 2px 8px #000;
+}
+
+/* BUTTON */
+
+.primary-button {
+  min-width: 190px;
+  padding: 15px 35px;
+  background: var(--wine);
+  color: #FFFFFF;
+  border: 1px solid var(--gold);
+  border-radius: 3px;
+  font-family: inherit;
+  font-size: 17px;
+  letter-spacing: 3px;
+  cursor: pointer;
+  transition: background 0.25s, transform 0.25s;
+}
+
+.primary-button:hover {
+  background: var(--wine-light);
+  transform: translateY(-2px);
+}
+
+/* COMMON SECTIONS */
+
+section:not(.hero) {
+  padding: 55px 7%;
+  background: var(--background);
+}
+
+section h2 {
+  color: var(--gold);
+  font-size: 25px;
+  font-weight: normal;
+  letter-spacing: 3px;
+  margin: 0 0 24px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid var(--border);
+}
+
+.section-description {
+  color: var(--muted);
+  font-size: 15px;
+}
+
+/* SEARCH */
+
+#search-input {
+  width: 100%;
+  min-height: 54px;
+  padding: 14px 17px;
+  margin-top: 12px;
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  font-family: inherit;
+  font-size: 16px;
+}
+
+#search-input::placeholder {
+  color: #B9A9A5;
+  opacity: 1;
+}
+
+#search-input:focus {
+  outline: 2px solid var(--gold);
+  border-color: var(--gold);
+}
+
+/* BOOKSHELF */
+
+.bookshelf {
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  padding: 18px 0;
+}
+
+.empty-message {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+/* BOOK LIST */
+
+#library-books,
+#search-results {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+  margin-top: 22px;
+}
+
+.book-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  padding: 22px;
+}
+
+.book-card h3 {
+  color: var(--gold);
+  font-size: 19px;
+  font-weight: normal;
+}
+
+.book-card p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+/* FOOTER */
+
+footer {
+  padding: 35px 20px;
+  text-align: center;
+  background: #0D090B;
+  border-top: 1px solid var(--border);
+  color: var(--gold);
+  font-size: 13px;
+  letter-spacing: 3px;
+}
+
+/* INTERACTION */
+
+button:focus-visible,
+a:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 4px;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+  .header {
+    min-height: 72px;
+    padding: 14px 5%;
+  }
+
+  .logo {
+    font-size: 21px;
+    letter-spacing: 3px;
+  }
+
+  .hero {
+    min-height: 590px;
+    padding: 65px 22px;
+  }
+
+  .subtitle {
+    font-size: 10px;
+    letter-spacing: 2px;
+  }
+
+  .hero h1 {
+    font-size: 40px;
+    letter-spacing: 3px;
+  }
+
+  .hero-description {
+    font-size: 15px;
+    letter-spacing: 2px;
+  }
+
+  section:not(.hero) {
+    padding: 42px 6%;
+  }
+
+  section h2 {
+    font-size: 23px;
+  }
+
+  #library-books,
+  #search-results {
+    grid-template-columns: 1fr;
+  }
+}
