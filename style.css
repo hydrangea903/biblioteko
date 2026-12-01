@@ -385,3 +385,104 @@ a:focus-visible {
     font-size: 14px;
   }
 }
+
+/* =====================================
+   BIBLIOTEKO - Bookshelf Spine Design
+   ===================================== */
+
+.bookshelf-spines {
+  display: flex;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 18px;
+  padding: 20px 8px 12px;
+}
+
+.bookshelf-item {
+  position: relative;
+  width: 76px;
+  flex: 0 0 76px;
+}
+
+.bookshelf-spine {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 76px;
+  min-height: 170px;
+  padding: 16px 10px;
+  border: 1px solid #C5A46D;
+  border-radius: 3px 7px 7px 3px;
+  background: linear-gradient(
+    90deg,
+    #3A1721 0%,
+    #782D3D 22%,
+    #57202E 100%
+  );
+  color: #F2E9DF;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.7;
+  letter-spacing: 0.04em;
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+  cursor: pointer;
+  box-shadow:
+    inset 4px 0 5px rgba(0, 0, 0, 0.3),
+    2px 4px 8px rgba(0, 0, 0, 0.35);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.bookshelf-spine:hover {
+  transform: translateY(-6px);
+  box-shadow:
+    inset 4px 0 5px rgba(0, 0, 0, 0.3),
+    3px 8px 12px rgba(0, 0, 0, 0.4);
+}
+
+.bookshelf-spine:focus-visible {
+  outline: 2px solid #C5A46D;
+  outline-offset: 4px;
+}
+
+.bookshelf-remove {
+  position: absolute;
+  top: -10px;
+  right: -9px;
+  width: 25px;
+  height: 25px;
+  border: 1px solid #C5A46D;
+  border-radius: 50%;
+  background: #21171C;
+  color: #F2E9DF;
+  font-size: 17px;
+  line-height: 1;
+  cursor: pointer;
+  z-index: 2;
+}
+
+.bookshelf-remove:hover {
+  background: #782D3D;
+}
+
+@media (max-width: 480px) {
+  .bookshelf-spines {
+    gap: 14px;
+    justify-content: flex-start;
+  }
+
+  .bookshelf-item,
+  .bookshelf-spine {
+    width: 68px;
+  }
+
+  .bookshelf-item {
+    flex-basis: 68px;
+  }
+
+  .bookshelf-spine {
+    min-height: 150px;
+    font-size: 12px;
+  }
+}
