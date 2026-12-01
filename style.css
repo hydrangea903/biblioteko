@@ -455,15 +455,17 @@ html, body {
 .reader-overlay {
   position: fixed;
   inset: 0;
+  width: 100vw;
+  height: 100dvh;
   background-color: var(--bg-void);
   z-index: 50;
   display: flex;
   flex-direction: column;
+  overflow: hidden;
 }
 
 .reader-viewport {
   position: relative;
-  flex: 1;
   width: 100%;
   height: 100dvh;
   overflow-x: auto;
@@ -471,6 +473,7 @@ html, body {
   scroll-snap-type: x mandatory;
   -webkit-overflow-scrolling: touch;
   scrollbar-width: none;
+  z-index: 51;
 }
 
 .reader-viewport::-webkit-scrollbar {
@@ -480,23 +483,22 @@ html, body {
 .reader-book {
   writing-mode: vertical-rl;
   -webkit-writing-mode: vertical-rl;
-  height: 100%;
-  padding: 36px 24px;
+  height: 100dvh;
+  min-width: 100vw;
+  padding: 64px 24px 88px;
   font-size: var(--reader-font-size);
-  line-height: 1.95;
+  line-height: 1.9;
   letter-spacing: 0.04em;
   color: var(--text-main);
-  column-fill: auto;
 }
 
-/* 各ページブロックをスナップさせるため、章や表紙を区切る */
 .reader-cover {
   display: inline-flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
   writing-mode: vertical-rl;
-  height: calc(100dvh - 72px);
+  height: calc(100dvh - 152px);
   width: calc(100vw - 48px);
   scroll-snap-align: start;
   scroll-snap-stop: always;
@@ -525,13 +527,13 @@ html, body {
   font-family: var(--font-en);
   font-style: italic;
   font-size: 1.05em;
-  color: #cf9fa8;
+  color: #cf9ea8;
   border-top: 1px solid var(--crimson);
   padding-top: 12px;
 }
 
 .reader-chapter-heading {
-  display: block;
+  display: inline-block;
   font-size: 1.25em;
   font-weight: 700;
   color: #ff758f;
@@ -542,8 +544,13 @@ html, body {
 }
 
 .reader-paragraph {
-  margin: 0 0 0 1.05em;
-  text-indent: 1em;
+  display: inline;
+  margin: 0 0 0 1em;
+}
+
+.reader-paragraph::after {
+  content: "\A";
+  white-space: pre;
 }
 
 .reader-paragraph rt {
@@ -551,31 +558,16 @@ html, body {
   color: #cbb8c0;
 }
 
-/* タップ操作レイヤー（メニュー非表示時でもスワイプを邪魔しないよう pointer-events を制御） */
-.reader-tap-layer {
-  position: fixed;
-  inset: 0;
-  display: grid;
-  grid-template-columns: 24% 52% 24%;
-  z-index: 52;
-  pointer-events: none;
-}
-
-.tap-zone {
-  height: 100%;
-  pointer-events: auto;
-}
-
-/* リーダー上下バー */
+/* 上下バー（操作時に最前面へ） */
 .reader-bar {
   position: fixed;
   left: 0;
   right: 0;
-  background: rgba(14, 9, 13, 0.94);
+  background: rgba(14, 9, 13, 0.95);
   backdrop-filter: blur(8px);
   border-color: var(--border-gothic);
-  z-index: 60;
-  transition: opacity 0.2s ease, transform 0.2s ease;
+  z-index: 65;
+  transition: opacity 0.2s ease;
 }
 
 .reader-bar.bars-hidden {
