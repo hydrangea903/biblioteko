@@ -78,20 +78,32 @@
     try {
       localStorage.setItem(key, JSON.stringify(val));
     } catch {
-      // 容量制限時は無視
+      // ストレージ容量制限時は無視
     }
   }
 
+  function getCountriesData() {
+    return typeof COUNTRIES !== "undefined" && Array.isArray(COUNTRIES) ? COUNTRIES : [];
+  }
+
+  function getAuthorsData() {
+    return typeof AUTHORS !== "undefined" && Array.isArray(AUTHORS) ? AUTHORS : [];
+  }
+
+  function getWorksData() {
+    return typeof WORKS !== "undefined" && Array.isArray(WORKS) ? WORKS : [];
+  }
+
   function getAuthor(authorId) {
-    return AUTHORS.find((a) => a.id === authorId) || { name: "不明", origName: "", lifespan: "" };
+    return getAuthorsData().find((a) => a.id === authorId) || { name: "不明", origName: "", lifespan: "" };
   }
 
   function getCountry(countryId) {
-    return COUNTRIES.find((c) => c.id === countryId) || { name: "その他", en: "OTHER" };
+    return getCountriesData().find((c) => c.id === countryId) || { name: "その他", en: "OTHER" };
   }
 
   function parseRuby(text) {
-    const escaped = text
+    const escaped = String(text || "")
       .replace(/&/g, "&amp;")
       .replace(/</g, "&lt;")
       .replace(/>/g, "&gt;");
@@ -155,7 +167,14 @@
   }
 
   function renderHome() {
-    const sorted = [...WORKS].sort((a, b) => (a.addedAt < b.addedAt ? 1 : -1));
+    const works = getWorksData();
+    if (!works.length) {
+      els.homeWorksList.innerHTML = `<div class="empty-msg">作品データ（data.js）が見つかりません。</div>`;
+      els.continueSection.classList.add("hidden");
+      return;
+    }
+
+    const sorted = [...works].sort((a, b) => (a.addedAt < b.addedAt ? 1 : -1));
     els.homeWorksList.innerHTML = sorted.map((w) => createWorkCardHTML(w, "NEW")).join("");
 
     const historyEntries = Object.entries(state.progress)
@@ -165,7 +184,7 @@
       const [latestKey, prog] = historyEntries[0];
       const latestWorkId = prog.workId || latestKey.split("__")[0];
       const latestMode = prog.mode || latestKey.split("__")[1] || "jp";
-      const latestWork = WORKS.find((w) => w.id === latestWorkId);
+      const latestWork = works.find((w) => w.id === latestWorkId);
       if (latestWork) {
         els.continueSection.classList.remove("hidden");
         const modeLabel = MODE_LABELS[latestMode] || "訳文";
@@ -195,7 +214,7 @@
       return;
     }
 
-    const matches = WORKS.filter((w) => {
+    const matches = getWorksData().filter((w) => {
       const author = getAuthor(w.authorId);
       const country = getCountry(w.countryId);
       const target = [
@@ -221,9 +240,18 @@
   }
 
   function renderCountries() {
-    els.countriesList.innerHTML = COUNTRIES.map((c) => {
-      const authorCount = AUTHORS.filter((a) => a.countryId === c.id).length;
-      const workCount = WORKS.filter((w) => w.countryId === c.id).length;
+    const countries = getCountriesData();
+    const authors = getAuthorsData();
+    const works = getWorksData();
+
+    if (!countries.length) {
+      els.countriesList.innerHTML = `<div class="empty-msg">国データ（data.js）が見つかりません。</div>`;
+      return;
+    }
+
+    els.countriesList.innerHTML = countries.map((c) => {
+      const authorCount = authors.filter((a) => a.countryId === c.id).length;
+      const workCount = works.filter((w) => w.countryId === c.id).length;
       return `
         <button class="country-card" data-country-id="${escapeAttr(c.id)}">
           <div class="country-en">${c.en}</div>
@@ -242,10 +270,12 @@
   }
 
   function renderAuthors() {
+    const authors = getAuthorsData();
+    const works = getWorksData();
     const country = state.selectedCountryId ? getCountry(state.selectedCountryId) : null;
     const filteredAuthors = country
-      ? AUTHORS.filter((a) => a.countryId === country.id)
-      : AUTHORS;
+      ? authors.filter((a) => a.countryId === country.id)
+      : authors;
 
     if (country) {
       els.authorsSub.textContent = country.en;
@@ -260,14 +290,14 @@
     }
 
     if (filteredAuthors.length === 0) {
-      els.authorsList.innerHTML = `<div class="empty-msg">この国の作家はまだ登録されていません。</div>`;
+      els.authorsList.innerHTML = `<div class="empty-msg">表示できる作家データがありません。</div>`;
       return;
     }
 
     els.authorsList.innerHTML = filteredAuthors.map((author) => {
-      const works = WORKS.filter((w) => w.authorId === author.id);
-      const worksHTML = works.length
-        ? works
+      const authorWorks = works.filter((w) => w.authorId === author.id);
+      const worksHTML = authorWorks.length
+        ? authorWorks
             .map(
               (w) => `
               <div class="author-work-link">
@@ -292,8 +322,9 @@
   }
 
   function renderBookshelf() {
+    const works = getWorksData();
     const favWorks = state.favorites
-      .map((id) => WORKS.find((w) => w.id === id))
+      .map((id) => works.find((w) => w.id === id))
       .filter(Boolean);
 
     if (favWorks.length === 0) {
@@ -312,7 +343,7 @@
       .map(([key, prog]) => {
         const wId = prog.workId || key.split("__")[0];
         const mode = prog.mode || key.split("__")[1] || "jp";
-        return { work: WORKS.find((w) => w.id === wId), mode, prog };
+        return { work: works.find((w) => w.id === wId), mode, prog };
       })
       .filter((item) => Boolean(item.work));
 
@@ -350,7 +381,7 @@
     bindModeButtons(container);
     container.querySelectorAll(".work-card").forEach((card) => {
       card.addEventListener("click", () => {
-        const work = WORKS.find((w) => w.id === card.dataset.workId);
+        const work = getWorksData().find((w) => w.id === card.dataset.workId);
         if (!work) return;
         openReader(work.id, getFirstAvailableMode(work));
       });
@@ -368,9 +399,7 @@
     if (targetId === "view-bookshelf") renderBookshelf();
   }
 
-  // =========================================
-  // 読書リーダー制御（外部txt読込・translateX方式）
-  // =========================================
+  // 読書リーダー制御（外部txt読込・跳ね返りなしtranslateX方式）
   let chapterAnchors = [];
 
   function getPageWidth() {
@@ -385,7 +414,7 @@
     const bookW = Math.max(pageW, els.readerBook.scrollWidth);
     state.totalPages = Math.max(1, Math.ceil(bookW / pageW));
 
-    rebuildChapterAnchors(pageW, bookW);
+    rebuildChapterAnchors(pageW);
 
     if (state.currentPage > state.totalPages) {
       state.currentPage = state.totalPages;
@@ -470,7 +499,7 @@
   }
 
   async function openReader(workId, mode = "jp") {
-    const work = WORKS.find((w) => w.id === workId);
+    const work = getWorksData().find((w) => w.id === workId);
     if (!work) return;
 
     const chosenMode = (work.modes && work.modes[mode]) ? mode : getFirstAvailableMode(work);
