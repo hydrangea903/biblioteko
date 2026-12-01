@@ -8,35 +8,40 @@ const books = [
     id: "book001",
     title: "A Christmas Carol",
     japanese: "クリスマス・キャロル",
-    author: "Charles Dickens",
+    author: "チャールズ・ディケンズ",
+    authorOriginal: "Charles Dickens",
     country: "イギリス"
   },
   {
     id: "book002",
     title: "The Necklace",
     japanese: "首飾り",
-    author: "Guy de Maupassant",
+    author: "ギ・ド・モーパッサン",
+    authorOriginal: "Guy de Maupassant",
     country: "フランス"
   },
   {
     id: "book003",
     title: "The Sandman",
     japanese: "砂男",
-    author: "E.T.A. Hoffmann",
+    author: "E.T.A.ホフマン",
+    authorOriginal: "E.T.A. Hoffmann",
     country: "ドイツ"
   },
   {
     id: "book004",
     title: "The Queen of Spades",
     japanese: "スペードの女王",
-    author: "Alexander Pushkin",
+    author: "アレクサンドル・プーシキン",
+    authorOriginal: "Alexander Pushkin",
     country: "ロシア"
   },
   {
     id: "book005",
     title: "Rip Van Winkle",
     japanese: "リップ・ヴァン・ウィンクル",
-    author: "Washington Irving",
+    author: "ワシントン・アーヴィング",
+    authorOriginal: "Washington Irving",
     country: "アメリカ"
   }
 ];
@@ -64,8 +69,10 @@ let currentAuthor = null;
 
 function makeElement(tag, className, text) {
   const element = document.createElement(tag);
+
   if (className) element.className = className;
   if (text !== undefined) element.textContent = text;
+
   return element;
 }
 
@@ -128,13 +135,14 @@ function createBookCard(book) {
   );
 
   card.appendChild(
+    makeElement("p", "", book.authorOriginal)
+  );
+
+  card.appendChild(
     makeElement("p", "", "出身国：" + book.country)
   );
 
-  const button = makeElement(
-    "button",
-    "primary-button"
-  );
+  const button = makeElement("button", "primary-button");
 
   const inShelf = getMyBooks().includes(book.id);
 
@@ -155,10 +163,11 @@ function createBookCard(book) {
   return card;
 }
 
-/* 本棚の表示 */
+/* 本棚：背表紙スタイル */
 
 function renderBookshelf() {
   bookshelfArea.innerHTML = "";
+  bookshelfArea.classList.add("bookshelf-spines");
 
   const list = getMyBooks();
 
@@ -175,9 +184,51 @@ function renderBookshelf() {
 
   list.forEach(id => {
     const book = books.find(item => item.id === id);
-    if (book) {
-      bookshelfArea.appendChild(createBookCard(book));
-    }
+
+    if (!book) return;
+
+    const item = makeElement("div", "bookshelf-item");
+
+    const spine = makeElement(
+      "button",
+      "bookshelf-spine",
+      book.japanese
+    );
+
+    spine.type = "button";
+    spine.title = book.japanese + " を開く";
+    spine.setAttribute("aria-label", book.japanese + " の作品一覧を開く");
+
+    spine.addEventListener("click", () => {
+      currentCountry = book.country;
+      currentAuthor = book.author;
+      renderAuthorBooks();
+
+      libraryArea.scrollIntoView({
+        behavior: "smooth",
+        block: "start"
+      });
+    });
+
+    const removeButton = makeElement(
+      "button",
+      "bookshelf-remove",
+      "×"
+    );
+
+    removeButton.type = "button";
+    removeButton.title = "本棚から削除";
+    removeButton.setAttribute(
+      "aria-label",
+      book.japanese + " を本棚から削除"
+    );
+
+    removeButton.addEventListener("click", () => {
+      removeFromShelf(book.id);
+    });
+
+    item.append(spine, removeButton);
+    bookshelfArea.appendChild(item);
   });
 }
 
@@ -185,6 +236,7 @@ function renderBookshelf() {
 
 function setHeading(title, description) {
   const heading = makeElement("h2", "", title);
+
   const sub = makeElement(
     "p",
     "section-description",
@@ -199,15 +251,15 @@ function setHeading(title, description) {
 function renderCountries() {
   libraryArea.innerHTML = "";
 
+  currentCountry = null;
+  currentAuthor = null;
+
   setHeading("THE WORLD LIBRARY", "国を選んで文学の旅へ");
 
   const grid = makeElement("div", "country-grid");
 
   countries.forEach(country => {
-    const button = makeElement(
-      "button",
-      "country-card"
-    );
+    const button = makeElement("button", "country-card");
 
     const flag = makeElement(
       "span",
@@ -259,17 +311,20 @@ function renderAuthors() {
   back.addEventListener("click", renderCountries);
   libraryArea.appendChild(back);
 
-  setHeading(
-    currentCountry,
-    "作家を選んでください"
-  );
+  setHeading(currentCountry, "作家を選んでください");
 
   const authors = [
-    ...new Set(
+    ...new Map(
       books
         .filter(book => book.country === currentCountry)
-        .map(book => book.author)
-    )
+        .map(book => [
+          book.author,
+          {
+            name: book.author,
+            originalName: book.authorOriginal
+          }
+        ])
+    ).values()
   ];
 
   if (authors.length === 0) {
@@ -286,23 +341,28 @@ function renderAuthors() {
   const grid = makeElement("div", "author-grid");
 
   authors.forEach(author => {
-    const card = makeElement(
-      "button",
-      "author-card"
-    );
+    const card = makeElement("button", "author-card");
 
     card.appendChild(
       makeElement("span", "author-icon", "✒")
     );
 
     card.appendChild(
-      makeElement("span", "author-name", author)
+      makeElement("span", "author-name", author.name)
+    );
+
+    card.appendChild(
+      makeElement(
+        "span",
+        "author-original",
+        author.originalName
+      )
     );
 
     const count = books.filter(
       book =>
         book.country === currentCountry &&
-        book.author === author
+        book.author === author.name
     ).length;
 
     card.appendChild(
@@ -314,7 +374,7 @@ function renderAuthors() {
     );
 
     card.addEventListener("click", () => {
-      currentAuthor = author;
+      currentAuthor = author.name;
       renderAuthorBooks();
     });
 
@@ -338,9 +398,17 @@ function renderAuthorBooks() {
   back.addEventListener("click", renderAuthors);
   libraryArea.appendChild(back);
 
+  const authorBook = books.find(
+    book => book.author === currentAuthor
+  );
+
+  const originalName = authorBook
+    ? authorBook.authorOriginal
+    : "";
+
   setHeading(
     currentAuthor,
-    "この作家の著作"
+    originalName + " · この作家の著作"
   );
 
   const works = books.filter(
@@ -375,9 +443,10 @@ searchInput.addEventListener("input", () => {
 
   const results = books.filter(book =>
     book.title.toLowerCase().includes(keyword) ||
-    book.japanese.includes(keyword) ||
+    book.japanese.toLowerCase().includes(keyword) ||
     book.author.toLowerCase().includes(keyword) ||
-    book.country.includes(keyword)
+    book.authorOriginal.toLowerCase().includes(keyword) ||
+    book.country.toLowerCase().includes(keyword)
   );
 
   if (results.length === 0) {
