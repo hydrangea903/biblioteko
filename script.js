@@ -19,7 +19,7 @@ const books = [
     author: "ギ・ド・モーパッサン",
     authorOriginal: "Guy de Maupassant",
     country: "フランス",
-epub: "books/necklace/the-necklace.epub"
+    epub: "books/necklace/the-necklace.epub"
   },
   {
     id: "book003",
