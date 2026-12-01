@@ -1,0 +1,227 @@
+
+/* =================================
+   BIBLIOTEKO
+   Dark Academia Design
+================================= */
+
+:root 
+:root {
+  --background: #121011;
+  --surface: #21191C;
+  --surface-light: #302126;
+  --green: #782D3D;
+  --gold: #C5A46D;
+  --text: #E8DDCE;
+  --muted: #B5A7A0;
+  --border: #51343B;
+}
+
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--text);
+  font-family: Georgia, "Yu Mincho", serif;
+  line-height: 1.8;
+}
+
+/* HEADER */
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 6%;
+  border-bottom: 1px solid var(--border);
+  background: var(--background);
+}
+
+.logo {
+  color: var(--gold);
+  text-decoration: none;
+  font-size: 18px;
+  letter-spacing: 3px;
+  font-weight: bold;
+}
+
+.menu-button {
+  background: none;
+  border: 1px solid var(--gold);
+  color: var(--gold);
+  padding: 8px 13px;
+  font-size: 20px;
+  border-radius: 4px;
+}
+
+/* HERO */
+
+.hero {
+  min-height: 430px;
+  padding: 85px 20px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background:
+    linear-gradient(
+      rgba(15, 21, 17, 0.78),
+      rgba(15, 21, 17, 0.92)
+    ),
+    url("https://images.unsplash.com/photo-1507842217343-583bb7270b66?w=1400")
+    center / cover;
+}
+
+.subtitle {
+  color: var(--gold);
+  font-size: 10px;
+  letter-spacing: 3px;
+}
+
+.hero h1 {
+  color: var(--text);
+  font-size: clamp(36px, 9vw, 58px);
+  font-weight: normal;
+  margin: 15px 0;
+}
+
+.hero-description {
+  color: var(--muted);
+  font-size: 14px;
+  letter-spacing: 2px;
+  margin-bottom: 30px;
+}
+
+/* BUTTON */
+
+.primary-button {
+  background: var(--green);
+  color: var(--text);
+  border: 1px solid var(--gold);
+  padding: 13px 42px;
+  font-family: inherit;
+  font-size: 16px;
+  letter-spacing: 2px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.primary-button:hover {
+  background: var(--gold);
+  color: var(--background);
+}
+
+/* SECTIONS */
+
+section:not(.hero) {
+  padding: 45px 6%;
+}
+
+section h2 {
+  color: var(--gold);
+  font-size: 21px;
+  font-weight: normal;
+  letter-spacing: 3px;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 12px;
+}
+
+.section-description {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+/* SEARCH */
+
+#search-input {
+  width: 100%;
+  padding: 14px;
+  margin-top: 15px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--text);
+  font-family: inherit;
+  font-size: 15px;
+  border-radius: 3px;
+}
+
+#search-input:focus {
+  outline: 1px solid var(--gold);
+}
+
+/* BOOKSHELF */
+
+.bookshelf {
+  display: flex;
+  gap: 14px;
+  overflow-x: auto;
+  padding: 15px 0;
+}
+
+.empty-message {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+/* BOOK LIST */
+
+#library-books,
+#search-results {
+  display: grid;
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.book-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  padding: 18px;
+  border-radius: 4px;
+}
+
+.book-card h3 {
+  color: var(--gold);
+  font-size: 18px;
+  font-weight: normal;
+}
+
+.book-card p {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+/* FOOTER */
+
+footer {
+  padding: 35px 20px;
+  text-align: center;
+  border-top: 1px solid var(--border);
+  color: var(--gold);
+  font-size: 12px;
+  letter-spacing: 3px;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+  .header {
+    padding: 16px 5%;
+  }
+
+  .hero {
+    min-height: 380px;
+    padding: 60px 15px;
+  }
+
+  section:not(.hero) {
+    padding: 35px 5%;
+  }
+}
