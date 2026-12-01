@@ -422,12 +422,11 @@
     applyPageTransform(state.currentPage, false);
     updatePageIndicator();
   }
-
   function applyPageTransform(pageNum, animate = true) {
     const pageW = getPageWidth();
     const bookW = Math.max(pageW, els.readerBook.scrollWidth);
     const maxShift = Math.max(0, bookW - pageW);
-    const offset = Math.min(maxShift, (pageNum - 1) * pageW);
+    const offset = Math.max(0, maxShift - (pageNum - 1) * pageW);
 
     if (!animate) {
       els.readerBook.classList.add("no-anim");
@@ -435,7 +434,7 @@
       els.readerBook.classList.remove("no-anim");
     }
 
-    els.readerBook.style.transform = `translateX(${offset}px)`;
+    els.readerBook.style.transform = `translateX(-${offset}px)`;
 
     if (!animate) {
       requestAnimationFrame(() => {
