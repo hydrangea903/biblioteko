@@ -160,6 +160,12 @@ function createBookCard(book) {
   });
 
   card.appendChild(button);
+  if (book.epub) {
+  const readButton = makeElement("button", "primary-button", "読む");
+  readButton.type = "button";
+  readButton.addEventListener("click", () => openReader(book));
+  card.appendChild(readButton);
+}
 
   return card;
 }
