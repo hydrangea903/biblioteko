@@ -448,7 +448,7 @@
       if (state.activeWorkId) {
         saveProgress(getCurrentPage(), getTotalPages());
       }
-    }, smooth ? 260 : 40);
+    }, smooth ? 220 : 40);
   }
 
   function updatePageIndicator() {
@@ -568,6 +568,7 @@
     els.btnNextPage.addEventListener("click", () => goToPage(getCurrentPage() + 1, true));
     els.btnPrevPage.addEventListener("click", () => goToPage(getCurrentPage() - 1, true));
 
+    // スワイプで確実に1ページめくる＆タップで前後/メニュー切替
     let touchStartX = 0;
     let touchStartY = 0;
     let touchMoved = false;
@@ -589,7 +590,7 @@
         if (!e.touches.length) return;
         const dx = Math.abs(e.touches[0].clientX - touchStartX);
         const dy = Math.abs(e.touches[0].clientY - touchStartY);
-        if (dx > 12 || dy > 12) {
+        if (dx > 10 || dy > 10) {
           touchMoved = true;
         }
       },
@@ -597,15 +598,28 @@
     );
 
     els.readerViewport.addEventListener("touchend", (e) => {
-      if (touchMoved || !e.changedTouches.length) return;
-      const x = e.changedTouches[0].clientX;
+      if (!e.changedTouches.length) return;
+      const endX = e.changedTouches[0].clientX;
+      const diffX = endX - touchStartX;
       const w = getPageWidth();
-      if (x < w * 0.25) {
-        goToPage(getCurrentPage() + 1, true);
-      } else if (x > w * 0.75) {
-        goToPage(getCurrentPage() - 1, true);
-      } else {
-        setBarsVisible(!state.barsVisible);
+
+      if (Math.abs(diffX) >= 35) {
+        if (diffX < 0) {
+          goToPage(getCurrentPage() + 1, true);
+        } else {
+          goToPage(getCurrentPage() - 1, true);
+        }
+        return;
+      }
+
+      if (!touchMoved) {
+        if (endX < w * 0.25) {
+          goToPage(getCurrentPage() + 1, true);
+        } else if (endX > w * 0.75) {
+          goToPage(getCurrentPage() - 1, true);
+        } else {
+          setBarsVisible(!state.barsVisible);
+        }
       }
     });
 
