@@ -18,7 +18,8 @@ const books = [
     japanese: "首飾り",
     author: "ギ・ド・モーパッサン",
     authorOriginal: "Guy de Maupassant",
-    country: "フランス"
+    country: "フランス",
+epub: "books/necklace/the-necklace.epub"
   },
   {
     id: "book003",
