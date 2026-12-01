@@ -246,3 +246,38 @@ footer {
   border-radius: 8px;
 }
 
+
+/* ===== BIBLIOTEKO ヒーロー文字の視認性改善 ===== */
+
+/* メインビジュアル内の文字を白に統一 */
+.hero,
+#hero,
+.hero-content,
+.hero-section {
+  color: #F5EDE5 !important;
+}
+
+.hero *,
+#hero *,
+.hero-content *,
+.hero-section * {
+  color: #F5EDE5 !important;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.9);
+}
+
+/* 読書するボタン */
+.hero button,
+#hero button,
+.hero a,
+#hero a,
+#start-reading {
+  background-color: #782D3D !important;
+  color: #FFFFFF !important;
+  border: 1px solid #C5A46D !important;
+  text-shadow: none !important;
+}
+
+/* メインビジュアルを少し暗くして文字を読みやすく */
+.hero {
+  background-color: rgba(0, 0, 0, 0.25);
+}
