@@ -286,3 +286,102 @@ a:focus-visible {
     grid-template-columns: 1fr;
   }
 }
+
+/* =====================================
+   COUNTRY & AUTHOR CARDS
+   ===================================== */
+
+.country-grid,
+.author-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 25px;
+}
+
+.country-card,
+.author-card {
+  min-width: 0;
+  min-height: 145px;
+  padding: 20px 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 9px;
+  background: linear-gradient(
+    145deg,
+    #302126,
+    #1B1317
+  );
+  border: 1px solid #59404A;
+  border-radius: 7px;
+  color: #F2E9DF;
+  font-family: inherit;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.country-card:hover,
+.author-card:hover {
+  border-color: #C5A46D;
+  background: #3A252D;
+  transform: translateY(-3px);
+}
+
+.country-flag {
+  font-size: 34px;
+}
+
+.country-name,
+.author-name {
+  color: #F2E9DF;
+  font-size: 16px;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+.country-count,
+.author-count {
+  color: #C5A46D;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+.author-card {
+  min-height: 165px;
+  padding: 18px 12px;
+}
+
+.author-icon {
+  color: #C5A46D;
+  font-size: 32px;
+}
+
+.back-button {
+  margin-bottom: 25px;
+  padding: 10px 16px;
+  color: #E8DDCE;
+  background: #302126;
+  border: 1px solid #59404A;
+  border-radius: 4px;
+  font-family: inherit;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.back-button:hover {
+  border-color: #C5A46D;
+}
+
+@media (max-width: 380px) {
+  .country-grid,
+  .author-grid {
+    gap: 10px;
+  }
+
+  .country-name,
+  .author-name {
+    font-size: 14px;
+  }
+}
