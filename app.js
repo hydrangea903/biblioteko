@@ -18,6 +18,8 @@
     shelfTab: "favorites",
     activeWorkId: null,
     activeMode: "jp",
+    // "vertical-page"（縦書き・横めくり） または "horizontal-scroll"（横書き・縦スクロール）
+    readerLayout: "vertical-page",
     barsVisible: true,
     currentPage: 1,
     totalPages: 1,
@@ -51,7 +53,24 @@
     return view;
   }
 
+  function ensureLayoutToggleButton() {
+    let btn = document.getElementById("reader-layout-btn");
+    if (btn) return btn;
+
+    const topActions = document.querySelector(".reader-top-actions");
+    if (!topActions) return null;
+
+    btn = document.createElement("button");
+    btn.type = "button";
+    btn.id = "reader-layout-btn";
+    btn.className = "reader-action-btn";
+    btn.textContent = "横書";
+    topActions.insertBefore(btn, topActions.firstChild);
+    return btn;
+  }
+
   ensureAuthorDetailView();
+  ensureLayoutToggleButton();
 
   const els = {
     searchInput: document.getElementById("search-input"),
@@ -81,6 +100,7 @@
     readerBook: document.getElementById("reader-book"),
     readerHeaderTitle: document.getElementById("reader-header-title"),
     readerHeaderAuthor: document.getElementById("reader-header-author"),
+    readerLayoutBtn: document.getElementById("reader-layout-btn"),
     readerBookmarkBtn: document.getElementById("reader-bookmark-btn"),
     readerCloseBtn: document.getElementById("reader-close-btn"),
     readerTocBtn: document.getElementById("reader-toc-btn"),
@@ -96,6 +116,29 @@
     tocList: document.getElementById("toc-list"),
     tocCloseBtn: document.getElementById("toc-close-btn")
   };
+
+  function isHorizontalScroll() {
+    return state.readerLayout === "horizontal-scroll";
+  }
+
+  function getDefaultLayoutForMode(mode) {
+    return mode === "orig" || mode === "bilingual" ? "horizontal-scroll" : "vertical-page";
+  }
+
+  function updateLayoutButtonLabel() {
+    if (!els.readerLayoutBtn) return;
+    // 現在の向きの反対を表示して「どちらに切り替えられるか」わかりやすくする
+    els.readerLayoutBtn.textContent = isHorizontalScroll() ? "縦書" : "横書";
+  }
+
+  function applyReaderLayoutClass() {
+    if (!els.readerOverlay) return;
+    els.readerOverlay.classList.remove("layout-vertical-page", "layout-horizontal-scroll");
+    els.readerOverlay.classList.add(
+      isHorizontalScroll() ? "layout-horizontal-scroll" : "layout-vertical-page"
+    );
+    updateLayoutButtonLabel();
+  }
 
   function getAllViews() {
     return document.querySelectorAll(".view");
@@ -309,7 +352,6 @@
     });
   }
 
-  // 作者一覧は名前（＋原語名・国・生没年）だけを表示し、タップで作者ページへ遷移
   function renderAuthors() {
     const authors = getAuthorsData();
     const country = state.selectedCountryId ? getCountry(state.selectedCountryId) : null;
@@ -356,7 +398,6 @@
     });
   }
 
-  // 作者専用ページ（プロフィール＋作品一覧＋3モードボタン）
   function renderAuthorDetail() {
     const author = getAuthor(state.selectedAuthorId);
     const country = getCountry(author.countryId);
@@ -458,14 +499,30 @@
     if (targetId === "view-bookshelf") renderBookshelf();
   }
 
-  // 読書リーダー制御（外部txt読込・右から左の横めくりtranslateX方式）
+  // =========================================
+  // 読書リーダー制御（縦書き横めくり ⇄ 横書き縦スクロール）
+  // =========================================
   let chapterAnchors = [];
 
   function getPageWidth() {
     return Math.max(1, els.readerViewport.clientWidth || window.innerWidth);
   }
 
+  function syncScrollProgressIndicator() {
+    if (!isHorizontalScroll()) return;
+    const maxScroll = Math.max(1, els.readerViewport.scrollHeight - els.readerViewport.clientHeight);
+    const ratio = Math.min(1, Math.max(0, els.readerViewport.scrollTop / maxScroll));
+    const pct = Math.round(ratio * 100);
+    els.readerPageIndicator.textContent = `${pct}%`;
+  }
+
   function recalculatePagination() {
+    if (isHorizontalScroll()) {
+      els.readerBook.style.transform = "none";
+      syncScrollProgressIndicator();
+      return;
+    }
+
     els.readerBook.classList.add("no-anim");
     els.readerBook.style.transform = "translateX(0px)";
 
@@ -483,6 +540,8 @@
   }
 
   function applyPageTransform(pageNum, animate = true) {
+    if (isHorizontalScroll()) return;
+
     const pageW = getPageWidth();
     const bookW = Math.max(pageW, els.readerBook.scrollWidth);
     const maxShift = Math.max(0, bookW - pageW);
@@ -504,6 +563,14 @@
   }
 
   function goToPage(pageNum, animate = true) {
+    if (isHorizontalScroll()) {
+      const step = Math.max(160, Math.round(els.readerViewport.clientHeight * 0.75));
+      const direction = pageNum > state.currentPage ? 1 : -1;
+      els.readerViewport.scrollBy({ top: direction * step, behavior: animate ? "smooth" : "auto" });
+      state.currentPage = Math.max(1, pageNum);
+      return;
+    }
+
     const target = Math.min(Math.max(1, pageNum), state.totalPages);
     state.currentPage = target;
     applyPageTransform(target, animate);
@@ -514,6 +581,10 @@
   }
 
   function updatePageIndicator() {
+    if (isHorizontalScroll()) {
+      syncScrollProgressIndicator();
+      return;
+    }
     els.readerPageIndicator.textContent = `${state.currentPage} / ${state.totalPages}`;
   }
 
@@ -543,6 +614,25 @@
     });
   }
 
+  function toggleReaderLayout() {
+    state.readerLayout = isHorizontalScroll() ? "vertical-page" : "horizontal-scroll";
+    applyReaderLayoutClass();
+
+    if (!isHorizontalScroll()) {
+      els.readerViewport.scrollTop = 0;
+      state.currentPage = 1;
+      requestAnimationFrame(() => {
+        requestAnimationFrame(() => {
+          recalculatePagination();
+        });
+      });
+    } else {
+      els.readerBook.style.transform = "none";
+      els.readerViewport.scrollTop = 0;
+      syncScrollProgressIndicator();
+    }
+  }
+
   function applyFontSize(size) {
     state.fontSize = size;
     document.body.classList.remove("font-size-sm", "font-size-md", "font-size-lg", "font-size-xl");
@@ -550,7 +640,7 @@
     els.sizeBtns.forEach((btn) => btn.classList.toggle("active", btn.dataset.size === size));
     localStorage.setItem(STORAGE_KEYS.FONT_SIZE, size);
 
-    if (state.activeWorkId) {
+    if (state.activeWorkId && !isHorizontalScroll()) {
       requestAnimationFrame(() => {
         recalculatePagination();
       });
@@ -566,6 +656,8 @@
 
     state.activeWorkId = work.id;
     state.activeMode = chosenMode;
+    state.readerLayout = getDefaultLayoutForMode(chosenMode);
+    applyReaderLayoutClass();
 
     const author = getAuthor(work.authorId);
     const country = getCountry(work.countryId);
@@ -577,8 +669,9 @@
 
     els.readerOverlay.classList.remove("hidden");
     setBarsVisible(true);
+    els.readerViewport.scrollTop = 0;
     els.readerBook.classList.add("no-anim");
-    els.readerBook.style.transform = "translateX(0px)";
+    els.readerBook.style.transform = isHorizontalScroll() ? "none" : "translateX(0px)";
     els.readerBook.innerHTML = `<p class="reader-paragraph">本文を読み込んでいます…</p>`;
 
     let rawText = "";
@@ -629,6 +722,14 @@
 
     els.readerBook.innerHTML = bodyHTML;
     renderTOC(chapters);
+
+    if (isHorizontalScroll()) {
+      state.currentPage = 1;
+      state.totalPages = 1;
+      syncScrollProgressIndicator();
+      saveProgress(1, 1);
+      return;
+    }
 
     const saved = state.progress[getProgressKey(work.id, chosenMode)];
     state.currentPage = saved && saved.page ? Math.max(1, saved.page) : 1;
@@ -691,9 +792,17 @@
 
     els.tocList.querySelectorAll(".toc-item-btn").forEach((btn) => {
       btn.addEventListener("click", () => {
+        const targetEl = document.getElementById(btn.dataset.chId);
+        closeTOC();
+        if (!targetEl) return;
+
+        if (isHorizontalScroll()) {
+          targetEl.scrollIntoView({ behavior: "smooth", block: "start" });
+          return;
+        }
+
         recalculatePagination();
         const found = chapterAnchors.find((a) => a.id === btn.dataset.chId);
-        closeTOC();
         if (found) {
           goToPage(found.page, true);
         }
@@ -702,7 +811,9 @@
   }
 
   function openTOC() {
-    recalculatePagination();
+    if (!isHorizontalScroll()) {
+      recalculatePagination();
+    }
     els.tocDrawer.classList.remove("hidden");
     els.tocBackdrop.classList.remove("hidden");
   }
@@ -741,6 +852,10 @@
       els.backToAuthorsBtn.addEventListener("click", () => switchView("view-authors"));
     }
 
+    if (els.readerLayoutBtn) {
+      els.readerLayoutBtn.addEventListener("click", toggleReaderLayout);
+    }
+
     document.querySelectorAll(".shelf-tab").forEach((tab) => {
       tab.addEventListener("click", () => {
         state.shelfTab = tab.dataset.shelfTab;
@@ -761,6 +876,12 @@
 
     els.btnNextPage.addEventListener("click", () => goToPage(state.currentPage + 1, true));
     els.btnPrevPage.addEventListener("click", () => goToPage(state.currentPage - 1, true));
+
+    els.readerViewport.addEventListener("scroll", () => {
+      if (isHorizontalScroll()) {
+        syncScrollProgressIndicator();
+      }
+    }, { passive: true });
 
     let startX = 0;
     let startY = 0;
@@ -796,6 +917,14 @@
       const diffX = endX - startX;
       const w = getPageWidth();
 
+      if (isHorizontalScroll()) {
+        // 横書き縦スクロール中は、純粋なタップ（移動なし）のときだけメニューバー表示を切替
+        if (!isDragging && Math.abs(diffX) < 10) {
+          setBarsVisible(!state.barsVisible);
+        }
+        return;
+      }
+
       if (Math.abs(diffX) >= 30) {
         if (diffX < 0) {
           goToPage(state.currentPage + 1, true);
@@ -817,7 +946,7 @@
     });
 
     window.addEventListener("resize", () => {
-      if (state.activeWorkId) {
+      if (state.activeWorkId && !isHorizontalScroll()) {
         recalculatePagination();
       }
     });
