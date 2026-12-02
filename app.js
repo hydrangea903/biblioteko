@@ -7,8 +7,7 @@
 
   const MODE_LABELS = {
     jp: "訳文",
-    orig: "原語",
-    bilingual: "対訳"
+    orig: "原語"
   };
 
   const state = {
@@ -122,7 +121,7 @@
   }
 
   function getDefaultLayoutForMode(mode) {
-    return mode === "orig" || mode === "bilingual" ? "horizontal-scroll" : "vertical-page";
+    return mode === "orig" ? "horizontal-scroll" : "vertical-page";
   }
 
   function updateLayoutButtonLabel() {
@@ -205,13 +204,12 @@
     const modes = work.modes || {};
     if (modes.jp) return "jp";
     if (modes.orig) return "orig";
-    if (modes.bilingual) return "bilingual";
     return "jp";
   }
 
   function renderModeButtonsHTML(work) {
     const modes = work.modes || {};
-    const order = ["jp", "orig", "bilingual"];
+    const order = ["jp", "orig"];
     return `
       <div class="mode-btn-group">
         ${order
