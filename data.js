@@ -10,7 +10,7 @@ const AUTHORS = [
   {
     id: "maupassant",
     countryId: "france",
-    name: "モーパッサン",
+    name: "ギ・ド・モーパッサン",
     origName: "Guy de Maupassant",
     lifespan: "1850–1893"
   },
@@ -42,5 +42,17 @@ const WORKS = [
       jp: "./texts/necklace_jp.txt",
       orig: "./texts/necklace_fr.txt"
     }
-  }
+  },
+    {
+    id: "the_raven",
+    title: "｜大鴉《おおがらす》",
+    originalTitle: "The Raven",
+    authorId: "poe",
+    countryId: "us",
+    addedAt: "2026-12-02",
+    modes: {
+      jp: "./texts/the_raven_jp.txt",
+      orig: "./texts/the_raven_en.txt"
+    }
+  },
 ];
