@@ -1,4 +1,4 @@
-pconst COUNTRIES = [
+const COUNTRIES = [
   { id: "france", name: "フランス", en: "FRANCE" },
   { id: "uk", name: "イギリス", en: "UNITED KINGDOM" },
   { id: "us", name: "アメリカ", en: "UNITED STATES" },
