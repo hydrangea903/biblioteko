@@ -10,7 +10,7 @@ const AUTHORS = [
   {
     id: "maupassant",
     countryId: "france",
-    name: "ギ・ド・モーパッサン",
+    name: "モーパッサン",
     origName: "Guy de Maupassant",
     lifespan: "1850–1893"
   },
@@ -27,6 +27,13 @@ const AUTHORS = [
     name: "オスカー・ワイルド",
     origName: "Oscar Wilde",
     lifespan: "1854–1900"
+  },
+  {
+    id: "villiers",
+    countryId: "france",
+    name: "ヴィリエ・ド・リラダン",
+    origName: "Auguste Villiers de l'Isle-Adam",
+    lifespan: "1838–1889"
   }
 ];
 
@@ -53,6 +60,18 @@ const WORKS = [
     modes: {
       jp: "./texts/the_raven_jp.txt",
       orig: "./texts/the_raven_en.txt"
+    }
+  },
+  {
+    id: "contes_cruels",
+    title: "｜残酷物語《ざんこくものがたり》",
+    originalTitle: "Contes cruels",
+    authorId: "villiers",
+    countryId: "france",
+    addedAt: "2026-12-02",
+    modes: {
+      jp: "./texts/contes_cruels_jp.txt",
+      orig: "./texts/contes_cruels_en.txt"
     }
   },
 ];
