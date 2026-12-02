@@ -71,7 +71,7 @@ const WORKS = [
     addedAt: "2026-12-02",
     modes: {
       jp: "./texts/contes_cruels_jp.txt",
-      orig: "./texts/contes_cruels_en.txt"
+      orig: "./texts/contes_cruels_fr.txt"
     }
   },
 ];
