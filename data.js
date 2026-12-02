@@ -1,4 +1,4 @@
-const COUNTRIES = [
+pconst COUNTRIES = [
   { id: "france", name: "フランス", en: "FRANCE" },
   { id: "uk", name: "イギリス", en: "UNITED KINGDOM" },
   { id: "us", name: "アメリカ", en: "UNITED STATES" },
@@ -40,8 +40,7 @@ const WORKS = [
     addedAt: "2026-05-01",
     modes: {
       jp: "./texts/necklace_jp.txt",
-      orig: "./texts/necklace_fr.txt",
-      bilingual: "./texts/necklace_bi.txt"
+      orig: "./texts/necklace_fr.txt"
     }
   }
 ];
