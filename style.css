@@ -22,15 +22,16 @@
 
 body.font-size-sm { --reader-font-size: 0.98rem; }
 body.font-size-md { --reader-font-size: 1.15rem; }
-body.font-size-lg { --reader-font-size: 1.35rem; }
-body.font-size-xl { --reader-font-size: 1.58rem; }
+body.font-size-lg { --reader-font-size: 1.32rem; }
+body.font-size-xl { --reader-font-size: 1.5rem; }
 
 * {
   box-sizing: border-box;
   -webkit-tap-highlight-color: transparent;
 }
 
-html, body {
+html,
+body {
   margin: 0;
   padding: 0;
   height: 100%;
@@ -72,8 +73,14 @@ html, body {
 }
 
 @keyframes fadeIn {
-  from { opacity: 0; transform: translateY(4px); }
-  to { opacity: 1; transform: translateY(0); }
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 .gothic-header {
@@ -332,7 +339,7 @@ html, body {
   color: var(--text-muted);
 }
 
-/* 作者一覧（名前だけスッキリ並べてタップで作者ページへ） */
+/* 作者一覧 */
 .author-list {
   display: flex;
   flex-direction: column;
@@ -475,7 +482,7 @@ html, body {
 }
 
 /* =========================================
-   読書リーダー（縦書き横めくり ⇄ 横書き縦スクロール 切替対応）
+   読書リーダー
    ========================================= */
 .reader-overlay {
   position: fixed;
@@ -493,8 +500,6 @@ html, body {
   position: relative;
   width: 100%;
   height: 100dvh;
-  overflow: hidden;
-  touch-action: pan-y;
   z-index: 51;
 }
 
@@ -507,19 +512,18 @@ html, body {
 .reader-overlay.layout-vertical-page .reader-book {
   writing-mode: vertical-rl;
   -webkit-writing-mode: vertical-rl;
+  text-orientation: mixed;
   width: max-content;
   height: 100dvh;
-  padding: 68px 20px 92px 32px;
+  /* 上・右・下・左：左端に余裕を持たせて切れを防ぐ */
+  padding: 68px 20px 104px 36px;
   font-size: var(--reader-font-size);
-  line-height: 2.1;
+  line-height: 2.4;
   letter-spacing: 0.04em;
   color: var(--text-main);
-  overflow-wrap: break-word;
-  word-break: break-all;
   will-change: transform;
   transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1);
 }
-
 
 .reader-overlay.layout-vertical-page .reader-book.no-anim {
   transition: none;
@@ -531,12 +535,12 @@ html, body {
   justify-content: center;
   align-items: center;
   writing-mode: vertical-rl;
-  height: calc(100dvh - 152px);
-  width: calc(100vw - 48px);
+  height: calc(100dvh - 172px);
+  width: calc(100vw - 56px);
   text-align: center;
   border-left: 1px solid var(--border-gothic);
   padding-left: 24px;
-  margin-left: 24px;
+  margin-left: 20px;
 }
 
 .reader-overlay.layout-vertical-page .cover-country-author {
@@ -546,7 +550,7 @@ html, body {
 }
 
 .reader-overlay.layout-vertical-page .cover-title {
-  font-size: 1.85em;
+  font-size: 1.8em;
   font-weight: 700;
   color: var(--text-main);
   letter-spacing: 0.14em;
@@ -565,18 +569,18 @@ html, body {
 
 .reader-overlay.layout-vertical-page .reader-chapter-heading {
   display: inline-block;
-  font-size: 1.25em;
+  font-size: 1.22em;
   font-weight: 700;
   color: #ff758f;
-  margin-left: 1.4em;
-  margin-right: 0.6em;
+  margin-left: 1.1em;
+  margin-right: 0.5em;
   border-right: 2px solid var(--crimson-bright);
   padding-right: 10px;
 }
 
 .reader-overlay.layout-vertical-page .reader-paragraph {
   display: inline;
-  margin: 0 0 0 1em;
+  margin: 0;
 }
 
 .reader-overlay.layout-vertical-page .reader-paragraph::after {
@@ -584,7 +588,23 @@ html, body {
   white-space: pre;
 }
 
-/* 横書き・縦スクロールモード（原語・対訳向け） */
+/* ルビ（縦書き・横書き共通で重なりと飛び出しを抑える） */
+ruby {
+  ruby-position: over;
+}
+
+rt {
+  font-size: 0.5em;
+  line-height: 1;
+  color: #cbb8c0;
+  letter-spacing: 0;
+}
+
+.reader-overlay.layout-vertical-page rt {
+  ruby-align: center;
+}
+
+/* 横書き・縦スクロールモード（原語向け） */
 .reader-overlay.layout-horizontal-scroll .reader-viewport {
   overflow-y: auto;
   overflow-x: hidden;
@@ -602,7 +622,7 @@ html, body {
   margin: 0 auto;
   padding: 76px 20px 124px;
   font-size: var(--reader-font-size);
-  line-height: 1.85;
+  line-height: 1.9;
   letter-spacing: 0.02em;
   color: var(--text-main);
   transform: none !important;
@@ -663,11 +683,6 @@ html, body {
 
 .reader-overlay.layout-horizontal-scroll .reader-paragraph::after {
   content: none;
-}
-
-.reader-paragraph rt {
-  font-size: 0.55em;
-  color: #cbb8c0;
 }
 
 .reader-bar {
@@ -831,44 +846,3 @@ html, body {
   align-items: center;
   justify-content: space-between;
   padding-bottom: 12px;
-  border-bottom: 1px solid var(--border-gothic);
-}
-
-.toc-header h3 {
-  margin: 0;
-  font-size: 1.05rem;
-  color: #ff758f;
-}
-
-.toc-header .icon-btn {
-  position: static;
-  transform: none;
-}
-
-.toc-list {
-  list-style: none;
-  margin: 12px 0 0;
-  padding: 0;
-  overflow-y: auto;
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-}
-
-.toc-item-btn {
-  width: 100%;
-  text-align: left;
-  background: var(--bg-card);
-  border: 1px solid var(--border-subtle);
-  border-radius: 4px;
-  padding: 10px 12px;
-  color: var(--text-main);
-  font-family: var(--font-jp);
-  font-size: 0.9rem;
-  cursor: pointer;
-}
-
-.toc-item-btn:active {
-  border-color: var(--crimson-bright);
-  background: var(--bg-elevated);
-}
