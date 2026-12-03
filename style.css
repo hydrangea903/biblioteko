@@ -509,14 +509,17 @@ html, body {
   -webkit-writing-mode: vertical-rl;
   width: max-content;
   height: 100dvh;
-  padding: 64px 24px 88px;
+  padding: 68px 20px 92px 32px;
   font-size: var(--reader-font-size);
-  line-height: 1.9;
+  line-height: 2.1;
   letter-spacing: 0.04em;
   color: var(--text-main);
+  overflow-wrap: break-word;
+  word-break: break-all;
   will-change: transform;
   transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1);
 }
+
 
 .reader-overlay.layout-vertical-page .reader-book.no-anim {
   transition: none;
