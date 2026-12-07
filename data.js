@@ -45,6 +45,8 @@ const WORKS = [
     authorId: "maupassant",
     countryId: "france",
     addedAt: "2026-05-01",
+    image: "./assets/necklace-vial.jpg",
+    imageAlt: "古楽譜の上に置かれた、深紅の液体の入った銀の小瓶ペンダント",
     modes: {
       jp: "./texts/necklace_jp.txt",
       orig: "./texts/necklace_fr.txt"
@@ -57,6 +59,8 @@ const WORKS = [
     authorId: "poe",
     countryId: "us",
     addedAt: "2026-12-02",
+    image: "./assets/piano-rose.jpg",
+    imageAlt: "暗いピアノの鍵盤の上に置かれた深紅の薔薇と花びら",
     modes: {
       jp: "./texts/the_raven_jp.txt",
       orig: "./texts/the_raven_en.txt"
@@ -69,6 +73,8 @@ const WORKS = [
     authorId: "villiers",
     countryId: "france",
     addedAt: "2026-12-02",
+    image: "./assets/gate-roses.jpg",
+    imageAlt: "古い石壁の前にある錬鉄の門に絡む深紅の薔薇",
     modes: {
       jp: "./texts/contes_cruels_jp.txt",
       orig: "./texts/contes_cruels_fr.txt"

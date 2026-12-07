@@ -3,10 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>BIBLIOTEKO</title>
+  <title>BIBLIOTEKO — Bibliotheca Nocturna</title>
+  <meta name="description" content="燭光の書庫。パブリックドメインの海外文学を、読みやすい縦書きリーダーで。" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Shippori+Mincho:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Pirata+One&family=Shippori+Mincho:wght@400;500;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body class="font-size-md">
@@ -16,10 +17,17 @@
       <!-- 1. ホーム画面 -->
       <section id="view-home" class="view active" aria-label="ホーム">
         <header class="gothic-header">
+          <div class="hero-moon" aria-hidden="true"></div>
           <p class="gothic-sub">TRANSLATED PUBLIC DOMAIN</p>
           <h1 class="gothic-logo">BIBLIOTEKO</h1>
           <div class="gothic-divider"><span>❖</span></div>
+          <p class="hero-latin">Bibliotheca Nocturna</p>
         </header>
+
+        <figure class="hero-figure">
+          <img src="./assets/hero-candelabra.jpg" alt="燭台の灯る暗い図書館。尖塔アーチの窓と革装本の書棚" />
+          <figcaption>燭光の書庫にて — <span class="hero-fig-en">read by candlelight</span></figcaption>
+        </figure>
 
         <div class="search-box-wrap">
           <input
@@ -99,6 +107,12 @@
         <div id="shelf-favorites-list" class="card-list"></div>
         <div id="shelf-history-list" class="card-list hidden"></div>
       </section>
+
+      <footer class="site-footer">
+        <div class="footer-rose" aria-hidden="true">❦</div>
+        <p>収録テキストはすべてパブリックドメイン。txtファイルはそのまま読めます。</p>
+        <p class="footer-latin">Bibliotheca Nocturna — read by candlelight.</p>
+      </footer>
     </main>
 
     <!-- 下部ナビゲーション -->

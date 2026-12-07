@@ -234,8 +234,12 @@
     const author = getAuthor(work.authorId);
     const country = getCountry(work.countryId);
     const isFav = state.favorites.includes(work.id);
+    const thumb = work.image
+      ? `<div class="work-card-thumb"><img src="${escapeAttr(work.image)}" alt="${escapeAttr(work.imageAlt || work.originalTitle)}" loading="lazy" /></div>`
+      : "";
     return `
       <article class="work-card" data-work-id="${escapeAttr(work.id)}">
+        ${thumb}
         <div class="work-card-meta">${country.name} · ${author.name}</div>
         <h3 class="work-card-title">${parseRuby(work.title)}</h3>
         <p class="work-card-orig">${work.originalTitle}</p>

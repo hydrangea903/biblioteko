@@ -1,29 +1,46 @@
+/* ============================================================
+   BIBLIOTEKO — Bibliotheca Nocturna
+   ヴァンパイア貴族の書斎 × ダークアカデミアの図書館
+   装飾は枠・罫線・章扉に集約し、本文は徹底的に読みやすく。
+   本文色 #E9DFCE / 背景 #0D0A0F は約14:1（WCAG AAA相当）。
+   血の赤は本文・小さい文字には使わない。罫線と差し色のみ。
+   参照画像は使わず、モチーフだけを借りた生成画像を assets/ に置く。
+   ============================================================ */
 :root {
-  --bg-void: #070608;
-  --bg-surface: #120d11;
-  --bg-card: #181116;
-  --bg-elevated: #22141c;
-  --crimson-deep: #5e0b19;
-  --crimson: #8f1428;
-  --crimson-bright: #b91c36;
-  --crimson-glow: rgba(185, 28, 54, 0.28);
-  --text-main: #e4dde0;
-  --text-muted: #9e8f96;
-  --text-dim: #6e5f66;
-  --border-gothic: #3b131c;
-  --border-subtle: #26191f;
+  --bg-void: #0d0a0f;
+  --bg-surface: #1a1218;
+  --bg-card: #1c141b;
+  --bg-elevated: #261a23;
+  --crimson-deep: #7a1420;
+  --crimson: #9e1b30;
+  --crimson-bright: #d6455c;
+  --crimson-glow: rgba(158, 27, 48, 0.32);
+  --gold: #b89b5e;
+  --gold-soft: #dcc084;
+  --gold-dim: rgba(184, 155, 94, 0.45);
+  --plum: #3d1f2e;
+  --wine: #4a1a24;
+  --parchment: #d8cbb2;
+  --forest: #22302a;
+  --text-main: #e9dfce;
+  --text-muted: #b3a89b;
+  --text-dim: #8f8189;
+  --border-gothic: #3d1f2e;
+  --border-subtle: #2a1b24;
 
-  --font-jp: "Shippori Mincho", serif;
+  --font-jp: "Shippori Mincho", "Hiragino Mincho ProN", serif;
   --font-display: "Cinzel", "Cormorant Garamond", serif;
   --font-en: "Cormorant Garamond", serif;
+  --font-en-body: "EB Garamond", "Cormorant Garamond", serif;
+  --font-decor: "Pirata One", "Cinzel", serif;
 
-  --reader-font-size: 1.15rem;
+  --reader-font-size: 1.18rem;
 }
 
-body.font-size-sm { --reader-font-size: 0.98rem; }
-body.font-size-md { --reader-font-size: 1.15rem; }
-body.font-size-lg { --reader-font-size: 1.32rem; }
-body.font-size-xl { --reader-font-size: 1.5rem; }
+body.font-size-sm { --reader-font-size: 1.02rem; }
+body.font-size-md { --reader-font-size: 1.18rem; }
+body.font-size-lg { --reader-font-size: 1.34rem; }
+body.font-size-xl { --reader-font-size: 1.52rem; }
 
 * {
   box-sizing: border-box;
@@ -41,19 +58,45 @@ body {
   overflow: hidden;
 }
 
+:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}
+
 .hidden {
   display: none !important;
 }
 
 .app-shell {
+  position: relative;
   display: flex;
   flex-direction: column;
   height: 100dvh;
   max-width: 680px;
   margin: 0 auto;
-  background: radial-gradient(circle at top center, #210910 0%, var(--bg-void) 58%);
+  /* 燭光：上からほのかに金が差し、周囲は闇に沈む */
+  background:
+    radial-gradient(ellipse 90% 42% at 50% 0%, rgba(201, 168, 76, 0.1), transparent 62%),
+    radial-gradient(circle at top center, #230a12 0%, var(--bg-void) 58%);
   border-left: 1px solid var(--border-subtle);
   border-right: 1px solid var(--border-subtle);
+}
+
+/* ヴィネット。読書の邪魔にならない薄さで。 */
+.app-shell::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  background:
+    radial-gradient(ellipse 120% 100% at 50% 50%, transparent 62%, rgba(0, 0, 0, 0.42) 100%);
+}
+
+.main-view,
+.bottom-nav {
+  position: relative;
+  z-index: 1;
 }
 
 .main-view {
@@ -65,7 +108,7 @@ body {
 
 .view {
   display: none;
-  animation: fadeIn 0.25s ease;
+  animation: fadeIn 0.3s ease;
 }
 
 .view.active {
@@ -83,27 +126,100 @@ body {
   }
 }
 
+/* =========================================
+   ヒーロー — 尖塔アーチと月
+   ========================================= */
 .gothic-header {
+  position: relative;
   text-align: center;
-  padding: 12px 0 18px;
+  padding: 30px 18px 20px;
+  margin-bottom: 8px;
+  /* 尖塔アーチの枠：上だけ丸くそびえる */
+  border: 1px solid var(--gold-dim);
+  border-bottom: none;
+  border-radius: 999px 999px 8px 8px / 220px 220px 8px 8px;
+  background: radial-gradient(ellipse 80% 60% at 50% 0%, rgba(201, 168, 76, 0.09), transparent 70%);
+}
+
+/* 満月 — 燭光のようにゆっくり明滅する */
+.hero-moon {
+  width: 44px;
+  height: 44px;
+  margin: 0 auto 10px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 38% 34%, #f6ead0 0%, #e8c97a 52%, #c9a84c 100%);
+  box-shadow:
+    0 0 18px rgba(232, 201, 122, 0.55),
+    0 0 46px rgba(201, 168, 76, 0.22);
+  animation: candleGlow 4.5s ease-in-out infinite;
+}
+
+@keyframes candleGlow {
+  0%, 100% {
+    box-shadow:
+      0 0 18px rgba(232, 201, 122, 0.55),
+      0 0 46px rgba(201, 168, 76, 0.22);
+  }
+  50% {
+    box-shadow:
+      0 0 24px rgba(232, 201, 122, 0.7),
+      0 0 60px rgba(201, 168, 76, 0.32);
+  }
+}
+
+/* ヒーローの静物画 — 尖塔アーチ型の額縁 */
+.hero-figure {
+  margin: 4px 0 22px;
+  border: 1px solid var(--gold-dim);
+  border-radius: 999px 999px 8px 8px / 180px 180px 8px 8px;
+  overflow: hidden;
+  background: var(--bg-surface);
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.5);
+}
+
+.hero-figure img {
+  display: block;
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+  object-position: center 38%;
+  /* 参照画像の色味に寄せる：彩度を落として燭光の金に */
+  filter: saturate(0.85) contrast(1.03);
+}
+
+.hero-figure figcaption {
+  padding: 10px 14px 12px;
+  text-align: center;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  border-top: 1px solid var(--border-gothic);
+  background: var(--bg-surface);
+}
+
+.hero-figure .hero-fig-en {
+  font-family: var(--font-en);
+  font-style: italic;
+  letter-spacing: 0.08em;
 }
 
 .gothic-sub {
   margin: 0;
   font-family: var(--font-display);
   font-size: 0.7rem;
-  letter-spacing: 0.24em;
-  color: var(--crimson-bright);
+  letter-spacing: 0.26em;
+  color: var(--gold);
 }
 
 .gothic-logo {
-  margin: 6px 0 8px;
+  margin: 8px 0 6px;
   font-family: var(--font-display);
-  font-size: 1.55rem;
+  font-size: 1.7rem;
   font-weight: 700;
-  letter-spacing: 0.14em;
+  letter-spacing: 0.16em;
   color: var(--text-main);
-  text-shadow: 0 0 18px var(--crimson-glow);
+  text-shadow:
+    0 0 18px var(--crimson-glow),
+    0 0 34px rgba(201, 168, 76, 0.18);
 }
 
 .gothic-divider {
@@ -111,7 +227,7 @@ body {
   align-items: center;
   justify-content: center;
   gap: 10px;
-  color: var(--crimson);
+  color: var(--gold);
   font-size: 0.85rem;
 }
 
@@ -120,11 +236,20 @@ body {
   content: "";
   height: 1px;
   width: 64px;
-  background: linear-gradient(90deg, transparent, var(--crimson));
+  background: linear-gradient(90deg, transparent, var(--gold));
 }
 
 .gothic-divider::after {
-  background: linear-gradient(270deg, transparent, var(--crimson));
+  background: linear-gradient(270deg, transparent, var(--gold));
+}
+
+/* 章扉の1語だけに使うブラックレター */
+.hero-latin {
+  margin: 12px 0 0;
+  font-family: var(--font-decor);
+  font-size: 1.05rem;
+  letter-spacing: 0.06em;
+  color: var(--text-muted);
 }
 
 .sub-header {
@@ -165,8 +290,8 @@ body {
 }
 
 .search-input:focus {
-  border-color: var(--crimson-bright);
-  box-shadow: 0 0 0 3px var(--crimson-glow);
+  border-color: var(--gold);
+  box-shadow: 0 0 0 3px rgba(201, 168, 76, 0.18);
 }
 
 .search-input::placeholder {
@@ -198,7 +323,7 @@ body {
   font-family: var(--font-display);
   font-size: 0.85rem;
   letter-spacing: 0.14em;
-  color: var(--crimson-bright);
+  color: var(--gold);
 }
 
 .section-title .jp {
@@ -215,15 +340,71 @@ body {
   gap: 12px;
 }
 
+/* =========================================
+   作品カード — 革装本の背表紙
+   ========================================= */
 .work-card {
   position: relative;
+  overflow: hidden;
   background: linear-gradient(135deg, var(--bg-card) 0%, #120b0f 100%);
   border: 1px solid var(--border-gothic);
   border-left: 3px solid var(--crimson);
   border-radius: 6px;
   padding: 14px 16px;
   cursor: pointer;
-  transition: transform 0.15s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+  transition: transform 0.18s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* 作品の静物画。ふだんは彩度を落とし、ホバーで色が蘇る */
+.work-card-thumb {
+  margin: -14px -16px 12px;
+  border-bottom: 1px solid var(--gold-dim);
+  overflow: hidden;
+}
+
+.work-card-thumb img {
+  display: block;
+  width: 100%;
+  height: 132px;
+  object-fit: cover;
+  filter: saturate(0.82) contrast(1.02);
+  transition: filter 0.35s ease, transform 0.5s ease;
+}
+
+.work-card:hover .work-card-thumb img {
+  filter: saturate(1) contrast(1.02);
+  transform: scale(1.03);
+}
+
+/* サムネイル付きのカードでは薔薇の飾りを重ねない */
+.work-card:has(.work-card-thumb)::after {
+  display: none;
+}
+
+/* ホバーで金の罫線が光り、薔薇の飾りが浮かぶ */
+.work-card::after {
+  content: "❦";
+  position: absolute;
+  top: 10px;
+  right: 14px;
+  color: var(--gold);
+  font-size: 0.95rem;
+  opacity: 0;
+  transition: opacity 0.25s ease;
+  pointer-events: none;
+}
+
+.work-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--gold-dim);
+  box-shadow:
+    0 0 0 1px rgba(201, 168, 76, 0.12),
+    0 8px 22px rgba(0, 0, 0, 0.45),
+    0 0 16px rgba(201, 168, 76, 0.1);
+}
+
+.work-card:hover::after {
+  opacity: 0.85;
 }
 
 .work-card:active {
@@ -234,6 +415,7 @@ body {
 
 .work-card-meta {
   font-size: 0.75rem;
+  letter-spacing: 0.08em;
   color: var(--text-muted);
   margin-bottom: 4px;
 }
@@ -250,7 +432,7 @@ body {
   font-family: var(--font-en);
   font-style: italic;
   font-size: 0.95rem;
-  color: #c89ea6;
+  color: #d3a7b0;
 }
 
 .work-card-actions {
@@ -281,6 +463,11 @@ body {
   border-radius: 4px;
   cursor: pointer;
   line-height: 1.25;
+  transition: border-color 0.15s, background 0.15s;
+}
+
+.mode-btn:hover {
+  border-color: var(--gold-dim);
 }
 
 .mode-btn:active {
@@ -312,7 +499,12 @@ body {
   padding: 16px 14px;
   text-align: left;
   cursor: pointer;
-  transition: border-color 0.2s, background 0.2s;
+  transition: border-color 0.2s, background 0.2s, transform 0.18s ease;
+}
+
+.country-card:hover {
+  border-color: var(--gold-dim);
+  transform: translateY(-2px);
 }
 
 .country-card:active {
@@ -324,7 +516,7 @@ body {
   font-family: var(--font-display);
   font-size: 0.7rem;
   letter-spacing: 0.14em;
-  color: var(--crimson-bright);
+  color: var(--gold);
 }
 
 .country-jp {
@@ -362,6 +554,10 @@ body {
   transition: transform 0.15s ease, border-color 0.2s ease, background 0.2s ease;
 }
 
+.author-item-btn:hover {
+  border-color: var(--gold-dim);
+}
+
 .author-item-btn:active {
   transform: scale(0.99);
   border-color: var(--crimson-bright);
@@ -390,7 +586,7 @@ body {
 }
 
 .author-item-arrow {
-  color: var(--crimson-bright);
+  color: var(--gold);
   font-size: 1.1rem;
   flex-shrink: 0;
 }
@@ -415,7 +611,7 @@ body {
 
 .shelf-tab.active {
   background: var(--crimson-deep);
-  border-color: var(--crimson-bright);
+  border-color: var(--gold-dim);
   color: var(--text-main);
   font-weight: 700;
 }
@@ -431,6 +627,11 @@ body {
   cursor: pointer;
 }
 
+.ghost-btn:hover {
+  border-color: var(--gold-dim);
+  color: var(--text-main);
+}
+
 .empty-msg {
   text-align: center;
   color: var(--text-muted);
@@ -438,6 +639,34 @@ body {
   padding: 28px 12px;
   border: 1px dashed var(--border-gothic);
   border-radius: 6px;
+}
+
+/* サイトフッター — 蝙蝠ではなく薔薇の飾りで締める */
+.site-footer {
+  margin-top: 34px;
+  padding: 18px 12px 6px;
+  text-align: center;
+  border-top: 1px solid var(--border-gothic);
+}
+
+.site-footer .footer-rose {
+  color: var(--gold);
+  font-size: 0.95rem;
+  letter-spacing: 0.4em;
+}
+
+.site-footer p {
+  margin: 8px 0 0;
+  font-size: 0.78rem;
+  line-height: 1.9;
+  color: var(--text-muted);
+}
+
+.site-footer .footer-latin {
+  font-family: var(--font-en);
+  font-style: italic;
+  letter-spacing: 0.1em;
+  color: var(--text-dim);
 }
 
 .bottom-nav {
@@ -449,9 +678,9 @@ body {
   max-width: 680px;
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  background: rgba(13, 9, 12, 0.95);
+  background: rgba(13, 10, 15, 0.95);
   backdrop-filter: blur(8px);
-  border-top: 1px solid var(--border-gothic);
+  border-top: 1px solid var(--gold-dim);
   padding: 6px 0 max(6px, env(safe-area-inset-bottom));
   z-index: 20;
 }
@@ -470,7 +699,7 @@ body {
 }
 
 .nav-btn.active {
-  color: var(--crimson-bright);
+  color: var(--gold);
 }
 
 .nav-icon {
@@ -483,6 +712,7 @@ body {
 
 /* =========================================
    読書リーダー
+   本文エリアは装飾ゼロ。金の罫線は枠と章扉だけ。
    ========================================= */
 .reader-overlay {
   position: fixed;
@@ -490,6 +720,7 @@ body {
   width: 100vw;
   height: 100dvh;
   background-color: var(--bg-void);
+  background-image: radial-gradient(ellipse 90% 38% at 50% 0%, rgba(201, 168, 76, 0.08), transparent 60%);
   z-index: 50;
   display: flex;
   flex-direction: column;
@@ -518,8 +749,8 @@ body {
   /* 上・右・下・左：左端に余裕を持たせて切れを防ぐ */
   padding: 68px 20px 104px 36px;
   font-size: var(--reader-font-size);
-  line-height: 2.4;
-  letter-spacing: 0.04em;
+  line-height: 2.1;
+  letter-spacing: 0.05em;
   color: var(--text-main);
   will-change: transform;
   transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1);
@@ -538,7 +769,11 @@ body {
   height: calc(100dvh - 172px);
   width: calc(100vw - 56px);
   text-align: center;
-  border-left: 1px solid var(--border-gothic);
+  /* 章扉だけ二重の金の枠 */
+  border: 1px solid var(--gold-dim);
+  box-shadow:
+    inset 0 0 0 4px var(--bg-void),
+    inset 0 0 0 5px rgba(201, 168, 76, 0.3);
   padding-left: 24px;
   margin-left: 20px;
 }
@@ -562,8 +797,8 @@ body {
   font-family: var(--font-en);
   font-style: italic;
   font-size: 1.05em;
-  color: #cf9ea8;
-  border-top: 1px solid var(--crimson);
+  color: #d3a7b0;
+  border-top: 1px solid var(--gold-dim);
   padding-top: 12px;
 }
 
@@ -571,10 +806,10 @@ body {
   display: inline-block;
   font-size: 1.22em;
   font-weight: 700;
-  color: #ff758f;
+  color: var(--gold-soft);
   margin-left: 1.1em;
   margin-right: 0.5em;
-  border-right: 2px solid var(--crimson-bright);
+  border-right: 2px solid var(--gold);
   padding-right: 10px;
 }
 
@@ -596,7 +831,7 @@ ruby {
 rt {
   font-size: 0.5em;
   line-height: 1;
-  color: #cbb8c0;
+  color: var(--text-muted);
   letter-spacing: 0;
 }
 
@@ -616,7 +851,7 @@ rt {
   writing-mode: horizontal-tb;
   -webkit-writing-mode: horizontal-tb;
   width: 100%;
-  max-width: 680px;
+  max-width: 660px;
   height: auto;
   min-height: 100%;
   margin: 0 auto;
@@ -637,7 +872,7 @@ rt {
   padding: 20px 16px 22px;
   text-align: center;
   border: none;
-  border-bottom: 1px solid var(--border-gothic);
+  border-bottom: 1px solid var(--gold-dim);
 }
 
 .reader-overlay.layout-horizontal-scroll .cover-country-author {
@@ -658,7 +893,7 @@ rt {
   font-family: var(--font-en);
   font-style: italic;
   font-size: 1em;
-  color: #cf9ea8;
+  color: #d3a7b0;
   border: none;
   padding-top: 0;
   margin: 0;
@@ -668,17 +903,29 @@ rt {
   display: block;
   font-size: 1.2em;
   font-weight: 700;
-  color: #ff758f;
+  color: var(--gold-soft);
   margin: 26px 0 12px;
   padding: 2px 0 2px 10px;
   border: none;
-  border-left: 3px solid var(--crimson-bright);
+  border-left: 3px solid var(--gold);
 }
 
 .reader-overlay.layout-horizontal-scroll .reader-paragraph {
   display: block;
   margin: 0 0 1.05em;
-  font-family: var(--font-en), var(--font-jp);
+  font-family: var(--font-en-body), var(--font-jp);
+}
+
+/* 原語の冒頭だけドロップキャップ */
+.reader-overlay.layout-horizontal-scroll .reader-book > .reader-paragraph:first-of-type::first-letter {
+  font-family: var(--font-display);
+  font-size: 2.6em;
+  font-weight: 700;
+  float: left;
+  line-height: 0.9;
+  padding-right: 0.12em;
+  padding-top: 0.05em;
+  color: var(--gold);
 }
 
 .reader-overlay.layout-horizontal-scroll .reader-paragraph::after {
@@ -689,7 +936,7 @@ rt {
   position: fixed;
   left: 0;
   right: 0;
-  background: rgba(14, 9, 13, 0.95);
+  background: rgba(13, 10, 15, 0.95);
   backdrop-filter: blur(8px);
   border-color: var(--border-gothic);
   z-index: 65;
@@ -748,6 +995,10 @@ rt {
   white-space: nowrap;
 }
 
+.reader-action-btn:hover {
+  border-color: var(--gold-dim);
+}
+
 .reader-action-btn.active-fav {
   background: var(--crimson-deep);
   border-color: var(--crimson-bright);
@@ -791,7 +1042,7 @@ rt {
 
 .size-btn.active {
   background: var(--crimson);
-  border-color: var(--crimson-bright);
+  border-color: var(--gold-dim);
   color: #fff;
   font-weight: 700;
 }
@@ -811,6 +1062,10 @@ rt {
   padding: 6px 14px;
   border-radius: 4px;
   cursor: pointer;
+}
+
+.page-step-btn:hover {
+  border-color: var(--gold-dim);
 }
 
 .page-indicator {
@@ -834,7 +1089,7 @@ rt {
   bottom: 0;
   width: min(82vw, 340px);
   background: var(--bg-surface);
-  border-left: 1px solid var(--crimson);
+  border-left: 1px solid var(--gold-dim);
   z-index: 75;
   display: flex;
   flex-direction: column;
@@ -846,3 +1101,54 @@ rt {
   align-items: center;
   justify-content: space-between;
   padding-bottom: 12px;
+  border-bottom: 1px solid var(--border-gothic);
+}
+
+.toc-header h3 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 0.85rem;
+  letter-spacing: 0.16em;
+  color: var(--gold);
+}
+
+/* 旧ファイルでここから先が欠けていた目次のスタイルを補完 */
+.toc-list {
+  list-style: none;
+  margin: 0;
+  padding: 4px 0 0;
+  overflow-y: auto;
+}
+
+.toc-list li {
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.toc-item-btn {
+  width: 100%;
+  display: block;
+  text-align: left;
+  background: transparent;
+  border: none;
+  color: var(--text-main);
+  font-family: var(--font-jp);
+  font-size: 0.95rem;
+  line-height: 1.7;
+  padding: 10px 4px;
+  cursor: pointer;
+}
+
+.toc-item-btn:hover {
+  color: var(--gold-soft);
+}
+
+/* 動きを控えめにしたい人のために */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
