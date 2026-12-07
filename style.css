@@ -453,31 +453,24 @@ body {
   color: var(--text-main);
 }
 
-/* 画廊：肖像画の額縁を2列に並べる */
+/* 作品一覧：文字中心の1列。絵は脇役の小さな挿絵だけ */
 .card-list {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 16px;
-}
-
-/* 続きを読むカードは1枚だけなので全幅で */
-#continue-card {
-  grid-template-columns: 1fr;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
 }
 
 /* =========================================
-   作品カード — 肖像画の金枠の額縁
-   上は緩やかなアーチ、内側はマット（台紙）、
-   タイトルは真鍮の銘板に載せる。
+   作品カード — 文字中心。タイトルと作者が主役で、
+   絵は横に小さく添えるだけの挿絵。
    ========================================= */
 .work-card {
   position: relative;
   overflow: hidden;
-  height: 100%;
   /* ビロードの額縁地 */
   background: linear-gradient(160deg, var(--velvet) 0%, var(--bg-card) 46%, #120b0f 100%);
   border: 1px solid var(--gold-dim);
-  border-radius: 10px 10px 6px 6px;
+  border-radius: 6px;
   padding: 0;
   cursor: pointer;
   /* 二重の金の罫 + 左端に深紅の背表紙の線 */
@@ -489,52 +482,40 @@ body {
   transition: transform 0.18s ease, border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
-/* 額縁の中の肖像画。上が緩やかなアーチで、6pxのマット（台紙）付き */
+/* 文字と挿絵を横に並べる */
+.work-card-body {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  padding: 14px 16px 0;
+}
+
+/* 脇役の小さな挿絵。タイトルの横にそっと添えるだけ */
 .work-card-thumb {
+  flex: 0 0 76px;
+  width: 76px;
+  height: 100px;
   margin: 0;
-  padding: 6px;
-  background: var(--bg-void);
-  border-bottom: 1px solid var(--gold-dim);
+  padding: 0;
+  border: 1px solid var(--gold-dim);
+  border-radius: 3px;
   overflow: hidden;
-  border-radius: 9px 9px 0 0;
-  box-shadow:
-    inset 0 0 0 1px rgba(201, 168, 76, 0.3);
+  background: var(--bg-void);
 }
 
 .work-card-thumb img {
   display: block;
   width: 100%;
-  height: 158px;
+  height: 100%;
   object-fit: cover;
   object-position: center 38%;
-  border-radius: 999px 999px 0 0 / 70px 70px 0 0;
   filter: saturate(0.82) contrast(1.02);
   transition: filter 0.35s ease, transform 0.5s ease;
 }
 
 .work-card:hover .work-card-thumb img {
   filter: saturate(1) contrast(1.02);
-  transform: scale(1.03);
-}
-
-/* サムネイル付きのカードでは薔薇の飾りを重ねない */
-.work-card:has(.work-card-thumb)::after {
-  display: none;
-}
-
-/* ホバーで金の罫線が光り、薔薇の飾りが浮かぶ */
-.work-card::after {
-  content: "❦";
-  position: absolute;
-  top: 10px;
-  right: 14px;
-  color: var(--gold);
-  font-size: 0.95rem;
-  opacity: 0;
-  transition: opacity 0.25s ease;
-  pointer-events: none;
-  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.8);
-  z-index: 2;
+  transform: scale(1.05);
 }
 
 .work-card:hover {
@@ -549,21 +530,19 @@ body {
     0 0 20px rgba(201, 168, 76, 0.14);
 }
 
-.work-card:hover::after {
-  opacity: 0.85;
-}
-
 .work-card:active {
   transform: scale(0.99);
   border-color: var(--crimson-bright);
   box-shadow: 0 0 14px var(--crimson-glow);
 }
 
-/* 真鍮の銘板：タイトルを載せる板 */
+/* タイトルまわり：文字が主役なので素直に組む */
 .work-card-plate {
-  padding: 14px 14px 2px;
-  background: var(--brass-plate);
-  border-top: 1px solid rgba(201, 168, 76, 0.22);
+  flex: 1;
+  min-width: 0;
+  padding: 0;
+  background: transparent;
+  border-top: none;
 }
 
 .work-card-meta {
@@ -575,7 +554,7 @@ body {
 
 .work-card-title {
   margin: 0;
-  font-size: 1.15rem;
+  font-size: 1.2rem;
   font-weight: 700;
   color: var(--text-main);
 }
@@ -596,7 +575,7 @@ body {
   font-size: 0.78rem;
   color: var(--text-muted);
   border-top: 1px solid var(--border-subtle);
-  padding: 9px 14px 13px;
+  padding: 9px 16px 13px;
   margin-top: 8px;
 }
 
@@ -1540,19 +1519,17 @@ rt {
 }
 
 /* =========================================
-   モバイル — 画廊は1列に、ヒーローは少し低く
+   モバイル — カードは1列のまま、挿絵はさらに小さく
    ========================================= */
 @media (max-width: 520px) {
   .main-view {
     padding: 16px 12px 96px;
   }
 
-  .card-list {
-    grid-template-columns: 1fr;
-  }
-
-  .work-card-thumb img {
-    height: 150px;
+  .work-card-thumb {
+    flex-basis: 60px;
+    width: 60px;
+    height: 80px;
   }
 
   .hero-figure img {
