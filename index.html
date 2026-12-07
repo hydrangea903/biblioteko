@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
   <title>BIBLIOTEKO — Bibliotheca Nocturna</title>
-  <meta name="description" content="燭光の書庫。パブリックドメインの海外文学を、読みやすい縦書きリーダーで。" />
+  <meta name="description" content="長寿の吸血鬼のお屋敷のような書庫。パブリックドメインの海外文学を、読みやすい縦書きリーダーで。" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Pirata+One&family=Shippori+Mincho:wght@400;500;700&display=swap" rel="stylesheet" />
@@ -12,6 +12,7 @@
 </head>
 <body class="font-size-md">
   <div id="app" class="app-shell">
+    <div class="lace-trim lace-top" aria-hidden="true"></div>
     <!-- メイン画面コンテナ -->
     <main id="main-view" class="main-view">
       <!-- 1. ホーム画面 -->
@@ -29,6 +30,9 @@
           <figcaption>燭光の書庫にて — <span class="hero-fig-en">read by candlelight</span></figcaption>
         </figure>
 
+        <p class="hall-invitation">扉の向こうには、百年を生きた吸血鬼の蔵書が眠る。<br />どうぞ、ごゆるりと。</p>
+
+        <p class="reception-label">RECEPTION · 受付</p>
         <div class="search-box-wrap">
           <input
             type="search"
@@ -46,12 +50,12 @@
         </div>
 
         <div id="continue-section" class="section-block hidden">
-          <h2 class="section-title">CONTINUE READING <span class="jp">続きから読む</span></h2>
+          <h2 class="section-title">THE STUDY <span class="jp">書斎の続き</span></h2>
           <div id="continue-card" class="card-list"></div>
         </div>
 
         <div class="section-block">
-          <h2 class="section-title">NEW TRANSLATIONS <span class="jp">新着・収録作品</span></h2>
+          <h2 class="section-title">THE GALLERY <span class="jp">画廊</span></h2>
           <div id="home-works-list" class="card-list"></div>
         </div>
       </section>
@@ -59,8 +63,8 @@
       <!-- 2. 国選択画面 -->
       <section id="view-countries" class="view" aria-label="国選択">
         <header class="sub-header">
-          <p class="gothic-sub">INDEX BY NATION</p>
-          <h2 class="sub-title">国別索引</h2>
+          <p class="gothic-sub">THE LIBRARY</p>
+          <h2 class="sub-title">図書室 — 国別索引</h2>
         </header>
         <div id="countries-list" class="country-grid"></div>
       </section>
@@ -72,8 +76,8 @@
             <button id="back-to-countries-btn" class="ghost-btn hidden">← 国一覧へ</button>
             <button id="show-all-authors-btn" class="ghost-btn hidden">全作家を表示</button>
           </div>
-          <p id="authors-sub" class="gothic-sub">AUTHORS ARCHIVE</p>
-          <h2 id="authors-title" class="sub-title">作者一覧</h2>
+          <p id="authors-sub" class="gothic-sub">THE SALON</p>
+          <h2 id="authors-title" class="sub-title">サロン — 作者一覧</h2>
         </header>
         <div id="authors-list" class="author-list"></div>
       </section>
@@ -84,7 +88,7 @@
           <div class="sub-header-top">
             <button type="button" id="back-to-authors-btn" class="ghost-btn">← 作者一覧へ</button>
           </div>
-          <p id="author-detail-sub" class="gothic-sub">AUTHOR</p>
+          <p id="author-detail-sub" class="gothic-sub">THE SALON · AUTHOR</p>
           <h2 id="author-detail-name" class="sub-title">作家名</h2>
           <p id="author-detail-meta" class="author-sub"></p>
         </header>
@@ -95,8 +99,8 @@
       <!-- 4. 本棚画面 -->
       <section id="view-bookshelf" class="view" aria-label="本棚">
         <header class="sub-header">
-          <p class="gothic-sub">PRIVATE COLLECTION</p>
-          <h2 class="sub-title">私の本棚</h2>
+          <p class="gothic-sub">THE PRIVATE CHAMBER</p>
+          <h2 class="sub-title">私室 — 私の本棚</h2>
         </header>
 
         <div class="shelf-tabs">
@@ -111,27 +115,30 @@
       <footer class="site-footer">
         <div class="footer-rose" aria-hidden="true">❦</div>
         <p>収録テキストはすべてパブリックドメイン。txtファイルはそのまま読めます。</p>
+        <p class="footer-rooms">館内のご案内 — 大広間 · 画廊 · 図書室 · サロン · 私室</p>
         <p class="footer-latin">Bibliotheca Nocturna — read by candlelight.</p>
       </footer>
     </main>
+
+    <div class="lace-trim lace-bottom" aria-hidden="true"></div>
 
     <!-- 下部ナビゲーション -->
     <nav id="bottom-nav" class="bottom-nav" aria-label="メインナビゲーション">
       <button class="nav-btn active" data-target="view-home">
         <span class="nav-icon">✦</span>
-        <span class="nav-label">書庫</span>
+        <span class="nav-label">玄関</span>
       </button>
       <button class="nav-btn" data-target="view-countries">
         <span class="nav-icon">❖</span>
-        <span class="nav-label">国別</span>
+        <span class="nav-label">図書室</span>
       </button>
       <button class="nav-btn" data-target="view-authors">
         <span class="nav-icon">✒</span>
-        <span class="nav-label">作者</span>
+        <span class="nav-label">サロン</span>
       </button>
       <button class="nav-btn" data-target="view-bookshelf">
         <span class="nav-icon">♛</span>
-        <span class="nav-label">本棚</span>
+        <span class="nav-label">私室</span>
       </button>
     </nav>
 

@@ -240,9 +240,11 @@
     return `
       <article class="work-card" data-work-id="${escapeAttr(work.id)}">
         ${thumb}
-        <div class="work-card-meta">${country.name} · ${author.name}</div>
-        <h3 class="work-card-title">${parseRuby(work.title)}</h3>
-        <p class="work-card-orig">${work.originalTitle}</p>
+        <div class="work-card-plate">
+          <div class="work-card-meta">${country.name} · ${author.name}</div>
+          <h3 class="work-card-title">${parseRuby(work.title)}</h3>
+          <p class="work-card-orig">${work.originalTitle}</p>
+        </div>
         <div class="work-card-actions">
           <span>${extraBadge || (isFav ? '<span class="badge-crimson">♥ 本棚登録済</span>' : "収録作品")}</span>
           ${renderModeButtonsHTML(work)}
