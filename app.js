@@ -476,7 +476,8 @@
 
   function bindWorkCards(container) {
     bindModeButtons(container);
-    container.querySelectorAll(".work-card").forEach((card) => {
+    container.querySelectorAll(".work-card").forEach((card, idx) => {
+      observeReveal(card, idx * 0.05);
       card.addEventListener("click", () => {
         const work = getWorksData().find((w) => w.id === card.dataset.workId);
         if (!work) return;
@@ -773,6 +774,10 @@
     }
     saveJSON(STORAGE_KEYS.FAVORITES, state.favorites);
     updateBookmarkButton();
+    // しおりボタンのポップ
+    els.readerBookmarkBtn.classList.remove("fav-pop");
+    void els.readerBookmarkBtn.offsetWidth;
+    els.readerBookmarkBtn.classList.add("fav-pop");
   }
 
   function renderTOC(chapters) {
@@ -954,7 +959,100 @@
     });
   }
 
+  // =========================================
+  // 動きの演出（方向1）— 上品なモーション
+  // reduced-motion の設定がある環境では何もしない。
+  // =========================================
+  let revealObserver = null;
+
+  function observeReveal(el, delay = 0) {
+    if (!revealObserver || !el) return;
+    el.style.setProperty("--reveal-delay", `${delay}s`);
+    el.classList.add("reveal");
+    revealObserver.observe(el);
+  }
+
+  function initMotion() {
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const finePointer = window.matchMedia("(pointer: fine)").matches;
+
+    // 1) ヒーローのラテン語「Bibliotheca Nocturna」をスクランブル表示
+    const latin = document.querySelector(".hero-latin");
+    if (latin) {
+      const finalText = latin.textContent;
+      const glyphs = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
+      const totalFrames = 28;
+      let frame = 0;
+      const timer = setInterval(() => {
+        frame += 1;
+        const settled = Math.floor((frame * finalText.length) / totalFrames);
+        let out = "";
+        for (let i = 0; i < finalText.length; i += 1) {
+          if (finalText[i] === " ") {
+            out += " ";
+            continue;
+          }
+          out += i < settled ? finalText[i] : glyphs[Math.floor(Math.random() * glyphs.length)];
+        }
+        latin.textContent = out;
+        if (frame >= totalFrames) {
+          clearInterval(timer);
+          latin.textContent = finalText;
+        }
+      }, 30);
+    }
+
+    // 2) スクロールでふわりと現れる（カード・見出し）
+    revealObserver = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-visible");
+            revealObserver.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.12 }
+    );
+    document.querySelectorAll(".gothic-header, .hero-figure, .section-title, .sub-title").forEach((el) => observeReveal(el));
+
+    // 3) ヒーローの視差：スクロールで静物画がゆっくり沈む
+    //    transform とは別の translate プロパティを使うので、ふわり表示と干渉しない
+    const figure = document.querySelector(".hero-figure");
+    let ticking = false;
+    window.addEventListener(
+      "scroll",
+      () => {
+        if (ticking || !figure) return;
+        ticking = true;
+        requestAnimationFrame(() => {
+          const y = Math.min(window.scrollY, 240);
+          figure.style.translate = `0 ${y * 0.06}px`;
+          ticking = false;
+        });
+      },
+      { passive: true }
+    );
+
+    // 4) マグネティックなボタン：カーソルに少し引き寄せられる（細いポインタのときだけ）
+    if (finePointer) {
+      document.addEventListener("pointermove", (e) => {
+        const btn = e.target.closest ? e.target.closest(".mode-btn") : null;
+        if (!btn || btn.disabled) return;
+        const rect = btn.getBoundingClientRect();
+        const dx = (e.clientX - (rect.left + rect.width / 2)) / rect.width;
+        const dy = (e.clientY - (rect.top + rect.height / 2)) / rect.height;
+        btn.style.transform = `translate(${dx * 5}px, ${dy * 4}px)`;
+      });
+      document.addEventListener("pointerout", (e) => {
+        const btn = e.target.closest ? e.target.closest(".mode-btn") : null;
+        if (btn) btn.style.transform = "";
+      });
+    }
+  }
+
   applyFontSize(state.fontSize);
   bindEvents();
+  initMotion();
   switchView("view-home");
 })();

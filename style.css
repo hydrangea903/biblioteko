@@ -1142,6 +1142,97 @@ rt {
   color: var(--gold-soft);
 }
 
+/* =========================================
+   動きの演出（方向1）— 上品なモーション
+   バネのようなイージング、燭光のゆらぎ、ふわりと現れるカード。
+   動きを控えめにしたい人向けの設定は下の reduced-motion で全部止まる。
+   ========================================= */
+:root {
+  /* Motion 風のバネイージング：少しだけ行き過ぎて戻る */
+  --ease-spring: cubic-bezier(0.22, 1.4, 0.36, 1);
+}
+
+/* カード：バネで浮き上がり、サムネイルが少し大きくなる */
+.work-card {
+  transition: transform 0.38s var(--ease-spring), border-color 0.2s ease, box-shadow 0.3s ease;
+}
+
+.work-card:hover {
+  transform: translateY(-4px);
+}
+
+.work-card:hover .work-card-thumb img {
+  transform: scale(1.05);
+}
+
+/* ヒーローの静物画：燭光のゆらぎを重ねる */
+.hero-figure {
+  position: relative;
+}
+
+.hero-figure::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse 60% 50% at 50% 100%, rgba(232, 201, 122, 0.16), transparent 70%);
+  animation: candleFlicker 6s ease-in-out infinite;
+  pointer-events: none;
+}
+
+@keyframes candleFlicker {
+  0%, 100% { opacity: 0.55; }
+  25% { opacity: 0.9; }
+  45% { opacity: 0.65; }
+  60% { opacity: 1; }
+  80% { opacity: 0.7; }
+}
+
+/* ヒーローの静物画：ゆっくりと呼吸するように拡大縮小 */
+.hero-figure img {
+  animation: heroBreathe 26s ease-in-out infinite alternate;
+}
+
+@keyframes heroBreathe {
+  from { transform: scale(1); }
+  to { transform: scale(1.05); }
+}
+
+/* スクロールでふわりと現れる（JS が .reveal / .is-visible を付ける） */
+.reveal {
+  opacity: 0;
+  transform: translateY(14px);
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: none;
+  transition:
+    opacity 0.7s ease var(--reveal-delay, 0s),
+    transform 0.7s var(--ease-spring) var(--reveal-delay, 0s);
+}
+
+/* スクランブル表示中のヒーローのラテン語：高さがぶれないように */
+.hero-latin {
+  min-height: 1.3em;
+}
+
+/* ボタン：カーソルに引き寄せられる分、transform を JS で動かす */
+.mode-btn {
+  transition: transform 0.3s var(--ease-spring), background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+  will-change: transform;
+}
+
+/* しおりボタン：登録した瞬間のポップ */
+@keyframes favPop {
+  0% { transform: scale(1); }
+  40% { transform: scale(1.35); }
+  100% { transform: scale(1); }
+}
+
+.fav-pop {
+  animation: favPop 0.45s var(--ease-spring);
+}
+
 /* 動きを控えめにしたい人のために */
 @media (prefers-reduced-motion: reduce) {
   *,
