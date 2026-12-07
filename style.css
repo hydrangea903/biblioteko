@@ -1,6 +1,6 @@
 /* ============================================================
    BIBLIOTEKO — Bibliotheca Nocturna
-   長寿の吸血鬼のお屋敷 × ダークアカデミアの図書館
+   燭光の書庫 × ダークアカデミアの図書館
    豪奢な作り：黒いレースの縁取り、金枠の額縁、蝋封のしおり。
    装飾は枠・罫線・章扉に集約し、本文は徹底的に読みやすく。
    本文色 #E9DFCE / 背景 #0D0A0F は約14:1（WCAG AAA相当）。
@@ -332,15 +332,6 @@ body {
   font-family: var(--font-decor);
   font-size: 1.05rem;
   letter-spacing: 0.06em;
-  color: var(--text-muted);
-}
-
-/* 大広間への招き文 */
-.hall-invitation {
-  margin: 0 0 20px;
-  text-align: center;
-  font-size: 0.9rem;
-  line-height: 2;
   color: var(--text-muted);
 }
 
