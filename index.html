@@ -40,6 +40,7 @@
             autocomplete="off"
           />
           <button id="clear-search-btn" class="icon-btn hidden" aria-label="検索をクリア">✕</button>
+          <button id="cmdk-trigger" class="cmdk-trigger" type="button" aria-label="クイック検索を開く">⌘K</button>
         </div>
 
         <div id="search-results-section" class="section-block hidden">
@@ -105,6 +106,8 @@
           <button class="shelf-tab active" data-shelf-tab="favorites">お気に入り</button>
           <button class="shelf-tab" data-shelf-tab="history">読書履歴</button>
         </div>
+
+        <div id="reading-stats" class="reading-stats" aria-label="読書の記録"></div>
 
         <div id="shelf-favorites-list" class="card-list"></div>
         <div id="shelf-history-list" class="card-list hidden"></div>
@@ -196,6 +199,24 @@
       <div id="toc-backdrop" class="toc-backdrop hidden"></div>
     </div>
   </div>
+
+  <!-- コマンドパレット（⌘K クイック検索） -->
+  <div id="cmd-palette" class="cmd-palette hidden" role="dialog" aria-modal="true" aria-label="クイック検索">
+    <div class="cmd-backdrop" data-cmd-close></div>
+    <div class="cmd-panel">
+      <div class="lace-trim" aria-hidden="true"></div>
+      <div class="cmd-input-row">
+        <span class="cmd-search-icon" aria-hidden="true">✦</span>
+        <input id="cmd-input" type="text" placeholder="作品・作家・国を検索…" autocomplete="off" />
+        <kbd class="cmd-kbd">esc</kbd>
+      </div>
+      <div id="cmd-results" class="cmd-results"></div>
+      <div class="cmd-footer"><span>↑↓ 選ぶ</span><span>Enter 開く</span><span>esc 閉じる</span></div>
+    </div>
+  </div>
+
+  <!-- トースト通知 -->
+  <div id="toast-region" class="toast-region" aria-live="polite"></div>
 
   <script src="data.js"></script>
   <script src="app.js"></script>

@@ -92,6 +92,12 @@
     authorDetailWorks: document.getElementById("author-detail-works"),
     shelfFavoritesList: document.getElementById("shelf-favorites-list"),
     shelfHistoryList: document.getElementById("shelf-history-list"),
+    readingStats: document.getElementById("reading-stats"),
+    cmdPalette: document.getElementById("cmd-palette"),
+    cmdInput: document.getElementById("cmd-input"),
+    cmdResults: document.getElementById("cmd-results"),
+    cmdkTrigger: document.getElementById("cmdk-trigger"),
+    toastRegion: document.getElementById("toast-region"),
     navBtns: document.querySelectorAll(".nav-btn"),
 
     readerOverlay: document.getElementById("reader-overlay"),
@@ -431,10 +437,13 @@
     if (favWorks.length === 0) {
       els.shelfFavoritesList.innerHTML = `<div class="empty-msg">お気に入り登録された作品はありません。<br>読書画面の「♡」から追加できます。</div>`;
     } else {
-      els.shelfFavoritesList.innerHTML = favWorks
-        .map((w) => createWorkCardHTML(w, '<span class="badge-crimson">♥ お気に入り</span>'))
-        .join("");
+      els.shelfFavoritesList.innerHTML =
+        `<p class="shelf-drag-hint">ドラッグで並べ替えできます</p>` +
+        favWorks
+          .map((w) => createWorkCardHTML(w, '<span class="badge-crimson">♥ お気に入り</span>'))
+          .join("");
       bindWorkCards(els.shelfFavoritesList);
+      bindShelfDrag(els.shelfFavoritesList);
     }
 
     const historyEntries = Object.entries(state.progress)
@@ -447,6 +456,8 @@
         return { work: works.find((w) => w.id === wId), mode, prog };
       })
       .filter((item) => Boolean(item.work));
+
+    renderReadingStats(historyItems);
 
     if (historyItems.length === 0) {
       els.shelfHistoryList.innerHTML = `<div class="empty-msg">まだ読書履歴がありません。</div>`;
@@ -483,6 +494,7 @@
     container.querySelectorAll(".work-card").forEach((card, idx) => {
       observeReveal(card, idx * 0.05);
       card.addEventListener("click", () => {
+        if (suppressCardClick) return;
         const work = getWorksData().find((w) => w.id === card.dataset.workId);
         if (!work) return;
         openReader(work.id, getFirstAvailableMode(work));
@@ -778,6 +790,7 @@
     }
     saveJSON(STORAGE_KEYS.FAVORITES, state.favorites);
     updateBookmarkButton();
+    showToast(idx >= 0 ? "本棚から外したよ" : "♥ 本棚に追加したよ");
     // しおりボタンのポップ
     els.readerBookmarkBtn.classList.remove("fav-pop");
     void els.readerBookmarkBtn.offsetWidth;
@@ -1055,8 +1068,309 @@
     }
   }
 
+  // =========================================
+  // 使い勝手（方向2）— トースト、⌘Kパレット、読書記録、ドラッグ
+  // =========================================
+  let suppressCardClick = false;
+
+  function showToast(message) {
+    if (!els.toastRegion) return;
+    const toast = document.createElement("div");
+    toast.className = "toast";
+    toast.textContent = message;
+    let gone = false;
+    const removeToast = () => {
+      if (gone) return;
+      gone = true;
+      clearTimeout(timer);
+      toast.classList.add("is-leaving");
+      setTimeout(() => toast.remove(), 260);
+    };
+    const timer = setTimeout(removeToast, 2800);
+    toast.addEventListener("click", removeToast);
+    els.toastRegion.appendChild(toast);
+  }
+
+  // ---- ⌘K コマンドパレット ----
+  let cmdItems = [];
+  let cmdActiveIndex = 0;
+
+  function buildCmdItems() {
+    const items = [];
+    getWorksData().forEach((w) => {
+      const author = getAuthor(w.authorId);
+      const country = getCountry(w.countryId);
+      items.push({
+        group: "作品",
+        title: stripRuby(w.title),
+        sub: `${country ? country.name : ""} · ${author ? stripRuby(author.name) : ""} — ${w.originalTitle}`,
+        keys: [stripRuby(w.title), w.originalTitle, author ? stripRuby(author.name) : "", author ? author.origName : "", country ? country.name : ""].join(" ").toLowerCase(),
+        run: () => openReader(w.id, getFirstAvailableMode(w))
+      });
+    });
+    getAuthorsData().forEach((a) => {
+      const c = getCountry(a.countryId);
+      items.push({
+        group: "作家",
+        title: stripRuby(a.name),
+        sub: `${c ? c.name : ""} · ${a.origName}`,
+        keys: [stripRuby(a.name), a.origName, c ? c.name : ""].join(" ").toLowerCase(),
+        run: () => {
+          state.selectedAuthorId = a.id;
+          switchView("view-author-detail");
+        }
+      });
+    });
+    getCountriesData().forEach((c) => {
+      items.push({
+        group: "国",
+        title: c.name,
+        sub: c.en || "",
+        keys: [c.name, c.en || ""].join(" ").toLowerCase(),
+        run: () => {
+          state.selectedCountryId = c.id;
+          switchView("view-authors");
+        }
+      });
+    });
+    items.push({
+      group: "行き先",
+      title: "私の本棚を開く",
+      sub: "お気に入りと読書履歴",
+      keys: "本棚 私室 お気に入り 履歴",
+      run: () => switchView("view-bookshelf")
+    });
+    const entries = Object.entries(state.progress).sort(
+      (a, b) => (b[1].updatedAt || 0) - (a[1].updatedAt || 0)
+    );
+    if (entries.length) {
+      const [key, prog] = entries[0];
+      const wId = prog.workId || key.split("__")[0];
+      const mode = prog.mode || key.split("__")[1] || "jp";
+      const work = getWorksData().find((w) => w.id === wId);
+      if (work) {
+        items.push({
+          group: "行き先",
+          title: `続きから読む — ${stripRuby(work.title)}`,
+          sub: `${MODE_LABELS[mode] || "訳文"} ${prog.page || 1} / ${prog.totalPages || "?"} 頁`,
+          keys: "続き 読書 栞",
+          run: () => openReader(wId, mode)
+        });
+      }
+    }
+    return items;
+  }
+
+  function renderCmdResults(q) {
+    const query = q.trim().toLowerCase();
+    const matched = query
+      ? cmdItems.filter((item) => item.keys.includes(query))
+      : [...cmdItems.filter((item) => item.group === "行き先"), ...cmdItems.filter((item) => item.group !== "行き先")];
+    const shown = matched.slice(0, 8);
+    cmdActiveIndex = 0;
+    if (!shown.length) {
+      els.cmdResults.innerHTML = `<div class="cmd-empty">見つからなかったよ。別の言葉で探してみてね。</div>`;
+      return;
+    }
+    let html = "";
+    let lastGroup = "";
+    shown.forEach((item, i) => {
+      if (item.group !== lastGroup) {
+        html += `<div class="cmd-group-label">${item.group}</div>`;
+        lastGroup = item.group;
+      }
+      html += `<button type="button" class="cmd-item${i === cmdActiveIndex ? " active" : ""}" data-cmd-idx="${i}">
+        <span class="cmd-item-title">${item.title}</span>
+        <span class="cmd-item-sub">${item.sub}</span>
+      </button>`;
+    });
+    els.cmdResults.innerHTML = html;
+    els.cmdResults.querySelectorAll(".cmd-item").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const item = shown[Number(btn.dataset.cmdIdx)];
+        if (!item) return;
+        closeCmdPalette();
+        item.run();
+      });
+      btn.addEventListener("pointerenter", () => setCmdActive(Number(btn.dataset.cmdIdx)));
+    });
+    // data-cmd-idx は表示上の連番なので、実行時は shown から引く
+    els.cmdResults._shown = shown;
+  }
+
+  function setCmdActive(i) {
+    const items = els.cmdResults.querySelectorAll(".cmd-item");
+    if (!items.length) return;
+    cmdActiveIndex = (i + items.length) % items.length;
+    items.forEach((el, idx) => el.classList.toggle("active", idx === cmdActiveIndex));
+  }
+
+  function openCmdPalette() {
+    if (state.activeWorkId) return;
+    cmdItems = buildCmdItems();
+    els.cmdPalette.classList.remove("hidden");
+    els.cmdInput.value = "";
+    renderCmdResults("");
+    els.cmdInput.focus();
+  }
+
+  function closeCmdPalette() {
+    els.cmdPalette.classList.add("hidden");
+    if (els.cmdkTrigger) els.cmdkTrigger.focus();
+  }
+
+  function initUsability() {
+    if (els.cmdkTrigger) els.cmdkTrigger.addEventListener("click", openCmdPalette);
+    if (els.cmdInput) {
+      els.cmdInput.addEventListener("input", () => renderCmdResults(els.cmdInput.value));
+      els.cmdInput.addEventListener("keydown", (e) => {
+        if (e.key === "ArrowDown") {
+          e.preventDefault();
+          setCmdActive(cmdActiveIndex + 1);
+        } else if (e.key === "ArrowUp") {
+          e.preventDefault();
+          setCmdActive(cmdActiveIndex - 1);
+        } else if (e.key === "Enter") {
+          e.preventDefault();
+          const shown = els.cmdResults._shown || [];
+          const item = shown[cmdActiveIndex];
+          if (item) {
+            closeCmdPalette();
+            item.run();
+          }
+        }
+      });
+    }
+    const backdrop = els.cmdPalette ? els.cmdPalette.querySelector("[data-cmd-close]") : null;
+    if (backdrop) backdrop.addEventListener("click", closeCmdPalette);
+    document.addEventListener("keydown", (e) => {
+      if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") {
+        e.preventDefault();
+        if (state.activeWorkId) return;
+        if (els.cmdPalette.classList.contains("hidden")) openCmdPalette();
+        else closeCmdPalette();
+      } else if (e.key === "Escape" && !els.cmdPalette.classList.contains("hidden")) {
+        closeCmdPalette();
+      }
+    });
+  }
+
+  // ---- 読書の記録（本棚） ----
+  function renderReadingStats(historyItems) {
+    if (!els.readingStats) return;
+    if (!historyItems.length) {
+      els.readingStats.innerHTML = `<div class="reading-stats-panel">
+        <p class="reading-stats-title">READING RECORD · 読書の記録</p>
+        <p class="reading-stats-empty">まだ読書の記録がありません。作品を開くと、ここに進み具合が並びます。</p>
+      </div>`;
+      return;
+    }
+    const byWork = new Map();
+    historyItems.forEach(({ work, prog }) => {
+      const pct = prog.totalPages ? (prog.page || 1) / prog.totalPages : 0;
+      const prev = byWork.get(work.id);
+      if (!prev || pct > prev.pct || (pct === prev.pct && (prog.updatedAt || 0) > (prev.prog.updatedAt || 0))) {
+        byWork.set(work.id, { work, prog, pct });
+      }
+    });
+    const entries = [...byWork.values()].sort(
+      (a, b) => (b.prog.updatedAt || 0) - (a.prog.updatedAt || 0)
+    );
+    const readPages = entries.reduce(
+      (s, e) => s + (e.prog.totalPages ? Math.min(e.prog.page || 1, e.prog.totalPages) : 0),
+      0
+    );
+    const finished = entries.filter(
+      (e) => e.prog.totalPages && (e.prog.page || 1) >= e.prog.totalPages
+    ).length;
+    const bars = entries.slice(0, 5).map(({ work, pct }) => {
+      const p = Math.round(pct * 100);
+      return `<div class="read-bar-row">
+        <div class="read-bar-head"><span>${stripRuby(work.title)}</span><span class="read-bar-pct">${p}%</span></div>
+        <div class="read-bar"><div class="read-bar-fill" style="width:${p}%"></div></div>
+      </div>`;
+    }).join("");
+    els.readingStats.innerHTML = `<div class="reading-stats-panel">
+      <p class="reading-stats-title">READING RECORD · 読書の記録</p>
+      <div class="reading-stats-row">
+        <div class="reading-stat"><span class="reading-stat-num">${readPages}</span><span class="reading-stat-label">読んだ頁</span></div>
+        <div class="reading-stat"><span class="reading-stat-num">${finished}</span><span class="reading-stat-label">完読</span></div>
+        <div class="reading-stat"><span class="reading-stat-num">${entries.length - finished}</span><span class="reading-stat-label">読書中</span></div>
+      </div>
+      ${bars}
+    </div>`;
+  }
+
+  // ---- 本棚のドラッグ並べ替え ----
+  function bindShelfDrag(container) {
+    let draggedId = null;
+    const clearIndicators = () => {
+      container.querySelectorAll(".drop-before").forEach((el) => el.classList.remove("drop-before"));
+    };
+    container.querySelectorAll(".work-card").forEach((card) => {
+      card.draggable = true;
+      card.addEventListener("dragstart", (e) => {
+        draggedId = card.dataset.workId;
+        suppressCardClick = true;
+        card.classList.add("dragging");
+        e.dataTransfer.effectAllowed = "move";
+        try {
+          e.dataTransfer.setData("text/plain", draggedId);
+        } catch (_) {}
+      });
+      card.addEventListener("dragend", () => {
+        card.classList.remove("dragging");
+        clearIndicators();
+        draggedId = null;
+        setTimeout(() => {
+          suppressCardClick = false;
+        }, 60);
+      });
+      card.addEventListener("dragover", (e) => {
+        if (!draggedId || draggedId === card.dataset.workId) return;
+        e.preventDefault();
+        e.dataTransfer.dropEffect = "move";
+        clearIndicators();
+        card.classList.add("drop-before");
+      });
+      card.addEventListener("drop", (e) => {
+        e.preventDefault();
+        if (!draggedId || draggedId === card.dataset.workId) return;
+        const from = state.favorites.indexOf(draggedId);
+        let to = state.favorites.indexOf(card.dataset.workId);
+        if (from < 0 || to < 0) return;
+        state.favorites.splice(from, 1);
+        if (from < to) to -= 1;
+        state.favorites.splice(to, 0, draggedId);
+        saveJSON(STORAGE_KEYS.FAVORITES, state.favorites);
+        renderBookshelf();
+        showToast("本棚の並びを変えたよ");
+      });
+    });
+    container.addEventListener("dragover", (e) => {
+      if (!draggedId) return;
+      if (e.target === container) {
+        e.preventDefault();
+        e.dataTransfer.dropEffect = "move";
+        clearIndicators();
+      }
+    });
+    container.addEventListener("drop", (e) => {
+      if (e.target !== container || !draggedId) return;
+      e.preventDefault();
+      const from = state.favorites.indexOf(draggedId);
+      if (from < 0) return;
+      state.favorites.splice(from, 1);
+      state.favorites.push(draggedId);
+      saveJSON(STORAGE_KEYS.FAVORITES, state.favorites);
+      renderBookshelf();
+      showToast("本棚の並びを変えたよ");
+    });
+  }
+
   applyFontSize(state.fontSize);
   bindEvents();
   initMotion();
+  initUsability();
   switchView("view-home");
 })();
