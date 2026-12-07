@@ -32,6 +32,11 @@
           <figcaption>燭光の書庫にて — <span class="hero-fig-en">read by candlelight</span></figcaption>
         </figure>
 
+        <div class="hero-cta">
+          <button id="hero-cta-primary" class="cta-btn cta-primary" type="button">読み始める</button>
+          <button id="hero-cta-bookshelf" class="cta-btn cta-secondary" type="button">本棚をひらく</button>
+        </div>
+
         <p class="reception-label">RECEPTION · 受付</p>
         <div class="search-box-wrap">
           <input
@@ -117,9 +122,28 @@
 
       <footer class="site-footer">
         <div class="footer-rose" aria-hidden="true">❦</div>
-        <p>収録テキストはすべてパブリックドメイン。txtファイルはそのまま読めます。</p>
-        <p class="footer-rooms">館内のご案内 — 大広間 · 図書室 · サロン · 私室</p>
+        <div class="footer-cols">
+          <div class="footer-col">
+            <h3 class="footer-col-title">BIBLIOTEKO</h3>
+            <p class="footer-col-text">パブリックドメインの海外文学を、日本語訳と原文で読める書庫。収録テキストはすべてtxtファイルで、そのまま読めます。</p>
+          </div>
+          <div class="footer-col">
+            <h3 class="footer-col-title">館内のご案内</h3>
+            <ul class="footer-links">
+              <li><button type="button" data-footer-view="view-home">玄関 — トップ</button></li>
+              <li><button type="button" data-footer-view="view-countries">図書室 — 国別索引</button></li>
+              <li><button type="button" data-footer-view="view-authors">サロン — 作者一覧</button></li>
+              <li><button type="button" data-footer-view="view-bookshelf">私室 — 私の本棚</button></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h3 class="footer-col-title">収録作品</h3>
+            <ul id="footer-works-list" class="footer-links"></ul>
+          </div>
+        </div>
+        <p class="footer-note">収録テキストはすべてパブリックドメイン。txtファイルはそのまま読めます。</p>
         <p class="footer-latin">Bibliotheca Nocturna — read by candlelight.</p>
+        <p class="footer-source"><a href="https://github.com/hydrangea903/biblioteko" target="_blank" rel="noopener">GitHubで見る</a></p>
       </footer>
     </main>
 

@@ -79,6 +79,9 @@
     continueSection: document.getElementById("continue-section"),
     continueCard: document.getElementById("continue-card"),
     homeWorksList: document.getElementById("home-works-list"),
+    heroCtaPrimary: document.getElementById("hero-cta-primary"),
+    heroCtaBookshelf: document.getElementById("hero-cta-bookshelf"),
+    footerWorksList: document.getElementById("footer-works-list"),
     countriesList: document.getElementById("countries-list"),
     authorsList: document.getElementById("authors-list"),
     authorsTitle: document.getElementById("authors-title"),
@@ -297,6 +300,50 @@
 
     bindWorkCards(els.homeWorksList);
     bindWorkCards(els.continueCard);
+
+    if (els.heroCtaPrimary) {
+      els.heroCtaPrimary.textContent = getLatestProgress() ? "続きから読む" : "読み始める";
+    }
+  }
+
+  // ---- フッターとCTA（方向4） ----
+  function getLatestProgress() {
+    const entries = Object.entries(state.progress).sort(
+      (a, b) => (b[1].updatedAt || 0) - (a[1].updatedAt || 0)
+    );
+    if (!entries.length) return null;
+    const [key, prog] = entries[0];
+    const wId = prog.workId || key.split("__")[0];
+    const mode = prog.mode || key.split("__")[1] || "jp";
+    const work = getWorksData().find((w) => w.id === wId);
+    return work ? { work, mode, prog } : null;
+  }
+
+  function openContinueOrFirst() {
+    const latest = getLatestProgress();
+    if (latest) {
+      openReader(latest.work.id, latest.mode);
+      return;
+    }
+    const works = getWorksData();
+    const first = works.find((w) => w.id === "contes_cruels") || works[0];
+    if (first) openReader(first.id, getFirstAvailableMode(first));
+  }
+
+  function renderFooterWorks() {
+    if (!els.footerWorksList) return;
+    els.footerWorksList.innerHTML = getWorksData()
+      .map((w) => {
+        const author = getAuthor(w.authorId);
+        return `<li><button type="button" data-footer-work="${escapeAttr(w.id)}">${stripRuby(w.title)} — ${author ? stripRuby(author.name) : ""}</button></li>`;
+      })
+      .join("");
+    els.footerWorksList.querySelectorAll("[data-footer-work]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const work = getWorksData().find((w) => w.id === btn.dataset.footerWork);
+        if (work) openReader(work.id, getFirstAvailableMode(work));
+      });
+    });
   }
 
   function handleSearch() {
@@ -504,6 +551,8 @@
 
   function switchView(targetId) {
     state.currentView = targetId;
+    const mainViewEl = document.querySelector(".main-view");
+    if (mainViewEl) mainViewEl.scrollTop = 0;
     getAllViews().forEach((v) => v.classList.toggle("active", v.id === targetId));
     els.navBtns.forEach((b) => {
       const target = b.dataset.target;
@@ -864,6 +913,14 @@
     els.clearSearchBtn.addEventListener("click", () => {
       els.searchInput.value = "";
       handleSearch();
+    });
+
+    if (els.heroCtaPrimary) els.heroCtaPrimary.addEventListener("click", openContinueOrFirst);
+    if (els.heroCtaBookshelf) {
+      els.heroCtaBookshelf.addEventListener("click", () => switchView("view-bookshelf"));
+    }
+    document.querySelectorAll("[data-footer-view]").forEach((btn) => {
+      btn.addEventListener("click", () => switchView(btn.dataset.footerView));
     });
 
     els.backToCountriesBtn.addEventListener("click", () => switchView("view-countries"));
@@ -1372,6 +1429,7 @@
   bindEvents();
   initMotion();
   initUsability();
+  renderFooterWorks();
   if (window.lucide) lucide.createIcons();
   switchView("view-home");
 })();
