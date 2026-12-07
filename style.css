@@ -4,6 +4,7 @@
    豪奢な作り：黒いレースの縁取り、金枠の額縁、蝋封のしおり。
    装飾は枠・罫線・章扉に集約し、本文は徹底的に読みやすく。
    本文色 #E9DFCE / 背景 #0D0A0F は約14:1（WCAG AAA相当）。
+   小さい文字（text-dim #9A8B93）はカード上で 5.6:1（AA以上）。
    血の赤は本文・小さい文字には使わない。罫線と差し色のみ。
    参照画像は使わず、モチーフだけを借りた生成画像を assets/ に置く。
    レース模様は写真ではなくインラインSVGの繰り返し模様。
@@ -29,7 +30,7 @@
   --forest: #22302a;
   --text-main: #e9dfce;
   --text-muted: #b3a89b;
-  --text-dim: #8f8189;
+  --text-dim: #9a8b93;
   --border-gothic: #3d1f2e;
   --border-subtle: #2a1b24;
 
@@ -39,6 +40,7 @@
   --lace: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='14' viewBox='0 0 48 14'%3E%3Cpath d='M0 14 Q6 1 12 14 Q18 1 24 14 Q30 1 36 14 Q42 1 48 14' fill='none' stroke='%23B89B5E' stroke-opacity='0.55' stroke-width='1'/%3E%3Ccircle cx='6' cy='6' r='1.2' fill='%23B89B5E' fill-opacity='0.5'/%3E%3Ccircle cx='18' cy='6' r='1.2' fill='%23B89B5E' fill-opacity='0.5'/%3E%3Ccircle cx='30' cy='6' r='1.2' fill='%23B89B5E' fill-opacity='0.5'/%3E%3Ccircle cx='42' cy='6' r='1.2' fill='%23B89B5E' fill-opacity='0.5'/%3E%3C/svg%3E");
 
   --font-jp: "Shippori Mincho", "Hiragino Mincho ProN", serif;
+  --font-ui: "Satoshi", "Shippori Mincho", "Hiragino Mincho ProN", serif;
   --font-display: "Cinzel", "Cormorant Garamond", serif;
   --font-en: "Cormorant Garamond", serif;
   --font-en-body: "EB Garamond", "Cormorant Garamond", serif;
@@ -1007,6 +1009,7 @@ body {
   font-size: var(--reader-font-size);
   line-height: 2.1;
   letter-spacing: 0.05em;
+  line-break: strict;
   color: var(--text-main);
   will-change: transform;
   transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1);
@@ -1115,6 +1118,7 @@ rt {
   font-size: var(--reader-font-size);
   line-height: 1.9;
   letter-spacing: 0.02em;
+  line-break: strict;
   color: var(--text-main);
   transform: none !important;
   transition: none !important;
@@ -1870,6 +1874,39 @@ rt {
 
 .work-card.drop-before {
   box-shadow: inset 0 3px 0 var(--gold);
+}
+
+/* =========================================
+   読みやすさとフォント（方向3）
+   ========================================= */
+
+/* UIの小文字：Fontshare Satoshi（ラテン文字）＋ しっぽり明朝（日本語フォールバック） */
+.mode-btn,
+.shelf-tab,
+.cmdk-trigger,
+.ghost-btn,
+.reader-action-btn,
+.size-btn,
+.page-step-btn,
+.cmd-kbd,
+.cmd-footer,
+.cmd-input-row input,
+.work-card-meta,
+.cmd-item-sub,
+.reading-stat-label,
+.read-bar-head,
+.shelf-drag-hint,
+.reading-stats-empty,
+.cmd-empty,
+.search-input {
+  font-family: var(--font-ui);
+}
+
+/* Lucideアイコン：文字サイズに合わせ、行の高さに揃える */
+svg.lucide {
+  width: 1em;
+  height: 1em;
+  vertical-align: -0.14em;
 }
 
 /* 動きを控えめにしたい人のために */

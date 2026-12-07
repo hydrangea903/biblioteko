@@ -1372,5 +1372,6 @@
   bindEvents();
   initMotion();
   initUsability();
+  if (window.lucide) lucide.createIcons();
   switchView("view-home");
 })();
