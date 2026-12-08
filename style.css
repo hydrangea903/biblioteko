@@ -766,8 +766,10 @@ a { color: var(--green); }
   font-size: 1.22em;
   font-weight: 700;
   color: var(--acc-ink);
-  margin-left: 1.1em;
-  margin-right: 0.5em;
+  /* 見出しの厚み（縦幅＋余白＋罫）をちょうど2コラム分にそろえ、ページ境界で文字が切れないようにする */
+  line-height: calc(var(--reader-pitch, 36px) * 2 - 12px);
+  margin-left: 0;
+  margin-right: 0;
   border-right: 2px solid var(--acc);
   padding-right: 10px;
 }

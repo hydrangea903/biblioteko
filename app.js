@@ -422,6 +422,27 @@ return;
 }
 els.readerBook.classList.add("no-anim");
 els.readerBook.style.transform = "translateX(0px)";
+
+/* ページ境界が必ずコラム（行）の境目に来るよう、実寸をそろえる。
+   1コラムの厚み＝行の高さ。これを画面幅で割り切れる値に丸め、
+   余白と扉の幅もその倍数にして、文字がページ端で切れないようにする。 */
+const book = els.readerBook;
+const pageW0 = getPageWidth();
+const fs = parseFloat(getComputedStyle(book).fontSize) || 17;
+const cols = Math.max(1, Math.round(pageW0 / (fs * 2.1)));
+const pitch = pageW0 / cols;
+book.style.lineHeight = `${pitch}px`;
+book.style.setProperty("--reader-pitch", `${pitch}px`);
+book.style.paddingRight = `${pitch}px`;
+book.style.paddingLeft = `${pitch}px`;
+const cover = book.querySelector(".reader-cover");
+if (cover) {
+  cover.style.width = `${Math.max(120, pageW0 - pitch)}px`;
+  const advance = cover.offsetWidth + 22; /* margin-left 22px */
+  const delta = pageW0 - pitch - advance;
+  if (delta) cover.style.width = `${Math.max(120, parseFloat(cover.style.width) + delta)}px`;
+}
+
 const pageW = getPageWidth();
 const bookW = Math.max(pageW, els.readerBook.scrollWidth);
 state.totalPages = Math.max(1, Math.ceil(bookW / pageW));
@@ -497,6 +518,12 @@ if (!isHorizontalScroll()) {
 requestAnimationFrame(() => requestAnimationFrame(recalculatePagination));
 } else {
 els.readerBook.style.transform = "none";
+/* 縦書き用に合わせた実寸指定を外し、横書きのCSSに戻す */
+els.readerBook.style.lineHeight = "";
+els.readerBook.style.paddingRight = "";
+els.readerBook.style.paddingLeft = "";
+const coverEl = els.readerBook.querySelector(".reader-cover");
+if (coverEl) coverEl.style.width = "";
 syncScrollProgressIndicator();
 }
 }
@@ -530,7 +557,12 @@ const modeLabel = MODE_LABELS[chosenMode] || "訳文";
 
 els.readerOverlay.dataset.theme = t.theme;
 applyReaderLayoutClass();
-els.readerHeaderTitle.textContent = `${stripRuby(work.title)}`;
+if (isHorizontalScroll()) {
+  els.readerBook.style.lineHeight = "";
+  els.readerBook.style.paddingRight = "";
+  els.readerBook.style.paddingLeft = "";
+}
+els.readerHeaderTitle.textContent = `${stripRuby(work.title)}【${modeLabel}】`;
 els.readerHeaderAuthor.textContent = `${author.name} · ${work.originalTitle}`;
 updateBookmarkButton();
 
