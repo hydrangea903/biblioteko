@@ -840,19 +840,43 @@ else goToPage(state.currentPage + 1, true);
 });
 $("#tap-zone-menu").addEventListener("click", () => setBarsVisible(!state.barsVisible));
 
-/* スワイプ（縦書きモード） */
+/* スワイプ（縦書き）／タップでメニュー表示（横書き） */
 let touchX = null;
+let tapStart = null;
+let touchToggleAt = 0;
 els.readerViewport.addEventListener("touchstart", (e) => {
 touchX = e.touches[0].clientX;
+if (isHorizontalScroll()) {
+const t = e.touches[0];
+tapStart = { x: t.clientX, y: t.clientY, top: els.readerViewport.scrollTop, time: Date.now() };
+}
 }, { passive: true});
 els.readerViewport.addEventListener("touchend", (e) => {
-if (touchX === null || isHorizontalScroll()) return;
+if (isHorizontalScroll()) {
+if (tapStart) {
+const t = e.changedTouches[0];
+const moved = Math.abs(t.clientX - tapStart.x) + Math.abs(t.clientY - tapStart.y);
+if (moved < 14 && Date.now() - tapStart.time < 350 && els.readerViewport.scrollTop === tapStart.top) {
+touchToggleAt = Date.now();
+setBarsVisible(!state.barsVisible);
+}
+tapStart = null;
+}
+touchX = null;
+return;
+}
+if (touchX === null) return;
 const dx = e.changedTouches[0].clientX - touchX;
 touchX = null;
 if (Math.abs(dx) < 48) return;
 if (dx < 0) goToPage(state.currentPage + 1, true);
 else goToPage(state.currentPage - 1, true);
 }, { passive: true});
+els.readerViewport.addEventListener("click", () => {
+if (!isHorizontalScroll()) return;
+if (Date.now() - touchToggleAt < 600) return;
+setBarsVisible(!state.barsVisible);
+});
 
 let resizeTimer = null;
 window.addEventListener("resize", () => {

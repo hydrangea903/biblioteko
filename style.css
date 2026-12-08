@@ -804,6 +804,8 @@ a { color: var(--green); }
   touch-action: pan-y;
   -webkit-overflow-scrolling: touch;
 }
+/* 横書きではタップ判定レイヤーを外し、指のスクロールをそのまま通す */
+.reader-overlay.layout-horizontal-scroll .reader-tap-layer { display: none; }
 .reader-overlay.layout-horizontal-scroll .reader-book {
   writing-mode: horizontal-tb;
   -webkit-writing-mode: horizontal-tb;
