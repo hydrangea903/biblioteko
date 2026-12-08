@@ -1,0 +1,868 @@
+(function () {
+  const STORAGE_KEYS = {
+    FAVORITES: "nocturne_favorites_v1",
+    PROGRESS: "nocturne_progress_v1",
+    FONT_SIZE: "nocturne_fontsize_v1"
+  };
+
+  const MODE_LABELS = { jp: "訳文", orig: "原語" };
+
+  /* ---------- 標本モチーフ（線画SVG） ---------- */
+  const svgWrap = (inner) =>
+    `<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${inner}</svg>`;
+
+  const MOTIFS = {
+    fern: svgWrap(
+      `<path d="M24 44 V12"/><path d="M24 15 C18 13 14 9 13 3"/><path d="M24 15 C30 13 34 9 35 3"/>` +
+      `<path d="M24 23 C17 21 12 17 11 11"/><path d="M24 23 C31 21 36 17 37 11"/>` +
+      `<path d="M24 31 C18 29 14 26 13 21"/><path d="M24 31 C30 29 34 26 35 21"/>` +
+      `<path d="M24 39 C20 37 17 34 16 30"/><path d="M24 39 C28 37 31 34 32 30"/>`
+    ),
+    feather: svgWrap(
+      `<path d="M37 7 C23 9 12 19 10 33 C9 38 10 42 10 42 C10 42 14 41 19 40 C32 37 41 25 41 12 C41 8 37 7 37 7 Z"/>` +
+      `<path d="M12 38 C18 27 27 18 37 10"/><path d="M20 31 L29 30"/><path d="M25 23 L34 21"/>`
+    ),
+    necklace: svgWrap(
+      `<circle cx="24" cy="6.5" r="1.7"/><circle cx="32.5" cy="10" r="1.7"/><circle cx="36" cy="18.5" r="1.7"/>` +
+      `<circle cx="32.5" cy="27" r="1.7"/><circle cx="15.5" cy="27" r="1.7"/><circle cx="12" cy="18.5" r="1.7"/><circle cx="15.5" cy="10" r="1.7"/>` +
+      `<path d="M24 28.5 V32"/><path d="M24 32 L29.5 38.5 L24 45 L18.5 38.5 Z"/><path d="M18.5 38.5 H29.5"/>`
+    ),
+    thorn: svgWrap(
+      `<path d="M15 44 C19 32 21 20 19 7"/><path d="M18.5 32 L10 28"/><path d="M20 21 L28 16"/><path d="M19.5 12 L12 8"/>` +
+      `<circle cx="31" cy="13" r="6.5"/><circle cx="31" cy="13" r="2.6"/><path d="M37 16 C40 19 41 23 40 27"/>`
+    ),
+    carnation: svgWrap(
+      `<circle cx="24" cy="15" r="7"/><circle cx="16.5" cy="20" r="5.5"/><circle cx="31.5" cy="20" r="5.5"/>` +
+      `<path d="M24 25 V43"/><path d="M24 34 C19 33 16 30 15 25"/><path d="M24 39 C29 38 32 35 33 30"/>`
+    )
+  };
+
+  /* 作家ごとのテーマ（色＋モチーフ） */
+  const AUTHOR_THEMES = {
+    poe: { theme: "crow", motif: MOTIFS.feather },
+    maupassant: { theme: "rococo", motif: MOTIFS.necklace },
+    villiers: { theme: "fog", motif: MOTIFS.thorn },
+    wilde: { theme: "ethereal", motif: MOTIFS.carnation }
+  };
+  const DEFAULT_THEME = { theme: "", motif: MOTIFS.fern };
+  const themeOf = (authorId) => AUTHOR_THEMES[authorId] || DEFAULT_THEME;
+
+  /* ---------- 状態 ---------- */
+  function loadJSON(key, fallback) {
+    try {
+      const raw = localStorage.getItem(key);
+      return raw ? JSON.parse(raw) : fallback;
+    } catch (e) {
+      return fallback;
+    }
+  }
+  function saveJSON(key, val) {
+    try { localStorage.setItem(key, JSON.stringify(val)); } catch (e) {}
+  }
+
+  const state = {
+    currentView: "view-home",
+    selectedCountryId: null,
+    selectedAuthorId: null,
+    shelfTab: "favorites",
+    activeWorkId: null,
+    activeMode: "jp",
+    readerLayout: "vertical-page",
+    barsVisible: true,
+    currentPage: 1,
+    totalPages: 1,
+    favorites: loadJSON(STORAGE_KEYS.FAVORITES, []),
+    progress: loadJSON(STORAGE_KEYS.PROGRESS, {}),
+    fontSize: localStorage.getItem(STORAGE_KEYS.FONT_SIZE) || "md"
+  };
+
+  const $ = (sel) => document.querySelector(sel);
+  const els = {
+    searchInput: $("#search-input"),
+    clearSearchBtn: $("#clear-search-btn"),
+    searchSection: $("#search-results-section"),
+    searchList: $("#search-results-list"),
+    continueSection: $("#continue-section"),
+    continueCard: $("#continue-card"),
+    homeWorks: $("#home-works-list"),
+    homeAuthors: $("#home-authors-list"),
+    countriesList: $("#countries-list"),
+    authorsList: $("#authors-list"),
+    authorsTitle: $("#authors-title"),
+    authorsLede: $("#authors-lede"),
+    backToCountriesBtn: $("#back-to-countries-btn"),
+    showAllAuthorsBtn: $("#show-all-authors-btn"),
+    authorDetailHead: $("#author-detail-head"),
+    authorDetailKicker: $("#author-detail-kicker"),
+    authorDetailMotif: $("#author-detail-motif"),
+    authorDetailName: $("#author-detail-name"),
+    authorDetailOrig: $("#author-detail-orig"),
+    authorDetailMeta: $("#author-detail-meta"),
+    authorDetailWorks: $("#author-detail-works"),
+    shelfFavorites: $("#shelf-favorites-list"),
+    shelfHistory: $("#shelf-history-list"),
+    readingStats: $("#reading-stats"),
+    readerOverlay: $("#reader-overlay"),
+    readerViewport: $("#reader-viewport"),
+    readerBook: $("#reader-book"),
+    readerHeaderTitle: $("#reader-header-title"),
+    readerHeaderAuthor: $("#reader-header-author"),
+    readerBookmarkBtn: $("#reader-bookmark-btn"),
+    readerLayoutBtn: $("#reader-layout-btn"),
+    readerPageIndicator: $("#reader-page-indicator"),
+    tocDrawer: $("#toc-drawer"),
+    tocList: $("#toc-list"),
+    tocBackdrop: $("#toc-backdrop"),
+    cmdPalette: $("#cmd-palette"),
+    cmdInput: $("#cmd-input"),
+    cmdResults: $("#cmd-results"),
+    toastRegion: $("#toast-region")
+  };
+
+  /* ---------- 小物 ---------- */
+  const getCountriesData = () => (typeof COUNTRIES !== "undefined" ? COUNTRIES : []);
+  const getAuthorsData = () => (typeof AUTHORS !== "undefined" ? AUTHORS : []);
+  const getWorksData = () => (typeof WORKS !== "undefined" ? WORKS : []);
+  const getAuthor = (id) => getAuthorsData().find((a) => a.id === id) || { name: "不明", origName: "", lifespan: "" };
+  const getCountry = (id) => getCountriesData().find((c) => c.id === id) || { name: "その他", en: "OTHER" };
+
+  function parseRuby(text) {
+    const escaped = String(text || "")
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;");
+    return escaped.replace(/｜([^《\n]+)《([^》\n]+)》/g, "<ruby>$1<rt>$2</rt></ruby>");
+  }
+  function stripRuby(text) {
+    return String(text || "").replace(/｜([^《\n]+)《[^》\n]+》/g, "$1");
+  }
+  function escapeAttr(str) {
+    return String(str == null ? "" : str).replace(/"/g, "&quot;");
+  }
+  const getProgressKey = (workId, mode) => `${workId}__${mode || "jp"}`;
+  function getFirstAvailableMode(work) {
+    const modes = work.modes || {};
+    if (modes.jp) return "jp";
+    if (modes.orig) return "orig";
+    return "jp";
+  }
+  function workNo(work) {
+    const idx = getWorksData().findIndex((w) => w.id === work.id);
+    return `No. ${String(idx + 1).padStart(2, "0")}`;
+  }
+  function toast(msg) {
+    const t = document.createElement("div");
+    t.className = "toast";
+    t.textContent = msg;
+    els.toastRegion.appendChild(t);
+    setTimeout(() => t.remove(), 2600);
+  }
+
+  /* ---------- 作品行 ---------- */
+  function modeButtonsHTML(work) {
+    return `<div class="mode-btn-group">${["jp", "orig"].map((m) => {
+      const has = Boolean(work.modes && work.modes[m]);
+      return `<button type="button" class="mode-btn" data-open-work="${escapeAttr(work.id)}" data-mode="${m}" ${has ? "" : "disabled"}>${MODE_LABELS[m]}</button>`;
+    }).join("")}</div>`;
+  }
+
+  function workRowHTML(work) {
+    const author = getAuthor(work.authorId);
+    const country = getCountry(work.countryId);
+    const t = themeOf(work.authorId);
+    const isFav = state.favorites.includes(work.id);
+    const prog = ["jp", "orig"]
+      .map((m) => state.progress[getProgressKey(work.id, m)])
+      .filter(Boolean)
+      .sort((a, b) => (b.updatedAt || 0) - (a.updatedAt || 0))[0];
+    const progNote = prog && prog.totalPages > 1
+      ? `<span class="work-progress-note">${MODE_LABELS[prog.mode] || "訳文"} ${prog.page}/${prog.totalPages}頁</span>`
+      : "";
+    return `
+      <article class="work-row" data-theme="${t.theme}">
+        <span class="work-no">${workNo(work)}</span>
+        <div class="work-main">
+          <h3 class="work-title">${parseRuby(work.title)}</h3>
+          <p class="work-orig">${escapeAttr(work.originalTitle)}</p>
+          <p class="work-meta">${country.name} · ${author.name} · ${author.origName}</p>
+        </div>
+        <button type="button" class="fav-btn ${isFav ? "is-fav" : ""}" data-fav="${escapeAttr(work.id)}" aria-label="お気に入り">${isFav ? "★" : "☆"}</button>
+        <div class="work-actions">${modeButtonsHTML(work)}${progNote}</div>
+      </article>`;
+  }
+
+  function authorPlateHTML(author) {
+    const t = themeOf(author.id);
+    const country = getCountry(author.countryId);
+    const count = getWorksData().filter((w) => w.authorId === author.id).length;
+    return `
+      <button type="button" class="author-plate" data-theme="${t.theme}" data-author="${escapeAttr(author.id)}">
+        <span class="plate-motif">${t.motif}</span>
+        <span>
+          <span class="plate-name">${author.name}</span>
+          <span class="plate-orig">${author.origName}</span>
+          <span class="plate-meta">${author.lifespan} · ${country.name} · 作品 ${count}</span>
+        </span>
+        <span class="plate-arrow">→</span>
+      </button>`;
+  }
+
+  /* ---------- 描画 ---------- */
+  function renderHome() {
+    const works = [...getWorksData()].sort((a, b) => (a.addedAt < b.addedAt ? 1 : -1));
+    els.homeWorks.innerHTML = works.length
+      ? works.map(workRowHTML).join("")
+      : `<p class="empty-note">収録作品はまだありません。</p>`;
+    els.homeAuthors.innerHTML = getAuthorsData().map(authorPlateHTML).join("");
+    $("#hero-fern").innerHTML = MOTIFS.fern;
+    $("#hero-count").textContent = getWorksData().length;
+    $("#stat-works").textContent = getWorksData().length;
+    $("#stat-authors").textContent = getAuthorsData().length;
+
+    const latest = getLatestProgress();
+    if (latest) {
+      const { work, prog, mode } = latest;
+      const t = themeOf(work.authorId);
+      const pageInfo = prog.totalPages > 1 ? `${MODE_LABELS[mode]} ${prog.page}/${prog.totalPages}頁` : MODE_LABELS[mode];
+      els.continueSection.classList.remove("hidden");
+      els.continueCard.innerHTML = `
+        <div class="continue-row" data-theme="${t.theme}">
+          <div class="continue-info">
+            <h3 class="work-title">${parseRuby(work.title)}</h3>
+            <p class="continue-page">${pageInfo} — ${getAuthor(work.authorId).name}</p>
+          </div>
+          <button type="button" class="btn-solid" data-open-work="${escapeAttr(work.id)}" data-mode="${mode}">続きを読む</button>
+        </div>`;
+    } else {
+      els.continueSection.classList.add("hidden");
+      els.continueCard.innerHTML = "";
+    }
+  }
+
+  function getLatestProgress() {
+    const entries = Object.entries(state.progress).sort((a, b) => (b[1].updatedAt || 0) - (a[1].updatedAt || 0));
+    if (!entries.length) return null;
+    const [key, prog] = entries[0];
+    const wId = prog.workId || key.split("__")[0];
+    const mode = prog.mode || key.split("__")[1] || "jp";
+    const work = getWorksData().find((w) => w.id === wId);
+    return work ? { work, prog, mode } : null;
+  }
+
+  function handleSearch() {
+    const q = els.searchInput.value.trim().toLowerCase();
+    els.clearSearchBtn.classList.toggle("hidden", !q);
+    if (!q) {
+      els.searchSection.classList.add("hidden");
+      els.searchList.innerHTML = "";
+      return;
+    }
+    const matches = getWorksData().filter((w) => {
+      const author = getAuthor(w.authorId);
+      const country = getCountry(w.countryId);
+      const target = [stripRuby(w.title), w.originalTitle, author.name, author.origName, country.name, country.en]
+        .join(" ").toLowerCase();
+      return target.includes(q);
+    });
+    els.searchSection.classList.remove("hidden");
+    els.searchList.innerHTML = matches.length
+      ? matches.map(workRowHTML).join("")
+      : `<p class="empty-note">「${els.searchInput.value.trim()}」に合う標本は見つかりませんでした。</p>`;
+  }
+
+  function renderCountries() {
+    els.countriesList.innerHTML = getCountriesData().map((c) => {
+      const authors = getAuthorsData().filter((a) => a.countryId === c.id);
+      const works = getWorksData().filter((w) => w.countryId === c.id);
+      return `
+        <button type="button" class="country-row" data-country="${escapeAttr(c.id)}">
+          <span class="country-name">${c.name}</span>
+          <span class="country-en">${c.en}</span>
+          <span class="country-count">作家 ${authors.length} · 作品 ${works.length}</span>
+        </button>`;
+    }).join("");
+  }
+
+  function renderAuthors() {
+    const all = getAuthorsData();
+    const list = state.selectedCountryId
+      ? all.filter((a) => a.countryId === state.selectedCountryId)
+      : all;
+    const country = state.selectedCountryId ? getCountry(state.selectedCountryId) : null;
+    els.authorsTitle.textContent = country ? `${country.name}の作家` : "作家";
+    els.authorsLede.textContent = country
+      ? `${country.en} — この国の標本を集めた人たち。`
+      : "作家ごとに、標本の空気は変わります。";
+    els.backToCountriesBtn.classList.toggle("hidden", !country);
+    els.showAllAuthorsBtn.classList.toggle("hidden", !country);
+    els.authorsList.innerHTML = list.length
+      ? list.map(authorPlateHTML).join("")
+      : `<p class="empty-note">この国の作家はまだ登録されていません。</p>`;
+  }
+
+  function renderAuthorDetail() {
+    const author = getAuthorsData().find((a) => a.id === state.selectedAuthorId);
+    if (!author) { switchView("view-authors"); return; }
+    const t = themeOf(author.id);
+    const country = getCountry(author.countryId);
+    els.authorDetailHead.dataset.theme = t.theme;
+    els.authorDetailKicker.textContent = `Author — ${country.en}`;
+    els.authorDetailMotif.innerHTML = t.motif;
+    els.authorDetailName.textContent = author.name;
+    els.authorDetailOrig.textContent = author.origName;
+    els.authorDetailMeta.textContent = `${author.lifespan} · ${country.name}`;
+    const works = getWorksData().filter((w) => w.authorId === author.id);
+    els.authorDetailWorks.innerHTML = works.length
+      ? works.map(workRowHTML).join("")
+      : `<p class="empty-note">この作家の作品は、まだ収録されていません。これからの採集をお楽しみに。</p>`;
+  }
+
+  function renderBookshelf() {
+    document.querySelectorAll(".shelf-tab").forEach((tab) =>
+      tab.classList.toggle("active", tab.dataset.shelfTab === state.shelfTab));
+    const favWorks = getWorksData().filter((w) => state.favorites.includes(w.id));
+    els.shelfFavorites.innerHTML = favWorks.length
+      ? favWorks.map(workRowHTML).join("")
+      : `<p class="empty-note">お気に入りはまだありません。作品の ☆ を押すと、ここに並びます。</p>`;
+
+    const history = Object.entries(state.progress)
+      .sort((a, b) => (b[1].updatedAt || 0) - (a[1].updatedAt || 0))
+      .map(([key, prog]) => {
+        const wId = prog.workId || key.split("__")[0];
+        const work = getWorksData().find((w) => w.id === wId);
+        return work ? { work, prog } : null;
+      })
+      .filter(Boolean);
+    els.shelfHistory.innerHTML = history.length
+      ? history.map(({ work, prog }) => {
+          const t = themeOf(work.authorId);
+          const info = prog.totalPages > 1 ? `${MODE_LABELS[prog.mode]} ${prog.page}/${prog.totalPages}頁` : MODE_LABELS[prog.mode];
+          return `
+            <article class="work-row" data-theme="${t.theme}">
+              <span class="work-no">${workNo(work)}</span>
+              <div class="work-main">
+                <h3 class="work-title">${parseRuby(work.title)}</h3>
+                <p class="work-orig">${escapeAttr(work.originalTitle)}</p>
+                <p class="work-meta">${getAuthor(work.authorId).name} · ${info}</p>
+              </div>
+              <span></span>
+              <div class="work-actions">
+                <button type="button" class="mode-btn" data-open-work="${escapeAttr(work.id)}" data-mode="${prog.mode || "jp"}">続きを読む</button>
+              </div>
+            </article>`;
+        }).join("")
+      : `<p class="empty-note">読書履歴はまだありません。</p>`;
+
+    els.shelfFavorites.classList.toggle("hidden", state.shelfTab !== "favorites");
+    els.shelfHistory.classList.toggle("hidden", state.shelfTab !== "history");
+
+    const finished = history.filter(({ prog }) => prog.totalPages > 1 && prog.page >= prog.totalPages).length;
+    els.readingStats.innerHTML =
+      `<span><b>${favWorks.length}</b>お気に入り</span>` +
+      `<span><b>${history.length}</b>読みかけ・読了</span>` +
+      `<span><b>${finished}</b>読了</span>`;
+  }
+
+  /* ---------- 画面遷移 ---------- */
+  function switchView(targetId) {
+    state.currentView = targetId;
+    document.querySelectorAll(".view").forEach((v) => v.classList.toggle("active", v.id === targetId));
+    document.querySelectorAll("[data-target]").forEach((b) =>
+      b.classList.toggle("active", b.dataset.target === targetId));
+    if (targetId === "view-home") renderHome();
+    if (targetId === "view-countries") renderCountries();
+    if (targetId === "view-authors") renderAuthors();
+    if (targetId === "view-author-detail") renderAuthorDetail();
+    if (targetId === "view-bookshelf") renderBookshelf();
+    window.scrollTo({ top: 0 });
+  }
+
+  function toggleFavorite(workId) {
+    const idx = state.favorites.indexOf(workId);
+    if (idx >= 0) {
+      state.favorites.splice(idx, 1);
+      toast("本棚から外しました");
+    } else {
+      state.favorites.push(workId);
+      toast("本棚に加えました");
+    }
+    saveJSON(STORAGE_KEYS.FAVORITES, state.favorites);
+    if (state.currentView === "view-home") renderHome();
+    if (state.currentView === "view-author-detail") renderAuthorDetail();
+    if (state.currentView === "view-bookshelf") renderBookshelf();
+    if (state.activeWorkId) updateBookmarkButton();
+  }
+
+/* ============================================================
+リーダー
+============================================================ */
+let chapterAnchors = [];
+const isHorizontalScroll = () => state.readerLayout === "horizontal-scroll";
+const getDefaultLayoutForMode = (mode) => (mode === "orig"? "horizontal-scroll": "vertical-page");
+const getPageWidth = () => Math.max(1, els.readerViewport.clientWidth || window.innerWidth);
+
+function applyReaderLayoutClass() {
+els.readerOverlay.classList.remove("layout-vertical-page", "layout-horizontal-scroll");
+els.readerOverlay.classList.add(isHorizontalScroll()? "layout-horizontal-scroll": "layout-vertical-page");
+els.readerLayoutBtn.textContent = isHorizontalScroll()? "縦書き": "横書き";
+}
+
+function syncScrollProgressIndicator() {
+if (!isHorizontalScroll()) return;
+const maxScroll = Math.max(1, els.readerViewport.scrollHeight - els.readerViewport.clientHeight);
+const ratio = Math.min(1, Math.max(0, els.readerViewport.scrollTop / maxScroll));
+els.readerPageIndicator.textContent = `${Math.round(ratio * 100)}%`;
+}
+
+function recalculatePagination() {
+if (isHorizontalScroll()) {
+els.readerBook.style.transform = "none";
+syncScrollProgressIndicator();
+return;
+}
+els.readerBook.classList.add("no-anim");
+els.readerBook.style.transform = "translateX(0px)";
+const pageW = getPageWidth();
+const bookW = Math.max(pageW, els.readerBook.scrollWidth);
+state.totalPages = Math.max(1, Math.ceil(bookW / pageW));
+rebuildChapterAnchors(pageW);
+if (state.currentPage > state.totalPages) state.currentPage = state.totalPages;
+applyPageTransform(state.currentPage, false);
+updatePageIndicator();
+}
+
+function applyPageTransform(pageNum, animate = true) {
+if (isHorizontalScroll()) return;
+const pageW = getPageWidth();
+const bookW = Math.max(pageW, els.readerBook.scrollWidth);
+const maxShift = Math.max(0, bookW - pageW);
+const offset = Math.max(0, maxShift - (pageNum - 1) * pageW);
+if (!animate) els.readerBook.classList.add("no-anim");
+else els.readerBook.classList.remove("no-anim");
+els.readerBook.style.transform = `translateX(-${offset}px)`;
+if (!animate) {
+requestAnimationFrame(() => els.readerBook.classList.remove("no-anim"));
+}
+}
+
+function goToPage(pageNum, animate = true) {
+if (isHorizontalScroll()) {
+const step = Math.max(160, Math.round(els.readerViewport.clientHeight * 0.75));
+const direction = pageNum > state.currentPage? 1: -1;
+els.readerViewport.scrollBy({ top: direction * step, behavior: animate? "smooth": "auto"});
+return;
+}
+const target = Math.min(Math.max(1, pageNum), state.totalPages);
+state.currentPage = target;
+applyPageTransform(target, animate);
+updatePageIndicator();
+if (state.activeWorkId) saveProgress(target, state.totalPages);
+}
+
+function updatePageIndicator() {
+if (isHorizontalScroll()) { syncScrollProgressIndicator(); return;}
+els.readerPageIndicator.textContent = `${state.currentPage} / ${state.totalPages}`;
+}
+
+function saveProgress(page, totalPages) {
+if (!state.activeWorkId) return;
+const key = getProgressKey(state.activeWorkId, state.activeMode);
+state.progress[key] = {
+workId: state.activeWorkId,
+mode: state.activeMode,
+page, totalPages,
+updatedAt: Date.now()
+};
+saveJSON(STORAGE_KEYS.PROGRESS, state.progress);
+}
+
+function rebuildChapterAnchors(pageW) {
+const pw = pageW || getPageWidth();
+const headings = els.readerBook.querySelectorAll(".reader-chapter-heading");
+const bookRect = els.readerBook.getBoundingClientRect();
+chapterAnchors = Array.from(headings).map((h) => {
+const hRect = h.getBoundingClientRect();
+const distFromStart = Math.max(0, bookRect.right - hRect.right);
+const page = Math.min(state.totalPages, Math.max(1, Math.floor(distFromStart / pw) + 1));
+return { id: h.id, page};
+});
+}
+
+function toggleReaderLayout() {
+state.readerLayout = isHorizontalScroll()? "vertical-page": "horizontal-scroll";
+applyReaderLayoutClass();
+els.readerViewport.scrollTop = 0;
+state.currentPage = 1;
+if (!isHorizontalScroll()) {
+requestAnimationFrame(() => requestAnimationFrame(recalculatePagination));
+} else {
+els.readerBook.style.transform = "none";
+syncScrollProgressIndicator();
+}
+}
+
+function applyFontSize(size) {
+state.fontSize = size;
+document.body.classList.remove("font-size-sm", "font-size-md", "font-size-lg", "font-size-xl");
+document.body.classList.add(`font-size-${size}`);
+document.querySelectorAll(".size-btn").forEach((b) =>
+b.classList.toggle("active", b.dataset.size === size));
+try { localStorage.setItem(STORAGE_KEYS.FONT_SIZE, size);} catch (e) {}
+if (state.activeWorkId &&!isHorizontalScroll()) {
+requestAnimationFrame(recalculatePagination);
+}
+}
+
+async function openReader(workId, mode = "jp") {
+const work = getWorksData().find((w) => w.id === workId);
+if (!work) return;
+const chosenMode = work.modes && work.modes[mode]? mode: getFirstAvailableMode(work);
+const fileUrl = work.modes && work.modes[chosenMode];
+
+state.activeWorkId = work.id;
+state.activeMode = chosenMode;
+state.readerLayout = getDefaultLayoutForMode(chosenMode);
+
+const author = getAuthor(work.authorId);
+const country = getCountry(work.countryId);
+const t = themeOf(work.authorId);
+const modeLabel = MODE_LABELS[chosenMode] || "訳文";
+
+els.readerOverlay.dataset.theme = t.theme;
+applyReaderLayoutClass();
+els.readerHeaderTitle.textContent = `${stripRuby(work.title)}`;
+els.readerHeaderAuthor.textContent = `${author.name} · ${work.originalTitle}`;
+updateBookmarkButton();
+
+els.readerOverlay.classList.remove("hidden");
+document.body.style.overflow = "hidden";
+setBarsVisible(true);
+els.readerViewport.scrollTop = 0;
+els.readerBook.classList.add("no-anim");
+els.readerBook.style.transform = isHorizontalScroll()? "none": "translateX(0px)";
+els.readerBook.innerHTML = `<p class="reader-paragraph">本文を読み込んでいます…</p>`;
+
+let rawText = "";
+if (fileUrl) {
+try {
+const res = await fetch(fileUrl);
+if (!res.ok) throw new Error(`HTTP ${res.status}`);
+rawText = await res.text();
+} catch (err) {
+els.readerBook.innerHTML = `<p class="reader-paragraph">テキストファイル（${fileUrl}）を読み込めませんでした。</p>`;
+renderTOC([]);
+return;
+}
+} else {
+els.readerBook.innerHTML = `<p class="reader-paragraph">このモードの本文はまだ登録されていません。</p>`;
+renderTOC([]);
+return;
+}
+
+const lines = rawText.split(/\r?\n+/).map((l) => l.trim()).filter(Boolean);
+const chapters = [];
+let bodyHTML = `
+<section class="reader-cover">
+<div class="cover-label">Specimen ${workNo(work)} — ${country.en}</div>
+<div class="cover-motif">${t.motif}</div>
+<div class="cover-country-author">${country.name}　${author.name}（${modeLabel}）</div>
+<h1 class="cover-title">${parseRuby(work.title)}</h1>
+<div class="cover-orig">${escapeAttr(work.originalTitle)}</div>
+</section>`;
+
+lines.forEach((line, idx) => {
+if (line.startsWith("## ")) {
+const headingText = line.replace(/^##\s+/, "");
+const chId = `ch-${idx}`;
+chapters.push({ id: chId, title: stripRuby(headingText)});
+bodyHTML += `<h2 id="${chId}" class="reader-chapter-heading">${parseRuby(headingText)}</h2>`;
+} else {
+bodyHTML += `<p class="reader-paragraph">${parseRuby(line)}</p>`;
+}
+});
+
+els.readerBook.innerHTML = bodyHTML;
+renderTOC(chapters);
+
+if (isHorizontalScroll()) {
+state.currentPage = 1;
+state.totalPages = 1;
+syncScrollProgressIndicator();
+saveProgress(1, 1);
+return;
+}
+
+const saved = state.progress[getProgressKey(work.id, chosenMode)];
+state.currentPage = saved && saved.page? Math.max(1, saved.page): 1;
+requestAnimationFrame(() => requestAnimationFrame(() => {
+recalculatePagination();
+saveProgress(state.currentPage, state.totalPages);
+}));
+}
+
+function closeReader() {
+if (state.activeWorkId) saveProgress(state.currentPage, state.totalPages);
+state.activeWorkId = null;
+closeTOC();
+els.readerOverlay.classList.add("hidden");
+document.body.style.overflow = "";
+if (state.currentView === "view-home") renderHome();
+if (state.currentView === "view-author-detail") renderAuthorDetail();
+if (state.currentView === "view-bookshelf") renderBookshelf();
+}
+
+function updateBookmarkButton() {
+if (!state.activeWorkId) return;
+const isFav = state.favorites.includes(state.activeWorkId);
+els.readerBookmarkBtn.textContent = isFav? "★": "☆";
+els.readerBookmarkBtn.classList.toggle("is-fav", isFav);
+}
+
+function toggleBookmark() {
+if (state.activeWorkId) toggleFavorite(state.activeWorkId);
+}
+
+/* ---------- 目次 ---------- */
+function renderTOC(chapters) {
+if (!chapters.length) {
+els.tocList.innerHTML = `<li class="toc-item">目次はありません</li>`;
+return;
+}
+els.tocList.innerHTML = chapters.map((ch) => {
+const anchor = chapterAnchors.find((a) => a.id === ch.id);
+const page = anchor? `<span class="toc-page">${anchor.page}頁</span>`: "";
+return `<li><button type="button" class="toc-item" data-chapter="${ch.id}"><span>${ch.title}</span>${page}</button></li>`;
+}).join("");
+}
+function refreshTOC() {
+const chapters = Array.from(els.readerBook.querySelectorAll(".reader-chapter-heading"))
+.map((h) => ({ id: h.id, title: h.textContent}));
+renderTOC(chapters);
+}
+function openTOC() {
+if (!isHorizontalScroll()) rebuildChapterAnchors();
+refreshTOC();
+els.tocDrawer.classList.remove("hidden");
+els.tocBackdrop.classList.remove("hidden");
+}
+function closeTOC() {
+els.tocDrawer.classList.add("hidden");
+els.tocBackdrop.classList.add("hidden");
+}
+function jumpToChapter(id) {
+closeTOC();
+if (isHorizontalScroll()) {
+const el = document.getElementById(id);
+if (el) el.scrollIntoView({ behavior: "smooth", block: "start"});
+return;
+}
+const anchor = chapterAnchors.find((a) => a.id === id);
+if (anchor) goToPage(anchor.page, true);
+}
+
+function setBarsVisible(visible) {
+state.barsVisible = visible;
+els.readerOverlay.classList.toggle("bars-hidden",!visible);
+}
+
+/* ============================================================
+コマンドパレット
+============================================================ */
+let cmdItems = [];
+let cmdSelected = 0;
+
+function openCmd() {
+els.cmdPalette.classList.remove("hidden");
+els.cmdInput.value = "";
+renderCmd("");
+setTimeout(() => els.cmdInput.focus(), 30);
+}
+function closeCmd() { els.cmdPalette.classList.add("hidden");}
+
+function renderCmd(q) {
+const query = q.trim().toLowerCase();
+cmdItems = [];
+getWorksData().forEach((w) => {
+const author = getAuthor(w.authorId);
+const hay = [stripRuby(w.title), w.originalTitle, author.name, author.origName].join(" ").toLowerCase();
+if (!query || hay.includes(query)) {
+cmdItems.push({ kind: "WORK", name: stripRuby(w.title), sub: `${w.originalTitle} — ${author.name}`, run: () => openReader(w.id, "jp")});
+}
+});
+getAuthorsData().forEach((a) => {
+const hay = [a.name, a.origName].join(" ").toLowerCase();
+if (!query || hay.includes(query)) {
+cmdItems.push({ kind: "AUTHOR", name: a.name, sub: a.origName, run: () => { state.selectedAuthorId = a.id; switchView("view-author-detail");}});
+}
+});
+getCountriesData().forEach((c) => {
+const hay = [c.name, c.en].join(" ").toLowerCase();
+if (!query || hay.includes(query)) {
+cmdItems.push({ kind: "COUNTRY", name: c.name, sub: c.en, run: () => { state.selectedCountryId = c.id; switchView("view-authors");}});
+}
+});
+cmdSelected = 0;
+els.cmdResults.innerHTML = cmdItems.length
+? cmdItems.map((it, i) => `
+<button type="button" class="cmd-item ${i === cmdSelected? "selected": ""}" data-cmd="${i}">
+<span class="cmd-kind">${it.kind}</span>
+<span class="cmd-name">${it.name}</span>
+<span class="cmd-sub">${it.sub}</span>
+</button>`).join("")
+: `<p class="cmd-empty">見つかりませんでした。</p>`;
+}
+
+function runCmd(index) {
+const item = cmdItems[index];
+if (!item) return;
+closeCmd();
+item.run();
+}
+
+/* ============================================================
+イベント
+============================================================ */
+function bindEvents() {
+document.querySelectorAll("[data-target]").forEach((b) =>
+b.addEventListener("click", () => switchView(b.dataset.target)));
+document.querySelectorAll("[data-footer-view]").forEach((b) =>
+b.addEventListener("click", () => switchView(b.dataset.footerView)));
+
+els.searchInput.addEventListener("input", handleSearch);
+els.clearSearchBtn.addEventListener("click", () => {
+els.searchInput.value = "";
+handleSearch();
+els.searchInput.focus();
+});
+
+$("#hero-cta-primary").addEventListener("click", () => {
+const latest = getLatestProgress();
+if (latest) openReader(latest.work.id, latest.mode);
+else {
+const first = getWorksData().find((w) => w.id === "contes_cruels") || getWorksData()[0];
+if (first) openReader(first.id, "jp");
+}
+});
+$("#hero-cta-bookshelf").addEventListener("click", () => switchView("view-bookshelf"));
+
+els.backToCountriesBtn.addEventListener("click", () => switchView("view-countries"));
+els.showAllAuthorsBtn.addEventListener("click", () => {
+state.selectedCountryId = null;
+renderAuthors();
+});
+$("#back-to-authors-btn").addEventListener("click", () => switchView("view-authors"));
+
+document.querySelectorAll(".shelf-tab").forEach((tab) =>
+tab.addEventListener("click", () => {
+state.shelfTab = tab.dataset.shelfTab;
+renderBookshelf();
+}));
+
+/* 動的要素は委譲で拾う */
+document.addEventListener("click", (e) => {
+const openBtn = e.target.closest("[data-open-work]");
+if (openBtn &&!openBtn.disabled) { openReader(openBtn.dataset.openWork, openBtn.dataset.mode || "jp"); return;}
+const favBtn = e.target.closest("[data-fav]");
+if (favBtn) { toggleFavorite(favBtn.dataset.fav); return;}
+const authorBtn = e.target.closest("[data-author]");
+if (authorBtn) { state.selectedAuthorId = authorBtn.dataset.author; switchView("view-author-detail"); return;}
+const countryBtn = e.target.closest("[data-country]");
+if (countryBtn) { state.selectedCountryId = countryBtn.dataset.country; switchView("view-authors"); return;}
+const chBtn = e.target.closest("[data-chapter]");
+if (chBtn) { jumpToChapter(chBtn.dataset.chapter); return;}
+const cmdBtn = e.target.closest("[data-cmd]");
+if (cmdBtn) { runCmd(Number(cmdBtn.dataset.cmd)); return;}
+if (e.target.closest("[data-cmd-close]")) closeCmd();
+});
+
+/* リーダー */
+$("#reader-close-btn").addEventListener("click", closeReader);
+els.readerBookmarkBtn.addEventListener("click", toggleBookmark);
+els.readerLayoutBtn.addEventListener("click", toggleReaderLayout);
+$("#reader-toc-btn").addEventListener("click", openTOC);
+$("#toc-close-btn").addEventListener("click", closeTOC);
+els.tocBackdrop.addEventListener("click", closeTOC);
+document.querySelectorAll(".size-btn").forEach((b) =>
+b.addEventListener("click", () => applyFontSize(b.dataset.size)));
+$("#btn-next-page").addEventListener("click", () => goToPage(state.currentPage + 1, true));
+$("#btn-prev-page").addEventListener("click", () => goToPage(state.currentPage - 1, true));
+
+els.readerViewport.addEventListener("scroll", () => {
+if (isHorizontalScroll()) syncScrollProgressIndicator();
+}, { passive: true});
+
+/* タップゾーン：縦書きは右が前頁・左が次頁 */
+$("#tap-zone-next").addEventListener("click", () => {
+if (isHorizontalScroll()) goToPage(state.currentPage + 1, true);
+else goToPage(state.currentPage - 1, true);
+});
+$("#tap-zone-prev").addEventListener("click", () => {
+if (isHorizontalScroll()) goToPage(state.currentPage - 1, true);
+else goToPage(state.currentPage + 1, true);
+});
+$("#tap-zone-menu").addEventListener("click", () => setBarsVisible(!state.barsVisible));
+
+/* スワイプ（縦書きモード） */
+let touchX = null;
+els.readerViewport.addEventListener("touchstart", (e) => {
+touchX = e.touches[0].clientX;
+}, { passive: true});
+els.readerViewport.addEventListener("touchend", (e) => {
+if (touchX === null || isHorizontalScroll()) return;
+const dx = e.changedTouches[0].clientX - touchX;
+touchX = null;
+if (Math.abs(dx) < 48) return;
+if (dx < 0) goToPage(state.currentPage + 1, true);
+else goToPage(state.currentPage - 1, true);
+}, { passive: true});
+
+let resizeTimer = null;
+window.addEventListener("resize", () => {
+if (!state.activeWorkId || isHorizontalScroll()) return;
+clearTimeout(resizeTimer);
+resizeTimer = setTimeout(recalculatePagination, 180);
+});
+
+/* コマンドパレット */
+$("#rail-cmdk").addEventListener("click", openCmd);
+$("#topbar-cmdk").addEventListener("click", openCmd);
+els.cmdInput.addEventListener("input", () => renderCmd(els.cmdInput.value));
+els.cmdInput.addEventListener("keydown", (e) => {
+if (e.key === "ArrowDown" || e.key === "ArrowUp") {
+e.preventDefault();
+if (!cmdItems.length) return;
+cmdSelected = e.key === "ArrowDown"
+? Math.min(cmdItems.length - 1, cmdSelected + 1)
+: Math.max(0, cmdSelected - 1);
+els.cmdResults.querySelectorAll(".cmd-item").forEach((el, i) =>
+el.classList.toggle("selected", i === cmdSelected));
+} else if (e.key === "Enter") {
+runCmd(cmdSelected);
+} else if (e.key === "Escape") {
+closeCmd();
+}
+});
+
+document.addEventListener("keydown", (e) => {
+if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") {
+e.preventDefault();
+if (els.cmdPalette.classList.contains("hidden")) openCmd();
+else closeCmd();
+return;
+}
+if (els.cmdPalette.classList.contains("hidden") && state.activeWorkId) {
+if (e.key === "Escape") closeReader();
+if (e.key === "ArrowLeft") goToPage(isHorizontalScroll()? state.currentPage - 1: state.currentPage + 1, true);
+if (e.key === "ArrowRight") goToPage(isHorizontalScroll()? state.currentPage + 1: state.currentPage - 1, true);
+}
+});
+}
+
+/* ---------- 初期化 ---------- */
+document.body.classList.remove("font-size-sm", "font-size-md", "font-size-lg", "font-size-xl");
+document.body.classList.add(`font-size-${state.fontSize}`);
+document.querySelectorAll(".size-btn").forEach((b) =>
+b.classList.toggle("active", b.dataset.size === state.fontSize));
+bindEvents();
+renderHome();
+})();

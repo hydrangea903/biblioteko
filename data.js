@@ -1,0 +1,83 @@
+const COUNTRIES = [
+  { id: "france", name: "フランス", en: "FRANCE" },
+  { id: "uk", name: "イギリス", en: "UNITED KINGDOM" },
+  { id: "us", name: "アメリカ", en: "UNITED STATES" },
+  { id: "germany", name: "ドイツ", en: "GERMANY" },
+  { id: "russia", name: "ロシア", en: "RUSSIA" }
+];
+
+const AUTHORS = [
+  {
+    id: "maupassant",
+    countryId: "france",
+    name: "モーパッサン",
+    origName: "Guy de Maupassant",
+    lifespan: "1850–1893"
+  },
+  {
+    id: "poe",
+    countryId: "us",
+    name: "エドガー・アラン・ポー",
+    origName: "Edgar Allan Poe",
+    lifespan: "1809–1849"
+  },
+  {
+    id: "wilde",
+    countryId: "uk",
+    name: "オスカー・ワイルド",
+    origName: "Oscar Wilde",
+    lifespan: "1854–1900"
+  },
+  {
+    id: "villiers",
+    countryId: "france",
+    name: "ヴィリエ・ド・リラダン",
+    origName: "Auguste Villiers de l'Isle-Adam",
+    lifespan: "1838–1889"
+  }
+];
+
+const WORKS = [
+  {
+    id: "necklace",
+    title: "｜首飾《くびかざり》",
+    originalTitle: "La Parure",
+    authorId: "maupassant",
+    countryId: "france",
+    addedAt: "2026-05-01",
+    image: "./assets/necklace-vial.jpg",
+    imageAlt: "古楽譜の上に置かれた、深紅の液体の入った銀の小瓶ペンダント",
+    modes: {
+      jp: "./texts/necklace_jp.txt",
+      orig: "./texts/necklace_fr.txt"
+    }
+  },
+    {
+    id: "the_raven",
+    title: "｜大鴉《おおがらす》",
+    originalTitle: "The Raven",
+    authorId: "poe",
+    countryId: "us",
+    addedAt: "2026-12-02",
+    image: "./assets/piano-rose.jpg",
+    imageAlt: "暗いピアノの鍵盤の上に置かれた深紅の薔薇と花びら",
+    modes: {
+      jp: "./texts/the_raven_jp.txt",
+      orig: "./texts/the_raven_en.txt"
+    }
+  },
+  {
+    id: "contes_cruels",
+    title: "｜残酷物語《ざんこくものがたり》",
+    originalTitle: "Contes cruels",
+    authorId: "villiers",
+    countryId: "france",
+    addedAt: "2026-12-02",
+    image: "./assets/gate-roses.jpg",
+    imageAlt: "古い石壁の前にある錬鉄の門に絡む深紅の薔薇",
+    modes: {
+      jp: "./texts/contes_cruels_jp.txt",
+      orig: "./texts/contes_cruels_fr.txt"
+    }
+  },
+];
