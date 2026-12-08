@@ -34,6 +34,11 @@
     carnation: svgWrap(
       `<circle cx="24" cy="15" r="7"/><circle cx="16.5" cy="20" r="5.5"/><circle cx="31.5" cy="20" r="5.5"/>` +
       `<path d="M24 25 V43"/><path d="M24 34 C19 33 16 30 15 25"/><path d="M24 39 C29 38 32 35 33 30"/>`
+    ),
+    goblet: svgWrap(
+      `<path d="M13 5 H35 C35 13 30.5 18.5 24 18.5 C17.5 18.5 13 13 13 5 Z"/>` +
+      `<path d="M16 9.5 H32"/><path d="M24 18.5 V33"/><path d="M24 33 C20 36 17 38 15 43 H33 C31 38 28 36 24 33 Z"/>` +
+      `<path d="M24 24 C24 24 21.5 27.5 21.5 29.5 A2.5 2.5 0 0 0 26.5 29.5 C26.5 27.5 24 24 24 24 Z"/>`
     )
   };
 
@@ -42,7 +47,8 @@
     poe: { theme: "crow", motif: MOTIFS.feather },
     maupassant: { theme: "rococo", motif: MOTIFS.necklace },
     villiers: { theme: "fog", motif: MOTIFS.thorn },
-    wilde: { theme: "ethereal", motif: MOTIFS.carnation }
+    wilde: { theme: "ethereal", motif: MOTIFS.carnation },
+    barbey: { theme: "noir", motif: MOTIFS.goblet }
   };
   const DEFAULT_THEME = { theme: "", motif: MOTIFS.fern };
   const themeOf = (authorId) => AUTHOR_THEMES[authorId] || DEFAULT_THEME;

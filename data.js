@@ -34,6 +34,13 @@ const AUTHORS = [
     name: "ヴィリエ・ド・リラダン",
     origName: "Auguste Villiers de l'Isle-Adam",
     lifespan: "1838–1889"
+  },
+  {
+    id: "barbey",
+    countryId: "france",
+    name: "バルベー・ドールヴィイ",
+    origName: "Jules-Amédée Barbey d'Aurevilly",
+    lifespan: "1808–1889"
   }
 ];
 
@@ -78,6 +85,18 @@ const WORKS = [
     modes: {
       jp: "./texts/contes_cruels_jp.txt",
       orig: "./texts/contes_cruels_fr.txt"
+    }
+  },
+  {
+    id: "les_diaboliques",
+    title: "｜悪魔《あくま》のような｜女《おんな》たち",
+    originalTitle: "Les Diaboliques",
+    authorId: "barbey",
+    countryId: "france",
+    addedAt: "2026-12-08",
+    modes: {
+      jp: "./texts/les_diaboliques_jp.txt",
+      orig: "./texts/les_diaboliques_fr.txt"
     }
   },
 ];
