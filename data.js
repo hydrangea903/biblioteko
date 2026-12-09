@@ -245,4 +245,20 @@ const WORKS = [
       orig: "./texts/dorian_gray_en.txt"
     }
   },
+  {
+    id: "poe_tales2",
+    title: "ポー｜短編精選　第二集《たんぺんせいせん　だいにしゅう》",
+    originalTitle: "Selected Tales, Vol. 2",
+    authorId: "poe",
+    countryId: "united_states",
+    addedAt: "2026-12-09",
+    year: 1843,
+    yearLabel: "1839–46",
+    tags: ["短編集", "推理", "恐怖"],
+    chars: 108779,
+    modes: {
+      jp: "./texts/poe_tales2_jp.txt",
+      orig: "./texts/poe_tales2_en.txt"
+    }
+  },
 ];
