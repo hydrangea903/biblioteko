@@ -276,4 +276,19 @@ const WORKS = [
       orig: "./texts/bel_ami_fr.txt"
     }
   },
+  {
+    id: "chevalier_des_touches",
+    title: "｜騎士デ・トゥーシュ《きしデ・トゥーシュ》",
+    originalTitle: "Le Chevalier des Touches",
+    authorId: "barbey",
+    countryId: "france",
+    addedAt: "2026-12-09",
+    year: 1864,
+    tags: ["長編", "歴史"],
+    chars: 121796,
+    modes: {
+      jp: "./texts/chevalier_des_touches_jp.txt",
+      orig: "./texts/chevalier_des_touches_fr.txt"
+    }
+  },
 ];
