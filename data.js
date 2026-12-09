@@ -185,4 +185,19 @@ const WORKS = [
       orig: "./texts/nouveaux_contes_fr.txt"
     }
   },
+  {
+    id: "tribulat_bonhomet",
+    title: "｜トリビュラ・ボノメ",
+    originalTitle: "Tribulat Bonhomet",
+    authorId: "villiers",
+    countryId: "france",
+    addedAt: "2026-12-09",
+    year: 1887,
+    tags: ["短編", "中編", "風刺", "幻想"],
+    chars: 85843,
+    modes: {
+      jp: "./texts/tribulat_bonhomet_jp.txt",
+      orig: "./texts/tribulat_bonhomet_fr.txt"
+    }
+  },
 ];
