@@ -60,17 +60,15 @@ const WORKS = [
     }
   },
     {
-    id: "the_raven",
-    title: "｜大鴉《おおがらす》",
-    originalTitle: "The Raven",
+    id: "raven_poems",
+    title: "｜大鴉《おおがらす》とその他の詩",
+    originalTitle: "The Raven and Other Poems",
     authorId: "poe",
     countryId: "us",
-    addedAt: "2026-12-02",
-    image: "./assets/piano-rose.jpg",
-    imageAlt: "暗いピアノの鍵盤の上に置かれた深紅の薔薇と花びら",
+    addedAt: "2026-12-09",
     modes: {
-      jp: "./texts/the_raven_jp.txt",
-      orig: "./texts/the_raven_en.txt"
+      jp: "./texts/raven_poems_jp.txt",
+      orig: "./texts/raven_poems_en.txt"
     }
   },
   {
