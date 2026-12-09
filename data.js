@@ -170,4 +170,19 @@ const WORKS = [
       orig: "./texts/poe_tales_en.txt"
     }
   },
+  {
+    id: "nouveaux_contes",
+    title: "｜新残酷物語《しんざんこくものがたり》とプロポ・ドードラ",
+    originalTitle: "Nouveaux contes cruels et Propos d'au-delà",
+    authorId: "villiers",
+    countryId: "france",
+    addedAt: "2026-12-09",
+    year: 1888,
+    tags: ["短編", "残酷", "幻想", "風刺"],
+    chars: 106424,
+    modes: {
+      jp: "./texts/nouveaux_contes_jp.txt",
+      orig: "./texts/nouveaux_contes_fr.txt"
+    }
+  },
 ];
