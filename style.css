@@ -1123,3 +1123,71 @@ rt { font-size: 0.5em; line-height: 1; color: var(--ink-faint); letter-spacing: 
   letter-spacing: 0.14em;
   color: var(--ink-faint);
 }
+
+/* ============================================================
+   読書メモ
+   ============================================================ */
+.memo-context {
+  font-family: "Satoshi", sans-serif;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--ink-faint);
+  margin-bottom: 10px;
+}
+.memo-input {
+  width: 100%;
+  box-sizing: border-box;
+  font-family: "Shippori Mincho", serif;
+  font-size: 0.95rem;
+  line-height: 1.8;
+  color: var(--ink);
+  background: var(--paper);
+  border: 1px solid var(--line-dark);
+  border-radius: 8px;
+  padding: 10px 12px;
+  resize: vertical;
+}
+.memo-input:focus { outline: 2px solid var(--acc-line); border-color: var(--acc); }
+.memo-actions { display: flex; justify-content: flex-end; gap: 8px; margin: 10px 0 18px; }
+.memo-save { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+.memo-save:hover { color: var(--paper); opacity: 0.85; }
+.memo-list { display: flex; flex-direction: column; gap: 14px; }
+.memo-item { border-top: 1px solid var(--line); padding-top: 12px; }
+.memo-text {
+  font-family: "Shippori Mincho", serif;
+  font-size: 0.94rem;
+  line-height: 1.9;
+  white-space: pre-wrap;
+  color: var(--ink);
+}
+.memo-meta {
+  font-family: "Satoshi", sans-serif;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--ink-faint);
+  margin-top: 4px;
+}
+.memo-item-actions { display: flex; gap: 6px; margin-top: 8px; }
+.mini-btn {
+  font-family: "Satoshi", sans-serif;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--ink-soft);
+  border: 1px solid var(--line-dark);
+  background: transparent;
+  padding: 4px 11px;
+  border-radius: 999px;
+}
+.mini-btn:hover { color: var(--ink); border-color: var(--ink); }
+.memo-shelf { display: flex; flex-direction: column; gap: 14px; }
+.memo-card {
+  border: 1px solid var(--acc-line);
+  background: var(--acc-bg);
+  border-radius: 10px;
+  padding: 16px 18px;
+}
+.memo-card .work-title { font-size: 1.05rem; }
+.memo-card .memo-text { margin-top: 8px; }

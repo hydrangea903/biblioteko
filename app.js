@@ -2,7 +2,8 @@
   const STORAGE_KEYS = {
     FAVORITES: "nocturne_favorites_v1",
     PROGRESS: "nocturne_progress_v1",
-    FONT_SIZE: "nocturne_fontsize_v1"
+    FONT_SIZE: "nocturne_fontsize_v1",
+    MEMOS: "nocturne_memos_v1"
   };
 
   const MODE_LABELS = { jp: "訳文", orig: "原語" };
@@ -81,6 +82,8 @@
     filters: { tag: null, bucket: null, sort: "new" },
     favorites: loadJSON(STORAGE_KEYS.FAVORITES, []),
     progress: loadJSON(STORAGE_KEYS.PROGRESS, {}),
+    memos: loadJSON(STORAGE_KEYS.MEMOS, {}),
+    memoEditingId: null,
     fontSize: localStorage.getItem(STORAGE_KEYS.FONT_SIZE) || "md"
   };
 
@@ -109,6 +112,7 @@
     authorDetailWorks: $("#author-detail-works"),
     shelfFavorites: $("#shelf-favorites-list"),
     shelfHistory: $("#shelf-history-list"),
+    shelfMemos: $("#shelf-memos-list"),
     readingStats: $("#reading-stats"),
     readerOverlay: $("#reader-overlay"),
     readerViewport: $("#reader-viewport"),
@@ -127,6 +131,12 @@
     timelineWrap: $("#timeline-wrap"),
     tocDrawer: $("#toc-drawer"),
     tocList: $("#toc-list"),
+    memoDrawer: $("#memo-drawer"),
+    memoInput: $("#memo-input"),
+    memoContext: $("#memo-context"),
+    memoList: $("#memo-list"),
+    memoSaveBtn: $("#memo-save-btn"),
+    memoCancelEditBtn: $("#memo-cancel-edit-btn"),
     tocBackdrop: $("#toc-backdrop"),
     cmdPalette: $("#cmd-palette"),
     cmdInput: $("#cmd-input"),
@@ -413,6 +423,99 @@
       : `<p class="empty-note">この作家の作品は、まだ収録されていません。これからの採集をお楽しみに。</p>`;
   }
 
+  /* ---------- 読書メモ ---------- */
+  const escapeHTML = (s) => String(s == null ? "" : s)
+    .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+  const memoDate = (ts) => { const d = new Date(ts || Date.now()); return `${d.getFullYear()}/${d.getMonth() + 1}/${d.getDate()}`; };
+  function getMemos(workId) {
+    return (state.memos[workId] || []).slice().sort((a, b) => (b.updatedAt || 0) - (a.updatedAt || 0));
+  }
+  function persistMemos() { saveJSON(STORAGE_KEYS.MEMOS, state.memos); }
+  function memoRefText(m) {
+    const label = MODE_LABELS[m.mode] || "訳文";
+    return m.page ? `${label} ${m.page}/${m.total}頁` : `${label} ${m.pct || 0}%の位置`;
+  }
+  function currentMemoPosition() {
+    if (isHorizontalScroll()) {
+      const maxScroll = Math.max(1, els.readerViewport.scrollHeight - els.readerViewport.clientHeight);
+      const pct = Math.round(Math.min(1, Math.max(0, els.readerViewport.scrollTop / maxScroll)) * 100);
+      return { mode: state.activeMode, page: null, total: null, pct };
+    }
+    return { mode: state.activeMode, page: state.currentPage, total: state.totalPages, pct: null };
+  }
+  function renderMemoDrawer() {
+    if (!state.activeWorkId) return;
+    els.memoContext.textContent = state.memoEditingId
+      ? "メモを編集中です（位置は元のまま残ります）"
+      : `いまの位置：${memoRefText(currentMemoPosition())}`;
+    els.memoSaveBtn.textContent = state.memoEditingId ? "更新する" : "保存する";
+    els.memoCancelEditBtn.classList.toggle("hidden", !state.memoEditingId);
+    const memos = getMemos(state.activeWorkId);
+    els.memoList.innerHTML = memos.length
+      ? memos.map((m) => `
+      <div class="memo-item">
+        <p class="memo-text">${escapeHTML(m.text)}</p>
+        <p class="memo-meta">${memoRefText(m)} · ${memoDate(m.updatedAt)}</p>
+        <div class="memo-item-actions">
+          <button type="button" class="mini-btn" data-memo-edit="${escapeAttr(m.id)}">編集</button>
+          <button type="button" class="mini-btn" data-memo-delete="${escapeAttr(m.id)}">削除</button>
+        </div>
+      </div>`).join("")
+      : `<p class="empty-note">この作品のメモはまだありません。</p>`;
+    els.memoList.querySelectorAll("[data-memo-edit]").forEach((b) =>
+      b.addEventListener("click", () => startMemoEdit(b.dataset.memoEdit)));
+    els.memoList.querySelectorAll("[data-memo-delete]").forEach((b) =>
+      b.addEventListener("click", () => deleteMemo(b.dataset.memoDelete)));
+  }
+  function startMemoEdit(id) {
+    const m = getMemos(state.activeWorkId).find((x) => x.id === id);
+    if (!m) return;
+    state.memoEditingId = id;
+    els.memoInput.value = m.text;
+    els.memoInput.focus();
+    renderMemoDrawer();
+  }
+  function cancelMemoEdit() {
+    state.memoEditingId = null;
+    els.memoInput.value = "";
+    renderMemoDrawer();
+  }
+  function saveMemoFromDrawer() {
+    const text = els.memoInput.value.trim();
+    if (!text || !state.activeWorkId) return;
+    const list = state.memos[state.activeWorkId] || (state.memos[state.activeWorkId] = []);
+    if (state.memoEditingId) {
+      const m = list.find((x) => x.id === state.memoEditingId);
+      if (m) { m.text = text; m.updatedAt = Date.now(); }
+      state.memoEditingId = null;
+    } else {
+      list.push({ id: `m${Date.now().toString(36)}${Math.floor(Math.random() * 1e4)}`, text, ...currentMemoPosition(), updatedAt: Date.now() });
+    }
+    persistMemos();
+    els.memoInput.value = "";
+    renderMemoDrawer();
+    toast("メモを保存しました");
+  }
+  function deleteMemo(id) {
+    state.memos[state.activeWorkId] = (state.memos[state.activeWorkId] || []).filter((x) => x.id !== id);
+    if (state.memoEditingId === id) { state.memoEditingId = null; els.memoInput.value = ""; }
+    persistMemos();
+    renderMemoDrawer();
+  }
+  function openMemoDrawer() {
+    closeTOC();
+    state.memoEditingId = null;
+    els.memoInput.value = "";
+    renderMemoDrawer();
+    els.memoDrawer.classList.remove("hidden");
+    els.tocBackdrop.classList.remove("hidden");
+  }
+  function closeMemoDrawer() {
+    if (!els.memoDrawer) return;
+    els.memoDrawer.classList.add("hidden");
+    if (els.tocDrawer.classList.contains("hidden")) els.tocBackdrop.classList.add("hidden");
+  }
+
   function renderBookshelf() {
     document.querySelectorAll(".shelf-tab").forEach((tab) =>
       tab.classList.toggle("active", tab.dataset.shelfTab === state.shelfTab));
@@ -452,11 +555,42 @@
     els.shelfFavorites.classList.toggle("hidden", state.shelfTab !== "favorites");
     els.shelfHistory.classList.toggle("hidden", state.shelfTab !== "history");
 
+    const allMemos = Object.entries(state.memos)
+      .flatMap(([wId, list]) => (list || []).map((m) => ({ work: getWorksData().find((w) => w.id === wId), m })))
+      .filter((x) => x.work)
+      .sort((a, b) => (b.m.updatedAt || 0) - (a.m.updatedAt || 0));
+    els.shelfMemos.innerHTML = allMemos.length
+      ? allMemos.map(({ work, m }) => {
+          const t = themeOf(work.authorId);
+          return `
+          <article class="memo-card" data-theme="${t.theme}">
+            <div class="memo-card-head">
+              <h3 class="work-title">${parseRuby(work.title)}</h3>
+              <p class="memo-meta">${getAuthor(work.authorId).name} · ${memoRefText(m)} · ${memoDate(m.updatedAt)}</p>
+            </div>
+            <p class="memo-text">${escapeHTML(m.text)}</p>
+            <div class="memo-item-actions">
+              <button type="button" class="mini-btn" data-open-work="${escapeAttr(work.id)}" data-mode="${m.mode || "jp"}">この本をひらく</button>
+              <button type="button" class="mini-btn" data-memo-delete-shelf="${escapeAttr(work.id)}:${escapeAttr(m.id)}">削除</button>
+            </div>
+          </article>`;
+        }).join("")
+      : `<p class="empty-note">読書メモはまだありません。読書画面の「メモ」から書けます。</p>`;
+    els.shelfMemos.querySelectorAll("[data-memo-delete-shelf]").forEach((b) =>
+      b.addEventListener("click", () => {
+        const [wId, mid] = b.dataset.memoDeleteShelf.split(":");
+        state.memos[wId] = (state.memos[wId] || []).filter((x) => x.id !== mid);
+        persistMemos();
+        renderBookshelf();
+      }));
+    els.shelfMemos.classList.toggle("hidden", state.shelfTab !== "memos");
+
     const finished = history.filter(({ prog }) => prog.totalPages > 1 && prog.page >= prog.totalPages).length;
     els.readingStats.innerHTML =
       `<span><b>${favWorks.length}</b>お気に入り</span>` +
       `<span><b>${history.length}</b>読みかけ・読了</span>` +
-      `<span><b>${finished}</b>読了</span>`;
+      `<span><b>${finished}</b>読了</span>` +
+      `<span><b>${allMemos.length}</b>メモ</span>`;
   }
 
   /* ---------- 画面遷移 ---------- */
@@ -747,6 +881,7 @@ function closeReader() {
 if (state.activeWorkId) saveProgress(state.currentPage, state.totalPages);
 state.activeWorkId = null;
 closeTOC();
+closeMemoDrawer();
 els.readerOverlay.classList.add("hidden");
 document.body.style.overflow = "";
 if (state.currentView === "view-home") renderHome();
@@ -783,6 +918,7 @@ const chapters = Array.from(els.readerBook.querySelectorAll(".reader-chapter-hea
 renderTOC(chapters);
 }
 function openTOC() {
+closeMemoDrawer();
 if (!isHorizontalScroll()) rebuildChapterAnchors();
 refreshTOC();
 els.tocDrawer.classList.remove("hidden");
@@ -927,8 +1063,12 @@ $("#reader-close-btn").addEventListener("click", closeReader);
 els.readerBookmarkBtn.addEventListener("click", toggleBookmark);
 els.readerLayoutBtn.addEventListener("click", toggleReaderLayout);
 $("#reader-toc-btn").addEventListener("click", openTOC);
+$("#reader-memo-btn").addEventListener("click", openMemoDrawer);
+$("#memo-close-btn").addEventListener("click", closeMemoDrawer);
+els.memoSaveBtn.addEventListener("click", saveMemoFromDrawer);
+els.memoCancelEditBtn.addEventListener("click", cancelMemoEdit);
 $("#toc-close-btn").addEventListener("click", closeTOC);
-els.tocBackdrop.addEventListener("click", closeTOC);
+els.tocBackdrop.addEventListener("click", () => { closeTOC(); closeMemoDrawer(); });
 document.querySelectorAll(".size-btn").forEach((b) =>
 b.addEventListener("click", () => applyFontSize(b.dataset.size)));
 $("#btn-next-page").addEventListener("click", () => goToPage(state.currentPage + 1, true));

@@ -168,10 +168,12 @@
         <div class="shelf-tabs" role="tablist">
           <button class="shelf-tab active" data-shelf-tab="favorites" type="button">お気に入り</button>
           <button class="shelf-tab" data-shelf-tab="history" type="button">読書履歴</button>
+          <button class="shelf-tab" data-shelf-tab="memos" type="button">読書メモ</button>
         </div>
         <div id="reading-stats" class="reading-stats" aria-label="読書の記録"></div>
         <div id="shelf-favorites-list" class="index-list"></div>
         <div id="shelf-history-list" class="index-list hidden"></div>
+        <div id="shelf-memos-list" class="memo-shelf hidden"></div>
       </section>
 
       <!-- 6. 年表 -->
@@ -219,6 +221,7 @@
           <button id="reader-bookmark-btn" class="reader-btn" type="button" aria-label="本棚に保存">☆</button>
           <button id="reader-layout-btn" class="reader-btn" type="button">横書き</button>
           <button id="reader-toc-btn" class="reader-btn" type="button">目次</button>
+          <button id="reader-memo-btn" class="reader-btn" type="button">メモ</button>
         </div>
       </header>
 
@@ -261,6 +264,19 @@
           <button id="toc-close-btn" class="reader-btn" type="button">✕</button>
         </div>
         <ul id="toc-list" class="toc-list"></ul>
+      </aside>
+      <aside id="memo-drawer" class="toc-drawer hidden">
+        <div class="toc-header">
+          <h3>読書メモ</h3>
+          <button id="memo-close-btn" class="reader-btn" type="button">✕</button>
+        </div>
+        <p id="memo-context" class="memo-context"></p>
+        <textarea id="memo-input" class="memo-input" rows="4" placeholder="心に残った一節や、感想を…"></textarea>
+        <div class="memo-actions">
+          <button id="memo-cancel-edit-btn" class="reader-btn hidden" type="button">編集をやめる</button>
+          <button id="memo-save-btn" class="reader-btn memo-save" type="button">保存する</button>
+        </div>
+        <div id="memo-list" class="memo-list"></div>
       </aside>
       <div id="toc-backdrop" class="toc-backdrop hidden"></div>
     </div>
