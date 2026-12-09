@@ -224,7 +224,7 @@ const WORKS = [
     addedAt: "2026-12-09",
     year: 1886,
     tags: ["長編", "SF", "幻想"],
-    chars: 231032,
+    chars: 230360,
     modes: {
       jp: "./texts/eve_future_jp.txt",
       orig: "./texts/eve_future_fr.txt"
