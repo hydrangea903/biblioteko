@@ -261,4 +261,19 @@ const WORKS = [
       orig: "./texts/poe_tales2_en.txt"
     }
   },
+  {
+    id: "bel_ami",
+    title: "ベラミ",
+    originalTitle: "Bel-Ami",
+    authorId: "maupassant",
+    countryId: "france",
+    addedAt: "2026-12-09",
+    year: 1885,
+    tags: ["長編"],
+    chars: 255375,
+    modes: {
+      jp: "./texts/bel_ami_jp.txt",
+      orig: "./texts/bel_ami_fr.txt"
+    }
+  },
 ];
