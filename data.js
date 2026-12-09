@@ -99,4 +99,16 @@ const WORKS = [
       orig: "./texts/les_diaboliques_fr.txt"
     }
   },
+  {
+    id: "happy_prince",
+    title: "｜幸福《こうふく》な｜王子《おうじ》",
+    originalTitle: "The Happy Prince, and Other Tales",
+    authorId: "wilde",
+    countryId: "uk",
+    addedAt: "2026-12-09",
+    modes: {
+      jp: "./texts/happy_prince_jp.txt",
+      orig: "./texts/happy_prince_en.txt"
+    }
+  },
 ];
