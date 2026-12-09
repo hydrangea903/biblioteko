@@ -200,4 +200,19 @@ const WORKS = [
       orig: "./texts/tribulat_bonhomet_fr.txt"
     }
   },
+  {
+    id: "ensorcelee",
+    title: "｜呪われた人《のろわれたひと》",
+    originalTitle: "L'Ensorcelée",
+    authorId: "barbey",
+    countryId: "france",
+    addedAt: "2026-12-09",
+    year: 1854,
+    tags: ["長編", "歴史", "怪奇"],
+    chars: 176255,
+    modes: {
+      jp: "./texts/ensorcelee_jp.txt",
+      orig: "./texts/ensorcelee_fr.txt"
+    }
+  },
 ];
