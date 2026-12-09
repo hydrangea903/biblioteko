@@ -135,4 +135,16 @@ const WORKS = [
       orig: "./texts/maison_tellier_fr.txt"
     }
   },
+  {
+    id: "poe_tales",
+    title: "ポー｜短編精選《たんぺんせいせん》",
+    originalTitle: "Selected Tales",
+    authorId: "poe",
+    countryId: "us",
+    addedAt: "2026-12-09",
+    modes: {
+      jp: "./texts/poe_tales_jp.txt",
+      orig: "./texts/poe_tales_en.txt"
+    }
+  },
 ];
