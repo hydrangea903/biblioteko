@@ -111,4 +111,16 @@ const WORKS = [
       orig: "./texts/happy_prince_en.txt"
     }
   },
+  {
+    id: "pomegranates",
+    title: "ざくろの｜家《いえ》",
+    originalTitle: "A House of Pomegranates",
+    authorId: "wilde",
+    countryId: "uk",
+    addedAt: "2026-12-09",
+    modes: {
+      jp: "./texts/pomegranates_jp.txt",
+      orig: "./texts/pomegranates_en.txt"
+    }
+  },
 ];
