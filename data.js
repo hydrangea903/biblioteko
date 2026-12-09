@@ -291,4 +291,140 @@ const WORKS = [
       orig: "./texts/chevalier_des_touches_fr.txt"
     }
   },
+  {
+    id: "histoire_sans_nom",
+    title: "｜名《な》もなき｜物語《ものがたり》",
+    originalTitle: "Une histoire sans nom",
+    authorId: "barbey",
+    countryId: "france",
+    addedAt: "2026-12-09",
+    year: 1882,
+    tags: ["中編"],
+    chars: 92309,
+    modes: {
+      jp: "./texts/histoire_sans_nom_jp.txt",
+      orig: "./texts/histoire_sans_nom_fr.txt"
+    }
+  },
+  {
+    id: "dandysme",
+    title: "ダンディスムについて",
+    originalTitle: "Du dandysme et de George Brummell",
+    authorId: "barbey",
+    countryId: "france",
+    addedAt: "2026-12-09",
+    year: 1845,
+    tags: ["評論"],
+    chars: 66359,
+    modes: {
+      jp: "./texts/dandysme_jp.txt",
+      orig: "./texts/dandysme_fr.txt"
+    }
+  },
+  {
+    id: "lea",
+    title: "レア",
+    originalTitle: "Léa",
+    authorId: "barbey",
+    countryId: "france",
+    addedAt: "2026-12-09",
+    year: 1832,
+    tags: ["中編"],
+    chars: 22964,
+    modes: {
+      jp: "./texts/lea_jp.txt",
+      orig: "./texts/lea_fr.txt"
+    }
+  },
+  {
+    id: "cachet_donyx",
+    title: "オニキスの｜印章《いんしょう》",
+    originalTitle: "Le Cachet d'onyx",
+    authorId: "barbey",
+    countryId: "france",
+    addedAt: "2026-12-09",
+    year: 1831,
+    tags: ["短編"],
+    chars: 17483,
+    modes: {
+      jp: "./texts/cachet_donyx_jp.txt",
+      orig: "./texts/cachet_donyx_fr.txt"
+    }
+  },
+  {
+    id: "page_histoire",
+    title: "｜歴史《れきし》の｜一頁《いちページ》",
+    originalTitle: "Une page d'histoire",
+    authorId: "barbey",
+    countryId: "france",
+    addedAt: "2026-12-09",
+    year: 1886,
+    tags: ["短編"],
+    chars: 11096,
+    modes: {
+      jp: "./texts/page_histoire_jp.txt",
+      orig: "./texts/page_histoire_fr.txt"
+    }
+  },
+  {
+    id: "amaidee",
+    title: "アマイーデ",
+    originalTitle: "Amaïdée",
+    authorId: "barbey",
+    countryId: "france",
+    addedAt: "2026-12-09",
+    year: 1890,
+    yearLabel: "1836年作",
+    tags: ["散文詩"],
+    chars: 31628,
+    modes: {
+      jp: "./texts/amaidee_jp.txt",
+      orig: "./texts/amaidee_fr.txt"
+    }
+  },
+  {
+    id: "vieille_maitresse",
+    title: "｜古《ふる》い｜愛人《あいじん》",
+    originalTitle: "Une vieille maîtresse",
+    authorId: "barbey",
+    countryId: "france",
+    addedAt: "2026-12-09",
+    year: 1851,
+    tags: ["長編"],
+    chars: 345844,
+    modes: {
+      jp: "./texts/vieille_maitresse_jp.txt",
+      orig: "./texts/vieille_maitresse_fr.txt"
+    }
+  },
+  {
+    id: "pretre_marie",
+    title: "｜結婚《けっこん》した｜神父《しんぷ》",
+    originalTitle: "Un prêtre marié",
+    authorId: "barbey",
+    countryId: "france",
+    addedAt: "2026-12-09",
+    year: 1865,
+    tags: ["長編"],
+    chars: 337358,
+    modes: {
+      jp: "./texts/pretre_marie_jp.txt",
+      orig: "./texts/pretre_marie_fr.txt"
+    }
+  },
+  {
+    id: "thermopyles",
+    title: "テルモピュライの｜英雄《えいゆう》たちへ",
+    originalTitle: "Aux héros des Thermopyles",
+    authorId: "barbey",
+    countryId: "france",
+    addedAt: "2026-12-09",
+    year: 1825,
+    tags: ["詩"],
+    chars: 2235,
+    modes: {
+      jp: "./texts/thermopyles_jp.txt",
+      orig: "./texts/thermopyles_fr.txt"
+    }
+  },
 ];
