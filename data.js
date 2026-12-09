@@ -230,4 +230,19 @@ const WORKS = [
       orig: "./texts/eve_future_fr.txt"
     }
   },
+  {
+    id: "dorian_gray",
+    title: "｜ドリアン・グレイの肖像《ドリアン・グレイのしょうぞう》",
+    originalTitle: "The Picture of Dorian Gray",
+    authorId: "wilde",
+    countryId: "united_kingdom",
+    addedAt: "2026-12-09",
+    year: 1891,
+    tags: ["長編", "幻想"],
+    chars: 190523,
+    modes: {
+      jp: "./texts/dorian_gray_jp.txt",
+      orig: "./texts/dorian_gray_en.txt"
+    }
+  },
 ];
