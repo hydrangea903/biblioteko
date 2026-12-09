@@ -26,6 +26,7 @@
         <button class="rail-link" data-target="view-countries" type="button"><span class="rail-no">02</span><span class="rail-label">国別索引<em>Countries</em></span></button>
         <button class="rail-link" data-target="view-authors" type="button"><span class="rail-no">03</span><span class="rail-label">作家<em>Authors</em></span></button>
         <button class="rail-link" data-target="view-bookshelf" type="button"><span class="rail-no">04</span><span class="rail-label">私の本棚<em>Bookshelf</em></span></button>
+        <button class="rail-link" data-target="view-timeline" type="button"><span class="rail-no">05</span><span class="rail-label">年表<em>Timeline</em></span></button>
       </nav>
       <div class="rail-foot">
         <button id="rail-cmdk" class="rail-cmdk" type="button">検索 <kbd>⌘K</kbd></button>
@@ -84,6 +85,24 @@
 
         <div class="block">
           <h2 class="block-title"><span class="block-en">Specimens</span><span class="block-jp">収録作品</span></h2>
+          <div class="filter-block">
+            <div class="filter-row">
+              <span class="filter-label">キーワード</span>
+              <div id="tag-chips" class="chip-row"></div>
+            </div>
+            <div class="filter-row">
+              <span class="filter-label">読む時間</span>
+              <div id="time-chips" class="chip-row"></div>
+              <label class="sort-wrap"><span class="filter-label">並び替え</span>
+                <select id="sort-select" class="sort-select">
+                  <option value="new">新着順</option>
+                  <option value="year">刊行年順</option>
+                  <option value="short">短い順</option>
+                  <option value="long">長い順</option>
+                </select>
+              </label>
+            </div>
+          </div>
           <div id="home-works-list" class="index-list"></div>
         </div>
 
@@ -155,6 +174,16 @@
         <div id="shelf-history-list" class="index-list hidden"></div>
       </section>
 
+      <!-- 6. 年表 -->
+      <section id="view-timeline" class="view" aria-label="年表">
+        <header class="page-head">
+          <p class="kicker">05 — Timeline</p>
+          <h2 class="page-title">年表</h2>
+          <p class="page-lede">作家の生涯の帯の上に、作品の生まれた年を置く。</p>
+        </header>
+        <div id="timeline-wrap" class="timeline-wrap"></div>
+      </section>
+
       <footer class="site-footer">
         <p class="footer-logo">BIBLIOTEKO</p>
         <p class="footer-text">パブリックドメインの海外文学を、日本語訳と原文で読める書庫。<br />収録テキストはすべて txt ファイルで、そのまま読めます。</p>
@@ -163,6 +192,7 @@
           <button type="button" data-footer-view="view-countries">国別索引</button>
           <button type="button" data-footer-view="view-authors">作家</button>
           <button type="button" data-footer-view="view-bookshelf">私の本棚</button>
+          <button type="button" data-footer-view="view-timeline">年表</button>
         </nav>
         <p class="footer-note">All texts are in the public domain. — <a href="https://github.com/hydrangea903/biblioteko" target="_blank" rel="noopener">GitHub ↗</a></p>
       </footer>
@@ -174,6 +204,7 @@
       <button class="nav-btn" data-target="view-countries" type="button"><span class="nav-no">02</span><span class="nav-label">国別</span></button>
       <button class="nav-btn" data-target="view-authors" type="button"><span class="nav-no">03</span><span class="nav-label">作家</span></button>
       <button class="nav-btn" data-target="view-bookshelf" type="button"><span class="nav-no">04</span><span class="nav-label">本棚</span></button>
+      <button class="nav-btn" data-target="view-timeline" type="button"><span class="nav-no">05</span><span class="nav-label">年表</span></button>
     </nav>
 
     <!-- 読書リーダー -->
@@ -195,6 +226,9 @@
         <article id="reader-book" class="reader-book"></article>
       </div>
 
+      <div id="reader-folio-title" class="reader-folio reader-folio-title" aria-hidden="true"></div>
+      <div id="reader-folio-page" class="reader-folio reader-folio-page" aria-hidden="true"></div>
+
       <div id="reader-tap-layer" class="reader-tap-layer">
         <div id="tap-zone-prev" class="tap-zone" title="前のページ"></div>
         <div id="tap-zone-menu" class="tap-zone" title="メニュー表示"></div>
@@ -213,7 +247,10 @@
         </div>
         <div class="reader-progress-row">
           <button id="btn-prev-page" class="reader-btn" type="button">← 前頁</button>
-          <span id="reader-page-indicator" class="page-indicator">1 / 1</span>
+          <div class="page-stack">
+            <span id="reader-page-indicator" class="page-indicator">1 / 1</span>
+            <span id="reader-eta" class="reader-eta"></span>
+          </div>
           <button id="btn-next-page" class="reader-btn" type="button">次頁 →</button>
         </div>
       </footer>

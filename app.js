@@ -77,6 +77,8 @@
     barsVisible: true,
     currentPage: 1,
     totalPages: 1,
+    totalChars: 0,
+    filters: { tag: null, bucket: null, sort: "new" },
     favorites: loadJSON(STORAGE_KEYS.FAVORITES, []),
     progress: loadJSON(STORAGE_KEYS.PROGRESS, {}),
     fontSize: localStorage.getItem(STORAGE_KEYS.FONT_SIZE) || "md"
@@ -116,6 +118,13 @@
     readerBookmarkBtn: $("#reader-bookmark-btn"),
     readerLayoutBtn: $("#reader-layout-btn"),
     readerPageIndicator: $("#reader-page-indicator"),
+    readerEta: $("#reader-eta"),
+    folioTitle: $("#reader-folio-title"),
+    folioPage: $("#reader-folio-page"),
+    tagChips: $("#tag-chips"),
+    timeChips: $("#time-chips"),
+    sortSelect: $("#sort-select"),
+    timelineWrap: $("#timeline-wrap"),
     tocDrawer: $("#toc-drawer"),
     tocList: $("#toc-list"),
     tocBackdrop: $("#toc-backdrop"),
@@ -165,6 +174,23 @@
   }
 
   /* ---------- 作品行 ---------- */
+  const CHARS_PER_MIN = 450;
+  const minutesOf = (work) => (work.chars ? work.chars / CHARS_PER_MIN : null);
+  function fmtDuration(min) {
+    if (min == null || !isFinite(min)) return "";
+    const m = Math.max(1, Math.round(min));
+    if (m < 60) return `約${m}分`;
+    const h = Math.floor(m / 60);
+    const r = m % 60;
+    return r >= 10 ? `約${h}時間${r}分` : `約${h}時間`;
+  }
+  const TIME_BUCKETS = [
+    { id: "s", label: "〜30分", test: (m) => m <= 30 },
+    { id: "m", label: "〜1時間", test: (m) => m > 30 && m <= 60 },
+    { id: "l", label: "〜3時間", test: (m) => m > 60 && m <= 180 },
+    { id: "xl", label: "3時間〜", test: (m) => m > 180 }
+  ];
+
   function modeButtonsHTML(work) {
     return `<div class="mode-btn-group">${["jp", "orig"].map((m) => {
       const has = Boolean(work.modes && work.modes[m]);
@@ -190,7 +216,8 @@
         <div class="work-main">
           <h3 class="work-title">${parseRuby(work.title)}</h3>
           <p class="work-orig">${escapeAttr(work.originalTitle)}</p>
-          <p class="work-meta">${country.name} · ${author.name} · ${author.origName}</p>
+          <p class="work-meta">${country.name} · ${author.name} · ${author.origName}${work.year ? ` · ${escapeAttr(work.yearLabel || String(work.year))}年` : ""}</p>
+          ${(work.tags && work.tags.length) || minutesOf(work) ? `<p class="work-sub">${(work.tags || []).map((tg) => `<span class="work-tag">${escapeAttr(tg)}</span>`).join("")}${minutesOf(work) ? `<span class="work-time">読了目安 ${fmtDuration(minutesOf(work))}</span>` : ""}</p>` : ""}
         </div>
         <button type="button" class="fav-btn ${isFav ? "is-fav" : ""}" data-fav="${escapeAttr(work.id)}" aria-label="お気に入り">${isFav ? "★" : "☆"}</button>
         <div class="work-actions">${modeButtonsHTML(work)}${progNote}</div>
@@ -214,11 +241,46 @@
   }
 
   /* ---------- 描画 ---------- */
-  function renderHome() {
-    const works = [...getWorksData()].sort((a, b) => (a.addedAt < b.addedAt ? 1 : -1));
+  function renderFilters() {
+    const tags = [];
+    getWorksData().forEach((w) => (w.tags || []).forEach((tg) => { if (!tags.includes(tg)) tags.push(tg); }));
+    els.tagChips.innerHTML = tags.map((tg) =>
+      `<button type="button" class="chip ${state.filters.tag === tg ? "active" : ""}" data-tag="${escapeAttr(tg)}">${escapeAttr(tg)}</button>`).join("");
+    els.tagChips.querySelectorAll("[data-tag]").forEach((b) =>
+      b.addEventListener("click", () => {
+        state.filters.tag = state.filters.tag === b.dataset.tag ? null : b.dataset.tag;
+        renderFilters(); renderHomeWorks();
+      }));
+    els.timeChips.innerHTML = TIME_BUCKETS.map((bk) =>
+      `<button type="button" class="chip ${state.filters.bucket === bk.id ? "active" : ""}" data-bucket="${bk.id}">${bk.label}</button>`).join("");
+    els.timeChips.querySelectorAll("[data-bucket]").forEach((b) =>
+      b.addEventListener("click", () => {
+        state.filters.bucket = state.filters.bucket === b.dataset.bucket ? null : b.dataset.bucket;
+        renderFilters(); renderHomeWorks();
+      }));
+    if (els.sortSelect) els.sortSelect.value = state.filters.sort;
+  }
+
+  function renderHomeWorks() {
+    let works = [...getWorksData()];
+    const f = state.filters;
+    if (f.tag) works = works.filter((w) => (w.tags || []).includes(f.tag));
+    if (f.bucket) {
+      const bk = TIME_BUCKETS.find((b) => b.id === f.bucket);
+      works = works.filter((w) => { const m = minutesOf(w); return m != null && bk.test(m); });
+    }
+    if (f.sort === "year") works.sort((a, b) => (a.year || 9999) - (b.year || 9999));
+    else if (f.sort === "short") works.sort((a, b) => (a.chars || Infinity) - (b.chars || Infinity));
+    else if (f.sort === "long") works.sort((a, b) => (b.chars || 0) - (a.chars || 0));
+    else works.sort((a, b) => (a.addedAt < b.addedAt ? 1 : -1));
     els.homeWorks.innerHTML = works.length
       ? works.map(workRowHTML).join("")
-      : `<p class="empty-note">収録作品はまだありません。</p>`;
+      : `<p class="empty-note">条件に合う標本は見つかりませんでした。</p>`;
+  }
+
+  function renderHome() {
+    renderFilters();
+    renderHomeWorks();
     els.homeAuthors.innerHTML = getAuthorsData().map(authorPlateHTML).join("");
     $("#hero-fern").innerHTML = MOTIFS.fern;
     $("#hero-count").textContent = getWorksData().length;
@@ -266,7 +328,7 @@
     const matches = getWorksData().filter((w) => {
       const author = getAuthor(w.authorId);
       const country = getCountry(w.countryId);
-      const target = [stripRuby(w.title), w.originalTitle, author.name, author.origName, country.name, country.en]
+      const target = [stripRuby(w.title), w.originalTitle, author.name, author.origName, country.name, country.en, (w.tags || []).join(" "), w.yearLabel || (w.year ? String(w.year) : "")]
         .join(" ").toLowerCase();
       return target.includes(q);
     });
@@ -274,6 +336,34 @@
     els.searchList.innerHTML = matches.length
       ? matches.map(workRowHTML).join("")
       : `<p class="empty-note">「${els.searchInput.value.trim()}」に合う標本は見つかりませんでした。</p>`;
+  }
+
+  function renderTimeline() {
+    const MIN = 1800, MAX = 1905, SPAN = MAX - MIN;
+    const pct = (y) => (((y - MIN) / SPAN) * 100).toFixed(2) + "%";
+    const ticks = [1800, 1825, 1850, 1875, 1900].map((y) =>
+      `<span class="tl-tick" style="left:${pct(y)}">${y}</span>`).join("");
+    const rows = getAuthorsData().map((a) => {
+      const m = /(\d{4})\D+(\d{4})/.exec(a.lifespan || "");
+      if (!m) return "";
+      const birth = +m[1], death = +m[2];
+      const t = themeOf(a.id);
+      const works = getWorksData().filter((w) => w.authorId === a.id && w.year)
+        .sort((x, y) => (x.year - y.year) || (x.addedAt < y.addedAt ? -1 : 1));
+      const dots = works.map((w, i) => `
+        <button type="button" class="tl-dot" style="left:${pct(w.year)}" data-open-work="${escapeAttr(w.id)}" data-mode="jp" aria-label="${escapeAttr(stripRuby(w.title))}を読む">
+          <span class="tl-dot-label" style="top:${16 + (i % 3) * 16}px">${escapeAttr(stripRuby(w.title))}（${escapeAttr(w.yearLabel || String(w.year))}）</span>
+        </button>`).join("");
+      return `
+      <div class="tl-row" data-theme="${t.theme}">
+        <div class="tl-head"><span class="tl-name">${a.name}</span><span class="tl-life">${a.lifespan} · ${getCountry(a.countryId).name}</span></div>
+        <div class="tl-track">
+          <div class="tl-bar" style="left:${pct(birth)};width:${(((death - birth) / SPAN) * 100).toFixed(2)}%"></div>
+          ${dots}
+        </div>
+      </div>`;
+    }).join("");
+    els.timelineWrap.innerHTML = `<div class="tl-axis">${ticks}</div>${rows}`;
   }
 
   function renderCountries() {
@@ -376,6 +466,7 @@
     document.querySelectorAll("[data-target]").forEach((b) =>
       b.classList.toggle("active", b.dataset.target === targetId));
     if (targetId === "view-home") renderHome();
+    if (targetId === "view-timeline") renderTimeline();
     if (targetId === "view-countries") renderCountries();
     if (targetId === "view-authors") renderAuthors();
     if (targetId === "view-author-detail") renderAuthorDetail();
@@ -418,6 +509,15 @@ if (!isHorizontalScroll()) return;
 const maxScroll = Math.max(1, els.readerViewport.scrollHeight - els.readerViewport.clientHeight);
 const ratio = Math.min(1, Math.max(0, els.readerViewport.scrollTop / maxScroll));
 els.readerPageIndicator.textContent = `${Math.round(ratio * 100)}%`;
+updateReaderEta(ratio);
+}
+
+function updateReaderEta(frac) {
+if (!els.readerEta) return;
+if (!state.totalChars || frac >= 0.999) { els.readerEta.textContent = frac >= 0.999 && state.totalChars ? "読了" : ""; return; }
+const rate = state.activeMode === "jp" ? CHARS_PER_MIN : 900;
+const remainMin = (state.totalChars * (1 - frac)) / rate;
+els.readerEta.textContent = `${Math.round(frac * 100)}% ・ あと${fmtDuration(remainMin)}`;
 }
 
 function recalculatePagination() {
@@ -489,6 +589,8 @@ if (state.activeWorkId) saveProgress(target, state.totalPages);
 function updatePageIndicator() {
 if (isHorizontalScroll()) { syncScrollProgressIndicator(); return;}
 els.readerPageIndicator.textContent = `${state.currentPage} / ${state.totalPages}`;
+if (els.folioPage) els.folioPage.textContent = `${state.currentPage} / ${state.totalPages}`;
+updateReaderEta(state.totalPages > 1 ? state.currentPage / state.totalPages : 1);
 }
 
 function saveProgress(page, totalPages) {
@@ -569,6 +671,8 @@ if (isHorizontalScroll()) {
   els.readerBook.style.paddingLeft = "";
 }
 els.readerHeaderTitle.textContent = `${stripRuby(work.title)}【${modeLabel}】`;
+if (els.folioTitle) els.folioTitle.textContent = stripRuby(work.title);
+state.totalChars = 0;
 els.readerHeaderAuthor.textContent = `${author.name} · ${work.originalTitle}`;
 updateBookmarkButton();
 
@@ -597,6 +701,7 @@ renderTOC([]);
 return;
 }
 
+state.totalChars = rawText.replace(/\s/g, "").length;
 const lines = rawText.split(/\r?\n+/).map((l) => l.trim()).filter(Boolean);
 const chapters = [];
 let bodyHTML = `
@@ -767,6 +872,10 @@ document.querySelectorAll("[data-footer-view]").forEach((b) =>
 b.addEventListener("click", () => switchView(b.dataset.footerView)));
 
 els.searchInput.addEventListener("input", handleSearch);
+if (els.sortSelect) els.sortSelect.addEventListener("change", () => {
+state.filters.sort = els.sortSelect.value;
+renderHomeWorks();
+});
 els.clearSearchBtn.addEventListener("click", () => {
 els.searchInput.value = "";
 handleSearch();

@@ -52,6 +52,9 @@ const WORKS = [
     authorId: "maupassant",
     countryId: "france",
     addedAt: "2026-05-01",
+    year: 1884,
+    tags: ["短編", "風刺", "運命"],
+    chars: 16026,
     image: "./assets/necklace-vial.jpg",
     imageAlt: "古楽譜の上に置かれた、深紅の液体の入った銀の小瓶ペンダント",
     modes: {
@@ -66,6 +69,9 @@ const WORKS = [
     authorId: "poe",
     countryId: "us",
     addedAt: "2026-12-09",
+    year: 1845,
+    tags: ["詩", "怪奇", "喪失"],
+    chars: 44695,
     modes: {
       jp: "./texts/raven_poems_jp.txt",
       orig: "./texts/raven_poems_en.txt"
@@ -78,6 +84,9 @@ const WORKS = [
     authorId: "villiers",
     countryId: "france",
     addedAt: "2026-12-02",
+    year: 1883,
+    tags: ["短編", "残酷", "幻想", "風刺"],
+    chars: 195513,
     image: "./assets/gate-roses.jpg",
     imageAlt: "古い石壁の前にある錬鉄の門に絡む深紅の薔薇",
     modes: {
@@ -92,6 +101,9 @@ const WORKS = [
     authorId: "barbey",
     countryId: "france",
     addedAt: "2026-12-08",
+    year: 1874,
+    tags: ["短編", "犯罪", "愛", "復讐"],
+    chars: 244489,
     modes: {
       jp: "./texts/les_diaboliques_jp.txt",
       orig: "./texts/les_diaboliques_fr.txt"
@@ -104,6 +116,9 @@ const WORKS = [
     authorId: "wilde",
     countryId: "uk",
     addedAt: "2026-12-09",
+    year: 1888,
+    tags: ["童話", "愛", "献身"],
+    chars: 37834,
     modes: {
       jp: "./texts/happy_prince_jp.txt",
       orig: "./texts/happy_prince_en.txt"
@@ -116,6 +131,9 @@ const WORKS = [
     authorId: "wilde",
     countryId: "uk",
     addedAt: "2026-12-09",
+    year: 1891,
+    tags: ["童話", "美", "運命"],
+    chars: 66705,
     modes: {
       jp: "./texts/pomegranates_jp.txt",
       orig: "./texts/pomegranates_en.txt"
@@ -128,6 +146,9 @@ const WORKS = [
     authorId: "maupassant",
     countryId: "france",
     addedAt: "2026-12-09",
+    year: 1881,
+    tags: ["短編", "人間模様", "風刺"],
+    chars: 108363,
     modes: {
       jp: "./texts/maison_tellier_jp.txt",
       orig: "./texts/maison_tellier_fr.txt"
@@ -140,6 +161,10 @@ const WORKS = [
     authorId: "poe",
     countryId: "us",
     addedAt: "2026-12-09",
+    year: 1845,
+    yearLabel: "1841–1849",
+    tags: ["短編", "怪奇", "探偵", "恐怖"],
+    chars: 68716,
     modes: {
       jp: "./texts/poe_tales_jp.txt",
       orig: "./texts/poe_tales_en.txt"
