@@ -215,4 +215,19 @@ const WORKS = [
       orig: "./texts/ensorcelee_fr.txt"
     }
   },
+  {
+    id: "eve_future",
+    title: "｜未来のイヴ《みらいのイヴ》",
+    originalTitle: "L'Ève future",
+    authorId: "villiers",
+    countryId: "france",
+    addedAt: "2026-12-09",
+    year: 1886,
+    tags: ["長編", "SF", "幻想"],
+    chars: 231032,
+    modes: {
+      jp: "./texts/eve_future_jp.txt",
+      orig: "./texts/eve_future_fr.txt"
+    }
+  },
 ];
