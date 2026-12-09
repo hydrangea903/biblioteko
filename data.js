@@ -123,4 +123,16 @@ const WORKS = [
       orig: "./texts/pomegranates_en.txt"
     }
   },
+  {
+    id: "maison_tellier",
+    title: "メゾン・テリエ",
+    originalTitle: "La Maison Tellier",
+    authorId: "maupassant",
+    countryId: "france",
+    addedAt: "2026-12-09",
+    modes: {
+      jp: "./texts/maison_tellier_jp.txt",
+      orig: "./texts/maison_tellier_fr.txt"
+    }
+  },
 ];
