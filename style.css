@@ -227,10 +227,10 @@ a { color: var(--green); }
 .index-list { display: flex; flex-direction: column; }
 .work-row {
   display: grid;
-  grid-template-columns: 52px 1fr auto;
-  grid-template-areas: "no main fav" "no actions actions";
-  column-gap: 14px;
-  padding: 18px 10px 16px;
+  grid-template-columns: 38px 1fr auto;
+  grid-template-areas: "no main fav";
+  column-gap: 10px;
+  padding: 10px 8px 9px;
   border-bottom: 1px solid var(--line);
   position: relative;
   transition: background 0.2s;
@@ -249,53 +249,57 @@ a { color: var(--green); }
 .work-no {
   grid-area: no;
   font-family: "Satoshi", sans-serif;
-  font-size: 0.68rem;
+  font-size: 0.62rem;
   font-weight: 700;
-  letter-spacing: 0.12em;
+  letter-spacing: 0.1em;
   color: var(--acc);
-  padding-top: 8px;
+  padding-top: 4px;
 }
 .work-main { grid-area: main; min-width: 0; }
-.work-title { font-size: 1.42rem; font-weight: 700; line-height: 1.45; letter-spacing: 0.04em; }
-.work-orig {
+.work-head { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; }
+.work-title { font-size: 1.08rem; font-weight: 700; line-height: 1.35; letter-spacing: 0.03em; }
+.work-orig-inline {
   font-family: "EB Garamond", "Cormorant Garamond", serif;
   font-style: italic;
-  font-size: 1.02rem;
+  font-size: 0.86rem;
   color: var(--ink-soft);
-  margin-top: 1px;
 }
 .work-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
   font-family: "Satoshi", sans-serif;
-  font-size: 0.7rem;
-  letter-spacing: 0.16em;
+  font-size: 0.72rem;
+  letter-spacing: 0.05em;
   color: var(--ink-faint);
-  margin-top: 6px;
+  margin-top: 2px;
 }
+.work-year { white-space: nowrap; }
 .fav-btn {
   grid-area: fav;
-  font-size: 1.15rem;
+  font-size: 1rem;
   color: var(--ink-faint);
-  padding: 4px 6px;
+  padding: 2px 4px;
   align-self: start;
   transition: color 0.2s, transform 0.2s;
 }
 .fav-btn:hover { transform: scale(1.15); }
 .fav-btn.is-fav { color: var(--gold); }
 .work-actions {
-  grid-area: actions;
   display: flex;
   align-items: center;
-  gap: 10px;
-  margin-top: 12px;
+  gap: 8px;
+  margin-top: 7px;
   flex-wrap: wrap;
 }
-.mode-btn-group { display: flex; gap: 8px; }
+.mode-btn-group { display: flex; gap: 6px; }
 .mode-btn {
   font-family: "Satoshi", sans-serif;
-  font-size: 0.78rem;
+  font-size: 0.72rem;
   font-weight: 700;
-  letter-spacing: 0.14em;
-  padding: 7px 18px;
+  letter-spacing: 0.12em;
+  padding: 4px 14px;
   border: 1px solid var(--ink);
   color: var(--ink);
   transition: background 0.2s, color 0.2s;
@@ -315,19 +319,61 @@ a { color: var(--green); }
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 16px;
-  padding: 18px 14px;
-  margin-top: 12px;
+  gap: 14px;
+  padding: 12px;
+  margin-top: 10px;
   border: 1px solid var(--acc-line);
   background: var(--acc-bg);
 }
-.continue-info .work-title { font-size: 1.2rem; }
+.continue-info { flex: 1; min-width: 0; }
+.continue-info .work-title { font-size: 1.05rem; }
 .continue-page {
   font-family: "Satoshi", sans-serif;
-  font-size: 0.7rem;
-  letter-spacing: 0.14em;
+  font-size: 0.68rem;
+  letter-spacing: 0.1em;
   color: var(--acc-ink);
-  margin-top: 4px;
+  margin-top: 2px;
+}
+
+/* 読書履歴（コンパクト行） */
+.history-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 8px 9px;
+  border-bottom: 1px solid var(--line);
+  position: relative;
+  transition: background 0.2s;
+}
+.history-row:hover { background: var(--acc-bg); }
+.history-main { flex: 1; min-width: 0; }
+.history-progress {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 6px;
+  max-width: 320px;
+}
+.history-bar {
+  flex: 1;
+  height: 3px;
+  background: var(--line);
+  border-radius: 999px;
+  overflow: hidden;
+}
+.history-bar i {
+  display: block;
+  height: 100%;
+  background: var(--acc);
+  border-radius: 999px;
+}
+.history-pct {
+  font-family: "Satoshi", sans-serif;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--acc-ink);
+  white-space: nowrap;
 }
 
 /* ---------- 作家プレート ---------- */
@@ -1014,21 +1060,21 @@ rt { font-size: 0.5em; line-height: 1; color: var(--ink-faint); letter-spacing: 
 .work-sub { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; margin-top: 5px; }
 .work-tag {
   font-family: "Satoshi", sans-serif;
-  font-size: 0.66rem;
+  font-size: 0.62rem;
   font-weight: 700;
-  letter-spacing: 0.06em;
+  letter-spacing: 0.05em;
   color: var(--acc-ink);
   border: 1px solid var(--acc-line);
   background: var(--acc-bg);
   border-radius: 999px;
-  padding: 2px 8px;
+  padding: 1px 7px;
+  white-space: nowrap;
 }
 .work-time {
   font-family: "EB Garamond", serif;
   font-style: italic;
-  font-size: 0.8rem;
+  font-size: 0.74rem;
   color: var(--ink-faint);
-  margin-left: 2px;
 }
 
 /* ============================================================

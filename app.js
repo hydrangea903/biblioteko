@@ -220,17 +220,22 @@
     const progNote = prog && prog.totalPages > 1
       ? `<span class="work-progress-note">${MODE_LABELS[prog.mode] || "訳文"} ${prog.page}/${prog.totalPages}頁</span>`
       : "";
+    const tags = (work.tags || []).map((tg) => `<span class="work-tag">${escapeAttr(tg)}</span>`).join("");
     return `
       <article class="work-row" data-theme="${t.theme}">
         <span class="work-no">${workNo(work)}</span>
         <div class="work-main">
-          <h3 class="work-title">${parseRuby(work.title)}</h3>
-          <p class="work-orig">${escapeAttr(work.originalTitle)}</p>
-          <p class="work-meta">${country.name} · ${author.name} · ${author.origName}${work.year ? ` · ${escapeAttr(work.yearLabel || String(work.year))}年` : ""}</p>
-          ${(work.tags && work.tags.length) || minutesOf(work) ? `<p class="work-sub">${(work.tags || []).map((tg) => `<span class="work-tag">${escapeAttr(tg)}</span>`).join("")}${minutesOf(work) ? `<span class="work-time">読了目安 ${fmtDuration(minutesOf(work))}</span>` : ""}</p>` : ""}
+          <div class="work-head">
+            <h3 class="work-title">${parseRuby(work.title)}</h3>
+            ${tags}
+          </div>
+          <p class="work-meta">
+            <span>${author.name} · <i class="work-orig-inline">${escapeAttr(work.originalTitle)}</i></span>
+            ${work.year ? `<span class="work-year">${escapeAttr(work.yearLabel || String(work.year))}年</span>` : ""}
+          </p>
+          <div class="work-actions">${modeButtonsHTML(work)}${minutesOf(work) ? `<span class="work-time">読了目安 ${fmtDuration(minutesOf(work))}</span>` : ""}${progNote}</div>
         </div>
         <button type="button" class="fav-btn ${isFav ? "is-fav" : ""}" data-fav="${escapeAttr(work.id)}" aria-label="お気に入り">${isFav ? "★" : "☆"}</button>
-        <div class="work-actions">${modeButtonsHTML(work)}${progNote}</div>
       </article>`;
   }
 
@@ -302,12 +307,17 @@
       const { work, prog, mode } = latest;
       const t = themeOf(work.authorId);
       const pageInfo = prog.totalPages > 1 ? `${MODE_LABELS[mode]} ${prog.page}/${prog.totalPages}頁` : MODE_LABELS[mode];
+      const pct = prog.totalPages > 1 ? Math.min(100, Math.round((prog.page / prog.totalPages) * 100)) : 0;
       els.continueSection.classList.remove("hidden");
       els.continueCard.innerHTML = `
         <div class="continue-row" data-theme="${t.theme}">
           <div class="continue-info">
             <h3 class="work-title">${parseRuby(work.title)}</h3>
             <p class="continue-page">${pageInfo} — ${getAuthor(work.authorId).name}</p>
+            <div class="history-progress">
+              <span class="history-bar"><i style="width:${pct}%"></i></span>
+              <span class="history-pct">${pct}%</span>
+            </div>
           </div>
           <button type="button" class="btn-solid" data-open-work="${escapeAttr(work.id)}" data-mode="${mode}">続きを読む</button>
         </div>`;
@@ -537,18 +547,25 @@
       ? history.map(({ work, prog }) => {
           const t = themeOf(work.authorId);
           const info = prog.totalPages > 1 ? `${MODE_LABELS[prog.mode]} ${prog.page}/${prog.totalPages}頁` : MODE_LABELS[prog.mode];
+          const pct = prog.totalPages > 1 ? Math.min(100, Math.round((prog.page / prog.totalPages) * 100)) : 0;
+          const tags = (work.tags || []).map((tg) => `<span class="work-tag">${escapeAttr(tg)}</span>`).join("");
           return `
-            <article class="work-row" data-theme="${t.theme}">
-              <span class="work-no">${workNo(work)}</span>
-              <div class="work-main">
-                <h3 class="work-title">${parseRuby(work.title)}</h3>
-                <p class="work-orig">${escapeAttr(work.originalTitle)}</p>
-                <p class="work-meta">${getAuthor(work.authorId).name} · ${info}</p>
+            <article class="history-row" data-theme="${t.theme}">
+              <div class="history-main">
+                <div class="work-head">
+                  <h3 class="work-title">${parseRuby(work.title)}</h3>
+                  ${tags}
+                </div>
+                <p class="work-meta">
+                  <span>${getAuthor(work.authorId).name}</span>
+                  <span class="work-year">${info}</span>
+                </p>
+                <div class="history-progress">
+                  <span class="history-bar"><i style="width:${pct}%"></i></span>
+                  <span class="history-pct">${pct}%</span>
+                </div>
               </div>
-              <span></span>
-              <div class="work-actions">
-                <button type="button" class="mode-btn" data-open-work="${escapeAttr(work.id)}" data-mode="${prog.mode || "jp"}">続きを読む</button>
-              </div>
+              <button type="button" class="mode-btn" data-open-work="${escapeAttr(work.id)}" data-mode="${prog.mode || "jp"}">続きを読む</button>
             </article>`;
         }).join("")
       : `<p class="empty-note">読書履歴はまだありません。</p>`;
