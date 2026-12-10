@@ -45,6 +45,12 @@
       `<path d="M12 44 V22 C12 13 17 7 24 4 C31 7 36 13 36 22 V44"/>` +
       `<path d="M17 44 V23 C17 16 20 12 24 10 C28 12 31 16 31 23 V44"/>` +
       `<circle cx="24" cy="19" r="3.2"/><path d="M8 44 H40"/>`
+    ),
+    laurel: svgWrap(
+      `<path d="M24 44 C14 38 9 28 10 16"/><path d="M24 44 C34 38 39 28 38 16"/>` +
+      `<path d="M13 30 C10 28 8 25 8 21 C12 22 14 25 14 29"/><path d="M11 20 C8 18 7 15 7 11 C11 12 13 15 13 19"/>` +
+      `<path d="M35 30 C38 28 40 25 40 21 C36 22 34 25 34 29"/><path d="M37 20 C40 18 41 15 41 11 C37 12 35 15 35 19"/>` +
+      `<circle cx="24" cy="40" r="2"/>`
     )
   };
 
@@ -55,7 +61,8 @@
     villiers: { theme: "fog", motif: MOTIFS.thorn },
     wilde: { theme: "ethereal", motif: MOTIFS.carnation },
     barbey: { theme: "noir", motif: MOTIFS.goblet },
-    huysmans: { theme: "cathedral", motif: MOTIFS.arch }
+    huysmans: { theme: "cathedral", motif: MOTIFS.arch },
+    dannunzio: { theme: "laurus", motif: MOTIFS.laurel }
   };
   const DEFAULT_THEME = { theme: "", motif: MOTIFS.fern };
   const themeOf = (authorId) => AUTHOR_THEMES[authorId] || DEFAULT_THEME;
