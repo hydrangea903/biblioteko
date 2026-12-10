@@ -427,4 +427,80 @@ const WORKS = [
       orig: "./texts/thermopyles_fr.txt"
     }
   },
+  {
+    id: "premier_memorandum",
+    title: "｜第一覚書《だいいちかくしょ》",
+    originalTitle: "Premier Memorandum",
+    authorId: "barbey",
+    countryId: "france",
+    addedAt: "2026-12-10",
+    year: 1900,
+    yearLabel: "1836–38年の日記",
+    tags: ["日記"],
+    chars: 141313,
+    modes: {
+      jp: "./texts/premier_memorandum_jp.txt",
+      orig: "./texts/premier_memorandum_fr.txt"
+    }
+  },
+  {
+    id: "romanciers",
+    title: "｜作品《さくひん》と｜人々《ひとびと》／｜小説家《しょうせつか》たち",
+    originalTitle: "Les Œuvres et les Hommes : Les Romanciers",
+    authorId: "barbey",
+    countryId: "france",
+    addedAt: "2026-12-10",
+    year: 1865,
+    tags: ["評論"],
+    chars: 233883,
+    modes: {
+      jp: "./texts/romanciers_jp.txt",
+      orig: "./texts/romanciers_fr.txt"
+    }
+  },
+  {
+    id: "poetes",
+    title: "｜作品《さくひん》と｜人々《ひとびと》／｜詩人《しじん》たち",
+    originalTitle: "Les Œuvres et les Hommes : Les Poètes",
+    authorId: "barbey",
+    countryId: "france",
+    addedAt: "2026-12-10",
+    year: 1862,
+    tags: ["評論"],
+    chars: 225359,
+    modes: {
+      jp: "./texts/poetes_jp.txt",
+      orig: "./texts/poetes_fr.txt"
+    }
+  },
+  {
+    id: "philosophes",
+    title: "｜作品《さくひん》と｜人々《ひとびと》／｜哲学者《てつがくしゃ》と｜宗教作家《しゅうきょうさっか》たち",
+    originalTitle: "Les Œuvres et les Hommes : Les Philosophes et les Écrivains religieux",
+    authorId: "barbey",
+    countryId: "france",
+    addedAt: "2026-12-10",
+    year: 1860,
+    tags: ["評論"],
+    chars: 278895,
+    modes: {
+      jp: "./texts/philosophes_jp.txt",
+      orig: "./texts/philosophes_fr.txt"
+    }
+  },
+  {
+    id: "grande_histoire",
+    title: "｜作品《さくひん》と｜人々《ひとびと》／｜大歴史《だいれきし》のかたわらで",
+    originalTitle: "Les Œuvres et les Hommes : À côté de la grande histoire",
+    authorId: "barbey",
+    countryId: "france",
+    addedAt: "2026-12-10",
+    year: 1906,
+    tags: ["評論"],
+    chars: 187038,
+    modes: {
+      jp: "./texts/grande_histoire_jp.txt",
+      orig: "./texts/grande_histoire_fr.txt"
+    }
+  },
 ];
