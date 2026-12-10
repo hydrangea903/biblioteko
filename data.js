@@ -325,6 +325,156 @@ const WORKS = [
     }
   },
   {
+    id: "une_vie",
+    title: "女の一生",
+    originalTitle: "Une vie",
+    authorId: "maupassant",
+    countryId: "france",
+    addedAt: "2026-12-10",
+    year: 1883,
+    tags: ["長編"],
+    chars: 168840,
+    modes: {
+      jp: "./texts/une_vie_jp.txt",
+      orig: "./texts/une_vie_fr.txt"
+    }
+  },
+  {
+    id: "boule_de_suif",
+    title: "脂肪の塊",
+    originalTitle: "Boule de suif",
+    authorId: "maupassant",
+    countryId: "france",
+    addedAt: "2026-12-10",
+    year: 1880,
+    tags: ["短編集"],
+    chars: 89323,
+    modes: {
+      jp: "./texts/boule_de_suif_jp.txt",
+      orig: "./texts/boule_de_suif_fr.txt"
+    }
+  },
+  {
+    id: "clair_de_lune",
+    title: "月光",
+    originalTitle: "Clair de lune",
+    authorId: "maupassant",
+    countryId: "france",
+    addedAt: "2026-12-10",
+    year: 1884,
+    tags: ["短編集"],
+    chars: 96046,
+    modes: {
+      jp: "./texts/clair_de_lune_jp.txt",
+      orig: "./texts/clair_de_lune_fr.txt"
+    }
+  },
+  {
+    id: "miss_harriet",
+    title: "ミス・ハリエット",
+    originalTitle: "Miss Harriet",
+    authorId: "maupassant",
+    countryId: "france",
+    addedAt: "2026-12-10",
+    year: 1884,
+    tags: ["短編集"],
+    chars: 119018,
+    modes: {
+      jp: "./texts/miss_harriet_jp.txt",
+      orig: "./texts/miss_harriet_fr.txt"
+    }
+  },
+  {
+    id: "mont_oriol",
+    title: "モントリオル",
+    originalTitle: "Mont-Oriol",
+    authorId: "maupassant",
+    countryId: "france",
+    addedAt: "2026-12-10",
+    year: 1887,
+    tags: ["長編"],
+    chars: 191658,
+    modes: {
+      jp: "./texts/mont_oriol_jp.txt",
+      orig: "./texts/mont_oriol_fr.txt"
+    }
+  },
+  {
+    id: "le_horla",
+    title: "オルラ",
+    originalTitle: "Le Horla",
+    authorId: "maupassant",
+    countryId: "france",
+    addedAt: "2026-12-10",
+    year: 1887,
+    tags: ["短編集"],
+    chars: 98652,
+    modes: {
+      jp: "./texts/le_horla_jp.txt",
+      orig: "./texts/le_horla_fr.txt"
+    }
+  },
+  {
+    id: "pierre_et_jean",
+    title: "ピエールとジャン",
+    originalTitle: "Pierre et Jean",
+    authorId: "maupassant",
+    countryId: "france",
+    addedAt: "2026-12-10",
+    year: 1888,
+    tags: ["長編"],
+    chars: 111363,
+    modes: {
+      jp: "./texts/pierre_et_jean_jp.txt",
+      orig: "./texts/pierre_et_jean_fr.txt"
+    }
+  },
+  {
+    id: "fort_comme_la_mort",
+    title: "死のように強く",
+    originalTitle: "Fort comme la mort",
+    authorId: "maupassant",
+    countryId: "france",
+    addedAt: "2026-12-10",
+    year: 1889,
+    tags: ["長編"],
+    chars: 164436,
+    modes: {
+      jp: "./texts/fort_comme_la_mort_jp.txt",
+      orig: "./texts/fort_comme_la_mort_fr.txt"
+    }
+  },
+  {
+    id: "notre_coeur",
+    title: "われらの心",
+    originalTitle: "Notre cœur",
+    authorId: "maupassant",
+    countryId: "france",
+    addedAt: "2026-12-10",
+    year: 1890,
+    tags: ["長編"],
+    chars: 136078,
+    modes: {
+      jp: "./texts/notre_coeur_jp.txt",
+      orig: "./texts/notre_coeur_fr.txt"
+    }
+  },
+  {
+    id: "yvette",
+    title: "イヴェット",
+    originalTitle: "Yvette",
+    authorId: "maupassant",
+    countryId: "france",
+    addedAt: "2026-12-10",
+    year: 1884,
+    tags: ["短編集"],
+    chars: 95899,
+    modes: {
+      jp: "./texts/yvette_jp.txt",
+      orig: "./texts/yvette_fr.txt"
+    }
+  },
+  {
     id: "florentine_sainte",
     title: "フローレンスの悲劇／聖娼婦",
     originalTitle: "A Florentine Tragedy / La Sainte Courtisane",
