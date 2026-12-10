@@ -503,4 +503,95 @@ const WORKS = [
       orig: "./texts/grande_histoire_fr.txt"
     }
   },
+  {
+    id: "axel",
+    title: "アクセル",
+    originalTitle: "Axël",
+    authorId: "villiers",
+    countryId: "france",
+    addedAt: "2026-12-10",
+    year: 1890,
+    tags: ["戯曲"],
+    chars: 103673,
+    modes: {
+      jp: "./texts/axel_jp.txt",
+      orig: "./texts/axel_fr.txt"
+    }
+  },
+  {
+    id: "isis",
+    title: "イシス",
+    originalTitle: "Isis",
+    authorId: "villiers",
+    countryId: "france",
+    addedAt: "2026-12-10",
+    year: 1862,
+    tags: ["長編"],
+    chars: 94614,
+    modes: {
+      jp: "./texts/isis_jp.txt",
+      orig: "./texts/isis_fr.txt"
+    }
+  },
+  {
+    id: "amour_supreme",
+    title: "｜至高《しこう》の｜愛《あい》",
+    originalTitle: "L'Amour suprême",
+    authorId: "villiers",
+    countryId: "france",
+    addedAt: "2026-12-10",
+    year: 1886,
+    tags: ["短編集"],
+    chars: 85829,
+    modes: {
+      jp: "./texts/amour_supreme_jp.txt",
+      orig: "./texts/amour_supreme_fr.txt"
+    }
+  },
+  {
+    id: "akedysseril",
+    title: "アケディッセリル",
+    originalTitle: "Akëdysséril",
+    authorId: "villiers",
+    countryId: "france",
+    addedAt: "2026-12-10",
+    year: 1886,
+    tags: ["中編"],
+    chars: 24697,
+    modes: {
+      jp: "./texts/akedysseril_jp.txt",
+      orig: "./texts/akedysseril_fr.txt"
+    }
+  },
+  {
+    id: "histoires_insolites",
+    title: "｜異様《いよう》な｜物語《ものがたり》",
+    originalTitle: "Histoires insolites",
+    authorId: "villiers",
+    countryId: "france",
+    addedAt: "2026-12-10",
+    year: 1888,
+    tags: ["短編集"],
+    chars: 101892,
+    modes: {
+      jp: "./texts/histoires_insolites_jp.txt",
+      orig: "./texts/histoires_insolites_fr.txt"
+    }
+  },
+  {
+    id: "elen",
+    title: "エレン",
+    originalTitle: "Elën",
+    authorId: "villiers",
+    countryId: "france",
+    addedAt: "2026-12-10",
+    year: 1896,
+    yearLabel: "1865年初演",
+    tags: ["戯曲"],
+    chars: 38178,
+    modes: {
+      jp: "./texts/elen_jp.txt",
+      orig: "./texts/elen_fr.txt"
+    }
+  },
 ];
