@@ -231,6 +231,100 @@ const WORKS = [
     }
   },
   {
+    id: "poe_tales3",
+    title: "ポー短編精選　第三集",
+    originalTitle: "Selected Tales of Edgar Allan Poe, Vol. 3",
+    authorId: "poe",
+    countryId: "us",
+    addedAt: "2026-12-10",
+    year: 1842,
+    yearLabel: "1833–44年",
+    tags: ["短編集"],
+    chars: 101199,
+    modes: {
+      jp: "./texts/poe_tales3_jp.txt",
+      orig: "./texts/poe_tales3_en.txt"
+    }
+  },
+  {
+    id: "poe_tales4",
+    title: "ポー短編精選　第四集",
+    originalTitle: "Selected Tales of Edgar Allan Poe, Vol. 4",
+    authorId: "poe",
+    countryId: "us",
+    addedAt: "2026-12-10",
+    year: 1840,
+    yearLabel: "1832–49年",
+    tags: ["短編集"],
+    chars: 59360,
+    modes: {
+      jp: "./texts/poe_tales4_jp.txt",
+      orig: "./texts/poe_tales4_en.txt"
+    }
+  },
+  {
+    id: "pym",
+    title: "アーサー・ゴードン・ピムの物語",
+    originalTitle: "The Narrative of Arthur Gordon Pym of Nantucket",
+    authorId: "poe",
+    countryId: "us",
+    addedAt: "2026-12-10",
+    year: 1838,
+    tags: ["長編"],
+    chars: 150560,
+    modes: {
+      jp: "./texts/pym_jp.txt",
+      orig: "./texts/pym_en.txt"
+    }
+  },
+  {
+    id: "eureka",
+    title: "ユリイカ",
+    originalTitle: "Eureka: A Prose Poem",
+    authorId: "poe",
+    countryId: "us",
+    addedAt: "2026-12-10",
+    year: 1848,
+    tags: ["散文詩"],
+    chars: 93240,
+    modes: {
+      jp: "./texts/eureka_jp.txt",
+      orig: "./texts/eureka_en.txt"
+    }
+  },
+  {
+    id: "poe_poems2",
+    title: "ポー詩集　補遺",
+    originalTitle: "Poems of Edgar Allan Poe, Supplement",
+    authorId: "poe",
+    countryId: "us",
+    addedAt: "2026-12-10",
+    year: 1849,
+    yearLabel: "1846–49年",
+    tags: ["詩"],
+    chars: 7915,
+    modes: {
+      jp: "./texts/poe_poems2_jp.txt",
+      orig: "./texts/poe_poems2_en.txt"
+    }
+  },
+  {
+    id: "rodman",
+    title: "ジョン・ロッドマン日誌",
+    originalTitle: "The Journal of Julius Rodman",
+    authorId: "poe",
+    countryId: "us",
+    addedAt: "2026-12-10",
+    year: 1840,
+    yearLabel: "未完",
+    tags: ["長編"],
+    chars: 60874,
+    modes: {
+      jp: "./texts/rodman_jp.txt",
+      orig: "./texts/rodman_en.txt"
+    }
+  },
+  {
     id: "florentine_sainte",
     title: "フローレンスの悲劇／聖娼婦",
     originalTitle: "A Florentine Tragedy / La Sainte Courtisane",
