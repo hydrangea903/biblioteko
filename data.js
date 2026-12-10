@@ -786,6 +786,18 @@ const WORKS = [
     modes: { jp: "texts/la_bievre_jp.txt", orig: "texts/la_bievre_fr.txt" },
   },
   {
+    id: "vieilles_actrices",
+    title: "老女優たち",
+    originalTitle: "Les vieilles actrices",
+    authorId: "barbey",
+    countryId: "france",
+    addedAt: "2026-12-11",
+    year: 1884,
+    tags: ["評論"],
+    chars: 14214,
+    modes: { jp: "texts/vieilles_actrices_jp.txt", orig: "texts/vieilles_actrices_fr.txt" },
+  },
+  {
     id: "florentine_sainte",
     title: "フローレンスの悲劇／聖娼婦",
     originalTitle: "A Florentine Tragedy / La Sainte Courtisane",
