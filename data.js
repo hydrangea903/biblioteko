@@ -231,11 +231,223 @@ const WORKS = [
     }
   },
   {
+    id: "florentine_sainte",
+    title: "フローレンスの悲劇／聖娼婦",
+    originalTitle: "A Florentine Tragedy / La Sainte Courtisane",
+    authorId: "wilde",
+    countryId: "uk",
+    addedAt: "2026-12-10",
+    year: 1908,
+    yearLabel: "未完の断片",
+    tags: ["戯曲"],
+    chars: 15759,
+    modes: {
+      jp: "./texts/florentine_sainte_jp.txt",
+      orig: "./texts/florentine_sainte_en.txt"
+    }
+  },
+  {
+    id: "duchess_padua",
+    title: "パドヴァの公爵夫人",
+    originalTitle: "The Duchess of Padua",
+    authorId: "wilde",
+    countryId: "uk",
+    addedAt: "2026-12-10",
+    year: 1883,
+    tags: ["戯曲"],
+    chars: 57740,
+    modes: {
+      jp: "./texts/duchess_padua_jp.txt",
+      orig: "./texts/duchess_padua_en.txt"
+    }
+  },
+  {
+    id: "vera",
+    title: "ヴェラ",
+    originalTitle: "Vera; or, The Nihilists",
+    authorId: "wilde",
+    countryId: "uk",
+    addedAt: "2026-12-10",
+    year: 1880,
+    tags: ["戯曲"],
+    chars: 48922,
+    modes: {
+      jp: "./texts/vera_jp.txt",
+      orig: "./texts/vera_en.txt"
+    }
+  },
+  {
+    id: "wilde_poems",
+    title: "詩集",
+    originalTitle: "The Poems of Oscar Wilde",
+    authorId: "wilde",
+    countryId: "uk",
+    addedAt: "2026-12-10",
+    year: 1909,
+    yearLabel: "1881年初版",
+    tags: ["詩"],
+    chars: 86634,
+    modes: {
+      jp: "./texts/wilde_poems_jp.txt",
+      orig: "./texts/wilde_poems_en.txt"
+    }
+  },
+  {
+    id: "soul_of_man",
+    title: "社会主義下の人間の魂",
+    originalTitle: "The Soul of Man under Socialism",
+    authorId: "wilde",
+    countryId: "uk",
+    addedAt: "2026-12-10",
+    year: 1891,
+    tags: ["論文"],
+    chars: 34526,
+    modes: {
+      jp: "./texts/soul_of_man_jp.txt",
+      orig: "./texts/soul_of_man_en.txt"
+    }
+  },
+  {
+    id: "intentions",
+    title: "インテンションズ",
+    originalTitle: "Intentions",
+    authorId: "wilde",
+    countryId: "uk",
+    addedAt: "2026-12-10",
+    year: 1891,
+    tags: ["評論"],
+    chars: 142032,
+    modes: {
+      jp: "./texts/intentions_jp.txt",
+      orig: "./texts/intentions_en.txt"
+    }
+  },
+  {
+    id: "de_profundis",
+    title: "獄中記",
+    originalTitle: "De Profundis",
+    authorId: "wilde",
+    countryId: "uk",
+    addedAt: "2026-12-10",
+    year: 1905,
+    tags: ["書簡"],
+    chars: 75060,
+    modes: {
+      jp: "./texts/de_profundis_jp.txt",
+      orig: "./texts/de_profundis_en.txt"
+    }
+  },
+  {
+    id: "reading_gaol",
+    title: "レディング牢獄のバラード",
+    originalTitle: "The Ballad of Reading Gaol",
+    authorId: "wilde",
+    countryId: "uk",
+    addedAt: "2026-12-10",
+    year: 1898,
+    tags: ["詩"],
+    chars: 9968,
+    modes: {
+      jp: "./texts/reading_gaol_jp.txt",
+      orig: "./texts/reading_gaol_en.txt"
+    }
+  },
+  {
+    id: "savile",
+    title: "アーサー・サヴィル卿の犯罪",
+    originalTitle: "Lord Arthur Savile's Crime and Other Stories",
+    authorId: "wilde",
+    countryId: "uk",
+    addedAt: "2026-12-10",
+    year: 1891,
+    tags: ["短編集"],
+    chars: 92453,
+    modes: {
+      jp: "./texts/savile_jp.txt",
+      orig: "./texts/savile_en.txt"
+    }
+  },
+  {
+    id: "woman_no_importance",
+    title: "つまらぬ女",
+    originalTitle: "A Woman of No Importance",
+    authorId: "wilde",
+    countryId: "uk",
+    addedAt: "2026-12-10",
+    year: 1893,
+    tags: ["戯曲"],
+    chars: 64020,
+    modes: {
+      jp: "./texts/woman_no_importance_jp.txt",
+      orig: "./texts/woman_no_importance_en.txt"
+    }
+  },
+  {
+    id: "windermere_fan",
+    title: "ウィンダミア夫人の扇",
+    originalTitle: "Lady Windermere's Fan",
+    authorId: "wilde",
+    countryId: "uk",
+    addedAt: "2026-12-10",
+    year: 1892,
+    tags: ["戯曲"],
+    chars: 57225,
+    modes: {
+      jp: "./texts/windermere_fan_jp.txt",
+      orig: "./texts/windermere_fan_en.txt"
+    }
+  },
+  {
+    id: "ideal_husband",
+    title: "理想の夫",
+    originalTitle: "An Ideal Husband",
+    authorId: "wilde",
+    countryId: "uk",
+    addedAt: "2026-12-10",
+    year: 1895,
+    tags: ["戯曲"],
+    chars: 86466,
+    modes: {
+      jp: "./texts/ideal_husband_jp.txt",
+      orig: "./texts/ideal_husband_en.txt"
+    }
+  },
+  {
+    id: "earnest",
+    title: "真面目が肝心",
+    originalTitle: "The Importance of Being Earnest",
+    authorId: "wilde",
+    countryId: "uk",
+    addedAt: "2026-12-10",
+    year: 1895,
+    tags: ["戯曲"],
+    chars: 56740,
+    modes: {
+      jp: "./texts/earnest_jp.txt",
+      orig: "./texts/earnest_en.txt"
+    }
+  },
+  {
+    id: "salome",
+    title: "サロメ",
+    originalTitle: "Salomé",
+    authorId: "wilde",
+    countryId: "uk",
+    addedAt: "2026-12-10",
+    year: 1893,
+    tags: ["戯曲"],
+    chars: 26154,
+    modes: {
+      jp: "./texts/salome_jp.txt",
+      orig: "./texts/salome_fr.txt"
+    }
+  },
+  {
     id: "dorian_gray",
     title: "｜ドリアン・グレイの肖像《ドリアン・グレイのしょうぞう》",
     originalTitle: "The Picture of Dorian Gray",
     authorId: "wilde",
-    countryId: "united_kingdom",
+    countryId: "uk",
     addedAt: "2026-12-09",
     year: 1891,
     tags: ["長編", "幻想"],
@@ -250,7 +462,7 @@ const WORKS = [
     title: "ポー｜短編精選　第二集《たんぺんせいせん　だいにしゅう》",
     originalTitle: "Selected Tales, Vol. 2",
     authorId: "poe",
-    countryId: "united_states",
+    countryId: "us",
     addedAt: "2026-12-09",
     year: 1843,
     yearLabel: "1839–46",
