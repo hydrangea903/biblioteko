@@ -475,6 +475,54 @@ const WORKS = [
     }
   },
   {
+    id: "poe_tales5",
+    title: "ポー短編精選　第五集",
+    originalTitle: "Selected Tales V",
+    authorId: "poe",
+    countryId: "us",
+    addedAt: "2026-12-10",
+    year: 1835,
+    yearLabel: "1832–45年",
+    tags: ["短編集"],
+    chars: 61496,
+    modes: {
+      jp: "./texts/poe_tales5_jp.txt",
+      orig: "./texts/poe_tales5_en.txt"
+    }
+  },
+  {
+    id: "poe_tales6",
+    title: "ポー短編精選　第六集",
+    originalTitle: "Selected Tales VI",
+    authorId: "poe",
+    countryId: "us",
+    addedAt: "2026-12-10",
+    year: 1835,
+    yearLabel: "1835–49年",
+    tags: ["短編集"],
+    chars: 104734,
+    modes: {
+      jp: "./texts/poe_tales6_jp.txt",
+      orig: "./texts/poe_tales6_en.txt"
+    }
+  },
+  {
+    id: "poe_essays",
+    title: "ポー評論集",
+    originalTitle: "Essays",
+    authorId: "poe",
+    countryId: "us",
+    addedAt: "2026-12-10",
+    year: 1850,
+    yearLabel: "1846–50年",
+    tags: ["評論"],
+    chars: 62718,
+    modes: {
+      jp: "./texts/poe_essays_jp.txt",
+      orig: "./texts/poe_essays_en.txt"
+    }
+  },
+  {
     id: "florentine_sainte",
     title: "フローレンスの悲劇／聖娼婦",
     originalTitle: "A Florentine Tragedy / La Sainte Courtisane",
