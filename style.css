@@ -1044,11 +1044,11 @@ rt { font-size: 0.5em; line-height: 1; color: var(--ink-faint); letter-spacing: 
   letter-spacing: 0.1em;
   color: var(--ink-faint);
 }
-.tl-row { border-top: 1px solid var(--line); padding: 16px 0 10px; }
-.tl-head { display: flex; align-items: baseline; gap: 12px; margin-bottom: 6px; }
-.tl-name { font-weight: 700; font-size: 1.02rem; letter-spacing: 0.04em; }
-.tl-life { font-family: "EB Garamond", serif; font-style: italic; font-size: 0.85rem; color: var(--ink-faint); }
-.tl-track { position: relative; height: 74px; }
+.tl-row { border-top: 1px solid var(--line); padding: 16px 0 14px; }
+.tl-head { display: flex; align-items: baseline; gap: 6px 12px; margin-bottom: 6px; flex-wrap: wrap; }
+.tl-name { font-weight: 700; font-size: 1.02rem; letter-spacing: 0.04em; white-space: nowrap; }
+.tl-life { font-family: "EB Garamond", serif; font-style: italic; font-size: 0.85rem; color: var(--ink-faint); white-space: nowrap; }
+.tl-track { position: relative; height: 30px; }
 .tl-track::before {
   content: "";
   position: absolute;
@@ -1075,17 +1075,30 @@ rt { font-size: 0.5em; line-height: 1; color: var(--ink-faint); letter-spacing: 
   padding: 0;
 }
 .tl-dot:hover { background: var(--acc); }
-.tl-dot-label {
-  position: absolute;
-  left: 50%;
-  transform: translateX(-50%);
-  white-space: nowrap;
-  font-family: "Shippori Mincho", serif;
-  font-size: 0.72rem;
-  font-weight: 400;
-  color: var(--ink-soft);
-  pointer-events: none;
+.tl-list { display: flex; flex-wrap: wrap; gap: 2px 16px; margin-top: 2px; }
+.tl-item {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 7px;
+  background: none;
+  border: none;
+  padding: 3px 0;
+  cursor: pointer;
+  text-align: left;
 }
+.tl-year {
+  font-family: "EB Garamond", serif;
+  font-size: 0.8rem;
+  letter-spacing: 0.06em;
+  color: var(--ink-faint);
+  white-space: nowrap;
+}
+.tl-title {
+  font-family: "Shippori Mincho", serif;
+  font-size: 0.86rem;
+  color: var(--ink-soft);
+}
+.tl-item:hover .tl-title { color: var(--acc); text-decoration: underline; text-underline-offset: 3px; }
 
 /* ============================================================
    リーダー：ページ家具（フォリオ）と残り時間

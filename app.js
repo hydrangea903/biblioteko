@@ -360,10 +360,10 @@
       const t = themeOf(a.id);
       const works = getWorksData().filter((w) => w.authorId === a.id && w.year)
         .sort((x, y) => (x.year - y.year) || (x.addedAt < y.addedAt ? -1 : 1));
-      const dots = works.map((w, i) => `
-        <button type="button" class="tl-dot" style="left:${pct(w.year)}" data-open-work="${escapeAttr(w.id)}" data-mode="jp" aria-label="${escapeAttr(stripRuby(w.title))}を読む">
-          <span class="tl-dot-label" style="top:${16 + (i % 3) * 16}px">${escapeAttr(stripRuby(w.title))}（${escapeAttr(w.yearLabel || String(w.year))}）</span>
-        </button>`).join("");
+      const dots = works.map((w) => `
+        <button type="button" class="tl-dot" style="left:${pct(w.year)}" data-open-work="${escapeAttr(w.id)}" data-mode="jp" aria-label="${escapeAttr(stripRuby(w.title))}を読む" title="${escapeAttr(stripRuby(w.title))}（${escapeAttr(w.yearLabel || String(w.year))}）"></button>`).join("");
+      const items = works.map((w) => `
+        <button type="button" class="tl-item" data-open-work="${escapeAttr(w.id)}" data-mode="jp"><span class="tl-year">${escapeAttr(w.yearLabel || String(w.year))}</span><span class="tl-title">${escapeAttr(stripRuby(w.title))}</span></button>`).join("");
       return `
       <div class="tl-row" data-theme="${t.theme}">
         <div class="tl-head"><span class="tl-name">${a.name}</span><span class="tl-life">${a.lifespan} · ${getCountry(a.countryId).name}</span></div>
@@ -371,6 +371,7 @@
           <div class="tl-bar" style="left:${pct(birth)};width:${(((death - birth) / SPAN) * 100).toFixed(2)}%"></div>
           ${dots}
         </div>
+        <div class="tl-list">${items}</div>
       </div>`;
     }).join("");
     els.timelineWrap.innerHTML = `<div class="tl-axis">${ticks}</div>${rows}`;
