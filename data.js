@@ -41,6 +41,13 @@ const AUTHORS = [
     name: "バルベー・ドールヴィイ",
     origName: "Jules-Amédée Barbey d'Aurevilly",
     lifespan: "1808–1889"
+  },
+  {
+    id: "huysmans",
+    countryId: "france",
+    name: "ユイスマンス",
+    origName: "Joris-Karl Huysmans",
+    lifespan: "1848–1907"
   }
 ];
 
@@ -597,6 +604,102 @@ const WORKS = [
       jp: "./texts/musee_antiques_jp.txt",
       orig: "./texts/musee_antiques_fr.txt"
     }
+  },
+  {
+    id: "a_rebours",
+    title: "さかしま",
+    originalTitle: "À rebours",
+    authorId: "huysmans",
+    countryId: "france",
+    addedAt: "2026-12-10",
+    year: 1884,
+    tags: ["長編"],
+    chars: 160170,
+    modes: { jp: "texts/a_rebours_jp.txt", orig: "texts/a_rebours_fr.txt" }
+  },
+  {
+    id: "la_bas",
+    title: "彼方",
+    originalTitle: "Là-bas",
+    authorId: "huysmans",
+    countryId: "france",
+    addedAt: "2026-12-10",
+    year: 1891,
+    tags: ["長編"],
+    chars: 210579,
+    modes: { jp: "texts/la_bas_jp.txt", orig: "texts/la_bas_fr.txt" }
+  },
+  {
+    id: "la_cathedrale",
+    title: "大聖堂",
+    originalTitle: "La Cathédrale",
+    authorId: "huysmans",
+    countryId: "france",
+    addedAt: "2026-12-10",
+    year: 1898,
+    tags: ["長編"],
+    chars: 291385,
+    modes: { jp: "texts/la_cathedrale_jp.txt", orig: "texts/la_cathedrale_fr.txt" }
+  },
+  {
+    id: "soeurs_vatard",
+    title: "ヴァタール姉妹",
+    originalTitle: "Les Sœurs Vatard",
+    authorId: "huysmans",
+    countryId: "france",
+    addedAt: "2026-12-10",
+    year: 1879,
+    tags: ["長編"],
+    chars: 142805,
+    modes: { jp: "texts/soeurs_vatard_jp.txt", orig: "texts/soeurs_vatard_fr.txt" }
+  },
+  {
+    id: "en_menage",
+    title: "夫婦",
+    originalTitle: "En ménage",
+    authorId: "huysmans",
+    countryId: "france",
+    addedAt: "2026-12-10",
+    year: 1881,
+    tags: ["長編"],
+    chars: 183119,
+    modes: { jp: "texts/en_menage_jp.txt", orig: "texts/en_menage_fr.txt" }
+  },
+  {
+    id: "en_rade",
+    title: "停泊地",
+    originalTitle: "En rade",
+    authorId: "huysmans",
+    countryId: "france",
+    addedAt: "2026-12-10",
+    year: 1887,
+    tags: ["長編"],
+    chars: 111814,
+    modes: { jp: "texts/en_rade_jp.txt", orig: "texts/en_rade_fr.txt" }
+  },
+  {
+    id: "drageoir",
+    title: "香料箱",
+    originalTitle: "Le Drageoir aux épices",
+    authorId: "huysmans",
+    countryId: "france",
+    addedAt: "2026-12-10",
+    year: 1874,
+    tags: ["散文詩"],
+    chars: 44562,
+    modes: { jp: "texts/drageoir_jp.txt", orig: "texts/drageoir_fr.txt" }
+  },
+  {
+    id: "croquis_parisiens",
+    title: "パリの素描",
+    originalTitle: "Croquis parisiens",
+    authorId: "huysmans",
+    countryId: "france",
+    addedAt: "2026-12-10",
+    year: 1880,
+    tags: ["素描"],
+    chars: 52625,
+    modes: { jp: "texts/croquis_parisiens_jp.txt", orig: "texts/croquis_parisiens_fr.txt" }
   },
   {
     id: "florentine_sainte",

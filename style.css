@@ -29,6 +29,7 @@
 [data-theme="fog"]      { --acc: #5c4a56; --acc-ink: #41323d; --acc-bg: #ece7e0; --acc-line: #c9bcc2; }
 [data-theme="ethereal"] { --acc: #71835f; --acc-ink: #4d5c40; --acc-bg: #edf0e7; --acc-line: #c2cdb2; }
 [data-theme="noir"]     { --acc: #7a1e2b; --acc-ink: #4a0e18; --acc-bg: #f3e5de; --acc-line: #d3ada0; }
+[data-theme="cathedral"] { --acc: #31565a; --acc-ink: #1e3a3e; --acc-bg: #e3ebe8; --acc-line: #a9c0ba; }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
 

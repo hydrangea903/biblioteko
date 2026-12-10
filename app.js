@@ -40,6 +40,11 @@
       `<path d="M13 5 H35 C35 13 30.5 18.5 24 18.5 C17.5 18.5 13 13 13 5 Z"/>` +
       `<path d="M16 9.5 H32"/><path d="M24 18.5 V33"/><path d="M24 33 C20 36 17 38 15 43 H33 C31 38 28 36 24 33 Z"/>` +
       `<path d="M24 24 C24 24 21.5 27.5 21.5 29.5 A2.5 2.5 0 0 0 26.5 29.5 C26.5 27.5 24 24 24 24 Z"/>`
+    ),
+    arch: svgWrap(
+      `<path d="M12 44 V22 C12 13 17 7 24 4 C31 7 36 13 36 22 V44"/>` +
+      `<path d="M17 44 V23 C17 16 20 12 24 10 C28 12 31 16 31 23 V44"/>` +
+      `<circle cx="24" cy="19" r="3.2"/><path d="M8 44 H40"/>`
     )
   };
 
@@ -49,7 +54,8 @@
     maupassant: { theme: "rococo", motif: MOTIFS.necklace },
     villiers: { theme: "fog", motif: MOTIFS.thorn },
     wilde: { theme: "ethereal", motif: MOTIFS.carnation },
-    barbey: { theme: "noir", motif: MOTIFS.goblet }
+    barbey: { theme: "noir", motif: MOTIFS.goblet },
+    huysmans: { theme: "cathedral", motif: MOTIFS.arch }
   };
   const DEFAULT_THEME = { theme: "", motif: MOTIFS.fern };
   const themeOf = (authorId) => AUTHOR_THEMES[authorId] || DEFAULT_THEME;
