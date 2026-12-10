@@ -523,6 +523,82 @@ const WORKS = [
     }
   },
   {
+    id: "la_revolte",
+    title: "反逆",
+    originalTitle: "La Révolte",
+    authorId: "villiers",
+    countryId: "france",
+    addedAt: "2026-12-10",
+    year: 1870,
+    tags: ["戯曲"],
+    chars: 27737,
+    modes: {
+      jp: "./texts/la_revolte_jp.txt",
+      orig: "./texts/la_revolte_fr.txt"
+    }
+  },
+  {
+    id: "nouveau_monde",
+    title: "新世界",
+    originalTitle: "Le Nouveau-Monde",
+    authorId: "villiers",
+    countryId: "france",
+    addedAt: "2026-12-10",
+    year: 1880,
+    tags: ["戯曲"],
+    chars: 97879,
+    modes: {
+      jp: "./texts/nouveau_monde_jp.txt",
+      orig: "./texts/nouveau_monde_fr.txt"
+    }
+  },
+  {
+    id: "chez_les_passants",
+    title: "シェ・レ・パッサン",
+    originalTitle: "Chez les passants",
+    authorId: "villiers",
+    countryId: "france",
+    addedAt: "2026-12-10",
+    year: 1890,
+    tags: ["評論"],
+    chars: 103181,
+    modes: {
+      jp: "./texts/chez_les_passants_jp.txt",
+      orig: "./texts/chez_les_passants_fr.txt"
+    }
+  },
+  {
+    id: "premieres_poesies",
+    title: "初期詩集",
+    originalTitle: "Premières Poésies",
+    authorId: "villiers",
+    countryId: "france",
+    addedAt: "2026-12-10",
+    year: 1859,
+    yearLabel: "1856–58年作",
+    tags: ["詩"],
+    chars: 48472,
+    modes: {
+      jp: "./texts/premieres_poesies_jp.txt",
+      orig: "./texts/premieres_poesies_fr.txt"
+    }
+  },
+  {
+    id: "musee_antiques",
+    title: "骨董博物館",
+    originalTitle: "Le Musée des antiques",
+    authorId: "barbey",
+    countryId: "france",
+    addedAt: "2026-12-10",
+    year: 1884,
+    tags: ["評論"],
+    chars: 28286,
+    modes: {
+      jp: "./texts/musee_antiques_jp.txt",
+      orig: "./texts/musee_antiques_fr.txt"
+    }
+  },
+  {
     id: "florentine_sainte",
     title: "フローレンスの悲劇／聖娼婦",
     originalTitle: "A Florentine Tragedy / La Sainte Courtisane",
