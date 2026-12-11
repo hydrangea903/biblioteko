@@ -78,6 +78,13 @@ const AUTHORS = [
     name: "ザッハー＝マゾッホ",
     origName: "Leopold von Sacher-Masoch",
     lifespan: "1836–1895"
+  },
+  {
+    id: "hoffmann",
+    countryId: "germany",
+    name: "ホフマン",
+    origName: "E. T. A. Hoffmann",
+    lifespan: "1776–1822"
   }
 ];
 
@@ -1837,6 +1844,57 @@ const WORKS = [
     tags: ["短編集"],
     chars: 146718,
     modes: { jp: "texts/lustige_geschichten_jp.txt", orig: "texts/lustige_geschichten_de.txt" }
+  },
+  {
+    id: "phantasiestuecke",
+    title: "カロ風幻想作品集",
+    originalTitle: "Phantasiestücke in Callot’s Manier",
+    authorId: "hoffmann",
+    countryId: "germany",
+    addedAt: "2026-12-11",
+    year: 1815,
+    yearLabel: "1814–15年",
+    tags: ["短編集"],
+    chars: 319593,
+    modes: { jp: "texts/phantasiestuecke_jp.txt", orig: "texts/phantasiestuecke_de.txt" }
+  },
+  {
+    id: "nachtstuecke",
+    title: "夜景集",
+    originalTitle: "Nachtstücke",
+    authorId: "hoffmann",
+    countryId: "germany",
+    addedAt: "2026-12-11",
+    year: 1817,
+    tags: ["短編集"],
+    chars: 277131,
+    modes: { jp: "texts/nachtstuecke_jp.txt", orig: "texts/nachtstuecke_de.txt" }
+  },
+  {
+    id: "elixiere_teufels",
+    title: "悪魔の霊液",
+    originalTitle: "Die Elixiere des Teufels",
+    authorId: "hoffmann",
+    countryId: "germany",
+    addedAt: "2026-12-11",
+    year: 1816,
+    yearLabel: "1815–16年",
+    tags: ["長編"],
+    chars: 283346,
+    modes: { jp: "texts/elixiere_teufels_jp.txt", orig: "texts/elixiere_teufels_de.txt" }
+  },
+  {
+    id: "serapions_brueder",
+    title: "セラーピオン兄弟",
+    originalTitle: "Die Serapions-Brüder",
+    authorId: "hoffmann",
+    countryId: "germany",
+    addedAt: "2026-12-11",
+    year: 1821,
+    yearLabel: "1819–21年",
+    tags: ["短編集"],
+    chars: 1003153,
+    modes: { jp: "texts/serapions_brueder_jp.txt", orig: "texts/serapions_brueder_de.txt" }
   },
   {
     id: "florentine_sainte",

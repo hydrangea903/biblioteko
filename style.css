@@ -34,6 +34,7 @@
 [data-theme="spleen"] { --acc: #5a3a52; --acc-ink: #3d2738; --acc-bg: #ece2ea; --acc-line: #bfa3ba; }
 [data-theme="bateau"] { --acc: #2a5a7a; --acc-ink: #1a3d54; --acc-bg: #e2ecf2; --acc-line: #a3c0d4; }
 [data-theme="pelz"] { --acc: #6e2434; --acc-ink: #471521; --acc-bg: #f0e3e0; --acc-line: #cfa9a8; }
+[data-theme="nacht"] { --acc: #2e3560; --acc-ink: #1c2142; --acc-bg: #e4e6f0; --acc-line: #a8aec9; }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
 
