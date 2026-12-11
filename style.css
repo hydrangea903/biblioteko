@@ -31,6 +31,7 @@
 [data-theme="noir"]     { --acc: #7a1e2b; --acc-ink: #4a0e18; --acc-bg: #f3e5de; --acc-line: #d3ada0; }
 [data-theme="cathedral"] { --acc: #31565a; --acc-ink: #1e3a3e; --acc-bg: #e3ebe8; --acc-line: #a9c0ba; }
 [data-theme="laurus"] { --acc: #6b5a1e; --acc-ink: #4a3e12; --acc-bg: #efe8d2; --acc-line: #c9b98a; }
+[data-theme="spleen"] { --acc: #5a3a52; --acc-ink: #3d2738; --acc-bg: #ece2ea; --acc-line: #bfa3ba; }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
 

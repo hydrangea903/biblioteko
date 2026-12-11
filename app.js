@@ -51,6 +51,11 @@
       `<path d="M13 30 C10 28 8 25 8 21 C12 22 14 25 14 29"/><path d="M11 20 C8 18 7 15 7 11 C11 12 13 15 13 19"/>` +
       `<path d="M35 30 C38 28 40 25 40 21 C36 22 34 25 34 29"/><path d="M37 20 C40 18 41 15 41 11 C37 12 35 15 35 19"/>` +
       `<circle cx="24" cy="40" r="2"/>`
+    ),
+    poppy: svgWrap(
+      `<path d="M24 26 C16 26 11 20 12 12 C18 10 23 14 24 20 C25 14 30 10 36 12 C37 20 32 26 24 26 Z"/>` +
+      `<circle cx="24" cy="20" r="2.4"/><path d="M24 26 C23 32 25 38 23 44"/>` +
+      `<path d="M23.5 36 C18 35 15 32 14 27"/><path d="M23.5 40 C28 39 31 36 32 31"/>`
     )
   };
 
@@ -62,7 +67,8 @@
     wilde: { theme: "ethereal", motif: MOTIFS.carnation },
     barbey: { theme: "noir", motif: MOTIFS.goblet },
     huysmans: { theme: "cathedral", motif: MOTIFS.arch },
-    dannunzio: { theme: "laurus", motif: MOTIFS.laurel }
+    dannunzio: { theme: "laurus", motif: MOTIFS.laurel },
+    baudelaire: { theme: "spleen", motif: MOTIFS.poppy }
   };
   const DEFAULT_THEME = { theme: "", motif: MOTIFS.fern };
   const themeOf = (authorId) => AUTHOR_THEMES[authorId] || DEFAULT_THEME;
