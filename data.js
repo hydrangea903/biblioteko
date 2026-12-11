@@ -4,7 +4,8 @@ const COUNTRIES = [
   { id: "us", name: "アメリカ", en: "UNITED STATES" },
   { id: "germany", name: "ドイツ", en: "GERMANY" },
   { id: "russia", name: "ロシア", en: "RUSSIA" },
-  { id: "italy", name: "イタリア", en: "ITALY" }
+  { id: "italy", name: "イタリア", en: "ITALY" },
+  { id: "austria", name: "オーストリア", en: "AUSTRIA" }
 ];
 
 const AUTHORS = [
@@ -70,6 +71,13 @@ const AUTHORS = [
     name: "ランボー",
     origName: "Arthur Rimbaud",
     lifespan: "1854–1891"
+  },
+  {
+    id: "masoch",
+    countryId: "austria",
+    name: "ザッハー＝マゾッホ",
+    origName: "Leopold von Sacher-Masoch",
+    lifespan: "1836–1895"
   }
 ];
 
@@ -1430,6 +1438,103 @@ const WORKS = [
     tags: ["評論"],
     chars: 176863,
     modes: { jp: "texts/critiques_diverses_jp.txt", orig: "texts/critiques_diverses_fr.txt" }
+  },
+  {
+    id: "venus_im_pelz",
+    title: "毛皮を着たヴィーナス",
+    originalTitle: "Venus im Pelz",
+    authorId: "masoch",
+    countryId: "austria",
+    addedAt: "2026-12-11",
+    year: 1870,
+    tags: ["中編"],
+    chars: 92406,
+    modes: { jp: "texts/venus_im_pelz_jp.txt", orig: "texts/venus_im_pelz_de.txt" }
+  },
+  {
+    id: "vermaechtni_kains1",
+    title: "カインの遺産　第一巻",
+    originalTitle: "Das Vermächtniß Kains I",
+    authorId: "masoch",
+    countryId: "austria",
+    addedAt: "2026-12-11",
+    year: 1870,
+    yearLabel: "1878年版",
+    tags: ["短編集"],
+    chars: 158507,
+    modes: { jp: "texts/vermaechtni_kains1_jp.txt", orig: "texts/vermaechtni_kains1_de.txt" }
+  },
+  {
+    id: "galizische_geschichten",
+    title: "ガリツィア物語",
+    originalTitle: "Galizische Geschichten",
+    authorId: "masoch",
+    countryId: "austria",
+    addedAt: "2026-12-11",
+    year: 1877,
+    tags: ["短編集"],
+    chars: 100857,
+    modes: { jp: "texts/galizische_geschichten_jp.txt", orig: "texts/galizische_geschichten_de.txt" }
+  },
+  {
+    id: "judengeschichten",
+    title: "ユダヤ物語",
+    originalTitle: "Judengeschichten",
+    authorId: "masoch",
+    countryId: "austria",
+    addedAt: "2026-12-11",
+    year: 1878,
+    tags: ["短編集"],
+    chars: 46811,
+    modes: { jp: "texts/judengeschichten_jp.txt", orig: "texts/judengeschichten_de.txt" }
+  },
+  {
+    id: "liebesgeschichten",
+    title: "世紀ごとの恋物語",
+    originalTitle: "Liebesgeschichten aus verschiedenen Jahrhunderten",
+    authorId: "masoch",
+    countryId: "austria",
+    addedAt: "2026-12-11",
+    year: 1877,
+    tags: ["短編集"],
+    chars: 205138,
+    modes: { jp: "texts/liebesgeschichten_jp.txt", orig: "texts/liebesgeschichten_de.txt" }
+  },
+  {
+    id: "wiener_hofgeschichten",
+    title: "ウィーン宮廷物語",
+    originalTitle: "Wiener Hofgeschichten",
+    authorId: "masoch",
+    countryId: "austria",
+    addedAt: "2026-12-11",
+    year: 1877,
+    tags: ["短編集"],
+    chars: 175777,
+    modes: { jp: "texts/wiener_hofgeschichten_jp.txt", orig: "texts/wiener_hofgeschichten_de.txt" }
+  },
+  {
+    id: "russische_hofgeschichten",
+    title: "ロシア宮廷物語　第一・二巻",
+    originalTitle: "Russische Hofgeschichten I–II",
+    authorId: "masoch",
+    countryId: "austria",
+    addedAt: "2026-12-11",
+    year: 1877,
+    tags: ["短編集"],
+    chars: 200640,
+    modes: { jp: "texts/russische_hofgeschichten_jp.txt", orig: "texts/russische_hofgeschichten_de.txt" }
+  },
+  {
+    id: "paradies_dniester",
+    title: "ドニエストル河畔の楽園",
+    originalTitle: "Das Paradies am Dniester",
+    authorId: "masoch",
+    countryId: "austria",
+    addedAt: "2026-12-11",
+    year: 1882,
+    tags: ["中編"],
+    chars: 47593,
+    modes: { jp: "texts/paradies_dniester_jp.txt", orig: "texts/paradies_dniester_de.txt" }
   },
   {
     id: "florentine_sainte",

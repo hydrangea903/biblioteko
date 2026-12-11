@@ -57,6 +57,11 @@
       `<circle cx="24" cy="20" r="2.4"/><path d="M24 26 C23 32 25 38 23 44"/>` +
       `<path d="M23.5 36 C18 35 15 32 14 27"/><path d="M23.5 40 C28 39 31 36 32 31"/>`
     ),
+    ermine: svgWrap(
+      `<path d="M14 6 C14 20 16 32 24 42 C32 32 34 20 34 6 C29 9 19 9 14 6 Z"/>` +
+      `<path d="M19 14 l1.8 3.4 L19 20.8 L17.2 17.4 Z"/><path d="M28 18 l1.8 3.4 L28 24.8 L26.2 21.4 Z"/>` +
+      `<path d="M22.5 27 l1.8 3.4 L22.5 33.8 L20.7 30.4 Z"/>`
+    ),
     boat: svgWrap(
       `<path d="M24 6 V30"/><path d="M24 8 C30 14 33 20 33 27 L24 27"/><path d="M24 12 C19 17 16.5 22 16 27 L24 27"/>` +
       `<path d="M9 31 H39 L35 38 H14 Z"/><path d="M7 43 C11 40.5 15 40.5 19 43 C23 45.5 27 45.5 31 43 C35 40.5 39 40.5 42 42"/>`
@@ -73,7 +78,8 @@
     huysmans: { theme: "cathedral", motif: MOTIFS.arch },
     dannunzio: { theme: "laurus", motif: MOTIFS.laurel },
     baudelaire: { theme: "spleen", motif: MOTIFS.poppy },
-    rimbaud: { theme: "bateau", motif: MOTIFS.boat }
+    rimbaud: { theme: "bateau", motif: MOTIFS.boat },
+    masoch: { theme: "pelz", motif: MOTIFS.ermine }
   };
   const DEFAULT_THEME = { theme: "", motif: MOTIFS.fern };
   const themeOf = (authorId) => AUTHOR_THEMES[authorId] || DEFAULT_THEME;
