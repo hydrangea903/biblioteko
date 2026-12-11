@@ -314,13 +314,14 @@
       const bk = TIME_BUCKETS.find((b) => b.id === f.bucket);
       works = works.filter((w) => { const m = minutesOf(w); return m != null && bk.test(m); });
     }
-    const plainTitle = (w) => String(w.title || "").replace(/｜([^《]+)《[^》]*》/g, "$1").replace(/｜/g, "");
+    const TITLE_YOMI = {"une_vie": "おんなのいっしょう", "boule_de_suif": "しぼうのかたまり", "clair_de_lune": "げっこう", "fort_comme_la_mort": "しのように つよく", "la_revolte": "はんぎゃく", "nouveau_monde": "しんせかい", "premieres_poesies": "しょきししゅう", "musee_antiques": "こっとうはくぶつかん", "la_bas": "かなた", "la_cathedrale": "だいせいどう", "en_menage": "ふうふ", "en_rade": "ていはくち", "drageoir": "こうりょうばこ", "a_vau_leau": "ひょうりゅう", "certains": "あるひとびと", "sainte_lydwine": "せいリドヴィナ", "en_route": "きと", "vieilles_actrices": "ろうじょゆうたち", "il_piacere": "かいらく", "libro_vergini": "しょじょのしょ", "poema_paradisiaco": "らくえんのし", "de_tout": "なんでもや", "trois_eglises": "みっつのきょうかいとさんにんのプリミティフ", "trionfo_morte": "しのしょうり", "citta_morta": "しせるみやこ", "la_gloria": "えいこう", "ridicules_temps": "じだいのわらいもの", "fleurs_du_mal": "あくのはな", "paradis": "じんこうらくえん", "curiosites": "びてきちんき", "epaves": "ざんがい", "posthumes": "いこうしゅう", "saison_enfer": "じごくのきせつ", "dernieres_polemiques": "さいごのろんそう", "theatre_contemporain1": "げんだいえんげき だいいちかん", "theatre_contemporain2": "げんだいえんげき だいにかん", "theatre_contemporain3": "げんだいえんげき だいさんかん", "baudelaire_lettres": "しょかんしゅう", "rimbaud_lettres": "しょかんしゅう", "memoranda": "かくしょ", "litterature_etrangere": "さくひんとひとびと がいこくぶんがく", "litterature_epistolaire": "さくひんとひとびと しょかんぶんがく", "memoires_historiques": "さくひんとひとびと れきし ぶんがくかいそうろく", "journalistes_polemistes": "さくひんとひとびと ジャーナリストとろんそうか", "portraits_politiques": "さくひんとひとびと せいじ ぶんがくしょうぞう", "roman_contemporain": "さくひんとひとびと げんだいしょうせつ", "femmes_moralistes": "さくひんとひとびと じょせいとモラリスト", "poesie_poetes": "さくひんとひとびと しとしじん", "voyageurs_romanciers": "さくひんとひとびと りょこうしゃとしょうせつか", "critiques_diverses": "しゅじゅのひひょう", "venus_im_pelz": "けがわをきたヴィーナス", "liebesgeschichten": "せいきごとのこいものがたり", "ideale_zeit": "われらのじだいのりそう", "neuer_hiob": "あたらしいヨブ", "weiblicher_sultan": "おんなスルタン", "tagebuch_weltmann": "せけんじんのにっきから", "soziale_schattenbilder": "しゃかいの かげえ", "werth_kritik": "ひひょうのかちについて", "zur_ehre_gottes": "かみのえいこうのために", "wilde_poems": "ししゅう", "soul_of_man": "しゃかいしゅぎかのにんげんのたましい", "de_profundis": "ごくちゅうき", "ideal_husband": "りそうのおっと", "earnest": "まじめがかんじん"};
+    const yomiTitle = (w) => TITLE_YOMI[w.id] || String(w.title || "").replace(/｜[^《]+《([^》]*)》/g, "$1").replace(/｜/g, "");
     if (f.sort === "year") works.sort((a, b) => (a.year || 9999) - (b.year || 9999));
     else if (f.sort === "year-desc") works.sort((a, b) => (b.year || 0) - (a.year || 0));
-    else if (f.sort === "title") works.sort((a, b) => plainTitle(a).localeCompare(plainTitle(b), "ja"));
+    else if (f.sort === "title") works.sort((a, b) => yomiTitle(a).localeCompare(yomiTitle(b), "ja"));
     else if (f.sort === "author") works.sort((a, b) =>
       getAuthor(a.authorId).name.localeCompare(getAuthor(b.authorId).name, "ja") ||
-      plainTitle(a).localeCompare(plainTitle(b), "ja"));
+      yomiTitle(a).localeCompare(yomiTitle(b), "ja"));
     else if (f.sort === "short") works.sort((a, b) => (a.chars || Infinity) - (b.chars || Infinity));
     else if (f.sort === "long") works.sort((a, b) => (b.chars || 0) - (a.chars || 0));
     else works.sort((a, b) => (a.addedAt < b.addedAt ? 1 : -1));
