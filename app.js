@@ -314,7 +314,7 @@
       const bk = TIME_BUCKETS.find((b) => b.id === f.bucket);
       works = works.filter((w) => { const m = minutesOf(w); return m != null && bk.test(m); });
     }
-    const plainTitle = (w) => String(w.title || "").replace(/｜([^《]+)《[^》]*》/g, "$1");
+    const plainTitle = (w) => String(w.title || "").replace(/｜([^《]+)《[^》]*》/g, "$1").replace(/｜/g, "");
     if (f.sort === "year") works.sort((a, b) => (a.year || 9999) - (b.year || 9999));
     else if (f.sort === "year-desc") works.sort((a, b) => (b.year || 0) - (a.year || 0));
     else if (f.sort === "title") works.sort((a, b) => plainTitle(a).localeCompare(plainTitle(b), "ja"));

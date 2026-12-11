@@ -224,7 +224,7 @@ const WORKS = [
   },
   {
     id: "tribulat_bonhomet",
-    title: "｜トリビュラ・ボノメ",
+    title: "トリビュラ・ボノメ",
     originalTitle: "Tribulat Bonhomet",
     authorId: "villiers",
     countryId: "france",
@@ -1535,6 +1535,18 @@ const WORKS = [
     tags: ["中編"],
     chars: 47593,
     modes: { jp: "texts/paradies_dniester_jp.txt", orig: "texts/paradies_dniester_de.txt" }
+  },
+  {
+    id: "hasara_raba",
+    title: "ハサラ・ラバ",
+    originalTitle: "Hasara Raba",
+    authorId: "masoch",
+    countryId: "austria",
+    addedAt: "2026-12-11",
+    year: 1882,
+    tags: ["長編"],
+    chars: 99609,
+    modes: { jp: "texts/hasara_raba_jp.txt", orig: "texts/hasara_raba_de.txt" }
   },
   {
     id: "florentine_sainte",
