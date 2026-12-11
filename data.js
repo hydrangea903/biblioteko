@@ -85,6 +85,13 @@ const AUTHORS = [
     name: "ホフマン",
     origName: "E. T. A. Hoffmann",
     lifespan: "1776–1822"
+  },
+  {
+    id: "gogol",
+    countryId: "russia",
+    name: "ゴーゴリ",
+    origName: "Nikolai Gogol",
+    lifespan: "1809–1852"
   }
 ];
 
@@ -1980,6 +1987,79 @@ const WORKS = [
     tags: ["伝記・書簡"],
     chars: 450437,
     modes: { jp: "texts/hoffmann_leben_jp.txt", orig: "texts/hoffmann_leben_de.txt" }
+  },
+  {
+    id: "mirgorod",
+    title: "ミルゴロド",
+    originalTitle: "Миргород",
+    authorId: "gogol",
+    countryId: "russia",
+    addedAt: "2026-12-11",
+    year: 1835,
+    tags: ["短編集"],
+    chars: 172455,
+    modes: { jp: "texts/mirgorod_jp.txt", orig: "texts/mirgorod_ru.txt" }
+  },
+  {
+    id: "gogol_sochineniya1",
+    title: "ゴーゴリ著作集　第一巻",
+    originalTitle: "Сочинения Н. В. Гоголя. Том первый",
+    authorId: "gogol",
+    countryId: "russia",
+    addedAt: "2026-12-11",
+    year: 1896,
+    tags: ["著作集"],
+    chars: 373990,
+    modes: { jp: "texts/gogol_sochineniya1_jp.txt", orig: "texts/gogol_sochineniya1_ru.txt" }
+  },
+  {
+    id: "gogol_sochineniya2",
+    title: "ゴーゴリ著作集　第二巻",
+    originalTitle: "Сочинения Н. В. Гоголя. Том второй",
+    authorId: "gogol",
+    countryId: "russia",
+    addedAt: "2026-12-11",
+    year: 1889,
+    tags: ["著作集"],
+    chars: 818793,
+    modes: { jp: "texts/gogol_sochineniya2_jp.txt", orig: "texts/gogol_sochineniya2_ru.txt" }
+  },
+  {
+    id: "gogol_sochineniya4",
+    title: "ゴーゴリ著作集　第四巻",
+    originalTitle: "Сочинения Н. В. Гоголя. Том четвёртый",
+    authorId: "gogol",
+    countryId: "russia",
+    addedAt: "2026-12-11",
+    year: 1896,
+    tags: ["著作集"],
+    chars: 522206,
+    modes: { jp: "texts/gogol_sochineniya4_jp.txt", orig: "texts/gogol_sochineniya4_ru.txt" }
+  },
+  {
+    id: "gogol_sochineniya5",
+    title: "ゴーゴリ著作集　第五巻",
+    originalTitle: "Сочинения Н. В. Гоголя. Том пятый",
+    authorId: "gogol",
+    countryId: "russia",
+    addedAt: "2026-12-11",
+    year: 1896,
+    tags: ["著作集"],
+    chars: 346453,
+    modes: { jp: "texts/gogol_sochineniya5_jp.txt", orig: "texts/gogol_sochineniya5_ru.txt" }
+  },
+  {
+    id: "dikanka",
+    title: "ディカーニカ近郷夜話",
+    originalTitle: "Вечера на хуторе близ Диканьки",
+    authorId: "gogol",
+    countryId: "russia",
+    addedAt: "2026-12-11",
+    year: 1832,
+    yearLabel: "1831–32年",
+    tags: ["短編集"],
+    chars: 199204,
+    modes: { jp: "texts/dikanka_jp.txt", orig: "texts/dikanka_ru.txt" }
   },
   {
     id: "florentine_sainte",
