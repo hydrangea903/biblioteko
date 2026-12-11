@@ -1970,6 +1970,18 @@ const WORKS = [
     modes: { jp: "texts/letzten_erzaehlungen_jp.txt", orig: "texts/letzten_erzaehlungen_de.txt" }
   },
   {
+    id: "hoffmann_leben",
+    title: "ホフマンの生涯と遺稿",
+    originalTitle: "E.T.A. Hoffmanns Leben und Nachlass",
+    authorId: "hoffmann",
+    countryId: "germany",
+    addedAt: "2026-12-11",
+    year: 1839,
+    tags: ["伝記・書簡"],
+    chars: 450437,
+    modes: { jp: "texts/hoffmann_leben_jp.txt", orig: "texts/hoffmann_leben_de.txt" }
+  },
+  {
     id: "florentine_sainte",
     title: "フローレンスの悲劇／聖娼婦",
     originalTitle: "A Florentine Tragedy / La Sainte Courtisane",
