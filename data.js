@@ -2062,6 +2062,58 @@ const WORKS = [
     modes: { jp: "texts/dikanka_jp.txt", orig: "texts/dikanka_ru.txt" }
   },
   {
+    id: "gogol_pisma1",
+    title: "ゴーゴリ書簡集　第一巻",
+    originalTitle: "Письма Н. В. Гоголя. Том первый",
+    authorId: "gogol",
+    countryId: "russia",
+    addedAt: "2026-12-12",
+    year: 1901,
+    yearLabel: "1820–39年書簡",
+    tags: ["書簡"],
+    chars: 664268,
+    modes: { jp: "texts/gogol_pisma1_jp.txt", orig: "texts/gogol_pisma1_ru.txt" }
+  },
+  {
+    id: "gogol_pisma2",
+    title: "ゴーゴリ書簡集　第二巻",
+    originalTitle: "Письма Н. В. Гоголя. Том второй",
+    authorId: "gogol",
+    countryId: "russia",
+    addedAt: "2026-12-12",
+    year: 1901,
+    yearLabel: "1839–44年書簡",
+    tags: ["書簡"],
+    chars: 644976,
+    modes: { jp: "texts/gogol_pisma2_jp.txt", orig: "texts/gogol_pisma2_ru.txt" }
+  },
+  {
+    id: "gogol_pisma3",
+    title: "ゴーゴリ書簡集　第三巻",
+    originalTitle: "Письма Н. В. Гоголя. Том третий",
+    authorId: "gogol",
+    countryId: "russia",
+    addedAt: "2026-12-12",
+    year: 1901,
+    yearLabel: "1845–47年書簡",
+    tags: ["書簡"],
+    chars: 546707,
+    modes: { jp: "texts/gogol_pisma3_jp.txt", orig: "texts/gogol_pisma3_ru.txt" }
+  },
+  {
+    id: "gogol_pisma4",
+    title: "ゴーゴリ書簡集　第四巻",
+    originalTitle: "Письма Н. В. Гоголя. Том четвёртый",
+    authorId: "gogol",
+    countryId: "russia",
+    addedAt: "2026-12-12",
+    year: 1901,
+    yearLabel: "1847–52年書簡",
+    tags: ["書簡"],
+    chars: 596322,
+    modes: { jp: "texts/gogol_pisma4_jp.txt", orig: "texts/gogol_pisma4_ru.txt" }
+  },
+  {
     id: "florentine_sainte",
     title: "フローレンスの悲劇／聖娼婦",
     originalTitle: "A Florentine Tragedy / La Sainte Courtisane",
