@@ -2702,6 +2702,66 @@ const WORKS = [
     modes: { jp: "texts/vice_errant_jp.txt", orig: "texts/vice_errant_fr.txt" }
   },
   {
+    id: "temps_betes",
+    title: "獣が話していた頃",
+    originalTitle: "Du temps que les bêtes parlaient",
+    authorId: "lorrain",
+    countryId: "france",
+    addedAt: "2026-12-12",
+    year: 1911,
+    tags: ["短編集"],
+    chars: 133857,
+    modes: { jp: "texts/temps_betes_jp.txt", orig: "texts/temps_betes_fr.txt" }
+  },
+  {
+    id: "monsieur_phocas",
+    title: "フォカス氏",
+    originalTitle: "Monsieur de Phocas",
+    authorId: "lorrain",
+    countryId: "france",
+    addedAt: "2026-12-12",
+    year: 1901,
+    tags: ["長編"],
+    chars: 169201,
+    modes: { jp: "texts/monsieur_phocas_jp.txt", orig: "texts/monsieur_phocas_fr.txt" }
+  },
+  {
+    id: "poussieres_paris",
+    title: "パリの塵",
+    originalTitle: "Poussières de Paris",
+    authorId: "lorrain",
+    countryId: "france",
+    addedAt: "2026-12-12",
+    year: 1902,
+    tags: ["日記"],
+    chars: 270883,
+    modes: { jp: "texts/poussieres_paris_jp.txt", orig: "texts/poussieres_paris_fr.txt" }
+  },
+  {
+    id: "propos_ames",
+    title: "素朴な魂の言葉",
+    originalTitle: "Propos d'âmes simples",
+    authorId: "lorrain",
+    countryId: "france",
+    addedAt: "2026-12-12",
+    year: 1904,
+    tags: ["短編集"],
+    chars: 143183,
+    modes: { jp: "texts/propos_ames_jp.txt", orig: "texts/propos_ames_fr.txt" }
+  },
+  {
+    id: "maison_philibert",
+    title: "フィリベール館",
+    originalTitle: "La Maison Philibert",
+    authorId: "lorrain",
+    countryId: "france",
+    addedAt: "2026-12-12",
+    year: 1904,
+    tags: ["長編"],
+    chars: 201058,
+    modes: { jp: "texts/maison_philibert_jp.txt", orig: "texts/maison_philibert_fr.txt" }
+  },
+  {
     id: "florentine_sainte",
     title: "フローレンスの悲劇／聖娼婦",
     originalTitle: "A Florentine Tragedy / La Sainte Courtisane",
