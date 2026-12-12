@@ -2150,6 +2150,43 @@ const WORKS = [
     modes: { jp: "texts/gogol_zapiski2_jp.txt", orig: "texts/gogol_zapiski2_ru.txt" }
   },
   {
+    id: "polemiques_hier",
+    title: "昨日の論争",
+    originalTitle: "Polémiques d'hier",
+    authorId: "barbey",
+    countryId: "france",
+    addedAt: "2026-12-12",
+    year: 1889,
+    tags: ["評論"],
+    chars: 143822,
+    modes: { jp: "texts/polemiques_hier_jp.txt", orig: "texts/polemiques_hier_fr.txt" }
+  },
+  {
+    id: "deuxieme_memorandum",
+    title: "第二覚書",
+    originalTitle: "Deuxième mémorandum",
+    authorId: "barbey",
+    countryId: "france",
+    addedAt: "2026-12-12",
+    year: 1906,
+    yearLabel: "1838–39年・1864年日記",
+    tags: ["日記"],
+    chars: 143128,
+    modes: { jp: "texts/deuxieme_memorandum_jp.txt", orig: "texts/deuxieme_memorandum_fr.txt" }
+  },
+  {
+    id: "pensees_detachees",
+    title: "断想／女性についての断片",
+    originalTitle: "Pensées détachées. Fragments sur les Femmes",
+    authorId: "barbey",
+    countryId: "france",
+    addedAt: "2026-12-12",
+    year: 1889,
+    tags: ["随筆"],
+    chars: 19489,
+    modes: { jp: "texts/pensees_detachees_jp.txt", orig: "texts/pensees_detachees_fr.txt" }
+  },
+  {
     id: "florentine_sainte",
     title: "フローレンスの悲劇／聖娼婦",
     originalTitle: "A Florentine Tragedy / La Sainte Courtisane",
