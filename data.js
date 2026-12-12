@@ -113,6 +113,13 @@ const AUTHORS = [
     name: "ダウスン",
     origName: "Ernest Dowson",
     lifespan: "1867–1900"
+  },
+  {
+    id: "schwob",
+    countryId: "france",
+    name: "シュウォッブ",
+    origName: "Marcel Schwob",
+    lifespan: "1867–1905"
   }
 ];
 
@@ -2362,6 +2369,126 @@ const WORKS = [
     tags: ["長編"],
     chars: 254847,
     modes: { jp: "texts/adrian_rome_jp.txt", orig: "texts/adrian_rome_en.txt" }
+  },
+  {
+    id: "coeur_double",
+    title: "二重の心",
+    originalTitle: "Cœur double",
+    authorId: "schwob",
+    countryId: "france",
+    addedAt: "2026-12-12",
+    year: 1891,
+    tags: ["短編集"],
+    chars: 138937,
+    modes: { jp: "texts/coeur_double_jp.txt", orig: "texts/coeur_double_fr.txt" }
+  },
+  {
+    id: "roi_masque_or",
+    title: "黄金仮面の王",
+    originalTitle: "Le Roi au masque d'or",
+    authorId: "schwob",
+    countryId: "france",
+    addedAt: "2026-12-12",
+    year: 1892,
+    tags: ["短編集"],
+    chars: 78113,
+    modes: { jp: "texts/roi_masque_or_jp.txt", orig: "texts/roi_masque_or_fr.txt" }
+  },
+  {
+    id: "mimes",
+    title: "ミーム",
+    originalTitle: "Mimes avec un prologue et un épilogue",
+    authorId: "schwob",
+    countryId: "france",
+    addedAt: "2026-12-12",
+    year: 1894,
+    tags: ["散文詩"],
+    chars: 18441,
+    modes: { jp: "texts/mimes_jp.txt", orig: "texts/mimes_fr.txt" }
+  },
+  {
+    id: "livre_monelle",
+    title: "モネルの書",
+    originalTitle: "Le Livre de Monelle",
+    authorId: "schwob",
+    countryId: "france",
+    addedAt: "2026-12-12",
+    year: 1894,
+    tags: ["散文詩"],
+    chars: 49951,
+    modes: { jp: "texts/livre_monelle_jp.txt", orig: "texts/livre_monelle_fr.txt" }
+  },
+  {
+    id: "croisade_enfants",
+    title: "子供の十字軍",
+    originalTitle: "La Croisade des enfants",
+    authorId: "schwob",
+    countryId: "france",
+    addedAt: "2026-12-12",
+    year: 1896,
+    tags: ["短編集"],
+    chars: 13303,
+    modes: { jp: "texts/croisade_enfants_jp.txt", orig: "texts/croisade_enfants_fr.txt" }
+  },
+  {
+    id: "vies_imaginaires",
+    title: "想像上の伝記",
+    originalTitle: "Vies imaginaires",
+    authorId: "schwob",
+    countryId: "france",
+    addedAt: "2026-12-12",
+    year: 1896,
+    tags: ["短編集"],
+    chars: 71461,
+    modes: { jp: "texts/vies_imaginaires_jp.txt", orig: "texts/vies_imaginaires_fr.txt" }
+  },
+  {
+    id: "spicilege",
+    title: "拾穂集",
+    originalTitle: "Spicilège",
+    authorId: "schwob",
+    countryId: "france",
+    addedAt: "2026-12-12",
+    year: 1896,
+    tags: ["評論"],
+    chars: 131560,
+    modes: { jp: "texts/spicilege_jp.txt", orig: "texts/spicilege_fr.txt" }
+  },
+  {
+    id: "etoile_bois",
+    title: "木の星",
+    originalTitle: "L'Étoile de bois",
+    authorId: "schwob",
+    countryId: "france",
+    addedAt: "2026-12-12",
+    year: 1897,
+    tags: ["短編"],
+    chars: 11932,
+    modes: { jp: "texts/etoile_bois_jp.txt", orig: "texts/etoile_bois_fr.txt" }
+  },
+  {
+    id: "moeurs_diurnales",
+    title: "日刊紙族の風俗",
+    originalTitle: "Mœurs des Diurnales: Traité de Journalisme",
+    authorId: "schwob",
+    countryId: "france",
+    addedAt: "2026-12-12",
+    year: 1903,
+    tags: ["評論"],
+    chars: 86369,
+    modes: { jp: "texts/moeurs_diurnales_jp.txt", orig: "texts/moeurs_diurnales_fr.txt" }
+  },
+  {
+    id: "francois_villon",
+    title: "フランソワ・ヴィヨン",
+    originalTitle: "François Villon: Rédactions et notes",
+    authorId: "schwob",
+    countryId: "france",
+    addedAt: "2026-12-12",
+    year: 1912,
+    tags: ["評論"],
+    chars: 109003,
+    modes: { jp: "texts/francois_villon_jp.txt", orig: "texts/francois_villon_fr.txt" }
   },
   {
     id: "florentine_sainte",
