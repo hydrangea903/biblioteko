@@ -2114,6 +2114,42 @@ const WORKS = [
     modes: { jp: "texts/gogol_pisma4_jp.txt", orig: "texts/gogol_pisma4_ru.txt" }
   },
   {
+    id: "gogol_opyt",
+    title: "ゴーゴリ伝試論",
+    originalTitle: "Опыт биографии Н. В. Гоголя",
+    authorId: "gogol",
+    countryId: "russia",
+    addedAt: "2026-12-12",
+    year: 1854,
+    tags: ["伝記"],
+    chars: 194388,
+    modes: { jp: "texts/gogol_opyt_jp.txt", orig: "texts/gogol_opyt_ru.txt" }
+  },
+  {
+    id: "gogol_zapiski1",
+    title: "ゴーゴリの生涯についての覚書　第一巻",
+    originalTitle: "Записки о жизни Николая Васильевича Гоголя. Том первый",
+    authorId: "gogol",
+    countryId: "russia",
+    addedAt: "2026-12-12",
+    year: 1856,
+    tags: ["伝記"],
+    chars: 326965,
+    modes: { jp: "texts/gogol_zapiski1_jp.txt", orig: "texts/gogol_zapiski1_ru.txt" }
+  },
+  {
+    id: "gogol_zapiski2",
+    title: "ゴーゴリの生涯についての覚書　第二巻",
+    originalTitle: "Записки о жизни Николая Васильевича Гоголя. Том второй",
+    authorId: "gogol",
+    countryId: "russia",
+    addedAt: "2026-12-12",
+    year: 1856,
+    tags: ["伝記"],
+    chars: 272202,
+    modes: { jp: "texts/gogol_zapiski2_jp.txt", orig: "texts/gogol_zapiski2_ru.txt" }
+  },
+  {
     id: "florentine_sainte",
     title: "フローレンスの悲劇／聖娼婦",
     originalTitle: "A Florentine Tragedy / La Sainte Courtisane",
