@@ -106,6 +106,13 @@ const AUTHORS = [
     name: "ロセッティ",
     origName: "Dante Gabriel Rossetti",
     lifespan: "1828–1882"
+  },
+  {
+    id: "dowson",
+    countryId: "uk",
+    name: "ダウスン",
+    origName: "Ernest Dowson",
+    lifespan: "1867–1900"
   }
 ];
 
@@ -2307,6 +2314,54 @@ const WORKS = [
     tags: ["書簡"],
     chars: 199992,
     modes: { jp: "texts/letters_allingham_jp.txt", orig: "texts/letters_allingham_en.txt" }
+  },
+  {
+    id: "dowson_poems",
+    title: "詩集",
+    originalTitle: "The Poems of Ernest Dowson",
+    authorId: "dowson",
+    countryId: "uk",
+    addedAt: "2026-12-12",
+    year: 1906,
+    tags: ["詩"],
+    chars: 53021,
+    modes: { jp: "texts/dowson_poems_jp.txt", orig: "texts/dowson_poems_en.txt" }
+  },
+  {
+    id: "dilemmas",
+    title: "ジレンマ",
+    originalTitle: "Dilemmas: Stories and Studies in Sentiment",
+    authorId: "dowson",
+    countryId: "uk",
+    addedAt: "2026-12-12",
+    year: 1895,
+    tags: ["短編集"],
+    chars: 65829,
+    modes: { jp: "texts/dilemmas_jp.txt", orig: "texts/dilemmas_en.txt" }
+  },
+  {
+    id: "comedy_masks",
+    title: "仮面の喜劇",
+    originalTitle: "A Comedy of Masks",
+    authorId: "dowson",
+    countryId: "uk",
+    addedAt: "2026-12-12",
+    year: 1893,
+    tags: ["長編"],
+    chars: 229017,
+    modes: { jp: "texts/comedy_masks_jp.txt", orig: "texts/comedy_masks_en.txt" }
+  },
+  {
+    id: "adrian_rome",
+    title: "エイドリアン・ローム",
+    originalTitle: "Adrian Rome",
+    authorId: "dowson",
+    countryId: "uk",
+    addedAt: "2026-12-12",
+    year: 1899,
+    tags: ["長編"],
+    chars: 254847,
+    modes: { jp: "texts/adrian_rome_jp.txt", orig: "texts/adrian_rome_en.txt" }
   },
   {
     id: "florentine_sainte",

@@ -38,6 +38,7 @@
 [data-theme="steppe"] { --acc: #7a5c1e; --acc-ink: #54400f; --acc-bg: #f0e8d2; --acc-line: #cbb98a; }
 [data-theme="ink"] { --acc: #1c1c1e; --acc-ink: #0d0d0f; --acc-bg: #e9e9e4; --acc-line: #a9a9a2; }
 [data-theme="damozel"] { --acc: #8a3b4a; --acc-ink: #5e2631; --acc-bg: #f2e4e0; --acc-line: #d3aca4; }
+[data-theme="cynara"] { --acc: #6a5a7a; --acc-ink: #463a54; --acc-bg: #eae6ef; --acc-line: #bfb3cc; }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
 
