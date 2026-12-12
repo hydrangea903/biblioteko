@@ -120,6 +120,13 @@ const AUTHORS = [
     name: "シュウォッブ",
     origName: "Marcel Schwob",
     lifespan: "1867–1905"
+  },
+  {
+    id: "lorrain",
+    countryId: "france",
+    name: "ロラン",
+    origName: "Jean Lorrain",
+    lifespan: "1855–1906"
   }
 ];
 
@@ -2489,6 +2496,114 @@ const WORKS = [
     tags: ["評論"],
     chars: 109003,
     modes: { jp: "texts/francois_villon_jp.txt", orig: "texts/francois_villon_fr.txt" }
+  },
+  {
+    id: "sang_dieux",
+    title: "神々の血",
+    originalTitle: "Le Sang des dieux",
+    authorId: "lorrain",
+    countryId: "france",
+    addedAt: "2026-12-12",
+    year: 1882,
+    tags: ["詩集"],
+    chars: 43565,
+    modes: { jp: "texts/sang_dieux_jp.txt", orig: "texts/sang_dieux_fr.txt" }
+  },
+  {
+    id: "modernites",
+    title: "近代性",
+    originalTitle: "Modernités",
+    authorId: "lorrain",
+    countryId: "france",
+    addedAt: "2026-12-12",
+    year: 1885,
+    tags: ["詩集"],
+    chars: 25760,
+    modes: { jp: "texts/modernites_jp.txt", orig: "texts/modernites_fr.txt" }
+  },
+  {
+    id: "tres_russe",
+    title: "とてもロシア風",
+    originalTitle: "Très russe",
+    authorId: "lorrain",
+    countryId: "france",
+    addedAt: "2026-12-12",
+    year: 1886,
+    tags: ["短編集"],
+    chars: 105210,
+    modes: { jp: "texts/tres_russe_jp.txt", orig: "texts/tres_russe_fr.txt" }
+  },
+  {
+    id: "griseries",
+    title: "陶酔",
+    originalTitle: "Les Griseries",
+    authorId: "lorrain",
+    countryId: "france",
+    addedAt: "2026-12-12",
+    year: 1887,
+    tags: ["詩集"],
+    chars: 16896,
+    modes: { jp: "texts/griseries_jp.txt", orig: "texts/griseries_fr.txt" }
+  },
+  {
+    id: "dans_oratoire",
+    title: "礼拝堂にて",
+    originalTitle: "Dans l'oratoire",
+    authorId: "lorrain",
+    countryId: "france",
+    addedAt: "2026-12-12",
+    year: 1888,
+    tags: ["評論"],
+    chars: 98440,
+    modes: { jp: "texts/dans_oratoire_jp.txt", orig: "texts/dans_oratoire_fr.txt" }
+  },
+  {
+    id: "buveurs_ames",
+    title: "魂を飲む者たち",
+    originalTitle: "Buveurs d'âmes",
+    authorId: "lorrain",
+    countryId: "france",
+    addedAt: "2026-12-12",
+    year: 1893,
+    tags: ["短編集"],
+    chars: 124281,
+    modes: { jp: "texts/buveurs_ames_jp.txt", orig: "texts/buveurs_ames_fr.txt" }
+  },
+  {
+    id: "yanthis",
+    title: "ヤンティス",
+    originalTitle: "Yanthis",
+    authorId: "lorrain",
+    countryId: "france",
+    addedAt: "2026-12-12",
+    year: 1894,
+    tags: ["戯曲"],
+    chars: 33890,
+    modes: { jp: "texts/yanthis_jp.txt", orig: "texts/yanthis_fr.txt" }
+  },
+  {
+    id: "sensations_souvenirs",
+    title: "感覚と思い出",
+    originalTitle: "Sensations et souvenirs",
+    authorId: "lorrain",
+    countryId: "france",
+    addedAt: "2026-12-12",
+    year: 1895,
+    tags: ["短編集"],
+    chars: 152450,
+    modes: { jp: "texts/sensations_souvenirs_jp.txt", orig: "texts/sensations_souvenirs_fr.txt" }
+  },
+  {
+    id: "demoniaque",
+    title: "憑かれた者",
+    originalTitle: "Un démoniaque — Espagnes — Histoires du bord de l'eau",
+    authorId: "lorrain",
+    countryId: "france",
+    addedAt: "2026-12-12",
+    year: 1895,
+    tags: ["短編集"],
+    chars: 105474,
+    modes: { jp: "texts/demoniaque_jp.txt", orig: "texts/demoniaque_fr.txt" }
   },
   {
     id: "florentine_sainte",
