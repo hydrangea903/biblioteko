@@ -92,6 +92,13 @@ const AUTHORS = [
     name: "ゴーゴリ",
     origName: "Nikolai Gogol",
     lifespan: "1809–1852"
+  },
+  {
+    id: "beardsley",
+    countryId: "uk",
+    name: "ビアズリー",
+    origName: "Aubrey Beardsley",
+    lifespan: "1872–1898"
   }
 ];
 
@@ -2185,6 +2192,42 @@ const WORKS = [
     tags: ["随筆"],
     chars: 19489,
     modes: { jp: "texts/pensees_detachees_jp.txt", orig: "texts/pensees_detachees_fr.txt" }
+  },
+  {
+    id: "under_the_hill",
+    title: "丘の下／散文と韻文のエッセイ",
+    originalTitle: "Under the Hill and Other Essays in Prose and Verse",
+    authorId: "beardsley",
+    countryId: "uk",
+    addedAt: "2026-12-12",
+    year: 1904,
+    tags: ["小説・詩"],
+    chars: 24158,
+    modes: { jp: "texts/under_the_hill_jp.txt", orig: "texts/under_the_hill_en.txt" }
+  },
+  {
+    id: "venus_tannhauser",
+    title: "ヴィーナスとタンホイザーの物語",
+    originalTitle: "The Story of Venus and Tannhäuser",
+    authorId: "beardsley",
+    countryId: "uk",
+    addedAt: "2026-12-12",
+    year: 1907,
+    tags: ["小説"],
+    chars: 27591,
+    modes: { jp: "texts/venus_tannhauser_jp.txt", orig: "texts/venus_tannhauser_en.txt" }
+  },
+  {
+    id: "beardsley_last_letters",
+    title: "最後の書簡",
+    originalTitle: "Last Letters of Aubrey Beardsley",
+    authorId: "beardsley",
+    countryId: "uk",
+    addedAt: "2026-12-12",
+    year: 1904,
+    tags: ["書簡"],
+    chars: 79622,
+    modes: { jp: "texts/beardsley_last_letters_jp.txt", orig: "texts/beardsley_last_letters_en.txt" }
   },
   {
     id: "florentine_sainte",
