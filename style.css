@@ -37,6 +37,7 @@
 [data-theme="nacht"] { --acc: #2e3560; --acc-ink: #1c2142; --acc-bg: #e4e6f0; --acc-line: #a8aec9; }
 [data-theme="steppe"] { --acc: #7a5c1e; --acc-ink: #54400f; --acc-bg: #f0e8d2; --acc-line: #cbb98a; }
 [data-theme="ink"] { --acc: #1c1c1e; --acc-ink: #0d0d0f; --acc-bg: #e9e9e4; --acc-line: #a9a9a2; }
+[data-theme="damozel"] { --acc: #8a3b4a; --acc-ink: #5e2631; --acc-bg: #f2e4e0; --acc-line: #d3aca4; }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
 

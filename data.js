@@ -99,6 +99,13 @@ const AUTHORS = [
     name: "ビアズリー",
     origName: "Aubrey Beardsley",
     lifespan: "1872–1898"
+  },
+  {
+    id: "rossetti",
+    countryId: "uk",
+    name: "ロセッティ",
+    origName: "Dante Gabriel Rossetti",
+    lifespan: "1828–1882"
   }
 ];
 
@@ -2228,6 +2235,78 @@ const WORKS = [
     tags: ["書簡"],
     chars: 79622,
     modes: { jp: "texts/beardsley_last_letters_jp.txt", orig: "texts/beardsley_last_letters_en.txt" }
+  },
+  {
+    id: "rossetti_poems",
+    title: "詩集",
+    originalTitle: "Poems",
+    authorId: "rossetti",
+    countryId: "uk",
+    addedAt: "2026-12-12",
+    year: 1870,
+    tags: ["詩"],
+    chars: 94216,
+    modes: { jp: "texts/rossetti_poems_jp.txt", orig: "texts/rossetti_poems_en.txt" }
+  },
+  {
+    id: "ballads_sonnets",
+    title: "バラードとソネット",
+    originalTitle: "Ballads and Sonnets",
+    authorId: "rossetti",
+    countryId: "uk",
+    addedAt: "2026-12-12",
+    year: 1881,
+    tags: ["詩"],
+    chars: 81372,
+    modes: { jp: "texts/ballads_sonnets_jp.txt", orig: "texts/ballads_sonnets_en.txt" }
+  },
+  {
+    id: "dante_circle",
+    title: "ダンテとその円環",
+    originalTitle: "Dante and His Circle",
+    authorId: "rossetti",
+    countryId: "uk",
+    addedAt: "2026-12-12",
+    year: 1874,
+    tags: ["詩・翻訳"],
+    chars: 235872,
+    modes: { jp: "texts/dante_circle_jp.txt", orig: "texts/dante_circle_en.txt" }
+  },
+  {
+    id: "rossetti_family1",
+    title: "家族書簡と回想 第一巻",
+    originalTitle: "Dante Gabriel Rossetti: His Family-Letters with a Memoir, Vol. I",
+    authorId: "rossetti",
+    countryId: "uk",
+    addedAt: "2026-12-12",
+    year: 1895,
+    tags: ["伝記"],
+    chars: 433986,
+    modes: { jp: "texts/rossetti_family1_jp.txt", orig: "texts/rossetti_family1_en.txt" }
+  },
+  {
+    id: "rossetti_family2",
+    title: "家族書簡と回想 第二巻",
+    originalTitle: "Dante Gabriel Rossetti: His Family-Letters with a Memoir, Vol. II",
+    authorId: "rossetti",
+    countryId: "uk",
+    addedAt: "2026-12-12",
+    year: 1895,
+    tags: ["伝記", "書簡"],
+    chars: 390380,
+    modes: { jp: "texts/rossetti_family2_jp.txt", orig: "texts/rossetti_family2_en.txt" }
+  },
+  {
+    id: "letters_allingham",
+    title: "アリンガム宛書簡",
+    originalTitle: "Letters of Dante Gabriel Rossetti to William Allingham, 1854–1870",
+    authorId: "rossetti",
+    countryId: "uk",
+    addedAt: "2026-12-12",
+    year: 1897,
+    tags: ["書簡"],
+    chars: 199992,
+    modes: { jp: "texts/letters_allingham_jp.txt", orig: "texts/letters_allingham_en.txt" }
   },
   {
     id: "florentine_sainte",

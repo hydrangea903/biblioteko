@@ -77,6 +77,10 @@
       `<path d="M24 30 C18 28 13 22 12 14"/><path d="M24 30 C30 28 35 22 36 14"/>` +
       `<circle cx="12" cy="11" r="2.4"/><circle cx="36" cy="11" r="2.4"/>`
     ),
+    lily: svgWrap(
+      `<path d="M24 44 C24 34 24 26 24 18"/><path d="M24 18 C19 13 15 8 15 3 C20 5 24 10 24 18 Z"/><path d="M24 18 C29 13 33 8 33 3 C28 5 24 10 24 18 Z"/>` +
+      `<path d="M24 18 C24 11 24 5 24 2"/><path d="M24 34 C19 33 15 30 13 25 C18 26 22 29 24 34 Z"/><path d="M24 38 C29 37 33 34 35 29 C30 30 26 33 24 38 Z"/>`
+    ),
     boat: svgWrap(
       `<path d="M24 6 V30"/><path d="M24 8 C30 14 33 20 33 27 L24 27"/><path d="M24 12 C19 17 16.5 22 16 27 L24 27"/>` +
       `<path d="M9 31 H39 L35 38 H14 Z"/><path d="M7 43 C11 40.5 15 40.5 19 43 C23 45.5 27 45.5 31 43 C35 40.5 39 40.5 42 42"/>`
@@ -97,7 +101,8 @@
     masoch: { theme: "pelz", motif: MOTIFS.ermine },
     hoffmann: { theme: "nacht", motif: MOTIFS.eye },
     gogol: { theme: "steppe", motif: MOTIFS.wheat },
-    beardsley: { theme: "ink", motif: MOTIFS.peacock }
+    beardsley: { theme: "ink", motif: MOTIFS.peacock },
+    rossetti: { theme: "damozel", motif: MOTIFS.lily }
   };
   const DEFAULT_THEME = { theme: "", motif: MOTIFS.fern };
   const themeOf = (authorId) => AUTHOR_THEMES[authorId] || DEFAULT_THEME;
