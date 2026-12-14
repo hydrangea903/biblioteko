@@ -42,6 +42,7 @@
 [data-theme="masque"] { --acc: #8a6a1e; --acc-ink: #5e4710; --acc-bg: #f0e8d0; --acc-line: #cdb87e; }
 [data-theme="phocas"] { --acc: #3f6b4a; --acc-ink: #28462f; --acc-bg: #e6efe4; --acc-line: #aec7ae; }
 [data-theme="thalassa"] { --acc: #1e5a66; --acc-ink: #123a42; --acc-bg: #e0ecec; --acc-line: #9dbec2; }
+[data-theme="faune"] { --acc: #6b3a4f; --acc-ink: #422334; --acc-bg: #efe3e8; --acc-line: #c09aab; }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
 
