@@ -127,6 +127,10 @@
     bolt: svgWrap(
       `<path d="M27 4 L13 27 H22 L19 44 L35 19 H26 Z"/>` +
       `<path d="M8 12 C11 9 15 8 18 10 M30 38 C33 41 37 42 40 40"/>`
+    ),
+    cameo: svgWrap(
+      `<ellipse cx="24" cy="24" rx="13" ry="18"/><ellipse cx="24" cy="24" rx="9.5" ry="14"/>` +
+      `<path d="M28 14 C23 14 20 18 20 22 C20 24 21 25 20 27 L23 28 C22 31 24 34 28 34"/>`
     )
   };
 
@@ -153,7 +157,8 @@
     gourmont: { theme: "faune", motif: MOTIFS.faun },
     mirbeau: { theme: "jardin", motif: MOTIFS.iris },
     rachilde: { theme: "venus", motif: MOTIFS.cat },
-    mary_shelley: { theme: "storm", motif: MOTIFS.bolt }
+    mary_shelley: { theme: "storm", motif: MOTIFS.bolt },
+    gautier: { theme: "email", motif: MOTIFS.cameo }
   };
   const DEFAULT_THEME = { theme: "", motif: MOTIFS.fern };
   const themeOf = (authorId) => AUTHOR_THEMES[authorId] || DEFAULT_THEME;
@@ -394,7 +399,33 @@
   "tales_stories": "ものがたりとたんぺん",
   "lives_france": "ふらんすぶんじんでん",
   "on_ghosts": "ゆうれいについて",
-  "mary_shelley_rossetti": "しぇりーふじんでん"};
+  "mary_shelley_rossetti": "しぇりーふじんでん",
+  "romans_contes": "しょうせつとものがたり",
+  "nouvelles_gautier": "たんぺんしゅう",
+  "jeunes_france": "わかきふらんすじんたち",
+  "peau_tigre": "とらのかわ",
+  "trio_romans": "みっつのしょうせつ",
+  "poesies_completes_1": "ししゅうぜんしゅうだいいっかん",
+  "poesies_completes_2": "ししゅうぜんしゅうだいにかん",
+  "theatre_gautier": "げきじょう",
+    "orient_1": "とうほうだいいっかん",
+    "orient_2": "とうほうだいにかん",
+    "quand_voyage": "りょこうするとき",
+    "vacances_lundi": "げつようびのきゅうか",
+    "lettre_presidente": "かいちょうふじんへのてがみ",
+    "portraits_contemporains": "どうじだいじんのしょうぞう",
+    "portraits_souvenirs": "ぶんがくてきしょうぞうとかいそう",
+    "souvenirs_theatre": "えんげきげいじゅつひひょうのかいそう",
+    "menagerie_intime": "みぢかなどうぶつえん",
+    "tableaux_siege": "ほういのえず",
+    "fusains_eaux_fortes": "もくたんとどうはんが",
+    "partie_carree": "しかくいしょうぶ",
+    "roues_innocents": "むじゃきなほうとうしゃたち",
+    "toison_dor_gautier": "きんようもう",
+    "theatre_en_vers": "いんぶんげきじょう",
+    "art_moderne": "きんだいげいじゅつ",
+    "beaux_arts_europe_1": "おうしゅうびじゅつ",
+    "beaux_arts_europe_2": "おうしゅうびじゅつ"};
     const yomiTitle = (w) => TITLE_YOMI[w.id] || String(w.title || "").replace(/｜[^《]+《([^》]*)》/g, "$1").replace(/｜/g, "");
     if (f.sort === "year") works.sort((a, b) => (a.year || 9999) - (b.year || 9999));
     else if (f.sort === "year-desc") works.sort((a, b) => (b.year || 0) - (a.year || 0));
