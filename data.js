@@ -5,7 +5,8 @@ const COUNTRIES = [
   { id: "germany", name: "ドイツ", en: "GERMANY" },
   { id: "russia", name: "ロシア", en: "RUSSIA" },
   { id: "italy", name: "イタリア", en: "ITALY" },
-  { id: "austria", name: "オーストリア", en: "AUSTRIA" }
+  { id: "austria", name: "オーストリア", en: "AUSTRIA" },
+  { id: "belgium", name: "ベルギー", en: "BELGIUM" }
 ];
 
 const AUTHORS = [
@@ -169,6 +170,13 @@ const AUTHORS = [
     name: "テオフィル・ゴーティエ",
     origName: "Théophile Gautier",
     lifespan: "1811–1872"
+  },
+  {
+    id: "rodenbach",
+    countryId: "belgium",
+    name: "ジョルジュ・ローデンバック",
+    origName: "Georges Rodenbach",
+    lifespan: "1855–1898"
   }
 ];
 
@@ -5687,6 +5695,186 @@ const WORKS = [
     tags: ["評論", "関連書"],
     chars: 180877,
     modes: { jp: "texts/gautier_bergerat_jp.txt", orig: "texts/gautier_bergerat_fr.txt" }
+  },
+  {
+    id: "bruges_morte",
+    title: "死都ブルージュ",
+    originalTitle: "Bruges-la-Morte",
+    authorId: "rodenbach",
+    countryId: "belgium",
+    addedAt: "2026-12-15",
+    year: 1892,
+    tags: ["長編"],
+    chars: 50568,
+    modes: { jp: "texts/bruges_morte_jp.txt", orig: "texts/bruges_morte_fr.txt" }
+  },
+  {
+    id: "carillonneur",
+    title: "鐘撞き男",
+    originalTitle: "Le Carillonneur",
+    authorId: "rodenbach",
+    countryId: "belgium",
+    addedAt: "2026-12-15",
+    year: 1897,
+    tags: ["長編"],
+    chars: 173425,
+    modes: { jp: "texts/carillonneur_jp.txt", orig: "texts/carillonneur_fr.txt" }
+  },
+  {
+    id: "arbre",
+    title: "樹",
+    originalTitle: "L’Arbre",
+    authorId: "rodenbach",
+    countryId: "belgium",
+    addedAt: "2026-12-15",
+    year: 1898,
+    tags: ["中編"],
+    chars: 31717,
+    modes: { jp: "texts/arbre_jp.txt", orig: "texts/arbre_fr.txt" }
+  },
+  {
+    id: "vocation_rodenbach",
+    title: "召命",
+    originalTitle: "La Vocation",
+    authorId: "rodenbach",
+    countryId: "belgium",
+    addedAt: "2026-12-15",
+    year: 1895,
+    tags: ["中編"],
+    chars: 53948,
+    modes: { jp: "texts/vocation_rodenbach_jp.txt", orig: "texts/vocation_rodenbach_fr.txt" }
+  },
+  {
+    id: "rouet_brumes",
+    title: "霧の糸車",
+    originalTitle: "Le Rouet des brumes",
+    authorId: "rodenbach",
+    countryId: "belgium",
+    addedAt: "2026-12-15",
+    year: 1901,
+    tags: ["短編集"],
+    chars: 114494,
+    modes: { jp: "texts/rouet_brumes_jp.txt", orig: "texts/rouet_brumes_fr.txt" }
+  },
+  {
+    id: "voyage_yeux",
+    title: "眼の中の旅",
+    originalTitle: "Le Voyage dans les yeux",
+    authorId: "rodenbach",
+    countryId: "belgium",
+    addedAt: "2026-12-15",
+    year: 1893,
+    tags: ["詩集"],
+    chars: 9068,
+    modes: { jp: "texts/voyage_yeux_jp.txt", orig: "texts/voyage_yeux_fr.txt" }
+  },
+  {
+    id: "regne_silence",
+    title: "静寂の支配",
+    originalTitle: "Le Règne du silence",
+    authorId: "rodenbach",
+    countryId: "belgium",
+    addedAt: "2026-12-15",
+    year: 1891,
+    tags: ["詩集"],
+    chars: 44136,
+    modes: { jp: "texts/regne_silence_jp.txt", orig: "texts/regne_silence_fr.txt" }
+  },
+  {
+    id: "vies_encloses",
+    title: "閉ざされた生",
+    originalTitle: "Les Vies encloses",
+    authorId: "rodenbach",
+    countryId: "belgium",
+    addedAt: "2026-12-15",
+    year: 1896,
+    tags: ["詩集"],
+    chars: 46242,
+    modes: { jp: "texts/vies_encloses_jp.txt", orig: "texts/vies_encloses_fr.txt" }
+  },
+  {
+    id: "jeunesse_blanche",
+    title: "白い青春",
+    originalTitle: "La Jeunesse blanche",
+    authorId: "rodenbach",
+    countryId: "belgium",
+    addedAt: "2026-12-15",
+    year: 1886,
+    tags: ["詩集"],
+    chars: 32091,
+    modes: { jp: "texts/jeunesse_blanche_jp.txt", orig: "texts/jeunesse_blanche_fr.txt" }
+  },
+  {
+    id: "tristesses",
+    title: "悲しみ",
+    originalTitle: "Les Tristesses",
+    authorId: "rodenbach",
+    countryId: "belgium",
+    addedAt: "2026-12-15",
+    year: 1879,
+    tags: ["詩集"],
+    chars: 36802,
+    modes: { jp: "texts/tristesses_jp.txt", orig: "texts/tristesses_fr.txt" }
+  },
+  {
+    id: "mer_elegante",
+    title: "優雅な海",
+    originalTitle: "La Mer élégante",
+    authorId: "rodenbach",
+    countryId: "belgium",
+    addedAt: "2026-12-15",
+    year: 1881,
+    tags: ["詩集"],
+    chars: 34147,
+    modes: { jp: "texts/mer_elegante_jp.txt", orig: "texts/mer_elegante_fr.txt" }
+  },
+  {
+    id: "hiver_mondain",
+    title: "社交界の冬",
+    originalTitle: "L’Hiver mondain",
+    authorId: "rodenbach",
+    countryId: "belgium",
+    addedAt: "2026-12-15",
+    year: 1884,
+    tags: ["詩集"],
+    chars: 24568,
+    modes: { jp: "texts/hiver_mondain_jp.txt", orig: "texts/hiver_mondain_fr.txt" }
+  },
+  {
+    id: "foyer_champs",
+    title: "炉辺と野",
+    originalTitle: "Le Foyer et les champs",
+    authorId: "rodenbach",
+    countryId: "belgium",
+    addedAt: "2026-12-15",
+    year: 1877,
+    tags: ["詩集"],
+    chars: 28223,
+    modes: { jp: "texts/foyer_champs_jp.txt", orig: "texts/foyer_champs_fr.txt" }
+  },
+  {
+    id: "elite_rodenbach",
+    title: "精髄",
+    originalTitle: "L’Élite",
+    authorId: "rodenbach",
+    countryId: "belgium",
+    addedAt: "2026-12-15",
+    year: 1899,
+    tags: ["評論"],
+    chars: 137324,
+    modes: { jp: "texts/elite_rodenbach_jp.txt", orig: "texts/elite_rodenbach_fr.txt" }
+  },
+  {
+    id: "mirage_rodenbach",
+    title: "蜃気楼",
+    originalTitle: "Le Mirage",
+    authorId: "rodenbach",
+    countryId: "belgium",
+    addedAt: "2026-12-15",
+    year: 1901,
+    tags: ["戯曲"],
+    chars: 43062,
+    modes: { jp: "texts/mirage_rodenbach_jp.txt", orig: "texts/mirage_rodenbach_fr.txt" }
   },
   {
     id: "florentine_sainte",

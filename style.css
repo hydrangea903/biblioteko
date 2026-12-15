@@ -47,6 +47,7 @@
 [data-theme="venus"] { --acc: #4a2a5e; --acc-ink: #2e183c; --acc-bg: #eae2f0; --acc-line: #b39ec4; }
 [data-theme="storm"] { --acc: #3d5a52; --acc-ink: #243a34; --acc-bg: #e4ece8; --acc-line: #a4bcb2; }
 [data-theme="email"] { --acc: #1f6f6b; --acc-ink: #123f3d; --acc-bg: #e2efec; --acc-line: #9fc4bd; }
+[data-theme="canal"] { --acc: #4a5d6b; --acc-ink: #2e3d47; --acc-bg: #e6ebee; --acc-line: #a8b8c2; }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
 
