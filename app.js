@@ -135,6 +135,9 @@
     olive: svgWrap(
       `<path d="M10 42 C16 30 26 16 38 6"/><path d="M18 30 C12 30 8 26 7 20 C13 20 17 24 18 30 Z"/><path d="M26 20 C20 20 16 16 15 10 C21 10 25 14 26 20 Z"/><circle cx="30" cy="30" r="4"/><circle cx="22" cy="38" r="4"/>`
     ),
+    rose: svgWrap(
+      `<circle cx="24" cy="18" r="8"/><path d="M24 26 V42 M24 34 C18 32 15 28 15 24 M24 36 C30 34 33 30 33 26"/>`
+    ),
     candle: svgWrap(
       `<path d="M24 4 C27 9 27 13 24 16 C21 13 21 9 24 4 Z"/><path d="M19 20 H29 V42 H19 Z"/><path d="M14 42 H34 M19 28 C22 30 26 30 29 28"/>`
     ),
@@ -171,7 +174,8 @@
     gautier: { theme: "email", motif: MOTIFS.cameo },
     rodenbach: { theme: "canal", motif: MOTIFS.swan },
     becquer: { theme: "luna", motif: MOTIFS.olive },
-    przybyszewski: { theme: "messe", motif: MOTIFS.candle }
+    przybyszewski: { theme: "messe", motif: MOTIFS.candle },
+    jacobsen: { theme: "fjord", motif: MOTIFS.rose }
   };
   const DEFAULT_THEME = { theme: "", motif: MOTIFS.fern };
   const themeOf = (authorId) => AUTHOR_THEMES[authorId] || DEFAULT_THEME;

@@ -8,7 +8,8 @@ const COUNTRIES = [
   { id: "austria", name: "オーストリア", en: "AUSTRIA" },
   { id: "belgium", name: "ベルギー", en: "BELGIUM" },
   { id: "spain", name: "スペイン", en: "SPAIN" },
-  { id: "poland", name: "ポーランド", en: "POLAND" }
+  { id: "poland", name: "ポーランド", en: "POLAND" },
+  { id: "denmark", name: "デンマーク", en: "DENMARK" }
 ];
 
 const AUTHORS = [
@@ -193,6 +194,13 @@ const AUTHORS = [
     name: "スタニスワフ・プシビシェフスキ",
     origName: "Stanisław Przybyszewski",
     lifespan: "1868–1927"
+  },
+  {
+    id: "jacobsen",
+    countryId: "denmark",
+    name: "イェンス・ペーター・ヤコブセン",
+    origName: "Jens Peter Jacobsen",
+    lifespan: "1847–1885"
   }
 ];
 
@@ -6167,6 +6175,54 @@ const WORKS = [
     tags: ["評論"],
     chars: 360204,
     modes: { jp: "texts/moi_wspolczesni_jp.txt", orig: "texts/moi_wspolczesni_pl.txt" }
+  },
+  {
+    id: "marie_grubbe",
+    title: "マリー・グルッベ夫人",
+    originalTitle: "Fru Marie Grubbe",
+    authorId: "jacobsen",
+    countryId: "denmark",
+    addedAt: "2026-12-16",
+    year: 1876,
+    tags: ["小説"],
+    chars: 186927,
+    modes: { jp: "texts/marie_grubbe_jp.txt", orig: "texts/marie_grubbe_da.txt" }
+  },
+  {
+    id: "niels_lyhne",
+    title: "ニールス・リューネ／モーゲンスとその他の短編",
+    originalTitle: "Niels Lyhne / Mogens og andre Noveller",
+    authorId: "jacobsen",
+    countryId: "denmark",
+    addedAt: "2026-12-16",
+    year: 1880,
+    tags: ["小説"],
+    chars: 245349,
+    modes: { jp: "texts/niels_lyhne_jp.txt", orig: "texts/niels_lyhne_da.txt" }
+  },
+  {
+    id: "udvalgte_digte",
+    title: "詩選",
+    originalTitle: "Udvalgte Digte",
+    authorId: "jacobsen",
+    countryId: "denmark",
+    addedAt: "2026-12-16",
+    year: 1919,
+    tags: ["詩"],
+    chars: 17066,
+    modes: { jp: "texts/udvalgte_digte_jp.txt", orig: "texts/udvalgte_digte_da.txt" }
+  },
+  {
+    id: "darwin_jacobsen",
+    title: "ダーウィン その生涯と学説",
+    originalTitle: "Darwin: Hans Liv og hans Lære",
+    authorId: "jacobsen",
+    countryId: "denmark",
+    addedAt: "2026-12-16",
+    year: 1893,
+    tags: ["評論"],
+    chars: 133689,
+    modes: { jp: "texts/darwin_jacobsen_jp.txt", orig: "texts/darwin_jacobsen_da.txt" }
   },
   {
     id: "florentine_sainte",
