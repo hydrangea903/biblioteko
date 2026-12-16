@@ -1280,3 +1280,40 @@ rt { font-size: 0.5em; line-height: 1; color: var(--ink-faint); letter-spacing: 
 }
 .memo-card .work-title { font-size: 1.05rem; }
 .memo-card .memo-text { margin-top: 8px; }
+
+/* ---------- 植物園の金縁（2026-12-16） ---------- */
+body {
+  background:
+    radial-gradient(ellipse 90% 55% at 50% -10%, rgba(164,131,47,0.10), transparent 60%),
+    radial-gradient(ellipse 70% 40% at 100% 0%, rgba(70,84,60,0.08), transparent 55%),
+    var(--paper);
+}
+body::before {
+  content: ""; position: fixed; inset: 8px; pointer-events: none; z-index: 60;
+  border: 1px solid rgba(164,131,47,0.35);
+  outline: 1px solid rgba(164,131,47,0.16); outline-offset: 3px;
+}
+.hero { position: relative; }
+.hero-arch { color: var(--gold); opacity: 0.55; margin-bottom: -18px; }
+.hero-arch svg { width: 100%; height: 74px; display: block; }
+.block-title { border-bottom: 1px solid var(--gold); box-shadow: 0 3px 0 -2px rgba(164,131,47,0.45); }
+.block-en::after { content: " ❦"; color: var(--gold); font-size: 0.9rem; }
+.work-row { border-bottom: 1px solid var(--line); }
+.work-row::after {
+  content: ""; position: absolute; right: 0; top: 0; width: 14px; height: 14px;
+  border-top: 1px solid rgba(164,131,47,0.5); border-right: 1px solid rgba(164,131,47,0.5);
+  opacity: 0; transition: opacity 0.2s;
+}
+.work-row:hover::after { opacity: 1; }
+.work-tag { font-family: "Satoshi", sans-serif; font-size: 0.64rem; letter-spacing: 0.08em; color: var(--ink-faint); border: 1px solid var(--line); padding: 1px 7px; border-radius: 999px; }
+.work-tag.content-tag { color: var(--green); border-color: rgba(70,84,60,0.4); background: rgba(70,84,60,0.05); }
+.author-plate { border-bottom: 1px solid var(--line); }
+.plate-motif { border: 1px solid var(--gold); box-shadow: inset 0 0 0 3px var(--paper), inset 0 0 0 4px rgba(164,131,47,0.45); }
+.author-motif { border: 1px solid var(--gold); box-shadow: inset 0 0 0 4px var(--acc-bg), inset 0 0 0 5px rgba(164,131,47,0.5); }
+.works-count { font-family: "Satoshi", sans-serif; font-size: 0.7rem; letter-spacing: 0.14em; color: var(--ink-faint); margin: 10px 2px 2px; }
+.works-more { display: block; margin: 22px auto 4px; }
+.author-filter-row { margin: 18px 0 6px; }
+.chip.active { background: var(--green); border-color: var(--green); }
+@media (max-width: 640px) { body::before { inset: 5px; } .hero-arch svg { height: 48px; } }
+.shelf-io { display:flex; gap:10px; flex-wrap:wrap; margin:16px 0 6px; }
+.shelf-import-label { cursor:pointer; }

@@ -26,245 +26,280 @@ const AUTHORS = [
     countryId: "france",
     name: "モーパッサン",
     origName: "Guy de Maupassant",
-    lifespan: "1850–1893"
+    lifespan: "1850–1893",
+    movements: ["写実主義", "自然主義"]
   },
   {
     id: "poe",
     countryId: "us",
     name: "エドガー・アラン・ポー",
     origName: "Edgar Allan Poe",
-    lifespan: "1809–1849"
+    lifespan: "1809–1849",
+    movements: ["ロマン主義", "ゴシック", "象徴主義"]
   },
   {
     id: "wilde",
     countryId: "uk",
     name: "オスカー・ワイルド",
     origName: "Oscar Wilde",
-    lifespan: "1854–1900"
+    lifespan: "1854–1900",
+    movements: ["耽美主義", "デカダンス"]
   },
   {
     id: "villiers",
     countryId: "france",
     name: "ヴィリエ・ド・リラダン",
     origName: "Auguste Villiers de l'Isle-Adam",
-    lifespan: "1838–1889"
+    lifespan: "1838–1889",
+    movements: ["象徴主義", "デカダンス"]
   },
   {
     id: "barbey",
     countryId: "france",
     name: "バルベー・ドールヴィイ",
     origName: "Jules-Amédée Barbey d'Aurevilly",
-    lifespan: "1808–1889"
+    lifespan: "1808–1889",
+    movements: ["ロマン主義", "デカダンス", "ゴシック"]
   },
   {
     id: "huysmans",
     countryId: "france",
     name: "ユイスマンス",
     origName: "Joris-Karl Huysmans",
-    lifespan: "1848–1907"
+    lifespan: "1848–1907",
+    movements: ["自然主義", "デカダンス", "象徴主義"]
   },
   {
     id: "dannunzio",
     countryId: "italy",
     name: "ダンヌンツィオ",
     origName: "Gabriele D'Annunzio",
-    lifespan: "1863–1938"
+    lifespan: "1863–1938",
+    movements: ["デカダンス", "耽美主義", "象徴主義"]
   },
   {
     id: "baudelaire",
     countryId: "france",
     name: "ボードレール",
     origName: "Charles Baudelaire",
-    lifespan: "1821–1867"
+    lifespan: "1821–1867",
+    movements: ["ロマン主義", "象徴主義", "デカダンス"]
   },
   {
     id: "rimbaud",
     countryId: "france",
     name: "ランボー",
     origName: "Arthur Rimbaud",
-    lifespan: "1854–1891"
+    lifespan: "1854–1891",
+    movements: ["象徴主義", "モダニズム"]
   },
   {
     id: "masoch",
     countryId: "austria",
     name: "ザッハー＝マゾッホ",
     origName: "Leopold von Sacher-Masoch",
-    lifespan: "1836–1895"
+    lifespan: "1836–1895",
+    movements: ["写実主義", "デカダンス"]
   },
   {
     id: "hoffmann",
     countryId: "germany",
     name: "ホフマン",
     origName: "E. T. A. Hoffmann",
-    lifespan: "1776–1822"
+    lifespan: "1776–1822",
+    movements: ["ロマン主義", "ゴシック"]
   },
   {
     id: "gogol",
     countryId: "russia",
     name: "ゴーゴリ",
     origName: "Nikolai Gogol",
-    lifespan: "1809–1852"
+    lifespan: "1809–1852",
+    movements: ["ロマン主義", "写実主義"]
   },
   {
     id: "beardsley",
     countryId: "uk",
     name: "ビアズリー",
     origName: "Aubrey Beardsley",
-    lifespan: "1872–1898"
+    lifespan: "1872–1898",
+    movements: ["耽美主義", "デカダンス"]
   },
   {
     id: "rossetti",
     countryId: "uk",
     name: "ロセッティ",
     origName: "Dante Gabriel Rossetti",
-    lifespan: "1828–1882"
+    lifespan: "1828–1882",
+    movements: ["耽美主義", "象徴主義"]
   },
   {
     id: "dowson",
     countryId: "uk",
     name: "ダウスン",
     origName: "Ernest Dowson",
-    lifespan: "1867–1900"
+    lifespan: "1867–1900",
+    movements: ["デカダンス", "象徴主義"]
   },
   {
     id: "schwob",
     countryId: "france",
     name: "シュウォッブ",
     origName: "Marcel Schwob",
-    lifespan: "1867–1905"
+    lifespan: "1867–1905",
+    movements: ["象徴主義", "デカダンス"]
   },
   {
     id: "lorrain",
     countryId: "france",
     name: "ロラン",
     origName: "Jean Lorrain",
-    lifespan: "1855–1906"
+    lifespan: "1855–1906",
+    movements: ["デカダンス", "象徴主義"]
   },
   {
     id: "swinburne",
     countryId: "uk",
     name: "スウィンバーン",
     origName: "Algernon Charles Swinburne",
-    lifespan: "1837–1909"
+    lifespan: "1837–1909",
+    movements: ["耽美主義", "デカダンス", "高踏派"]
   },
   {
     id: "gourmont",
     countryId: "france",
     name: "グルモン",
     origName: "Remy de Gourmont",
-    lifespan: "1858–1915"
+    lifespan: "1858–1915",
+    movements: ["象徴主義", "デカダンス"]
   },
   {
     id: "mirbeau",
     countryId: "france",
     name: "ミルボー",
     origName: "Octave Mirbeau",
-    lifespan: "1848–1917"
+    lifespan: "1848–1917",
+    movements: ["自然主義", "デカダンス"]
   },
   {
     id: "rachilde",
     countryId: "france",
     name: "ラシルド",
     origName: "Rachilde",
-    lifespan: "1860–1953"
+    lifespan: "1860–1953",
+    movements: ["デカダンス", "象徴主義"]
   },
   {
     id: "mary_shelley",
     countryId: "uk",
     name: "メアリー・シェリー",
     origName: "Mary Shelley",
-    lifespan: "1797–1851"
+    lifespan: "1797–1851",
+    movements: ["ロマン主義", "ゴシック"]
   },
   {
     id: "gautier",
     countryId: "france",
     name: "テオフィル・ゴーティエ",
     origName: "Théophile Gautier",
-    lifespan: "1811–1872"
+    lifespan: "1811–1872",
+    movements: ["ロマン主義", "高踏派", "耽美主義"]
   },
   {
     id: "rodenbach",
     countryId: "belgium",
     name: "ジョルジュ・ローデンバック",
     origName: "Georges Rodenbach",
-    lifespan: "1855–1898"
+    lifespan: "1855–1898",
+    movements: ["象徴主義", "デカダンス"]
   },
   {
     id: "becquer",
     countryId: "spain",
     name: "グスタボ・アドルフォ・ベッケル",
     origName: "Gustavo Adolfo Bécquer",
-    lifespan: "1836–1870"
+    lifespan: "1836–1870",
+    movements: ["ロマン主義", "象徴主義"]
   },
   {
     id: "przybyszewski",
     countryId: "poland",
     name: "スタニスワフ・プシビシェフスキ",
     origName: "Stanisław Przybyszewski",
-    lifespan: "1868–1927"
+    lifespan: "1868–1927",
+    movements: ["デカダンス", "象徴主義", "モダニズム"]
   },
   {
     id: "jacobsen",
     countryId: "denmark",
     name: "イェンス・ペーター・ヤコブセン",
     origName: "Jens Peter Jacobsen",
-    lifespan: "1847–1885"
+    lifespan: "1847–1885",
+    movements: ["自然主義", "象徴主義"]
   },
   {
     id: "couperus",
     countryId: "netherlands",
     name: "ルイス・クーペルス",
     origName: "Louis Couperus",
-    lifespan: "1863–1923"
+    lifespan: "1863–1923",
+    movements: ["自然主義", "デカダンス", "象徴主義"]
   },
   {
     id: "zeyer",
     countryId: "czechia",
     name: "ユリウス・ゼイエル",
     origName: "Julius Zeyer",
-    lifespan: "1841–1901"
+    lifespan: "1841–1901",
+    movements: ["ロマン主義", "象徴主義"]
   },
   {
     id: "csath",
     countryId: "hungary",
     name: "チャート・ゲーザ",
     origName: "Géza Csáth",
-    lifespan: "1887–1919"
+    lifespan: "1887–1919",
+    movements: ["モダニズム", "デカダンス"]
   },
   {
     id: "sa_carneiro",
     countryId: "portugal",
     name: "マリオ・デ・サ＝カルネイロ",
     origName: "Mário de Sá-Carneiro",
-    lifespan: "1890–1916"
+    lifespan: "1890–1916",
+    movements: ["モダニズム", "象徴主義", "デカダンス"]
   },
   {
     id: "matos",
     countryId: "croatia",
     name: "アントゥン・グスタヴ・マトシュ",
     origName: "Antun Gustav Matoš",
-    lifespan: "1873–1914"
+    lifespan: "1873–1914",
+    movements: ["モダニズム", "象徴主義"]
   },
   {
     id: "leino",
     countryId: "finland",
     name: "エイノ・レイーノ",
     origName: "Eino Leino",
-    lifespan: "1878–1926"
+    lifespan: "1878–1926",
+    movements: ["象徴主義", "ロマン主義"]
   },
   {
     id: "obstfelder",
     countryId: "norway",
     name: "シグビョルン・オブストフェルダー",
     origName: "Sigbjørn Obstfelder",
-    lifespan: "1866–1900"
+    lifespan: "1866–1900",
+    movements: ["象徴主義", "モダニズム"]
   },
   {
     id: "hansson",
     countryId: "sweden",
     name: "オーラ・ハンソン",
     origName: "Ola Hansson",
-    lifespan: "1860–1925"
+    lifespan: "1860–1925",
+    movements: ["デカダンス", "象徴主義", "モダニズム"]
   }
 ];
 
@@ -278,6 +313,7 @@ const WORKS = [
     addedAt: "2026-05-01",
     year: 1884,
     tags: ["短編", "風刺", "運命"],
+    contentTags: ["女性", "運命", "都市", "欲望", "風刺"],
     chars: 16026,
     image: "./assets/necklace-vial.jpg",
     imageAlt: "古楽譜の上に置かれた、深紅の液体の入った銀の小瓶ペンダント",
@@ -295,6 +331,7 @@ const WORKS = [
     addedAt: "2026-12-09",
     year: 1845,
     tags: ["詩", "怪奇", "喪失"],
+    contentTags: ["死", "喪失", "怪奇", "夢", "孤独"],
     chars: 44695,
     modes: {
       jp: "./texts/raven_poems_jp.txt",
@@ -310,6 +347,7 @@ const WORKS = [
     addedAt: "2026-12-02",
     year: 1883,
     tags: ["短編", "残酷", "幻想", "風刺"],
+    contentTags: ["残酷", "幻想", "風刺", "死", "神秘"],
     chars: 195513,
     image: "./assets/gate-roses.jpg",
     imageAlt: "古い石壁の前にある錬鉄の門に絡む深紅の薔薇",
@@ -327,6 +365,7 @@ const WORKS = [
     addedAt: "2026-12-08",
     year: 1874,
     tags: ["短編", "犯罪", "愛", "復讐"],
+    contentTags: ["女性", "愛", "復讐", "罪", "残酷"],
     chars: 244489,
     modes: {
       jp: "./texts/les_diaboliques_jp.txt",
@@ -342,6 +381,7 @@ const WORKS = [
     addedAt: "2026-12-09",
     year: 1888,
     tags: ["童話", "愛", "献身"],
+    contentTags: ["童話・伝説", "愛", "子供", "死", "都市"],
     chars: 37834,
     modes: {
       jp: "./texts/happy_prince_jp.txt",
@@ -357,6 +397,7 @@ const WORKS = [
     addedAt: "2026-12-09",
     year: 1891,
     tags: ["童話", "美", "運命"],
+    contentTags: ["童話・伝説", "美", "運命", "子供", "死"],
     chars: 66705,
     modes: {
       jp: "./texts/pomegranates_jp.txt",
@@ -372,6 +413,7 @@ const WORKS = [
     addedAt: "2026-12-09",
     year: 1881,
     tags: ["短編", "人間模様", "風刺"],
+    contentTags: ["女性", "田舎", "宗教", "風刺", "ユーモア"],
     chars: 108363,
     modes: {
       jp: "./texts/maison_tellier_jp.txt",
@@ -388,6 +430,7 @@ const WORKS = [
     year: 1845,
     yearLabel: "1841–1849",
     tags: ["短編", "怪奇", "探偵", "恐怖"],
+    contentTags: ["怪奇", "恐怖", "推理", "死", "狂気"],
     chars: 68716,
     modes: {
       jp: "./texts/poe_tales_jp.txt",
@@ -403,6 +446,7 @@ const WORKS = [
     addedAt: "2026-12-09",
     year: 1888,
     tags: ["短編", "残酷", "幻想", "風刺"],
+    contentTags: ["残酷", "幻想", "風刺", "神秘", "死"],
     chars: 106424,
     modes: {
       jp: "./texts/nouveaux_contes_jp.txt",
@@ -418,6 +462,7 @@ const WORKS = [
     addedAt: "2026-12-09",
     year: 1887,
     tags: ["短編", "中編", "風刺", "幻想"],
+    contentTags: ["風刺", "幻想", "ユーモア", "残酷", "都市"],
     chars: 85843,
     modes: {
       jp: "./texts/tribulat_bonhomet_jp.txt",
@@ -433,6 +478,7 @@ const WORKS = [
     addedAt: "2026-12-09",
     year: 1854,
     tags: ["長編", "歴史", "怪奇"],
+    contentTags: ["宗教", "怪奇", "田舎", "農民", "革命"],
     chars: 176255,
     modes: {
       jp: "./texts/ensorcelee_jp.txt",
@@ -448,6 +494,7 @@ const WORKS = [
     addedAt: "2026-12-09",
     year: 1886,
     tags: ["長編", "SF", "幻想"],
+    contentTags: ["女性", "愛", "幻想", "神秘", "夢"],
     chars: 230360,
     modes: {
       jp: "./texts/eve_future_jp.txt",
@@ -464,6 +511,7 @@ const WORKS = [
     year: 1842,
     yearLabel: "1833–44年",
     tags: ["短編集"],
+    contentTags: ["怪奇", "恐怖", "死", "狂気", "神秘"],
     chars: 101199,
     modes: {
       jp: "./texts/poe_tales3_jp.txt",
@@ -480,6 +528,7 @@ const WORKS = [
     year: 1840,
     yearLabel: "1832–49年",
     tags: ["短編集"],
+    contentTags: ["怪奇", "恐怖", "推理", "神秘", "死"],
     chars: 59360,
     modes: {
       jp: "./texts/poe_tales4_jp.txt",
@@ -495,6 +544,7 @@ const WORKS = [
     addedAt: "2026-12-10",
     year: 1838,
     tags: ["長編"],
+    contentTags: ["海", "旅人", "恐怖", "異国", "怪奇"],
     chars: 150560,
     modes: {
       jp: "./texts/pym_jp.txt",
@@ -510,6 +560,7 @@ const WORKS = [
     addedAt: "2026-12-10",
     year: 1848,
     tags: ["散文詩"],
+    contentTags: ["神秘", "夢", "宗教", "美", "孤独"],
     chars: 93240,
     modes: {
       jp: "./texts/eureka_jp.txt",
@@ -526,6 +577,7 @@ const WORKS = [
     year: 1849,
     yearLabel: "1846–49年",
     tags: ["詩"],
+    contentTags: ["夢", "死", "愛", "美", "孤独"],
     chars: 7915,
     modes: {
       jp: "./texts/poe_poems2_jp.txt",
@@ -542,6 +594,7 @@ const WORKS = [
     year: 1840,
     yearLabel: "未完",
     tags: ["長編"],
+    contentTags: ["旅人", "森", "異国", "歴史", "孤独"],
     chars: 60874,
     modes: {
       jp: "./texts/rodman_jp.txt",
@@ -557,6 +610,7 @@ const WORKS = [
     addedAt: "2026-12-10",
     year: 1883,
     tags: ["長編"],
+    contentTags: ["女性", "家族", "田舎", "喪失", "老い"],
     chars: 168840,
     modes: {
       jp: "./texts/une_vie_jp.txt",
@@ -572,6 +626,7 @@ const WORKS = [
     addedAt: "2026-12-10",
     year: 1880,
     tags: ["短編集"],
+    contentTags: ["女性", "戦争", "風刺", "旅人", "欲望"],
     chars: 89323,
     modes: {
       jp: "./texts/boule_de_suif_jp.txt",
@@ -587,6 +642,7 @@ const WORKS = [
     addedAt: "2026-12-10",
     year: 1884,
     tags: ["短編集"],
+    contentTags: ["愛", "田舎", "宗教", "夢", "女性"],
     chars: 96046,
     modes: {
       jp: "./texts/clair_de_lune_jp.txt",
@@ -602,6 +658,7 @@ const WORKS = [
     addedAt: "2026-12-10",
     year: 1884,
     tags: ["短編集"],
+    contentTags: ["女性", "愛", "芸術家", "田舎", "死"],
     chars: 119018,
     modes: {
       jp: "./texts/miss_harriet_jp.txt",
@@ -617,6 +674,7 @@ const WORKS = [
     addedAt: "2026-12-10",
     year: 1887,
     tags: ["長編"],
+    contentTags: ["愛", "欲望", "家族", "都市", "風刺"],
     chars: 191658,
     modes: {
       jp: "./texts/mont_oriol_jp.txt",
@@ -632,6 +690,7 @@ const WORKS = [
     addedAt: "2026-12-10",
     year: 1887,
     tags: ["短編集"],
+    contentTags: ["狂気", "恐怖", "怪奇", "孤独", "夢"],
     chars: 98652,
     modes: {
       jp: "./texts/le_horla_jp.txt",
@@ -647,6 +706,7 @@ const WORKS = [
     addedAt: "2026-12-10",
     year: 1888,
     tags: ["長編"],
+    contentTags: ["家族", "海", "罪", "孤独", "青春"],
     chars: 111363,
     modes: {
       jp: "./texts/pierre_et_jean_jp.txt",
@@ -662,6 +722,7 @@ const WORKS = [
     addedAt: "2026-12-10",
     year: 1889,
     tags: ["長編"],
+    contentTags: ["愛", "老い", "芸術家", "女性", "死"],
     chars: 164436,
     modes: {
       jp: "./texts/fort_comme_la_mort_jp.txt",
@@ -677,6 +738,7 @@ const WORKS = [
     addedAt: "2026-12-10",
     year: 1890,
     tags: ["長編"],
+    contentTags: ["愛", "女性", "孤独", "都市", "欲望"],
     chars: 136078,
     modes: {
       jp: "./texts/notre_coeur_jp.txt",
@@ -692,6 +754,7 @@ const WORKS = [
     addedAt: "2026-12-10",
     year: 1884,
     tags: ["短編集"],
+    contentTags: ["女性", "青春", "愛", "都市", "家族"],
     chars: 95899,
     modes: {
       jp: "./texts/yvette_jp.txt",
@@ -708,6 +771,7 @@ const WORKS = [
     year: 1835,
     yearLabel: "1832–45年",
     tags: ["短編集"],
+    contentTags: ["怪奇", "恐怖", "死", "狂気", "推理"],
     chars: 61496,
     modes: {
       jp: "./texts/poe_tales5_jp.txt",
@@ -724,6 +788,7 @@ const WORKS = [
     year: 1835,
     yearLabel: "1835–49年",
     tags: ["短編集"],
+    contentTags: ["怪奇", "恐怖", "神秘", "死", "夢"],
     chars: 104734,
     modes: {
       jp: "./texts/poe_tales6_jp.txt",
@@ -740,6 +805,7 @@ const WORKS = [
     year: 1850,
     yearLabel: "1846–50年",
     tags: ["評論"],
+    contentTags: ["芸術", "美", "夢", "神秘", "孤独"],
     chars: 62718,
     modes: {
       jp: "./texts/poe_essays_jp.txt",
@@ -755,6 +821,7 @@ const WORKS = [
     addedAt: "2026-12-10",
     year: 1870,
     tags: ["戯曲"],
+    contentTags: ["女性", "家族", "欲望", "風刺", "都市"],
     chars: 27737,
     modes: {
       jp: "./texts/la_revolte_jp.txt",
@@ -770,6 +837,7 @@ const WORKS = [
     addedAt: "2026-12-10",
     year: 1880,
     tags: ["戯曲"],
+    contentTags: ["歴史", "異国", "戦争", "革命", "旅人"],
     chars: 97879,
     modes: {
       jp: "./texts/nouveau_monde_jp.txt",
@@ -785,6 +853,7 @@ const WORKS = [
     addedAt: "2026-12-10",
     year: 1890,
     tags: ["評論"],
+    contentTags: ["芸術", "風刺", "都市", "美", "夢"],
     chars: 103181,
     modes: {
       jp: "./texts/chez_les_passants_jp.txt",
@@ -801,6 +870,7 @@ const WORKS = [
     year: 1859,
     yearLabel: "1856–58年作",
     tags: ["詩"],
+    contentTags: ["夢", "愛", "美", "青春", "宗教"],
     chars: 48472,
     modes: {
       jp: "./texts/premieres_poesies_jp.txt",
@@ -816,6 +886,7 @@ const WORKS = [
     addedAt: "2026-12-10",
     year: 1884,
     tags: ["評論"],
+    contentTags: ["貴族", "田舎", "老い", "歴史"],
     chars: 28286,
     modes: {
       jp: "./texts/musee_antiques_jp.txt",
@@ -831,6 +902,7 @@ const WORKS = [
     addedAt: "2026-12-10",
     year: 1884,
     tags: ["長編"],
+    contentTags: ["孤独", "美", "芸術", "欲望", "病"],
     chars: 160170,
     modes: { jp: "texts/a_rebours_jp.txt", orig: "texts/a_rebours_fr.txt" }
   },
@@ -843,6 +915,7 @@ const WORKS = [
     addedAt: "2026-12-10",
     year: 1891,
     tags: ["長編"],
+    contentTags: ["宗教", "神秘", "罪", "芸術家", "恐怖"],
     chars: 210579,
     modes: { jp: "texts/la_bas_jp.txt", orig: "texts/la_bas_fr.txt" }
   },
@@ -855,6 +928,7 @@ const WORKS = [
     addedAt: "2026-12-10",
     year: 1898,
     tags: ["長編"],
+    contentTags: ["宗教", "芸術", "神秘", "中世", "孤独"],
     chars: 291385,
     modes: { jp: "texts/la_cathedrale_jp.txt", orig: "texts/la_cathedrale_fr.txt" }
   },
@@ -867,6 +941,7 @@ const WORKS = [
     addedAt: "2026-12-10",
     year: 1879,
     tags: ["長編"],
+    contentTags: ["女性", "都市", "家族", "青春", "愛"],
     chars: 142805,
     modes: { jp: "texts/soeurs_vatard_jp.txt", orig: "texts/soeurs_vatard_fr.txt" }
   },
@@ -879,6 +954,7 @@ const WORKS = [
     addedAt: "2026-12-10",
     year: 1881,
     tags: ["長編"],
+    contentTags: ["家族", "愛", "都市", "孤独", "女性"],
     chars: 183119,
     modes: { jp: "texts/en_menage_jp.txt", orig: "texts/en_menage_fr.txt" }
   },
@@ -891,6 +967,7 @@ const WORKS = [
     addedAt: "2026-12-10",
     year: 1887,
     tags: ["長編"],
+    contentTags: ["田舎", "孤独", "夢", "家族", "城・館"],
     chars: 111814,
     modes: { jp: "texts/en_rade_jp.txt", orig: "texts/en_rade_fr.txt" }
   },
@@ -903,6 +980,7 @@ const WORKS = [
     addedAt: "2026-12-10",
     year: 1874,
     tags: ["散文詩"],
+    contentTags: ["美", "芸術", "夢", "都市", "官能"],
     chars: 44562,
     modes: { jp: "texts/drageoir_jp.txt", orig: "texts/drageoir_fr.txt" }
   },
@@ -915,6 +993,7 @@ const WORKS = [
     addedAt: "2026-12-10",
     year: 1880,
     tags: ["素描"],
+    contentTags: ["都市", "美", "孤独", "旅人"],
     chars: 52625,
     modes: { jp: "texts/croquis_parisiens_jp.txt", orig: "texts/croquis_parisiens_fr.txt" }
   },
@@ -927,6 +1006,7 @@ const WORKS = [
     addedAt: "2026-12-10",
     year: 1882,
     tags: ["中編"],
+    contentTags: ["孤独", "都市", "老い", "運命", "病"],
     chars: 34182,
     modes: { jp: "texts/a_vau_leau_jp.txt", orig: "texts/a_vau_leau_fr.txt" },
   },
@@ -939,6 +1019,7 @@ const WORKS = [
     addedAt: "2026-12-10",
     year: 1887,
     tags: ["中編"],
+    contentTags: ["家族", "罪", "女性", "死", "運命"],
     chars: 40373,
     modes: { jp: "texts/un_dilemme_jp.txt", orig: "texts/un_dilemme_fr.txt" },
   },
@@ -951,6 +1032,7 @@ const WORKS = [
     addedAt: "2026-12-10",
     year: 1889,
     tags: ["評論"],
+    contentTags: ["芸術", "芸術家", "美", "都市"],
     chars: 73590,
     modes: { jp: "texts/certains_jp.txt", orig: "texts/certains_fr.txt" },
   },
@@ -963,6 +1045,7 @@ const WORKS = [
     addedAt: "2026-12-10",
     year: 1901,
     tags: ["聖人伝"],
+    contentTags: ["宗教", "病", "死", "女性", "神秘"],
     chars: 185165,
     modes: { jp: "texts/sainte_lydwine_jp.txt", orig: "texts/sainte_lydwine_fr.txt" },
   },
@@ -975,6 +1058,7 @@ const WORKS = [
     addedAt: "2026-12-10",
     year: 1895,
     tags: ["長編"],
+    contentTags: ["宗教", "孤独", "罪", "神秘", "旅人"],
     chars: 271714,
     modes: { jp: "texts/en_route_jp.txt", orig: "texts/en_route_fr.txt" },
   },
@@ -987,6 +1071,7 @@ const WORKS = [
     addedAt: "2026-12-10",
     year: 1906,
     tags: ["紀行"],
+    contentTags: ["宗教", "旅人", "病", "神秘", "都市"],
     chars: 141961,
     modes: { jp: "texts/foules_lourdes_jp.txt", orig: "texts/foules_lourdes_fr.txt" },
   },
@@ -999,6 +1084,7 @@ const WORKS = [
     addedAt: "2026-12-10",
     year: 1898,
     tags: ["素描"],
+    contentTags: ["都市", "宗教", "歴史", "美", "孤独"],
     chars: 53293,
     modes: { jp: "texts/la_bievre_jp.txt", orig: "texts/la_bievre_fr.txt" },
   },
@@ -1011,6 +1097,7 @@ const WORKS = [
     addedAt: "2026-12-11",
     year: 1884,
     tags: ["評論"],
+    contentTags: ["女性", "芸術家", "老い", "芸術", "美"],
     chars: 14214,
     modes: { jp: "texts/vieilles_actrices_jp.txt", orig: "texts/vieilles_actrices_fr.txt" },
   },
@@ -1023,6 +1110,7 @@ const WORKS = [
     addedAt: "2026-12-11",
     year: 1889,
     tags: ["長編"],
+    contentTags: ["愛", "欲望", "美", "芸術", "都市"],
     chars: 256928,
     modes: { jp: "texts/il_piacere_jp.txt", orig: "texts/il_piacere_it.txt" },
   },
@@ -1035,6 +1123,7 @@ const WORKS = [
     addedAt: "2026-12-11",
     year: 1891,
     tags: ["中編"],
+    contentTags: ["罪", "犯罪者", "家族", "孤独", "都市"],
     chars: 51583,
     modes: { jp: "texts/giovanni_episcopo_jp.txt", orig: "texts/giovanni_episcopo_it.txt" },
   },
@@ -1047,6 +1136,7 @@ const WORKS = [
     addedAt: "2026-12-11",
     year: 1884,
     tags: ["短編集"],
+    contentTags: ["女性", "宗教", "欲望", "田舎", "残酷"],
     chars: 70945,
     modes: { jp: "texts/libro_vergini_jp.txt", orig: "texts/libro_vergini_it.txt" },
   },
@@ -1059,6 +1149,7 @@ const WORKS = [
     addedAt: "2026-12-11",
     year: 1886,
     tags: ["短編集"],
+    contentTags: ["宗教", "田舎", "農民", "残酷", "欲望"],
     chars: 162822,
     modes: { jp: "texts/san_pantaleone_jp.txt", orig: "texts/san_pantaleone_it.txt" },
   },
@@ -1071,6 +1162,7 @@ const WORKS = [
     addedAt: "2026-12-11",
     year: 1904,
     tags: ["戯曲"],
+    contentTags: ["愛", "女性", "田舎", "宗教", "死"],
     chars: 53735,
     modes: { jp: "texts/figlia_iorio_jp.txt", orig: "texts/figlia_iorio_it.txt" },
   },
@@ -1083,6 +1175,7 @@ const WORKS = [
     addedAt: "2026-12-11",
     year: 1892,
     tags: ["詩"],
+    contentTags: ["愛", "美", "都市", "歴史", "欲望"],
     chars: 18029,
     modes: { jp: "texts/elegie_romane_jp.txt", orig: "texts/elegie_romane_it.txt" },
   },
@@ -1095,6 +1188,7 @@ const WORKS = [
     addedAt: "2026-12-11",
     year: 1893,
     tags: ["詩"],
+    contentTags: ["愛", "欲望", "死", "美", "夢"],
     chars: 39461,
     modes: { jp: "texts/poema_paradisiaco_jp.txt", orig: "texts/poema_paradisiaco_it.txt" },
   },
@@ -1107,6 +1201,7 @@ const WORKS = [
     addedAt: "2026-12-11",
     year: 1903,
     tags: ["詩"],
+    contentTags: ["神話", "海", "美", "青春", "芸術"],
     chars: 99068,
     modes: { jp: "texts/maia_jp.txt", orig: "texts/maia_it.txt" },
   },
@@ -1119,6 +1214,7 @@ const WORKS = [
     addedAt: "2026-12-11",
     year: 1903,
     tags: ["詩"],
+    contentTags: ["海", "森", "美", "夢", "神話"],
     chars: 80177,
     modes: { jp: "texts/alcyone_jp.txt", orig: "texts/alcyone_it.txt" },
   },
@@ -1131,6 +1227,7 @@ const WORKS = [
     addedAt: "2026-12-11",
     year: 1876,
     tags: ["長編"],
+    contentTags: ["女性", "都市", "愛", "欲望", "罪"],
     chars: 52903,
     modes: { jp: "texts/marthe_jp.txt", orig: "texts/marthe_fr.txt" },
   },
@@ -1143,6 +1240,7 @@ const WORKS = [
     addedAt: "2026-12-11",
     year: 1902,
     tags: ["随筆"],
+    contentTags: ["都市", "芸術", "美", "孤独", "風刺"],
     chars: 137138,
     modes: { jp: "texts/de_tout_jp.txt", orig: "texts/de_tout_fr.txt" },
   },
@@ -1155,6 +1253,7 @@ const WORKS = [
     addedAt: "2026-12-11",
     year: 1908,
     tags: ["評論"],
+    contentTags: ["宗教", "芸術", "中世", "美", "歴史"],
     chars: 85459,
     modes: { jp: "texts/trois_eglises_jp.txt", orig: "texts/trois_eglises_fr.txt" },
   },
@@ -1167,6 +1266,7 @@ const WORKS = [
     addedAt: "2026-12-11",
     year: 1899,
     tags: ["選集"],
+    contentTags: ["宗教", "神秘", "芸術", "孤独", "美"],
     chars: 255571,
     modes: { jp: "texts/pages_catholiques_jp.txt", orig: "texts/pages_catholiques_fr.txt" },
   },
@@ -1179,6 +1279,7 @@ const WORKS = [
     addedAt: "2026-12-11",
     year: 1894,
     tags: ["長編"],
+    contentTags: ["死", "愛", "欲望", "孤独", "病"],
     chars: 277071,
     modes: { jp: "texts/trionfo_morte_jp.txt", orig: "texts/trionfo_morte_it.txt" },
   },
@@ -1191,6 +1292,7 @@ const WORKS = [
     addedAt: "2026-12-11",
     year: 1898,
     tags: ["戯曲"],
+    contentTags: ["古代", "死", "欲望", "家族", "歴史"],
     chars: 74742,
     modes: { jp: "texts/citta_morta_jp.txt", orig: "texts/citta_morta_it.txt" },
   },
@@ -1203,6 +1305,7 @@ const WORKS = [
     addedAt: "2026-12-11",
     year: 1899,
     tags: ["戯曲"],
+    contentTags: ["革命", "都市", "欲望", "運命", "愛"],
     chars: 58638,
     modes: { jp: "texts/la_gloria_jp.txt", orig: "texts/la_gloria_it.txt" },
   },
@@ -1215,6 +1318,7 @@ const WORKS = [
     addedAt: "2026-12-11",
     year: 1883,
     tags: ["評論"],
+    contentTags: ["風刺", "貴族", "都市", "ユーモア"],
     chars: 146725,
     modes: { jp: "texts/ridicules_temps_jp.txt", orig: "texts/ridicules_temps_fr.txt" },
   },
@@ -1227,6 +1331,7 @@ const WORKS = [
     addedAt: "2026-12-11",
     year: 1880,
     tags: ["評論"],
+    contentTags: ["芸術", "美", "歴史", "異国"],
     chars: 121816,
     modes: { jp: "texts/goethe_diderot_jp.txt", orig: "texts/goethe_diderot_fr.txt" },
   },
@@ -1240,6 +1345,7 @@ const WORKS = [
     year: 1857,
     yearLabel: "1861年版",
     tags: ["詩"],
+    contentTags: ["罪", "美", "死", "愛", "都市"],
     chars: 55266,
     modes: { jp: "texts/fleurs_du_mal_jp.txt", orig: "texts/fleurs_du_mal_fr.txt" },
   },
@@ -1252,6 +1358,7 @@ const WORKS = [
     addedAt: "2026-12-11",
     year: 1869,
     tags: ["散文詩"],
+    contentTags: ["都市", "孤独", "夢", "幻想", "風刺"],
     chars: 61682,
     modes: { jp: "texts/spleen_paris_jp.txt", orig: "texts/spleen_paris_fr.txt" },
   },
@@ -1264,6 +1371,7 @@ const WORKS = [
     addedAt: "2026-12-11",
     year: 1860,
     tags: ["評論"],
+    contentTags: ["夢", "幻想", "病", "欲望", "神秘"],
     chars: 116910,
     modes: { jp: "texts/paradis_jp.txt", orig: "texts/paradis_fr.txt" },
   },
@@ -1276,6 +1384,7 @@ const WORKS = [
     addedAt: "2026-12-11",
     year: 1847,
     tags: ["中編"],
+    contentTags: ["愛", "女性", "芸術家", "欲望", "都市"],
     chars: 25341,
     modes: { jp: "texts/fanfarlo_jp.txt", orig: "texts/fanfarlo_fr.txt" },
   },
@@ -1288,6 +1397,7 @@ const WORKS = [
     addedAt: "2026-12-11",
     year: 1868,
     tags: ["評論"],
+    contentTags: ["美", "芸術", "都市", "歴史"],
     chars: 238282,
     modes: { jp: "texts/curiosites_jp.txt", orig: "texts/curiosites_fr.txt" },
   },
@@ -1300,6 +1410,7 @@ const WORKS = [
     addedAt: "2026-12-11",
     year: 1869,
     tags: ["評論"],
+    contentTags: ["美", "芸術", "歴史", "夢"],
     chars: 238053,
     modes: { jp: "texts/art_romantique_jp.txt", orig: "texts/art_romantique_fr.txt" },
   },
@@ -1312,6 +1423,7 @@ const WORKS = [
     addedAt: "2026-12-11",
     year: 1866,
     tags: ["詩"],
+    contentTags: ["罪", "愛", "死", "官能", "女性"],
     chars: 14597,
     modes: { jp: "texts/epaves_jp.txt", orig: "texts/epaves_fr.txt" },
   },
@@ -1324,6 +1436,7 @@ const WORKS = [
     addedAt: "2026-12-11",
     year: 1908,
     tags: ["日記・断片"],
+    contentTags: ["孤独", "都市", "美", "芸術", "夢"],
     chars: 221463,
     modes: { jp: "texts/posthumes_jp.txt", orig: "texts/posthumes_fr.txt" },
   },
@@ -1337,6 +1450,7 @@ const WORKS = [
     year: 1895,
     yearLabel: "1869–72年作",
     tags: ["詩"],
+    contentTags: ["青春", "夢", "幻想", "旅人", "海"],
     chars: 34909,
     modes: { jp: "texts/rimbaud_poesies_jp.txt", orig: "texts/rimbaud_poesies_fr.txt" },
   },
@@ -1349,6 +1463,7 @@ const WORKS = [
     addedAt: "2026-12-11",
     year: 1873,
     tags: ["散文詩"],
+    contentTags: ["青春", "罪", "孤独", "夢", "宗教"],
     chars: 19312,
     modes: { jp: "texts/saison_enfer_jp.txt", orig: "texts/saison_enfer_fr.txt" },
   },
@@ -1361,6 +1476,7 @@ const WORKS = [
     addedAt: "2026-12-11",
     year: 1886,
     tags: ["散文詩"],
+    contentTags: ["夢", "幻想", "都市", "青春", "神秘"],
     chars: 38070,
     modes: { jp: "texts/illuminations_jp.txt", orig: "texts/illuminations_fr.txt" },
   },
@@ -1374,6 +1490,7 @@ const WORKS = [
     year: 1872,
     yearLabel: "1871–72年作",
     tags: ["詩"],
+    contentTags: ["ユーモア", "風刺", "青春", "都市", "官能"],
     chars: 3649,
     modes: { jp: "texts/album_zutique_jp.txt", orig: "texts/album_zutique_fr.txt" },
   },
@@ -1386,6 +1503,7 @@ const WORKS = [
     addedAt: "2026-12-11",
     year: 1891,
     tags: ["評論"],
+    contentTags: ["風刺", "宗教", "芸術"],
     chars: 145046,
     modes: { jp: "texts/dernieres_polemiques_jp.txt", orig: "texts/dernieres_polemiques_fr.txt" },
   },
@@ -1399,6 +1517,7 @@ const WORKS = [
     year: 1908,
     yearLabel: "1866–68年評",
     tags: ["評論"],
+    contentTags: ["芸術", "美", "都市"],
     chars: 148082,
     modes: { jp: "texts/theatre_contemporain1_jp.txt", orig: "texts/theatre_contemporain1_fr.txt" },
   },
@@ -1412,6 +1531,7 @@ const WORKS = [
     year: 1908,
     yearLabel: "1868–69年評",
     tags: ["評論"],
+    contentTags: ["芸術", "美", "都市"],
     chars: 149637,
     modes: { jp: "texts/theatre_contemporain2_jp.txt", orig: "texts/theatre_contemporain2_fr.txt" },
   },
@@ -1425,6 +1545,7 @@ const WORKS = [
     year: 1909,
     yearLabel: "1869–70年評",
     tags: ["評論"],
+    contentTags: ["芸術", "美", "都市"],
     chars: 158168,
     modes: { jp: "texts/theatre_contemporain3_jp.txt", orig: "texts/theatre_contemporain3_fr.txt" },
   },
@@ -1438,6 +1559,7 @@ const WORKS = [
     year: 1906,
     yearLabel: "1841–66年書簡",
     tags: ["書簡"],
+    contentTags: ["家族", "孤独", "芸術家", "病", "喪失"],
     chars: 294649,
     modes: { jp: "texts/baudelaire_lettres_jp.txt", orig: "texts/baudelaire_lettres_fr.txt" },
   },
@@ -1451,6 +1573,7 @@ const WORKS = [
     year: 1899,
     yearLabel: "1875–91年書簡",
     tags: ["書簡"],
+    contentTags: ["旅人", "異国", "家族", "青春", "孤独"],
     chars: 106788,
     modes: { jp: "texts/rimbaud_lettres_jp.txt", orig: "texts/rimbaud_lettres_fr.txt" },
   },
@@ -1464,6 +1587,7 @@ const WORKS = [
     year: 1883,
     yearLabel: "1856・58年日記",
     tags: ["日記"],
+    contentTags: ["孤独", "青春", "都市", "美"],
     chars: 70835,
     modes: { jp: "texts/memoranda_jp.txt", orig: "texts/memoranda_fr.txt" }
   },
@@ -1477,6 +1601,7 @@ const WORKS = [
     year: 1908,
     yearLabel: "1832–52年書簡",
     tags: ["書簡"],
+    contentTags: ["孤独", "芸術", "宗教", "田舎"],
     chars: 219475,
     modes: { jp: "texts/trebutien1_jp.txt", orig: "texts/trebutien1_fr.txt" }
   },
@@ -1490,6 +1615,7 @@ const WORKS = [
     year: 1908,
     yearLabel: "1852–56年書簡",
     tags: ["書簡"],
+    contentTags: ["孤独", "芸術", "宗教", "田舎"],
     chars: 199233,
     modes: { jp: "texts/trebutien2_jp.txt", orig: "texts/trebutien2_fr.txt" }
   },
@@ -1503,6 +1629,7 @@ const WORKS = [
     year: 1902,
     yearLabel: "1872–78年書簡",
     tags: ["書簡"],
+    contentTags: ["宗教", "孤独", "芸術"],
     chars: 62154,
     modes: { jp: "texts/bloy_jp.txt", orig: "texts/bloy_fr.txt" }
   },
@@ -1515,6 +1642,7 @@ const WORKS = [
     addedAt: "2026-12-11",
     year: 1891,
     tags: ["評論"],
+    contentTags: ["異国", "芸術", "歴史"],
     chars: 212925,
     modes: { jp: "texts/litterature_etrangere_jp.txt", orig: "texts/litterature_etrangere_fr.txt" }
   },
@@ -1527,6 +1655,7 @@ const WORKS = [
     addedAt: "2026-12-11",
     year: 1893,
     tags: ["評論"],
+    contentTags: ["芸術", "歴史", "孤独"],
     chars: 195405,
     modes: { jp: "texts/litterature_epistolaire_jp.txt", orig: "texts/litterature_epistolaire_fr.txt" }
   },
@@ -1539,6 +1668,7 @@ const WORKS = [
     addedAt: "2026-12-11",
     year: 1893,
     tags: ["評論"],
+    contentTags: ["歴史", "革命", "貴族"],
     chars: 180050,
     modes: { jp: "texts/memoires_historiques_jp.txt", orig: "texts/memoires_historiques_fr.txt" }
   },
@@ -1551,6 +1681,7 @@ const WORKS = [
     addedAt: "2026-12-11",
     year: 1895,
     tags: ["評論"],
+    contentTags: ["風刺", "都市", "革命"],
     chars: 178836,
     modes: { jp: "texts/journalistes_polemistes_jp.txt", orig: "texts/journalistes_polemistes_fr.txt" }
   },
@@ -1563,6 +1694,7 @@ const WORKS = [
     addedAt: "2026-12-11",
     year: 1898,
     tags: ["評論"],
+    contentTags: ["歴史", "貴族", "革命"],
     chars: 167046,
     modes: { jp: "texts/portraits_politiques_jp.txt", orig: "texts/portraits_politiques_fr.txt" }
   },
@@ -1575,6 +1707,7 @@ const WORKS = [
     addedAt: "2026-12-11",
     year: 1902,
     tags: ["評論"],
+    contentTags: ["芸術", "女性", "愛", "都市"],
     chars: 152274,
     modes: { jp: "texts/roman_contemporain_jp.txt", orig: "texts/roman_contemporain_fr.txt" }
   },
@@ -1587,6 +1720,7 @@ const WORKS = [
     addedAt: "2026-12-11",
     year: 1906,
     tags: ["評論"],
+    contentTags: ["女性", "芸術", "罪", "宗教"],
     chars: 175750,
     modes: { jp: "texts/femmes_moralistes_jp.txt", orig: "texts/femmes_moralistes_fr.txt" }
   },
@@ -1599,6 +1733,7 @@ const WORKS = [
     addedAt: "2026-12-11",
     year: 1906,
     tags: ["評論"],
+    contentTags: ["芸術", "美", "夢"],
     chars: 166821,
     modes: { jp: "texts/poesie_poetes_jp.txt", orig: "texts/poesie_poetes_fr.txt" }
   },
@@ -1611,6 +1746,7 @@ const WORKS = [
     addedAt: "2026-12-11",
     year: 1908,
     tags: ["評論"],
+    contentTags: ["旅人", "異国", "芸術"],
     chars: 146057,
     modes: { jp: "texts/voyageurs_romanciers_jp.txt", orig: "texts/voyageurs_romanciers_fr.txt" }
   },
@@ -1623,6 +1759,7 @@ const WORKS = [
     addedAt: "2026-12-11",
     year: 1909,
     tags: ["評論"],
+    contentTags: ["芸術", "美", "風刺"],
     chars: 176863,
     modes: { jp: "texts/critiques_diverses_jp.txt", orig: "texts/critiques_diverses_fr.txt" }
   },
@@ -1635,6 +1772,7 @@ const WORKS = [
     addedAt: "2026-12-11",
     year: 1870,
     tags: ["中編"],
+    contentTags: ["愛", "欲望", "女性", "官能", "残酷"],
     chars: 92406,
     modes: { jp: "texts/venus_im_pelz_jp.txt", orig: "texts/venus_im_pelz_de.txt" }
   },
@@ -1648,6 +1786,7 @@ const WORKS = [
     year: 1870,
     yearLabel: "1878年版",
     tags: ["短編集"],
+    contentTags: ["罪", "運命", "死", "愛", "残酷"],
     chars: 158507,
     modes: { jp: "texts/vermaechtni_kains1_jp.txt", orig: "texts/vermaechtni_kains1_de.txt" }
   },
@@ -1660,6 +1799,7 @@ const WORKS = [
     addedAt: "2026-12-11",
     year: 1877,
     tags: ["短編集"],
+    contentTags: ["田舎", "農民", "異国", "愛", "家族"],
     chars: 100857,
     modes: { jp: "texts/galizische_geschichten_jp.txt", orig: "texts/galizische_geschichten_de.txt" }
   },
@@ -1672,6 +1812,7 @@ const WORKS = [
     addedAt: "2026-12-11",
     year: 1878,
     tags: ["短編集"],
+    contentTags: ["異国", "宗教", "家族", "田舎", "愛"],
     chars: 46811,
     modes: { jp: "texts/judengeschichten_jp.txt", orig: "texts/judengeschichten_de.txt" }
   },
@@ -1684,6 +1825,7 @@ const WORKS = [
     addedAt: "2026-12-11",
     year: 1877,
     tags: ["短編集"],
+    contentTags: ["愛", "女性", "歴史", "欲望", "運命"],
     chars: 205138,
     modes: { jp: "texts/liebesgeschichten_jp.txt", orig: "texts/liebesgeschichten_de.txt" }
   },
@@ -1696,6 +1838,7 @@ const WORKS = [
     addedAt: "2026-12-11",
     year: 1877,
     tags: ["短編集"],
+    contentTags: ["貴族", "都市", "歴史", "愛", "城・館"],
     chars: 175777,
     modes: { jp: "texts/wiener_hofgeschichten_jp.txt", orig: "texts/wiener_hofgeschichten_de.txt" }
   },
@@ -1708,6 +1851,7 @@ const WORKS = [
     addedAt: "2026-12-11",
     year: 1877,
     tags: ["短編集"],
+    contentTags: ["貴族", "歴史", "異国", "愛", "城・館"],
     chars: 200640,
     modes: { jp: "texts/russische_hofgeschichten_jp.txt", orig: "texts/russische_hofgeschichten_de.txt" }
   },
@@ -1720,6 +1864,7 @@ const WORKS = [
     addedAt: "2026-12-11",
     year: 1882,
     tags: ["中編"],
+    contentTags: ["田舎", "愛", "家族", "異国", "農民"],
     chars: 47593,
     modes: { jp: "texts/paradies_dniester_jp.txt", orig: "texts/paradies_dniester_de.txt" }
   },
@@ -1732,6 +1877,7 @@ const WORKS = [
     addedAt: "2026-12-11",
     year: 1882,
     tags: ["長編"],
+    contentTags: ["異国", "宗教", "愛", "女性", "歴史"],
     chars: 99609,
     modes: { jp: "texts/hasara_raba_jp.txt", orig: "texts/hasara_raba_de.txt" }
   },
@@ -1745,6 +1891,7 @@ const WORKS = [
     year: 1874,
     yearLabel: "1875年版",
     tags: ["長編"],
+    contentTags: ["都市", "欲望", "風刺", "青春", "愛"],
     chars: 202390,
     modes: { jp: "texts/ideale_zeit_jp.txt", orig: "texts/ideale_zeit_de.txt" }
   },
@@ -1757,6 +1904,7 @@ const WORKS = [
     addedAt: "2026-12-11",
     year: 1878,
     tags: ["長編"],
+    contentTags: ["宗教", "運命", "孤独", "家族", "罪"],
     chars: 150574,
     modes: { jp: "texts/neuer_hiob_jp.txt", orig: "texts/neuer_hiob_de.txt" }
   },
@@ -1770,6 +1918,7 @@ const WORKS = [
     year: 1873,
     yearLabel: "1877年版",
     tags: ["長編"],
+    contentTags: ["女性", "貴族", "歴史", "欲望", "残酷"],
     chars: 266144,
     modes: { jp: "texts/weiblicher_sultan_jp.txt", orig: "texts/weiblicher_sultan_de.txt" }
   },
@@ -1782,6 +1931,7 @@ const WORKS = [
     addedAt: "2026-12-11",
     year: 1864,
     tags: ["長編"],
+    contentTags: ["貴族", "田舎", "革命", "歴史", "愛"],
     chars: 221939,
     modes: { jp: "texts/graf_donski_jp.txt", orig: "texts/graf_donski_de.txt" }
   },
@@ -1794,6 +1944,7 @@ const WORKS = [
     addedAt: "2026-12-11",
     year: 1857,
     tags: ["歴史"],
+    contentTags: ["革命", "歴史", "都市", "戦争", "貴族"],
     chars: 305891,
     modes: { jp: "texts/aufstand_gent_jp.txt", orig: "texts/aufstand_gent_de.txt" }
   },
@@ -1806,6 +1957,7 @@ const WORKS = [
     addedAt: "2026-12-11",
     year: 1862,
     tags: ["歴史"],
+    contentTags: ["歴史", "戦争", "貴族", "女性", "異国"],
     chars: 112608,
     modes: { jp: "texts/ungarns_untergang_jp.txt", orig: "texts/ungarns_untergang_de.txt" }
   },
@@ -1818,6 +1970,7 @@ const WORKS = [
     addedAt: "2026-12-11",
     year: 1864,
     tags: ["戯曲"],
+    contentTags: ["貴族", "歴史", "芸術", "ユーモア", "戦争"],
     chars: 51846,
     modes: { jp: "texts/verse_friedrich_jp.txt", orig: "texts/verse_friedrich_de.txt" }
   },
@@ -1830,6 +1983,7 @@ const WORKS = [
     addedAt: "2026-12-11",
     year: 1870,
     tags: ["随筆"],
+    contentTags: ["都市", "貴族", "愛", "風刺", "孤独"],
     chars: 94268,
     modes: { jp: "texts/tagebuch_weltmann_jp.txt", orig: "texts/tagebuch_weltmann_de.txt" }
   },
@@ -1842,6 +1996,7 @@ const WORKS = [
     addedAt: "2026-12-11",
     year: 1873,
     tags: ["短編集"],
+    contentTags: ["都市", "家族", "罪", "風刺", "孤独"],
     chars: 117989,
     modes: { jp: "texts/soziale_schattenbilder_jp.txt", orig: "texts/soziale_schattenbilder_de.txt" }
   },
@@ -1854,6 +2009,7 @@ const WORKS = [
     addedAt: "2026-12-11",
     year: 1873,
     tags: ["評論"],
+    contentTags: ["芸術", "風刺", "孤独"],
     chars: 51433,
     modes: { jp: "texts/werth_kritik_jp.txt", orig: "texts/werth_kritik_de.txt" }
   },
@@ -1866,6 +2022,7 @@ const WORKS = [
     addedAt: "2026-12-11",
     year: 1877,
     tags: ["長編"],
+    contentTags: ["宗教", "聖職者", "罪", "愛", "家族"],
     chars: 89388,
     modes: { jp: "texts/zur_ehre_gottes_jp.txt", orig: "texts/zur_ehre_gottes_de.txt" }
   },
@@ -1878,6 +2035,7 @@ const WORKS = [
     addedAt: "2026-12-11",
     year: 1877,
     tags: ["短編集"],
+    contentTags: ["貴族", "歴史", "異国", "愛", "城・館"],
     chars: 201715,
     modes: { jp: "texts/russische_hofgeschichten34_jp.txt", orig: "texts/russische_hofgeschichten34_de.txt" }
   },
@@ -1890,6 +2048,7 @@ const WORKS = [
     addedAt: "2026-12-11",
     year: 1877,
     tags: ["短編集"],
+    contentTags: ["異国", "田舎", "愛", "家族", "歴史"],
     chars: 200555,
     modes: { jp: "texts/russische_geschichten_jp.txt", orig: "texts/russische_geschichten_de.txt" }
   },
@@ -1902,6 +2061,7 @@ const WORKS = [
     addedAt: "2026-12-11",
     year: 1873,
     tags: ["短編集"],
+    contentTags: ["愛", "女性", "欲望", "官能", "風刺"],
     chars: 128487,
     modes: { jp: "texts/falscher_hermelin_jp.txt", orig: "texts/falscher_hermelin_de.txt" }
   },
@@ -1914,6 +2074,7 @@ const WORKS = [
     addedAt: "2026-12-11",
     year: 1878,
     tags: ["長編"],
+    contentTags: ["女性", "風刺", "都市", "欲望", "ユーモア"],
     chars: 271088,
     modes: { jp: "texts/republik_weiberfeinde_jp.txt", orig: "texts/republik_weiberfeinde_de.txt" }
   },
@@ -1926,6 +2087,7 @@ const WORKS = [
     addedAt: "2026-12-11",
     year: 1872,
     tags: ["戯曲"],
+    contentTags: ["家族", "欲望", "風刺", "都市", "女性"],
     chars: 61246,
     modes: { jp: "texts/unsere_sclaven_jp.txt", orig: "texts/unsere_sclaven_de.txt" }
   },
@@ -1938,6 +2100,7 @@ const WORKS = [
     addedAt: "2026-12-11",
     year: 1882,
     tags: ["中編"],
+    contentTags: ["田舎", "農民", "罪", "復讐", "家族"],
     chars: 59533,
     modes: { jp: "texts/volksgericht_jp.txt", orig: "texts/volksgericht_de.txt" }
   },
@@ -1950,6 +2113,7 @@ const WORKS = [
     addedAt: "2026-12-11",
     year: 1887,
     tags: ["短編集"],
+    contentTags: ["異国", "田舎", "貴族", "愛", "歴史"],
     chars: 141378,
     modes: { jp: "texts/polnische_geschichten_jp.txt", orig: "texts/polnische_geschichten_de.txt" }
   },
@@ -1962,6 +2126,7 @@ const WORKS = [
     addedAt: "2026-12-11",
     year: 1898,
     tags: ["短編集"],
+    contentTags: ["異国", "宗教", "家族", "田舎", "歴史"],
     chars: 140253,
     modes: { jp: "texts/juedisches_leben_jp.txt", orig: "texts/juedisches_leben_de.txt" }
   },
@@ -1974,6 +2139,7 @@ const WORKS = [
     addedAt: "2026-12-11",
     year: 1906,
     tags: ["回想録"],
+    contentTags: ["家族", "愛", "女性", "芸術家", "孤独"],
     chars: 335675,
     modes: { jp: "texts/meine_lebensbeichte_jp.txt", orig: "texts/meine_lebensbeichte_de.txt" }
   },
@@ -1986,6 +2152,7 @@ const WORKS = [
     addedAt: "2026-12-11",
     year: 1863,
     tags: ["長編"],
+    contentTags: ["革命", "歴史", "旅人", "貴族", "運命"],
     chars: 76008,
     modes: { jp: "texts/der_emissaer_jp.txt", orig: "texts/der_emissaer_de.txt" }
   },
@@ -1998,6 +2165,7 @@ const WORKS = [
     addedAt: "2026-12-11",
     year: 1894,
     tags: ["長編"],
+    contentTags: ["都市", "欲望", "家族", "罪", "風刺"],
     chars: 223047,
     modes: { jp: "texts/satten_hungrigen_jp.txt", orig: "texts/satten_hungrigen_de.txt" }
   },
@@ -2010,6 +2178,7 @@ const WORKS = [
     addedAt: "2026-12-11",
     year: 1894,
     tags: ["短編集"],
+    contentTags: ["女性", "愛", "田舎", "家族", "死"],
     chars: 97625,
     modes: { jp: "texts/terka_jp.txt", orig: "texts/terka_de.txt" }
   },
@@ -2022,6 +2191,7 @@ const WORKS = [
     addedAt: "2026-12-11",
     year: 1893,
     tags: ["短編集"],
+    contentTags: ["異国", "ユーモア", "愛", "田舎", "家族"],
     chars: 146718,
     modes: { jp: "texts/lustige_geschichten_jp.txt", orig: "texts/lustige_geschichten_de.txt" }
   },
@@ -2035,6 +2205,7 @@ const WORKS = [
     year: 1815,
     yearLabel: "1814–15年",
     tags: ["短編集"],
+    contentTags: ["幻想", "芸術家", "夢", "怪奇", "芸術"],
     chars: 319593,
     modes: { jp: "texts/phantasiestuecke_jp.txt", orig: "texts/phantasiestuecke_de.txt" }
   },
@@ -2047,6 +2218,7 @@ const WORKS = [
     addedAt: "2026-12-11",
     year: 1817,
     tags: ["短編集"],
+    contentTags: ["怪奇", "恐怖", "狂気", "夢", "幻想"],
     chars: 277131,
     modes: { jp: "texts/nachtstuecke_jp.txt", orig: "texts/nachtstuecke_de.txt" }
   },
@@ -2060,6 +2232,7 @@ const WORKS = [
     year: 1816,
     yearLabel: "1815–16年",
     tags: ["長編"],
+    contentTags: ["罪", "宗教", "狂気", "怪奇", "聖職者"],
     chars: 283346,
     modes: { jp: "texts/elixiere_teufels_jp.txt", orig: "texts/elixiere_teufels_de.txt" }
   },
@@ -2073,6 +2246,7 @@ const WORKS = [
     year: 1821,
     yearLabel: "1819–21年",
     tags: ["短編集"],
+    contentTags: ["幻想", "童話・伝説", "芸術家", "夢", "怪奇"],
     chars: 1003153,
     modes: { jp: "texts/serapions_brueder_jp.txt", orig: "texts/serapions_brueder_de.txt" }
   },
@@ -2086,6 +2260,7 @@ const WORKS = [
     year: 1821,
     yearLabel: "1819–21年",
     tags: ["長編"],
+    contentTags: ["ユーモア", "芸術家", "風刺", "愛", "城・館"],
     chars: 370624,
     modes: { jp: "texts/kater_murr_jp.txt", orig: "texts/kater_murr_de.txt" }
   },
@@ -2098,6 +2273,7 @@ const WORKS = [
     addedAt: "2026-12-11",
     year: 1821,
     tags: ["中編"],
+    contentTags: ["幻想", "夢", "愛", "都市", "ユーモア"],
     chars: 123653,
     modes: { jp: "texts/prinzessin_brambilla_jp.txt", orig: "texts/prinzessin_brambilla_de.txt" }
   },
@@ -2110,6 +2286,7 @@ const WORKS = [
     addedAt: "2026-12-11",
     year: 1819,
     tags: ["評論"],
+    contentTags: ["芸術", "風刺", "ユーモア", "芸術家"],
     chars: 99290,
     modes: { jp: "texts/theater_direktor_jp.txt", orig: "texts/theater_direktor_de.txt" }
   },
@@ -2122,6 +2299,7 @@ const WORKS = [
     addedAt: "2026-12-11",
     year: 1822,
     tags: ["中編"],
+    contentTags: ["幻想", "童話・伝説", "夢", "愛", "ユーモア"],
     chars: 133014,
     modes: { jp: "texts/meister_floh_jp.txt", orig: "texts/meister_floh_de.txt" }
   },
@@ -2134,6 +2312,7 @@ const WORKS = [
     addedAt: "2026-12-11",
     year: 1819,
     tags: ["中編"],
+    contentTags: ["童話・伝説", "風刺", "幻想", "青春", "愛"],
     chars: 95579,
     modes: { jp: "texts/klein_zaches_jp.txt", orig: "texts/klein_zaches_de.txt" }
   },
@@ -2146,6 +2325,7 @@ const WORKS = [
     addedAt: "2026-12-11",
     year: 1825,
     tags: ["短編集"],
+    contentTags: ["幻想", "怪奇", "夢", "芸術家", "死"],
     chars: 337508,
     modes: { jp: "texts/letzten_erzaehlungen_jp.txt", orig: "texts/letzten_erzaehlungen_de.txt" }
   },
@@ -2158,6 +2338,7 @@ const WORKS = [
     addedAt: "2026-12-11",
     year: 1839,
     tags: ["伝記・書簡"],
+    contentTags: ["芸術家", "孤独", "病", "家族", "夢"],
     chars: 450437,
     modes: { jp: "texts/hoffmann_leben_jp.txt", orig: "texts/hoffmann_leben_de.txt" }
   },
@@ -2170,6 +2351,7 @@ const WORKS = [
     addedAt: "2026-12-11",
     year: 1835,
     tags: ["短編集"],
+    contentTags: ["田舎", "農民", "怪奇", "歴史", "ユーモア"],
     chars: 172455,
     modes: { jp: "texts/mirgorod_jp.txt", orig: "texts/mirgorod_ru.txt" }
   },
@@ -2182,6 +2364,7 @@ const WORKS = [
     addedAt: "2026-12-11",
     year: 1896,
     tags: ["著作集"],
+    contentTags: ["青春", "夢", "田舎", "幻想", "歴史"],
     chars: 373990,
     modes: { jp: "texts/gogol_sochineniya1_jp.txt", orig: "texts/gogol_sochineniya1_ru.txt" }
   },
@@ -2194,6 +2377,7 @@ const WORKS = [
     addedAt: "2026-12-11",
     year: 1889,
     tags: ["著作集"],
+    contentTags: ["都市", "風刺", "幻想", "ユーモア", "孤独"],
     chars: 818793,
     modes: { jp: "texts/gogol_sochineniya2_jp.txt", orig: "texts/gogol_sochineniya2_ru.txt" }
   },
@@ -2206,6 +2390,7 @@ const WORKS = [
     addedAt: "2026-12-11",
     year: 1896,
     tags: ["著作集"],
+    contentTags: ["田舎", "風刺", "旅人", "死", "ユーモア"],
     chars: 522206,
     modes: { jp: "texts/gogol_sochineniya4_jp.txt", orig: "texts/gogol_sochineniya4_ru.txt" }
   },
@@ -2218,6 +2403,7 @@ const WORKS = [
     addedAt: "2026-12-11",
     year: 1896,
     tags: ["著作集"],
+    contentTags: ["宗教", "罪", "死", "病", "家族"],
     chars: 346453,
     modes: { jp: "texts/gogol_sochineniya5_jp.txt", orig: "texts/gogol_sochineniya5_ru.txt" }
   },
@@ -2231,6 +2417,7 @@ const WORKS = [
     year: 1832,
     yearLabel: "1831–32年",
     tags: ["短編集"],
+    contentTags: ["田舎", "農民", "童話・伝説", "怪奇", "ユーモア"],
     chars: 199204,
     modes: { jp: "texts/dikanka_jp.txt", orig: "texts/dikanka_ru.txt" }
   },
@@ -2244,6 +2431,7 @@ const WORKS = [
     year: 1901,
     yearLabel: "1820–39年書簡",
     tags: ["書簡"],
+    contentTags: ["家族", "青春", "芸術家", "異国", "孤独"],
     chars: 664268,
     modes: { jp: "texts/gogol_pisma1_jp.txt", orig: "texts/gogol_pisma1_ru.txt" }
   },
@@ -2257,6 +2445,7 @@ const WORKS = [
     year: 1901,
     yearLabel: "1839–44年書簡",
     tags: ["書簡"],
+    contentTags: ["芸術家", "異国", "宗教", "孤独", "病"],
     chars: 644976,
     modes: { jp: "texts/gogol_pisma2_jp.txt", orig: "texts/gogol_pisma2_ru.txt" }
   },
@@ -2270,6 +2459,7 @@ const WORKS = [
     year: 1901,
     yearLabel: "1845–47年書簡",
     tags: ["書簡"],
+    contentTags: ["芸術家", "宗教", "孤独", "病", "家族"],
     chars: 546707,
     modes: { jp: "texts/gogol_pisma3_jp.txt", orig: "texts/gogol_pisma3_ru.txt" }
   },
@@ -2283,6 +2473,7 @@ const WORKS = [
     year: 1901,
     yearLabel: "1847–52年書簡",
     tags: ["書簡"],
+    contentTags: ["宗教", "死", "病", "孤独", "芸術家"],
     chars: 596322,
     modes: { jp: "texts/gogol_pisma4_jp.txt", orig: "texts/gogol_pisma4_ru.txt" }
   },
@@ -2295,6 +2486,7 @@ const WORKS = [
     addedAt: "2026-12-12",
     year: 1854,
     tags: ["伝記"],
+    contentTags: ["芸術家", "孤独", "宗教", "病"],
     chars: 194388,
     modes: { jp: "texts/gogol_opyt_jp.txt", orig: "texts/gogol_opyt_ru.txt" }
   },
@@ -2307,6 +2499,7 @@ const WORKS = [
     addedAt: "2026-12-12",
     year: 1856,
     tags: ["伝記"],
+    contentTags: ["芸術家", "青春", "家族", "田舎"],
     chars: 326965,
     modes: { jp: "texts/gogol_zapiski1_jp.txt", orig: "texts/gogol_zapiski1_ru.txt" }
   },
@@ -2319,6 +2512,7 @@ const WORKS = [
     addedAt: "2026-12-12",
     year: 1856,
     tags: ["伝記"],
+    contentTags: ["芸術家", "宗教", "病", "死", "孤独"],
     chars: 272202,
     modes: { jp: "texts/gogol_zapiski2_jp.txt", orig: "texts/gogol_zapiski2_ru.txt" }
   },
@@ -2331,6 +2525,7 @@ const WORKS = [
     addedAt: "2026-12-12",
     year: 1889,
     tags: ["評論"],
+    contentTags: ["風刺", "宗教", "歴史"],
     chars: 143822,
     modes: { jp: "texts/polemiques_hier_jp.txt", orig: "texts/polemiques_hier_fr.txt" }
   },
@@ -2344,6 +2539,7 @@ const WORKS = [
     year: 1906,
     yearLabel: "1838–39年・1864年日記",
     tags: ["日記"],
+    contentTags: ["孤独", "芸術", "都市"],
     chars: 143128,
     modes: { jp: "texts/deuxieme_memorandum_jp.txt", orig: "texts/deuxieme_memorandum_fr.txt" }
   },
@@ -2356,6 +2552,7 @@ const WORKS = [
     addedAt: "2026-12-12",
     year: 1889,
     tags: ["随筆"],
+    contentTags: ["女性", "愛", "欲望", "美"],
     chars: 19489,
     modes: { jp: "texts/pensees_detachees_jp.txt", orig: "texts/pensees_detachees_fr.txt" }
   },
@@ -2368,6 +2565,7 @@ const WORKS = [
     addedAt: "2026-12-12",
     year: 1904,
     tags: ["小説・詩"],
+    contentTags: ["欲望", "美", "幻想", "官能", "芸術"],
     chars: 24158,
     modes: { jp: "texts/under_the_hill_jp.txt", orig: "texts/under_the_hill_en.txt" }
   },
@@ -2380,6 +2578,7 @@ const WORKS = [
     addedAt: "2026-12-12",
     year: 1907,
     tags: ["小説"],
+    contentTags: ["欲望", "宗教", "罪", "官能", "神話"],
     chars: 27591,
     modes: { jp: "texts/venus_tannhauser_jp.txt", orig: "texts/venus_tannhauser_en.txt" }
   },
@@ -2392,6 +2591,7 @@ const WORKS = [
     addedAt: "2026-12-12",
     year: 1904,
     tags: ["書簡"],
+    contentTags: ["病", "死", "芸術", "家族", "青春"],
     chars: 79622,
     modes: { jp: "texts/beardsley_last_letters_jp.txt", orig: "texts/beardsley_last_letters_en.txt" }
   },
@@ -2404,6 +2604,7 @@ const WORKS = [
     addedAt: "2026-12-12",
     year: 1870,
     tags: ["詩"],
+    contentTags: ["愛", "死", "美", "女性", "中世"],
     chars: 94216,
     modes: { jp: "texts/rossetti_poems_jp.txt", orig: "texts/rossetti_poems_en.txt" }
   },
@@ -2416,6 +2617,7 @@ const WORKS = [
     addedAt: "2026-12-12",
     year: 1881,
     tags: ["詩"],
+    contentTags: ["愛", "死", "美", "神秘", "中世"],
     chars: 81372,
     modes: { jp: "texts/ballads_sonnets_jp.txt", orig: "texts/ballads_sonnets_en.txt" }
   },
@@ -2428,6 +2630,7 @@ const WORKS = [
     addedAt: "2026-12-12",
     year: 1874,
     tags: ["詩・翻訳"],
+    contentTags: ["愛", "宗教", "中世", "芸術", "歴史"],
     chars: 235872,
     modes: { jp: "texts/dante_circle_jp.txt", orig: "texts/dante_circle_en.txt" }
   },
@@ -2440,6 +2643,7 @@ const WORKS = [
     addedAt: "2026-12-12",
     year: 1895,
     tags: ["伝記"],
+    contentTags: ["家族", "芸術", "青春", "美"],
     chars: 433986,
     modes: { jp: "texts/rossetti_family1_jp.txt", orig: "texts/rossetti_family1_en.txt" }
   },
@@ -2452,6 +2656,7 @@ const WORKS = [
     addedAt: "2026-12-12",
     year: 1895,
     tags: ["伝記", "書簡"],
+    contentTags: ["家族", "芸術", "愛", "病", "死"],
     chars: 390380,
     modes: { jp: "texts/rossetti_family2_jp.txt", orig: "texts/rossetti_family2_en.txt" }
   },
@@ -2464,6 +2669,7 @@ const WORKS = [
     addedAt: "2026-12-12",
     year: 1897,
     tags: ["書簡"],
+    contentTags: ["芸術", "青春", "美", "都市"],
     chars: 199992,
     modes: { jp: "texts/letters_allingham_jp.txt", orig: "texts/letters_allingham_en.txt" }
   },
@@ -2476,6 +2682,7 @@ const WORKS = [
     addedAt: "2026-12-12",
     year: 1906,
     tags: ["詩"],
+    contentTags: ["愛", "死", "青春", "美", "喪失"],
     chars: 53021,
     modes: { jp: "texts/dowson_poems_jp.txt", orig: "texts/dowson_poems_en.txt" }
   },
@@ -2488,6 +2695,7 @@ const WORKS = [
     addedAt: "2026-12-12",
     year: 1895,
     tags: ["短編集"],
+    contentTags: ["愛", "女性", "喪失", "孤独"],
     chars: 65829,
     modes: { jp: "texts/dilemmas_jp.txt", orig: "texts/dilemmas_en.txt" }
   },
@@ -2500,6 +2708,7 @@ const WORKS = [
     addedAt: "2026-12-12",
     year: 1893,
     tags: ["長編"],
+    contentTags: ["芸術", "愛", "都市", "青春", "喪失"],
     chars: 229017,
     modes: { jp: "texts/comedy_masks_jp.txt", orig: "texts/comedy_masks_en.txt" }
   },
@@ -2512,6 +2721,7 @@ const WORKS = [
     addedAt: "2026-12-12",
     year: 1899,
     tags: ["長編"],
+    contentTags: ["青春", "都市", "芸術", "愛", "死"],
     chars: 254847,
     modes: { jp: "texts/adrian_rome_jp.txt", orig: "texts/adrian_rome_en.txt" }
   },
@@ -2524,6 +2734,7 @@ const WORKS = [
     addedAt: "2026-12-12",
     year: 1891,
     tags: ["短編集"],
+    contentTags: ["幻想", "怪奇", "死", "神秘", "恐怖"],
     chars: 138937,
     modes: { jp: "texts/coeur_double_jp.txt", orig: "texts/coeur_double_fr.txt" }
   },
@@ -2536,6 +2747,7 @@ const WORKS = [
     addedAt: "2026-12-12",
     year: 1892,
     tags: ["短編集"],
+    contentTags: ["童話・伝説", "中世", "死", "幻想", "神秘"],
     chars: 78113,
     modes: { jp: "texts/roi_masque_or_jp.txt", orig: "texts/roi_masque_or_fr.txt" }
   },
@@ -2548,6 +2760,7 @@ const WORKS = [
     addedAt: "2026-12-12",
     year: 1894,
     tags: ["散文詩"],
+    contentTags: ["古代", "美", "欲望", "神話"],
     chars: 18441,
     modes: { jp: "texts/mimes_jp.txt", orig: "texts/mimes_fr.txt" }
   },
@@ -2560,6 +2773,7 @@ const WORKS = [
     addedAt: "2026-12-12",
     year: 1894,
     tags: ["散文詩"],
+    contentTags: ["女性", "死", "夢", "孤独", "幻想"],
     chars: 49951,
     modes: { jp: "texts/livre_monelle_jp.txt", orig: "texts/livre_monelle_fr.txt" }
   },
@@ -2572,6 +2786,7 @@ const WORKS = [
     addedAt: "2026-12-12",
     year: 1896,
     tags: ["短編集"],
+    contentTags: ["子供", "宗教", "中世", "死", "歴史"],
     chars: 13303,
     modes: { jp: "texts/croisade_enfants_jp.txt", orig: "texts/croisade_enfants_fr.txt" }
   },
@@ -2584,6 +2799,7 @@ const WORKS = [
     addedAt: "2026-12-12",
     year: 1896,
     tags: ["短編集"],
+    contentTags: ["歴史", "犯罪者", "芸術家", "幻想", "死"],
     chars: 71461,
     modes: { jp: "texts/vies_imaginaires_jp.txt", orig: "texts/vies_imaginaires_fr.txt" }
   },
@@ -2596,6 +2812,7 @@ const WORKS = [
     addedAt: "2026-12-12",
     year: 1896,
     tags: ["評論"],
+    contentTags: ["芸術", "美", "神秘", "歴史"],
     chars: 131560,
     modes: { jp: "texts/spicilege_jp.txt", orig: "texts/spicilege_fr.txt" }
   },
@@ -2608,6 +2825,7 @@ const WORKS = [
     addedAt: "2026-12-12",
     year: 1897,
     tags: ["短編"],
+    contentTags: ["幻想", "神秘", "夢", "童話・伝説"],
     chars: 11932,
     modes: { jp: "texts/etoile_bois_jp.txt", orig: "texts/etoile_bois_fr.txt" }
   },
@@ -2620,6 +2838,7 @@ const WORKS = [
     addedAt: "2026-12-12",
     year: 1903,
     tags: ["評論"],
+    contentTags: ["風刺", "ユーモア", "都市", "欲望"],
     chars: 86369,
     modes: { jp: "texts/moeurs_diurnales_jp.txt", orig: "texts/moeurs_diurnales_fr.txt" }
   },
@@ -2632,6 +2851,7 @@ const WORKS = [
     addedAt: "2026-12-12",
     year: 1912,
     tags: ["評論"],
+    contentTags: ["中世", "芸術家", "犯罪者", "歴史"],
     chars: 109003,
     modes: { jp: "texts/francois_villon_jp.txt", orig: "texts/francois_villon_fr.txt" }
   },
@@ -2644,6 +2864,7 @@ const WORKS = [
     addedAt: "2026-12-12",
     year: 1882,
     tags: ["詩集"],
+    contentTags: ["神話", "美", "宗教", "夢"],
     chars: 43565,
     modes: { jp: "texts/sang_dieux_jp.txt", orig: "texts/sang_dieux_fr.txt" }
   },
@@ -2656,6 +2877,7 @@ const WORKS = [
     addedAt: "2026-12-12",
     year: 1885,
     tags: ["詩集"],
+    contentTags: ["都市", "美", "欲望", "女性"],
     chars: 25760,
     modes: { jp: "texts/modernites_jp.txt", orig: "texts/modernites_fr.txt" }
   },
@@ -2668,6 +2890,7 @@ const WORKS = [
     addedAt: "2026-12-12",
     year: 1886,
     tags: ["短編集"],
+    contentTags: ["異国", "貴族", "愛", "死"],
     chars: 105210,
     modes: { jp: "texts/tres_russe_jp.txt", orig: "texts/tres_russe_fr.txt" }
   },
@@ -2680,6 +2903,7 @@ const WORKS = [
     addedAt: "2026-12-12",
     year: 1887,
     tags: ["詩集"],
+    contentTags: ["夢", "欲望", "美", "官能"],
     chars: 16896,
     modes: { jp: "texts/griseries_jp.txt", orig: "texts/griseries_fr.txt" }
   },
@@ -2692,6 +2916,7 @@ const WORKS = [
     addedAt: "2026-12-12",
     year: 1888,
     tags: ["評論"],
+    contentTags: ["宗教", "美", "神秘", "芸術"],
     chars: 98440,
     modes: { jp: "texts/dans_oratoire_jp.txt", orig: "texts/dans_oratoire_fr.txt" }
   },
@@ -2704,6 +2929,7 @@ const WORKS = [
     addedAt: "2026-12-12",
     year: 1893,
     tags: ["短編集"],
+    contentTags: ["神秘", "怪奇", "恐怖", "夢"],
     chars: 124281,
     modes: { jp: "texts/buveurs_ames_jp.txt", orig: "texts/buveurs_ames_fr.txt" }
   },
@@ -2716,6 +2942,7 @@ const WORKS = [
     addedAt: "2026-12-12",
     year: 1894,
     tags: ["戯曲"],
+    contentTags: ["古代", "愛", "死", "神秘"],
     chars: 33890,
     modes: { jp: "texts/yanthis_jp.txt", orig: "texts/yanthis_fr.txt" }
   },
@@ -2728,6 +2955,7 @@ const WORKS = [
     addedAt: "2026-12-12",
     year: 1895,
     tags: ["短編集"],
+    contentTags: ["夢", "喪失", "青春", "美"],
     chars: 152450,
     modes: { jp: "texts/sensations_souvenirs_jp.txt", orig: "texts/sensations_souvenirs_fr.txt" }
   },
@@ -2740,6 +2968,7 @@ const WORKS = [
     addedAt: "2026-12-12",
     year: 1895,
     tags: ["短編集"],
+    contentTags: ["怪奇", "異国", "海", "狂気"],
     chars: 105474,
     modes: { jp: "texts/demoniaque_jp.txt", orig: "texts/demoniaque_fr.txt" }
   },
@@ -2752,6 +2981,7 @@ const WORKS = [
     addedAt: "2026-12-12",
     year: 1897,
     tags: ["詩集"],
+    contentTags: ["夢", "美", "死", "愛"],
     chars: 66961,
     modes: { jp: "texts/ombre_ardente_jp.txt", orig: "texts/ombre_ardente_fr.txt" }
   },
@@ -2764,6 +2994,7 @@ const WORKS = [
     addedAt: "2026-12-12",
     year: 1897,
     tags: ["中編"],
+    contentTags: ["都市", "老い", "孤独", "異国"],
     chars: 56096,
     modes: { jp: "texts/bougrelon_jp.txt", orig: "texts/bougrelon_fr.txt" }
   },
@@ -2776,6 +3007,7 @@ const WORKS = [
     addedAt: "2026-12-12",
     year: 1898,
     tags: ["短編集"],
+    contentTags: ["老い", "喪失", "孤独", "夢"],
     chars: 44024,
     modes: { jp: "texts/ames_automne_jp.txt", orig: "texts/ames_automne_fr.txt" }
   },
@@ -2788,6 +3020,7 @@ const WORKS = [
     addedAt: "2026-12-12",
     year: 1898,
     tags: ["中編"],
+    contentTags: ["女性", "異国", "官能", "貴族"],
     chars: 28122,
     modes: { jp: "texts/dame_turque_jp.txt", orig: "texts/dame_turque_fr.txt" }
   },
@@ -2800,6 +3033,7 @@ const WORKS = [
     addedAt: "2026-12-12",
     year: 1898,
     tags: ["中編"],
+    contentTags: ["貴族", "女性", "異国", "愛"],
     chars: 10454,
     modes: { jp: "texts/princesse_italie_jp.txt", orig: "texts/princesse_italie_fr.txt" }
   },
@@ -2812,6 +3046,7 @@ const WORKS = [
     addedAt: "2026-12-12",
     year: 1899,
     tags: ["短編集"],
+    contentTags: ["女性", "都市", "欲望", "風刺"],
     chars: 163276,
     modes: { jp: "texts/madame_baringhel_jp.txt", orig: "texts/madame_baringhel_fr.txt" }
   },
@@ -2824,6 +3059,7 @@ const WORKS = [
     addedAt: "2026-12-12",
     year: 1900,
     tags: ["短編集"],
+    contentTags: ["怪奇", "神秘", "都市", "恐怖"],
     chars: 108546,
     modes: { jp: "texts/histoires_masques_jp.txt", orig: "texts/histoires_masques_fr.txt" }
   },
@@ -2836,6 +3072,7 @@ const WORKS = [
     addedAt: "2026-12-12",
     year: 1902,
     tags: ["長編"],
+    contentTags: ["欲望", "狂気", "貴族", "官能", "病"],
     chars: 223183,
     modes: { jp: "texts/vice_errant_jp.txt", orig: "texts/vice_errant_fr.txt" }
   },
@@ -2848,6 +3085,7 @@ const WORKS = [
     addedAt: "2026-12-12",
     year: 1911,
     tags: ["短編集"],
+    contentTags: ["童話・伝説", "森", "ユーモア", "子供"],
     chars: 133857,
     modes: { jp: "texts/temps_betes_jp.txt", orig: "texts/temps_betes_fr.txt" }
   },
@@ -2860,6 +3098,7 @@ const WORKS = [
     addedAt: "2026-12-12",
     year: 1901,
     tags: ["長編"],
+    contentTags: ["美", "狂気", "犯罪者", "欲望", "都市"],
     chars: 169201,
     modes: { jp: "texts/monsieur_phocas_jp.txt", orig: "texts/monsieur_phocas_fr.txt" }
   },
@@ -2872,6 +3111,7 @@ const WORKS = [
     addedAt: "2026-12-12",
     year: 1902,
     tags: ["日記"],
+    contentTags: ["都市", "風刺", "芸術家", "女性"],
     chars: 270883,
     modes: { jp: "texts/poussieres_paris_jp.txt", orig: "texts/poussieres_paris_fr.txt" }
   },
@@ -2884,6 +3124,7 @@ const WORKS = [
     addedAt: "2026-12-12",
     year: 1904,
     tags: ["短編集"],
+    contentTags: ["田舎", "孤独", "女性", "家族"],
     chars: 143183,
     modes: { jp: "texts/propos_ames_jp.txt", orig: "texts/propos_ames_fr.txt" }
   },
@@ -2896,6 +3137,7 @@ const WORKS = [
     addedAt: "2026-12-12",
     year: 1904,
     tags: ["長編"],
+    contentTags: ["女性", "都市", "官能", "罪"],
     chars: 201058,
     modes: { jp: "texts/maison_philibert_jp.txt", orig: "texts/maison_philibert_fr.txt" }
   },
@@ -2908,6 +3150,7 @@ const WORKS = [
     addedAt: "2026-12-12",
     year: 1905,
     tags: ["短編集"],
+    contentTags: ["女性", "老い", "風刺", "都市"],
     chars: 111500,
     modes: { jp: "texts/ecole_vieilles_jp.txt", orig: "texts/ecole_vieilles_fr.txt" }
   },
@@ -2920,6 +3163,7 @@ const WORKS = [
     addedAt: "2026-12-12",
     year: 1905,
     tags: ["短編集"],
+    contentTags: ["犯罪者", "罪", "貴族", "欲望"],
     chars: 127932,
     modes: { jp: "texts/crime_riches_jp.txt", orig: "texts/crime_riches_fr.txt" }
   },
@@ -2932,6 +3176,7 @@ const WORKS = [
     addedAt: "2026-12-12",
     year: 1906,
     tags: ["長編"],
+    contentTags: ["芸術家", "都市", "女性", "欲望"],
     chars: 309381,
     modes: { jp: "texts/treteau_jp.txt", orig: "texts/treteau_fr.txt" }
   },
@@ -2944,6 +3189,7 @@ const WORKS = [
     addedAt: "2026-12-12",
     year: 1906,
     tags: ["長編"],
+    contentTags: ["女性", "田舎", "風刺", "家族"],
     chars: 155893,
     modes: { jp: "texts/madame_monpalou_jp.txt", orig: "texts/madame_monpalou_fr.txt" }
   },
@@ -2956,6 +3202,7 @@ const WORKS = [
     addedAt: "2026-12-12",
     year: 1906,
     tags: ["戯曲"],
+    contentTags: ["芸術", "女性", "神秘", "愛"],
     chars: 91476,
     modes: { jp: "texts/theatre_lorrain_jp.txt", orig: "texts/theatre_lorrain_fr.txt" }
   },
@@ -2968,6 +3215,7 @@ const WORKS = [
     addedAt: "2026-12-12",
     year: 1907,
     tags: ["長編", "短編集"],
+    contentTags: ["女性", "貴族", "愛", "官能"],
     chars: 125975,
     modes: { jp: "texts/aryenne_jp.txt", orig: "texts/aryenne_fr.txt" }
   },
@@ -2980,6 +3228,7 @@ const WORKS = [
     addedAt: "2026-12-12",
     year: 1885,
     tags: ["長編", "短編集"],
+    contentTags: ["家族", "田舎", "女性", "風刺"],
     chars: 108332,
     modes: { jp: "texts/lepillier_jp.txt", orig: "texts/lepillier_fr.txt" }
   },
@@ -2992,6 +3241,7 @@ const WORKS = [
     addedAt: "2026-12-12",
     year: 1908,
     tags: ["長編"],
+    contentTags: ["女性", "都市", "孤独", "風刺"],
     chars: 114942,
     modes: { jp: "texts/maison_dames_jp.txt", orig: "texts/maison_dames_fr.txt" }
   },
@@ -3004,6 +3254,7 @@ const WORKS = [
     addedAt: "2026-12-12",
     year: 1910,
     tags: ["評論", "短編集"],
+    contentTags: ["欲望", "官能", "風刺", "都市"],
     chars: 153048,
     modes: { jp: "texts/pelleastres_jp.txt", orig: "texts/pelleastres_fr.txt" }
   },
@@ -3016,6 +3267,7 @@ const WORKS = [
     addedAt: "2026-12-12",
     year: 1911,
     tags: ["短編集"],
+    contentTags: ["異国", "海", "神秘", "夢"],
     chars: 20205,
     modes: { jp: "texts/jonque_doree_jp.txt", orig: "texts/jonque_doree_fr.txt" }
   },
@@ -3028,6 +3280,7 @@ const WORKS = [
     addedAt: "2026-12-12",
     year: 1902,
     tags: ["短編集"],
+    contentTags: ["童話・伝説", "女性", "神秘", "美", "城・館"],
     chars: 126113,
     modes: { jp: "texts/princesses_ivoire_jp.txt", orig: "texts/princesses_ivoire_fr.txt" }
   },
@@ -3040,6 +3293,7 @@ const WORKS = [
     addedAt: "2026-12-12",
     year: 1865,
     tags: ["戯曲", "詩"],
+    contentTags: ["古代", "神話", "運命", "死", "家族"],
     chars: 48063,
     modes: { jp: "texts/atalanta_jp.txt", orig: "texts/atalanta_en.txt" }
   },
@@ -3052,6 +3306,7 @@ const WORKS = [
     addedAt: "2026-12-12",
     year: 1866,
     tags: ["詩"],
+    contentTags: ["愛", "欲望", "官能", "美", "死"],
     chars: 128330,
     modes: { jp: "texts/poems_ballads1_jp.txt", orig: "texts/poems_ballads1_en.txt" }
   },
@@ -3064,6 +3319,7 @@ const WORKS = [
     addedAt: "2026-12-12",
     year: 1860,
     tags: ["戯曲"],
+    contentTags: ["歴史", "女性", "貴族", "宗教", "罪"],
     chars: 124344,
     modes: { jp: "texts/queen_mother_jp.txt", orig: "texts/queen_mother_en.txt" }
   },
@@ -3076,6 +3332,7 @@ const WORKS = [
     addedAt: "2026-12-12",
     year: 1865,
     tags: ["戯曲"],
+    contentTags: ["歴史", "愛", "貴族", "死", "女性"],
     chars: 72237,
     modes: { jp: "texts/chastelard_jp.txt", orig: "texts/chastelard_en.txt" }
   },
@@ -3088,6 +3345,7 @@ const WORKS = [
     addedAt: "2026-12-12",
     year: 1871,
     tags: ["詩"],
+    contentTags: ["革命", "夢", "宗教", "都市", "歴史"],
     chars: 98905,
     modes: { jp: "texts/songs_sunrise_jp.txt", orig: "texts/songs_sunrise_en.txt" }
   },
@@ -3100,6 +3358,7 @@ const WORKS = [
     addedAt: "2026-12-12",
     year: 1874,
     tags: ["戯曲"],
+    contentTags: ["歴史", "貴族", "罪", "女性", "運命"],
     chars: 322908,
     modes: { jp: "texts/bothwell_jp.txt", orig: "texts/bothwell_en.txt" }
   },
@@ -3112,6 +3371,7 @@ const WORKS = [
     addedAt: "2026-12-13",
     year: 1878,
     tags: ["詩"],
+    contentTags: ["愛", "喪失", "死", "美", "海"],
     chars: 60272,
     modes: { jp: "texts/poems_ballads2_jp.txt", orig: "texts/poems_ballads2_en.txt" }
   },
@@ -3124,6 +3384,7 @@ const WORKS = [
     addedAt: "2026-12-13",
     year: 1876,
     tags: ["戯曲"],
+    contentTags: ["古代", "神話", "戦争", "家族", "死"],
     chars: 37310,
     modes: { jp: "texts/erechtheus_jp.txt", orig: "texts/erechtheus_en.txt" }
   },
@@ -3136,6 +3397,7 @@ const WORKS = [
     addedAt: "2026-12-13",
     year: 1875,
     tags: ["詩"],
+    contentTags: ["戦争", "革命", "歴史", "異国"],
     chars: 26055,
     modes: { jp: "texts/songs_two_nations_jp.txt", orig: "texts/songs_two_nations_en.txt" }
   },
@@ -3148,6 +3410,7 @@ const WORKS = [
     addedAt: "2026-12-13",
     year: 1875,
     tags: ["評論"],
+    contentTags: ["芸術", "美", "歴史", "芸術家"],
     chars: 277892,
     modes: { jp: "texts/essays_studies_jp.txt", orig: "texts/essays_studies_en.txt" }
   },
@@ -3160,6 +3423,7 @@ const WORKS = [
     addedAt: "2026-12-13",
     year: 1881,
     tags: ["戯曲"],
+    contentTags: ["歴史", "女性", "貴族", "宗教", "死"],
     chars: 116886,
     modes: { jp: "texts/mary_stuart_jp.txt", orig: "texts/mary_stuart_en.txt" }
   },
@@ -3172,6 +3436,7 @@ const WORKS = [
     addedAt: "2026-12-13",
     year: 1882,
     tags: ["詩"],
+    contentTags: ["愛", "中世", "童話・伝説", "海", "死"],
     chars: 146520,
     modes: { jp: "texts/tristram_jp.txt", orig: "texts/tristram_en.txt" }
   },
@@ -3184,6 +3449,7 @@ const WORKS = [
     addedAt: "2026-12-13",
     year: 1883,
     tags: ["詩"],
+    contentTags: ["愛", "美", "子供", "夢"],
     chars: 19497,
     modes: { jp: "texts/century_roundels_jp.txt", orig: "texts/century_roundels_en.txt" }
   },
@@ -3196,6 +3462,7 @@ const WORKS = [
     addedAt: "2026-12-13",
     year: 1884,
     tags: ["詩"],
+    contentTags: ["海", "田舎", "青春", "美", "孤独"],
     chars: 44063,
     modes: { jp: "texts/midsummer_holiday_jp.txt", orig: "texts/midsummer_holiday_en.txt" }
   },
@@ -3208,6 +3475,7 @@ const WORKS = [
     addedAt: "2026-12-13",
     year: 1885,
     tags: ["戯曲"],
+    contentTags: ["歴史", "貴族", "都市", "罪", "死"],
     chars: 73393,
     modes: { jp: "texts/marino_faliero_jp.txt", orig: "texts/marino_faliero_en.txt" }
   },
@@ -3220,6 +3488,7 @@ const WORKS = [
     addedAt: "2026-12-13",
     year: 1889,
     tags: ["詩"],
+    contentTags: ["愛", "死", "美", "海", "喪失"],
     chars: 42090,
     modes: { jp: "texts/poems_ballads3_jp.txt", orig: "texts/poems_ballads3_en.txt" }
   },
@@ -3232,6 +3501,7 @@ const WORKS = [
     addedAt: "2026-12-13",
     year: 1880,
     tags: ["詩"],
+    contentTags: ["海", "美", "芸術", "青春"],
     chars: 38139,
     modes: { jp: "texts/songs_springtides_jp.txt", orig: "texts/songs_springtides_en.txt" }
   },
@@ -3244,6 +3514,7 @@ const WORKS = [
     addedAt: "2026-12-13",
     year: 1880,
     tags: ["詩"],
+    contentTags: ["芸術", "美", "愛", "歴史"],
     chars: 41583,
     modes: { jp: "texts/studies_in_song_jp.txt", orig: "texts/studies_in_song_en.txt" }
   },
@@ -3256,6 +3527,7 @@ const WORKS = [
     addedAt: "2026-12-13",
     year: 1886,
     tags: ["評論"],
+    contentTags: ["芸術家", "芸術", "革命", "歴史"],
     chars: 97893,
     modes: { jp: "texts/study_victor_hugo_jp.txt", orig: "texts/study_victor_hugo_en.txt" }
   },
@@ -3268,6 +3540,7 @@ const WORKS = [
     addedAt: "2026-12-13",
     year: 1886,
     tags: ["評論"],
+    contentTags: ["芸術", "美", "歴史", "風刺"],
     chars: 295784,
     modes: { jp: "texts/miscellanies_jp.txt", orig: "texts/miscellanies_en.txt" }
   },
@@ -3280,6 +3553,7 @@ const WORKS = [
     addedAt: "2026-12-13",
     year: 1887,
     tags: ["戯曲"],
+    contentTags: ["古代", "童話・伝説", "愛", "罪", "死"],
     chars: 51290,
     modes: { jp: "texts/locrine_jp.txt", orig: "texts/locrine_en.txt" }
   },
@@ -3292,6 +3566,7 @@ const WORKS = [
     addedAt: "2026-12-13",
     year: 1889,
     tags: ["評論"],
+    contentTags: ["芸術家", "芸術", "歴史", "都市"],
     chars: 93684,
     modes: { jp: "texts/study_ben_jonson_jp.txt", orig: "texts/study_ben_jonson_en.txt" }
   },
@@ -3304,6 +3579,7 @@ const WORKS = [
     addedAt: "2026-12-13",
     year: 1892,
     tags: ["戯曲"],
+    contentTags: ["家族", "女性", "愛", "罪", "死"],
     chars: 34186,
     modes: { jp: "texts/the_sisters_jp.txt", orig: "texts/the_sisters_en.txt" }
   },
@@ -3316,6 +3592,7 @@ const WORKS = [
     addedAt: "2026-12-13",
     year: 1894,
     tags: ["詩"],
+    contentTags: ["愛", "死", "美", "田舎", "喪失"],
     chars: 61628,
     modes: { jp: "texts/astrophel_jp.txt", orig: "texts/astrophel_en.txt" }
   },
@@ -3328,6 +3605,7 @@ const WORKS = [
     addedAt: "2026-12-13",
     year: 1894,
     tags: ["評論"],
+    contentTags: ["芸術", "美", "芸術家", "歴史"],
     chars: 204589,
     modes: { jp: "texts/studies_prose_poetry_jp.txt", orig: "texts/studies_prose_poetry_en.txt" }
   },
@@ -3340,6 +3618,7 @@ const WORKS = [
     addedAt: "2026-12-13",
     year: 1896,
     tags: ["詩"],
+    contentTags: ["中世", "童話・伝説", "家族", "運命", "死"],
     chars: 39624,
     modes: { jp: "texts/tale_balen_jp.txt", orig: "texts/tale_balen_en.txt" }
   },
@@ -3352,6 +3631,7 @@ const WORKS = [
     addedAt: "2026-12-13",
     year: 1899,
     tags: ["戯曲"],
+    contentTags: ["歴史", "女性", "貴族", "復讐", "死"],
     chars: 26608,
     modes: { jp: "texts/rosamund_lombards_jp.txt", orig: "texts/rosamund_lombards_en.txt" }
   },
@@ -3364,6 +3644,7 @@ const WORKS = [
     addedAt: "2026-12-13",
     year: 1904,
     tags: ["詩"],
+    contentTags: ["海", "旅人", "美", "孤独"],
     chars: 58450,
     modes: { jp: "texts/channel_passage_jp.txt", orig: "texts/channel_passage_en.txt" }
   },
@@ -3376,6 +3657,7 @@ const WORKS = [
     addedAt: "2026-12-13",
     year: 1908,
     tags: ["戯曲"],
+    contentTags: ["歴史", "貴族", "罪", "家族", "宗教"],
     chars: 11134,
     modes: { jp: "texts/duke_gandia_jp.txt", orig: "texts/duke_gandia_en.txt" }
   },
@@ -3388,6 +3670,7 @@ const WORKS = [
     addedAt: "2026-12-13",
     year: 1880,
     tags: ["評論"],
+    contentTags: ["芸術家", "芸術", "歴史", "美"],
     chars: 185882,
     modes: { jp: "texts/study_shakespeare_jp.txt", orig: "texts/study_shakespeare_en.txt" }
   },
@@ -3400,6 +3683,7 @@ const WORKS = [
     addedAt: "2026-12-13",
     year: 1868,
     tags: ["評論"],
+    contentTags: ["芸術家", "芸術", "宗教", "神秘", "夢"],
     chars: 248581,
     modes: { jp: "texts/william_blake_jp.txt", orig: "texts/william_blake_en.txt" }
   },
@@ -3412,6 +3696,7 @@ const WORKS = [
     addedAt: "2026-12-13",
     year: 1877,
     tags: ["評論"],
+    contentTags: ["女性", "芸術家", "芸術", "孤独"],
     chars: 33929,
     modes: { jp: "texts/note_charlotte_bronte_jp.txt", orig: "texts/note_charlotte_bronte_en.txt" }
   },
@@ -3424,6 +3709,7 @@ const WORKS = [
     addedAt: "2026-12-13",
     year: 1875,
     tags: ["評論"],
+    contentTags: ["芸術家", "芸術", "歴史", "古代"],
     chars: 91394,
     modes: { jp: "texts/george_chapman_jp.txt", orig: "texts/george_chapman_en.txt" }
   },
@@ -3436,6 +3722,7 @@ const WORKS = [
     addedAt: "2026-12-13",
     year: 1908,
     tags: ["評論"],
+    contentTags: ["芸術", "歴史", "芸術家", "都市"],
     chars: 177180,
     modes: { jp: "texts/age_shakespeare_jp.txt", orig: "texts/age_shakespeare_en.txt" }
   },
@@ -3448,6 +3735,7 @@ const WORKS = [
     addedAt: "2026-12-13",
     year: 1905,
     tags: ["小説"],
+    contentTags: ["愛", "女性", "家族", "欲望", "貴族"],
     chars: 147605,
     modes: { jp: "texts/loves_cross_currents_jp.txt", orig: "texts/loves_cross_currents_en.txt" }
   },
@@ -3460,6 +3748,7 @@ const WORKS = [
     addedAt: "2026-12-13",
     year: 1866,
     tags: ["評論"],
+    contentTags: ["芸術", "美", "風刺", "欲望"],
     chars: 15407,
     modes: { jp: "texts/notes_poems_reviews_jp.txt", orig: "texts/notes_poems_reviews_en.txt" }
   },
@@ -3472,6 +3761,7 @@ const WORKS = [
     addedAt: "2026-12-13",
     year: 1912,
     tags: ["詩"],
+    contentTags: ["童話・伝説", "愛", "死", "田舎", "戦争"],
     chars: 17399,
     modes: { jp: "texts/border_ballads_jp.txt", orig: "texts/border_ballads_en.txt" }
   },
@@ -3484,6 +3774,7 @@ const WORKS = [
     addedAt: "2026-12-13",
     year: 1917,
     tags: ["詩"],
+    contentTags: ["愛", "死", "美", "海", "喪失"],
     chars: 77889,
     modes: { jp: "texts/posthumous_poems_jp.txt", orig: "texts/posthumous_poems_en.txt" }
   },
@@ -3496,6 +3787,7 @@ const WORKS = [
     addedAt: "2026-12-13",
     year: 1913,
     tags: ["評論"],
+    contentTags: ["芸術家", "芸術", "都市", "ユーモア"],
     chars: 34869,
     modes: { jp: "texts/charles_dickens_jp.txt", orig: "texts/charles_dickens_en.txt" }
   },
@@ -3508,6 +3800,7 @@ const WORKS = [
     addedAt: "2026-12-13",
     year: 1919,
     tags: ["評論"],
+    contentTags: ["芸術家", "芸術", "歴史"],
     chars: 202598,
     modes: { jp: "texts/contemporaries_shakespeare_jp.txt", orig: "texts/contemporaries_shakespeare_en.txt" }
   },
@@ -3520,6 +3813,7 @@ const WORKS = [
     addedAt: "2026-12-13",
     year: 1918,
     tags: ["書簡"],
+    contentTags: ["芸術", "家族", "青春", "旅人"],
     chars: 168895,
     modes: { jp: "texts/letters1_jp.txt", orig: "texts/letters1_en.txt" }
   },
@@ -3532,6 +3826,7 @@ const WORKS = [
     addedAt: "2026-12-13",
     year: 1918,
     tags: ["書簡"],
+    contentTags: ["芸術", "老い", "家族", "孤独"],
     chars: 166517,
     modes: { jp: "texts/letters2_jp.txt", orig: "texts/letters2_en.txt" }
   },
@@ -3544,6 +3839,7 @@ const WORKS = [
     addedAt: "2026-12-13",
     year: 1876,
     tags: ["評論"],
+    contentTags: ["戦争", "革命", "歴史", "異国", "宗教"],
     chars: 15028,
     modes: { jp: "texts/note_english_republican_jp.txt", orig: "texts/note_english_republican_en.txt" }
   },
@@ -3556,6 +3852,7 @@ const WORKS = [
     addedAt: "2026-12-13",
     year: 1952,
     tags: ["小説"],
+    contentTags: ["愛", "欲望", "官能", "女性", "罪"],
     chars: 157514,
     modes: { jp: "texts/lesbia_brandon_jp.txt", orig: "texts/lesbia_brandon_en.txt" }
   },
@@ -3568,6 +3865,7 @@ const WORKS = [
     addedAt: "2026-12-13",
     year: 1872,
     tags: ["評論"],
+    contentTags: ["芸術", "風刺", "美", "欲望"],
     chars: 59808,
     modes: { jp: "texts/under_microscope_jp.txt", orig: "texts/under_microscope_en.txt" }
   },
@@ -3580,6 +3878,7 @@ const WORKS = [
     addedAt: "2026-12-14",
     year: 1890,
     tags: ["小説"],
+    contentTags: ["愛", "女性", "芸術家", "夢", "都市"],
     chars: 180031,
     modes: { jp: "texts/sixtine_jp.txt", orig: "texts/sixtine_fr.txt" }
   },
@@ -3592,6 +3891,7 @@ const WORKS = [
     addedAt: "2026-12-14",
     year: 1892,
     tags: ["評論"],
+    contentTags: ["宗教", "中世", "美", "芸術", "神秘"],
     chars: 328143,
     modes: { jp: "texts/latin_mystique_jp.txt", orig: "texts/latin_mystique_fr.txt" }
   },
@@ -3604,6 +3904,7 @@ const WORKS = [
     addedAt: "2026-12-14",
     year: 1896,
     tags: ["評論"],
+    contentTags: ["芸術", "芸術家", "美", "夢"],
     chars: 75956,
     modes: { jp: "texts/livre_masques_jp.txt", orig: "texts/livre_masques_fr.txt" }
   },
@@ -3616,6 +3917,7 @@ const WORKS = [
     addedAt: "2026-12-14",
     year: 1898,
     tags: ["評論"],
+    contentTags: ["芸術", "芸術家", "美", "夢"],
     chars: 101447,
     modes: { jp: "texts/livre_masques2_jp.txt", orig: "texts/livre_masques2_fr.txt" }
   },
@@ -3628,6 +3930,7 @@ const WORKS = [
     addedAt: "2026-12-14",
     year: 1894,
     tags: ["戯曲"],
+    contentTags: ["女性", "貴族", "死", "運命", "古代"],
     chars: 12871,
     modes: { jp: "texts/phenissa_jp.txt", orig: "texts/phenissa_fr.txt" }
   },
@@ -3640,6 +3943,7 @@ const WORKS = [
     addedAt: "2026-12-14",
     year: 1900,
     tags: ["評論"],
+    contentTags: ["芸術", "美", "夢", "宗教"],
     chars: 152611,
     modes: { jp: "texts/culture_idees_jp.txt", orig: "texts/culture_idees_fr.txt" }
   },
@@ -3652,6 +3956,7 @@ const WORKS = [
     addedAt: "2026-12-14",
     year: 1899,
     tags: ["評論"],
+    contentTags: ["美", "芸術", "歴史"],
     chars: 182932,
     modes: { jp: "texts/esthetique_langue_jp.txt", orig: "texts/esthetique_langue_fr.txt" }
   },
@@ -3664,6 +3969,7 @@ const WORKS = [
     addedAt: "2026-12-14",
     year: 1894,
     tags: ["短編集"],
+    contentTags: ["孤独", "死", "夢", "女性", "幻想"],
     chars: 29061,
     modes: { jp: "texts/proses_moroses_jp.txt", orig: "texts/proses_moroses_fr.txt" }
   },
@@ -3676,6 +3982,7 @@ const WORKS = [
     addedAt: "2026-12-14",
     year: 1899,
     tags: ["小説"],
+    contentTags: ["女性", "夢", "愛", "欲望"],
     chars: 84519,
     modes: { jp: "texts/songe_femme_jp.txt", orig: "texts/songe_femme_fr.txt" }
   },
@@ -3688,6 +3995,7 @@ const WORKS = [
     addedAt: "2026-12-14",
     year: 1902,
     tags: ["評論"],
+    contentTags: ["芸術", "美", "夢", "女性"],
     chars: 150753,
     modes: { jp: "texts/chemin_velours_jp.txt", orig: "texts/chemin_velours_fr.txt" }
   },
@@ -3700,6 +4008,7 @@ const WORKS = [
     addedAt: "2026-12-14",
     year: 1908,
     tags: ["短編集"],
+    contentTags: ["美", "女性", "愛", "幻想", "官能"],
     chars: 67238,
     modes: { jp: "texts/couleurs_jp.txt", orig: "texts/couleurs_fr.txt" }
   },
@@ -3712,6 +4021,7 @@ const WORKS = [
     addedAt: "2026-12-14",
     year: 1894,
     tags: ["短編集"],
+    contentTags: ["幻想", "神秘", "女性", "死", "怪奇"],
     chars: 69401,
     modes: { jp: "texts/histoires_magiques_jp.txt", orig: "texts/histoires_magiques_fr.txt" }
   },
@@ -3724,6 +4034,7 @@ const WORKS = [
     addedAt: "2026-12-14",
     year: 1906,
     tags: ["小説"],
+    contentTags: ["都市", "夢", "幻想", "女性", "孤独"],
     chars: 54991,
     modes: { jp: "texts/nuit_luxembourg_jp.txt", orig: "texts/nuit_luxembourg_fr.txt" }
   },
@@ -3736,6 +4047,7 @@ const WORKS = [
     addedAt: "2026-12-14",
     year: 1914,
     tags: ["書簡"],
+    contentTags: ["女性", "愛", "芸術", "都市"],
     chars: 104172,
     modes: { jp: "texts/lettres_amazone_jp.txt", orig: "texts/lettres_amazone_fr.txt" }
   },
@@ -3748,6 +4060,7 @@ const WORKS = [
     addedAt: "2026-12-14",
     year: 1913,
     tags: ["小説"],
+    contentTags: ["欲望", "女性", "官能", "風刺", "神話"],
     chars: 50343,
     modes: { jp: "texts/lettres_satyre_jp.txt", orig: "texts/lettres_satyre_fr.txt" }
   },
@@ -3760,6 +4073,7 @@ const WORKS = [
     addedAt: "2026-12-14",
     year: 1915,
     tags: ["随筆"],
+    contentTags: ["戦争", "歴史", "都市", "運命"],
     chars: 58634,
     modes: { jp: "texts/pendant_orage_jp.txt", orig: "texts/pendant_orage_fr.txt" }
   },
@@ -3772,6 +4086,7 @@ const WORKS = [
     addedAt: "2026-12-14",
     year: 1915,
     tags: ["評論"],
+    contentTags: ["芸術", "異国", "歴史", "美"],
     chars: 35084,
     modes: { jp: "texts/belgique_litteraire_jp.txt", orig: "texts/belgique_litteraire_fr.txt" }
   },
@@ -3784,6 +4099,7 @@ const WORKS = [
     addedAt: "2026-12-14",
     year: 1892,
     tags: ["戯曲"],
+    contentTags: ["女性", "宗教", "神話", "欲望", "罪"],
     chars: 50166,
     modes: { jp: "texts/lilith_jp.txt", orig: "texts/lilith_fr.txt" }
   },
@@ -3796,6 +4112,7 @@ const WORKS = [
     addedAt: "2026-12-14",
     year: 1896,
     tags: ["小説"],
+    contentTags: ["孤独", "宗教", "旅人", "夢"],
     chars: 71766,
     modes: { jp: "texts/pelerin_silence_jp.txt", orig: "texts/pelerin_silence_fr.txt" }
   },
@@ -3808,6 +4125,7 @@ const WORKS = [
     addedAt: "2026-12-14",
     year: 1895,
     tags: ["短編"],
+    contentTags: ["孤独", "夢", "死", "神秘"],
     chars: 5143,
     modes: { jp: "texts/phocas_jp.txt", orig: "texts/phocas_fr.txt" }
   },
@@ -3820,6 +4138,7 @@ const WORKS = [
     addedAt: "2026-12-14",
     year: 1886,
     tags: ["小説"],
+    contentTags: ["女性", "愛", "青春", "田舎"],
     chars: 115432,
     modes: { jp: "texts/merlette_jp.txt", orig: "texts/merlette_fr.txt" }
   },
@@ -3832,6 +4151,7 @@ const WORKS = [
     addedAt: "2026-12-14",
     year: 1889,
     tags: ["歴史"],
+    contentTags: ["歴史", "異国", "旅人", "戦争"],
     chars: 107677,
     modes: { jp: "texts/francais_canada_jp.txt", orig: "texts/francais_canada_fr.txt" }
   },
@@ -3844,6 +4164,7 @@ const WORKS = [
     addedAt: "2026-12-14",
     year: 1893,
     tags: ["歴史"],
+    contentTags: ["歴史", "異国", "都市"],
     chars: 111154,
     modes: { jp: "texts/canadiens_france_jp.txt", orig: "texts/canadiens_france_fr.txt" }
   },
@@ -3856,6 +4177,7 @@ const WORKS = [
     addedAt: "2026-12-14",
     year: 1897,
     tags: ["詩"],
+    contentTags: ["女性", "田舎", "青春", "愛", "森"],
     chars: 4784,
     modes: { jp: "texts/simone_jp.txt", orig: "texts/simone_fr.txt" }
   },
@@ -3868,6 +4190,7 @@ const WORKS = [
     addedAt: "2026-12-14",
     year: 1897,
     tags: ["戯曲"],
+    contentTags: ["貴族", "老い", "死", "運命", "歴史"],
     chars: 17953,
     modes: { jp: "texts/vieux_roi_jp.txt", orig: "texts/vieux_roi_fr.txt" }
   },
@@ -3880,6 +4203,7 @@ const WORKS = [
     addedAt: "2026-12-14",
     year: 1902,
     tags: ["評論"],
+    contentTags: ["芸術", "美", "歴史"],
     chars: 172521,
     modes: { jp: "texts/probleme_style_jp.txt", orig: "texts/probleme_style_fr.txt" }
   },
@@ -3892,6 +4216,7 @@ const WORKS = [
     addedAt: "2026-12-14",
     year: 1908,
     tags: ["評論"],
+    contentTags: ["愛", "女性", "中世", "芸術", "宗教"],
     chars: 38533,
     modes: { jp: "texts/dante_beatrice_jp.txt", orig: "texts/dante_beatrice_fr.txt" }
   },
@@ -3904,6 +4229,7 @@ const WORKS = [
     addedAt: "2026-12-14",
     year: 1912,
     tags: ["詩"],
+    contentTags: ["美", "夢", "女性", "青春"],
     chars: 27345,
     modes: { jp: "texts/divertissements_jp.txt", orig: "texts/divertissements_fr.txt" }
   },
@@ -3916,6 +4242,7 @@ const WORKS = [
     addedAt: "2026-12-14",
     year: 1919,
     tags: ["随筆"],
+    contentTags: ["孤独", "老い", "夢", "喪失"],
     chars: 8126,
     modes: { jp: "texts/pas_sable_jp.txt", orig: "texts/pas_sable_fr.txt" }
   },
@@ -3928,6 +4255,7 @@ const WORKS = [
     addedAt: "2026-12-14",
     year: 1921,
     tags: ["随筆"],
+    contentTags: ["都市", "芸術家", "女性", "美"],
     chars: 50878,
     modes: { jp: "texts/petits_crayons_jp.txt", orig: "texts/petits_crayons_fr.txt" }
   },
@@ -3940,6 +4268,7 @@ const WORKS = [
     addedAt: "2026-12-14",
     year: 1913,
     tags: ["随筆"],
+    contentTags: ["田舎", "孤独", "歴史", "夢"],
     chars: 35212,
     modes: { jp: "texts/petite_ville_jp.txt", orig: "texts/petite_ville_fr.txt" }
   },
@@ -3952,6 +4281,7 @@ const WORKS = [
     addedAt: "2026-12-14",
     year: 1916,
     tags: ["随筆"],
+    contentTags: ["戦争", "歴史", "運命", "都市"],
     chars: 33701,
     modes: { jp: "texts/dans_tourmente_jp.txt", orig: "texts/dans_tourmente_fr.txt" }
   },
@@ -3964,6 +4294,7 @@ const WORKS = [
     addedAt: "2026-12-14",
     year: 1917,
     tags: ["評論"],
+    contentTags: ["戦争", "歴史", "運命", "宗教"],
     chars: 116862,
     modes: { jp: "texts/pendant_guerre_jp.txt", orig: "texts/pendant_guerre_fr.txt" }
   },
@@ -3976,6 +4307,7 @@ const WORKS = [
     addedAt: "2026-12-14",
     year: 1907,
     tags: ["小説"],
+    contentTags: ["女性", "青春", "愛", "罪"],
     chars: 99332,
     modes: { jp: "texts/coeur_virginal_jp.txt", orig: "texts/coeur_virginal_fr.txt" }
   },
@@ -3988,6 +4320,7 @@ const WORKS = [
     addedAt: "2026-12-14",
     year: 1923,
     tags: ["随筆"],
+    contentTags: ["幻想", "美", "神秘", "夢"],
     chars: 46053,
     modes: { jp: "texts/vase_magique_jp.txt", orig: "texts/vase_magique_fr.txt" }
   },
@@ -4000,6 +4333,7 @@ const WORKS = [
     addedAt: "2026-12-14",
     year: 1898,
     tags: ["短編"],
+    contentTags: ["異国", "旅人", "夢", "孤独"],
     chars: 104482,
     modes: { jp: "texts/pays_lointain_jp.txt", orig: "texts/pays_lointain_fr.txt" }
   },
@@ -4012,6 +4346,7 @@ const WORKS = [
     addedAt: "2026-12-14",
     year: 1922,
     tags: ["随筆"],
+    contentTags: ["宗教", "神秘", "夢", "孤独"],
     chars: 48380,
     modes: { jp: "texts/puits_verite_jp.txt", orig: "texts/puits_verite_fr.txt" }
   },
@@ -4024,6 +4359,7 @@ const WORKS = [
     addedAt: "2026-12-14",
     year: 1891,
     tags: ["随筆"],
+    contentTags: ["芸術", "美", "中世", "宗教"],
     chars: 6304,
     modes: { jp: "texts/livret_imagier_jp.txt", orig: "texts/livret_imagier_fr.txt" }
   },
@@ -4036,6 +4372,7 @@ const WORKS = [
     addedAt: "2026-12-14",
     year: 1920,
     tags: ["物語"],
+    contentTags: ["女性", "中世", "童話・伝説", "愛", "貴族"],
     chars: 9369,
     modes: { jp: "texts/patience_griseledis_jp.txt", orig: "texts/patience_griseledis_fr.txt" }
   },
@@ -4048,6 +4385,7 @@ const WORKS = [
     addedAt: "2026-12-14",
     year: 1897,
     tags: ["小説"],
+    contentTags: ["愛", "女性", "欲望", "官能", "神話"],
     chars: 104228,
     modes: { jp: "texts/chevaux_diomede_jp.txt", orig: "texts/chevaux_diomede_fr.txt" }
   },
@@ -4060,6 +4398,7 @@ const WORKS = [
     addedAt: "2026-12-14",
     year: 1921,
     tags: ["書簡"],
+    contentTags: ["愛", "女性", "芸術家", "夢"],
     chars: 51466,
     modes: { jp: "texts/lettres_sixtine_jp.txt", orig: "texts/lettres_sixtine_fr.txt" }
   },
@@ -4072,6 +4411,7 @@ const WORKS = [
     addedAt: "2026-12-14",
     year: 1912,
     tags: ["随筆"],
+    contentTags: ["孤独", "都市", "喪失", "病"],
     chars: 45514,
     modes: { jp: "texts/chat_misere_jp.txt", orig: "texts/chat_misere_fr.txt" }
   },
@@ -4084,6 +4424,7 @@ const WORKS = [
     addedAt: "2026-12-14",
     year: 1903,
     tags: ["評論"],
+    contentTags: ["愛", "欲望", "女性", "官能"],
     chars: 138319,
     modes: { jp: "texts/physique_amour_jp.txt", orig: "texts/physique_amour_fr.txt" }
   },
@@ -4096,6 +4437,7 @@ const WORKS = [
     addedAt: "2026-12-14",
     year: 1904,
     tags: ["評論"],
+    contentTags: ["芸術", "芸術家", "美", "歴史"],
     chars: 183032,
     modes: { jp: "texts/promenades_litteraires1_jp.txt", orig: "texts/promenades_litteraires1_fr.txt" }
   },
@@ -4108,6 +4450,7 @@ const WORKS = [
     addedAt: "2026-12-14",
     year: 1906,
     tags: ["評論"],
+    contentTags: ["芸術", "芸術家", "美", "歴史"],
     chars: 164556,
     modes: { jp: "texts/promenades_litteraires2_jp.txt", orig: "texts/promenades_litteraires2_fr.txt" }
   },
@@ -4120,6 +4463,7 @@ const WORKS = [
     addedAt: "2026-12-14",
     year: 1909,
     tags: ["評論"],
+    contentTags: ["芸術", "芸術家", "美", "歴史"],
     chars: 226558,
     modes: { jp: "texts/promenades_litteraires3_jp.txt", orig: "texts/promenades_litteraires3_fr.txt" }
   },
@@ -4132,6 +4476,7 @@ const WORKS = [
     addedAt: "2026-12-14",
     year: 1912,
     tags: ["評論"],
+    contentTags: ["芸術", "芸術家", "美", "歴史"],
     chars: 184015,
     modes: { jp: "texts/promenades_litteraires4_jp.txt", orig: "texts/promenades_litteraires4_fr.txt" }
   },
@@ -4144,6 +4489,7 @@ const WORKS = [
     addedAt: "2026-12-14",
     year: 1913,
     tags: ["評論"],
+    contentTags: ["芸術", "芸術家", "美", "歴史"],
     chars: 157951,
     modes: { jp: "texts/promenades_litteraires5_jp.txt", orig: "texts/promenades_litteraires5_fr.txt" }
   },
@@ -4156,6 +4502,7 @@ const WORKS = [
     addedAt: "2026-12-14",
     year: 1905,
     tags: ["評論"],
+    contentTags: ["宗教", "夢", "孤独", "美"],
     chars: 173586,
     modes: { jp: "texts/promenades_philosophiques1_jp.txt", orig: "texts/promenades_philosophiques1_fr.txt" }
   },
@@ -4168,6 +4515,7 @@ const WORKS = [
     addedAt: "2026-12-14",
     year: 1908,
     tags: ["評論"],
+    contentTags: ["宗教", "夢", "孤独", "美"],
     chars: 143394,
     modes: { jp: "texts/promenades_philosophiques2_jp.txt", orig: "texts/promenades_philosophiques2_fr.txt" }
   },
@@ -4180,6 +4528,7 @@ const WORKS = [
     addedAt: "2026-12-14",
     year: 1909,
     tags: ["評論"],
+    contentTags: ["宗教", "夢", "孤独", "美"],
     chars: 126770,
     modes: { jp: "texts/promenades_philosophiques3_jp.txt", orig: "texts/promenades_philosophiques3_fr.txt" }
   },
@@ -4192,6 +4541,7 @@ const WORKS = [
     addedAt: "2026-12-14",
     year: 1903,
     tags: ["評論"],
+    contentTags: ["都市", "風刺", "芸術", "歴史"],
     chars: 153943,
     modes: { jp: "texts/epilogues1_jp.txt", orig: "texts/epilogues1_fr.txt" }
   },
@@ -4204,6 +4554,7 @@ const WORKS = [
     addedAt: "2026-12-14",
     year: 1904,
     tags: ["評論"],
+    contentTags: ["都市", "風刺", "芸術", "歴史"],
     chars: 160053,
     modes: { jp: "texts/epilogues2_jp.txt", orig: "texts/epilogues2_fr.txt" }
   },
@@ -4216,6 +4567,7 @@ const WORKS = [
     addedAt: "2026-12-14",
     year: 1905,
     tags: ["評論"],
+    contentTags: ["都市", "風刺", "芸術", "歴史"],
     chars: 168673,
     modes: { jp: "texts/epilogues3_jp.txt", orig: "texts/epilogues3_fr.txt" }
   },
@@ -4228,6 +4580,7 @@ const WORKS = [
     addedAt: "2026-12-14",
     year: 1907,
     tags: ["評論"],
+    contentTags: ["都市", "風刺", "芸術", "美"],
     chars: 169515,
     modes: { jp: "texts/dialogues_amateurs_jp.txt", orig: "texts/dialogues_amateurs_fr.txt" }
   },
@@ -4240,6 +4593,7 @@ const WORKS = [
     addedAt: "2026-12-14",
     year: 1910,
     tags: ["評論"],
+    contentTags: ["都市", "風刺", "芸術", "美"],
     chars: 184529,
     modes: { jp: "texts/nouveaux_dialogues_jp.txt", orig: "texts/nouveaux_dialogues_fr.txt" }
   },
@@ -4252,6 +4606,7 @@ const WORKS = [
     addedAt: "2026-12-14",
     year: 1912,
     tags: ["評論"],
+    contentTags: ["都市", "風刺", "芸術", "歴史"],
     chars: 166915,
     modes: { jp: "texts/epilogues_complement_jp.txt", orig: "texts/epilogues_complement_fr.txt" }
   },
@@ -4264,6 +4619,7 @@ const WORKS = [
     addedAt: "2026-12-14",
     year: 1913,
     tags: ["小説"],
+    contentTags: ["神話", "旅人", "古代", "欲望", "女性"],
     chars: 77698,
     modes: { jp: "texts/toison_dor_jp.txt", orig: "texts/toison_dor_fr.txt" }
   },
@@ -4276,6 +4632,7 @@ const WORKS = [
     addedAt: "2026-12-14",
     year: 1905,
     tags: ["評論"],
+    contentTags: ["芸術家", "芸術", "美", "都市"],
     chars: 37406,
     modes: { jp: "texts/jean_moreas_jp.txt", orig: "texts/jean_moreas_fr.txt" }
   },
@@ -4288,6 +4645,7 @@ const WORKS = [
     addedAt: "2026-12-14",
     year: 1897,
     tags: ["評論"],
+    contentTags: ["芸術", "美", "中世", "宗教", "幻想"],
     chars: 8313,
     modes: { jp: "texts/almanach_ymagier_jp.txt", orig: "texts/almanach_ymagier_fr.txt" }
   },
@@ -4300,6 +4658,7 @@ const WORKS = [
     addedAt: "2026-12-14",
     year: 1914,
     tags: ["評論"],
+    contentTags: ["宗教", "古代", "神話", "美"],
     chars: 42194,
     modes: { jp: "texts/paganisme_eternel_jp.txt", orig: "texts/paganisme_eternel_fr.txt" }
   },
@@ -4312,6 +4671,7 @@ const WORKS = [
     addedAt: "2026-12-14",
     year: 1909,
     tags: ["評論"],
+    contentTags: ["女性", "美", "芸術", "古代"],
     chars: 4036,
     modes: { jp: "texts/glose_gynecee_jp.txt", orig: "texts/glose_gynecee_fr.txt" }
   },
@@ -4324,6 +4684,7 @@ const WORKS = [
     addedAt: "2026-12-14",
     year: 1886,
     tags: ["小説"],
+    contentTags: ["愛", "欲望", "戦争", "孤独"],
     chars: 190080,
     modes: { jp: "texts/calvaire_jp.txt", orig: "texts/calvaire_fr.txt" }
   },
@@ -4336,6 +4697,7 @@ const WORKS = [
     addedAt: "2026-12-14",
     year: 1886,
     tags: ["短編"],
+    contentTags: ["田舎", "農民", "風刺", "死"],
     chars: 134055,
     modes: { jp: "texts/lettres_chaumiere_jp.txt", orig: "texts/lettres_chaumiere_fr.txt" }
   },
@@ -4348,6 +4710,7 @@ const WORKS = [
     addedAt: "2026-12-14",
     year: 1890,
     tags: ["小説"],
+    contentTags: ["子供", "宗教", "罪", "青春", "残酷"],
     chars: 228128,
     modes: { jp: "texts/sebastien_roch_jp.txt", orig: "texts/sebastien_roch_fr.txt" }
   },
@@ -4360,6 +4723,7 @@ const WORKS = [
     addedAt: "2026-12-14",
     year: 1899,
     tags: ["小説"],
+    contentTags: ["残酷", "官能", "異国", "死", "女性"],
     chars: 156338,
     modes: { jp: "texts/jardin_supplices_jp.txt", orig: "texts/jardin_supplices_fr.txt" }
   },
@@ -4372,6 +4736,7 @@ const WORKS = [
     addedAt: "2026-12-14",
     year: 1900,
     tags: ["小説"],
+    contentTags: ["女性", "都市", "田舎", "罪", "風刺"],
     chars: 286410,
     modes: { jp: "texts/journal_femme_chambre_jp.txt", orig: "texts/journal_femme_chambre_fr.txt" }
   },
@@ -4384,6 +4749,7 @@ const WORKS = [
     addedAt: "2026-12-14",
     year: 1907,
     tags: ["旅行記"],
+    contentTags: ["旅人", "異国", "都市", "田舎", "ユーモア"],
     chars: 293378,
     modes: { jp: "texts/la_628_e8_jp.txt", orig: "texts/la_628_e8_fr.txt" }
   },
@@ -4396,6 +4762,7 @@ const WORKS = [
     addedAt: "2026-12-14",
     year: 1913,
     tags: ["小説"],
+    contentTags: ["田舎", "老い", "孤独", "死"],
     chars: 218468,
     modes: { jp: "texts/dingo_jp.txt", orig: "texts/dingo_fr.txt" }
   },
@@ -4408,6 +4775,7 @@ const WORKS = [
     addedAt: "2026-12-14",
     year: 1920,
     tags: ["小説"],
+    contentTags: ["貴族", "都市", "風刺", "孤独"],
     chars: 126296,
     modes: { jp: "texts/un_gentilhomme_jp.txt", orig: "texts/un_gentilhomme_fr.txt" }
   },
@@ -4420,6 +4788,7 @@ const WORKS = [
     addedAt: "2026-12-14",
     year: 1919,
     tags: ["短編集", "戯曲"],
+    contentTags: ["芸術家", "芸術", "都市", "風刺"],
     chars: 136925,
     modes: { jp: "texts/chez_illustre_ecrivain_jp.txt", orig: "texts/chez_illustre_ecrivain_fr.txt" }
   },
@@ -4432,6 +4801,7 @@ const WORKS = [
     addedAt: "2026-12-14",
     year: 1922,
     tags: ["批評"],
+    contentTags: ["芸術", "芸術家", "美"],
     chars: 146471,
     modes: { jp: "texts/des_artistes_jp.txt", orig: "texts/des_artistes_fr.txt" }
   },
@@ -4444,6 +4814,7 @@ const WORKS = [
     addedAt: "2026-12-14",
     year: 1924,
     tags: ["批評"],
+    contentTags: ["芸術", "芸術家", "都市", "風刺"],
     chars: 148727,
     modes: { jp: "texts/gens_theatre_jp.txt", orig: "texts/gens_theatre_fr.txt" }
   },
@@ -4456,6 +4827,7 @@ const WORKS = [
     addedAt: "2026-12-14",
     year: 1923,
     tags: ["短編集"],
+    contentTags: ["田舎", "農民", "死", "風刺"],
     chars: 83348,
     modes: { jp: "texts/contes_chaumiere_jp.txt", orig: "texts/contes_chaumiere_fr.txt" }
   },
@@ -4468,6 +4840,7 @@ const WORKS = [
     addedAt: "2026-12-14",
     year: 1919,
     tags: ["短編集"],
+    contentTags: ["田舎", "農民", "残酷", "死"],
     chars: 130182,
     modes: { jp: "texts/pipe_cidre_jp.txt", orig: "texts/pipe_cidre_fr.txt" }
   },
@@ -4480,6 +4853,7 @@ const WORKS = [
     addedAt: "2026-12-14",
     year: 1918,
     tags: ["短編集"],
+    contentTags: ["田舎", "農民", "風刺", "残酷"],
     chars: 107790,
     modes: { jp: "texts/vache_tachetee_jp.txt", orig: "texts/vache_tachetee_fr.txt" }
   },
@@ -4492,6 +4866,7 @@ const WORKS = [
     addedAt: "2026-12-14",
     year: 1897,
     tags: ["戯曲"],
+    contentTags: ["革命", "残酷", "死", "罪"],
     chars: 80723,
     modes: { jp: "texts/mauvais_bergers_jp.txt", orig: "texts/mauvais_bergers_fr.txt" }
   },
@@ -4504,6 +4879,7 @@ const WORKS = [
     addedAt: "2026-12-14",
     year: 1898,
     tags: ["戯曲"],
+    contentTags: ["病", "都市", "風刺", "死"],
     chars: 15909,
     modes: { jp: "texts/epidemie_jp.txt", orig: "texts/epidemie_fr.txt" }
   },
@@ -4516,6 +4892,7 @@ const WORKS = [
     addedAt: "2026-12-14",
     year: 1903,
     tags: ["戯曲"],
+    contentTags: ["家族", "欲望", "都市", "風刺"],
     chars: 97716,
     modes: { jp: "texts/affaires_sont_affaires_jp.txt", orig: "texts/affaires_sont_affaires_fr.txt" }
   },
@@ -4528,6 +4905,7 @@ const WORKS = [
     addedAt: "2026-12-14",
     year: 1902,
     tags: ["戯曲"],
+    contentTags: ["都市", "風刺", "罪", "ユーモア"],
     chars: 18738,
     modes: { jp: "texts/portefeuille_jp.txt", orig: "texts/portefeuille_fr.txt" }
   },
@@ -4540,6 +4918,7 @@ const WORKS = [
     addedAt: "2026-12-14",
     year: 1904,
     tags: ["戯曲"],
+    contentTags: ["風刺", "ユーモア", "都市", "罪"],
     chars: 89039,
     modes: { jp: "texts/farces_moralites_jp.txt", orig: "texts/farces_moralites_fr.txt" }
   },
@@ -4552,6 +4931,7 @@ const WORKS = [
     addedAt: "2026-12-14",
     year: 1908,
     tags: ["戯曲"],
+    contentTags: ["女性", "風刺", "罪", "都市"],
     chars: 112776,
     modes: { jp: "texts/foyer_jp.txt", orig: "texts/foyer_fr.txt" }
   },
@@ -4564,6 +4944,7 @@ const WORKS = [
     addedAt: "2026-12-14",
     year: 1893,
     tags: ["評論"],
+    contentTags: ["革命", "罪", "都市", "風刺"],
     chars: 2561,
     modes: { jp: "texts/preface_societe_mourante_jp.txt", orig: "texts/preface_societe_mourante_fr.txt" }
   },
@@ -4576,6 +4957,7 @@ const WORKS = [
     addedAt: "2026-12-14",
     year: 1883,
     tags: ["評論"],
+    contentTags: ["芸術家", "芸術", "孤独"],
     chars: 9464,
     modes: { jp: "texts/comedien_jp.txt", orig: "texts/comedien_fr.txt" }
   },
@@ -4588,6 +4970,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1884,
     tags: ["長編"],
+    contentTags: ["愛", "欲望", "女性", "芸術家", "官能"],
     chars: 109379,
     modes: { jp: "texts/monsieur_venus_jp.txt", orig: "texts/monsieur_venus_fr.txt" }
   },
@@ -4600,6 +4983,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1887,
     tags: ["長編"],
+    contentTags: ["欲望", "残酷", "女性", "貴族", "官能"],
     chars: 217107,
     modes: { jp: "texts/marquise_sade_jp.txt", orig: "texts/marquise_sade_fr.txt" }
   },
@@ -4612,6 +4996,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1900,
     tags: ["長編"],
+    contentTags: ["女性", "欲望", "官能", "愛", "死"],
     chars: 152660,
     modes: { jp: "texts/jongleuse_jp.txt", orig: "texts/jongleuse_fr.txt" }
   },
@@ -4624,6 +5009,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1897,
     tags: ["長編"],
+    contentTags: ["欲望", "罪", "家族", "官能", "青春"],
     chars: 244114,
     modes: { jp: "texts/hors_nature_jp.txt", orig: "texts/hors_nature_fr.txt" }
   },
@@ -4636,6 +5022,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1905,
     tags: ["長編"],
+    contentTags: ["中世", "歴史", "宗教", "欲望", "残酷"],
     chars: 182848,
     modes: { jp: "texts/meneur_louves_jp.txt", orig: "texts/meneur_louves_fr.txt" }
   },
@@ -4648,6 +5035,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1899,
     tags: ["長編"],
+    contentTags: ["海", "孤独", "狂気", "愛", "死"],
     chars: 89854,
     modes: { jp: "texts/tour_amour_jp.txt", orig: "texts/tour_amour_fr.txt" }
   },
@@ -4660,6 +5048,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1918,
     tags: ["随筆"],
+    contentTags: ["家族", "青春", "田舎", "孤独"],
     chars: 109898,
     modes: { jp: "texts/dans_puits_jp.txt", orig: "texts/dans_puits_fr.txt" }
   },
@@ -4672,6 +5061,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1922,
     tags: ["長編"],
+    contentTags: ["城・館", "怪奇", "恐怖", "残酷", "欲望"],
     chars: 97137,
     modes: { jp: "texts/grand_veneur_jp.txt", orig: "texts/grand_veneur_fr.txt" }
   },
@@ -4684,6 +5074,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1928,
     tags: ["長編"],
+    contentTags: ["愛", "欲望", "女性", "青春", "都市"],
     chars: 128607,
     modes: { jp: "texts/refaire_amour_jp.txt", orig: "texts/refaire_amour_fr.txt" }
   },
@@ -4696,6 +5087,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1888,
     tags: ["中編"],
+    contentTags: ["欲望", "残酷", "田舎", "孤独"],
     chars: 114014,
     modes: { jp: "texts/homme_roux_jp.txt", orig: "texts/homme_roux_fr.txt" }
   },
@@ -4708,6 +5100,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1904,
     tags: ["長編"],
+    contentTags: ["女性", "欲望", "都市", "官能", "罪"],
     chars: 129399,
     modes: { jp: "texts/le_dessous_jp.txt", orig: "texts/le_dessous_fr.txt" }
   },
@@ -4720,6 +5113,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1888,
     tags: ["長編"],
+    contentTags: ["女性", "欲望", "官能", "都市", "美"],
     chars: 143006,
     modes: { jp: "texts/madame_adonis_jp.txt", orig: "texts/madame_adonis_fr.txt" }
   },
@@ -4732,6 +5126,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1885,
     tags: ["長編"],
+    contentTags: ["青春", "愛", "田舎", "家族"],
     chars: 221689,
     modes: { jp: "texts/nono_jp.txt", orig: "texts/nono_fr.txt" }
   },
@@ -4744,6 +5139,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1885,
     tags: ["中編"],
+    contentTags: ["海", "欲望", "女性", "幻想"],
     chars: 14114,
     modes: { jp: "texts/queue_poisson_jp.txt", orig: "texts/queue_poisson_fr.txt" }
   },
@@ -4756,6 +5152,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1894,
     tags: ["短編集"],
+    contentTags: ["怪奇", "幻想", "恐怖", "残酷", "夢"],
     chars: 59080,
     modes: { jp: "texts/demon_absurde_jp.txt", orig: "texts/demon_absurde_fr.txt" }
   },
@@ -4768,6 +5165,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1922,
     tags: ["長編"],
+    contentTags: ["死", "病", "残酷", "欲望"],
     chars: 124421,
     modes: { jp: "texts/grand_saigneur_jp.txt", orig: "texts/grand_saigneur_fr.txt" }
   },
@@ -4780,6 +5178,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1887,
     tags: ["短編集"],
+    contentTags: ["女性", "愛", "欲望", "都市", "ユーモア"],
     chars: 51764,
     modes: { jp: "texts/tiroir_mimi_jp.txt", orig: "texts/tiroir_mimi_fr.txt" }
   },
@@ -4792,6 +5191,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1928,
     tags: ["随筆"],
+    contentTags: ["女性", "風刺", "家族"],
     chars: 32756,
     modes: { jp: "texts/pourquoi_feministe_jp.txt", orig: "texts/pourquoi_feministe_fr.txt" }
   },
@@ -4804,6 +5204,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1907,
     tags: ["評伝", "関連"],
+    contentTags: ["女性", "芸術家", "都市", "青春"],
     chars: 36232,
     modes: { jp: "texts/rachilde_gaubert_jp.txt", orig: "texts/rachilde_gaubert_fr.txt" }
   },
@@ -4816,6 +5217,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1923,
     tags: ["評伝", "関連"],
+    contentTags: ["女性", "芸術家", "美", "都市"],
     chars: 50061,
     modes: { jp: "texts/rachilde_david_jp.txt", orig: "texts/rachilde_david_fr.txt" }
   },
@@ -4828,6 +5230,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1818,
     tags: ["長編"],
+    contentTags: ["孤独", "死", "復讐", "怪奇", "罪"],
     chars: 174862,
     modes: { jp: "texts/frankenstein_jp.txt", orig: "texts/frankenstein_en.txt" }
   },
@@ -4840,6 +5243,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1826,
     tags: ["長編"],
+    contentTags: ["死", "孤独", "病", "喪失", "運命"],
     chars: 425431,
     modes: { jp: "texts/last_man_jp.txt", orig: "texts/last_man_en.txt" }
   },
@@ -4852,6 +5256,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1817,
     tags: ["旅行記"],
+    contentTags: ["旅人", "異国", "家族", "青春"],
     chars: 45294,
     modes: { jp: "texts/six_weeks_tour_jp.txt", orig: "texts/six_weeks_tour_en.txt" }
   },
@@ -4864,6 +5269,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1823,
     tags: ["長編"],
+    contentTags: ["歴史", "中世", "愛", "貴族", "戦争"],
     chars: 385253,
     modes: { jp: "texts/valperga_jp.txt", orig: "texts/valperga_en.txt" }
   },
@@ -4876,6 +5282,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1830,
     tags: ["長編"],
+    contentTags: ["歴史", "貴族", "運命", "戦争", "愛"],
     chars: 460998,
     modes: { jp: "texts/perkin_warbeck_jp.txt", orig: "texts/perkin_warbeck_en.txt" }
   },
@@ -4888,6 +5295,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1835,
     tags: ["長編"],
+    contentTags: ["家族", "愛", "女性", "青春", "喪失"],
     chars: 369759,
     modes: { jp: "texts/lodore_jp.txt", orig: "texts/lodore_en.txt" }
   },
@@ -4900,6 +5308,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1837,
     tags: ["長編"],
+    contentTags: ["愛", "家族", "罪", "喪失", "女性"],
     chars: 390366,
     modes: { jp: "texts/falkner_jp.txt", orig: "texts/falkner_en.txt" }
   },
@@ -4912,6 +5321,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1844,
     tags: ["旅行記"],
+    contentTags: ["旅人", "異国", "都市", "家族"],
     chars: 313804,
     modes: { jp: "texts/rambles_jp.txt", orig: "texts/rambles_en.txt" }
   },
@@ -4925,6 +5335,7 @@ const WORKS = [
     year: 1819,
     yearLabel: "1819年執筆・没後出版",
     tags: ["中編"],
+    contentTags: ["死", "孤独", "罪", "家族", "喪失"],
     chars: 94480,
     modes: { jp: "texts/mathilda_jp.txt", orig: "texts/mathilda_en.txt" }
   },
@@ -4938,6 +5349,7 @@ const WORKS = [
     year: 1891,
     yearLabel: "1891年刊（没後）",
     tags: ["短編集"],
+    contentTags: ["幻想", "怪奇", "愛", "死", "神秘"],
     chars: 305508,
     modes: { jp: "texts/tales_stories_jp.txt", orig: "texts/tales_stories_en.txt" }
   },
@@ -4951,6 +5363,7 @@ const WORKS = [
     year: 1839,
     yearLabel: "1838–1839年刊",
     tags: ["評伝"],
+    contentTags: ["芸術家", "歴史", "異国", "死"],
     chars: 638806,
     modes: { jp: "texts/lives_france_jp.txt", orig: "texts/lives_france_en.txt" }
   },
@@ -4964,6 +5377,7 @@ const WORKS = [
     year: 1922,
     yearLabel: "1922年刊（没後）",
     tags: ["戯曲"],
+    contentTags: ["神話", "女性", "家族", "欲望", "幻想"],
     chars: 27668,
     modes: { jp: "texts/proserpine_midas_jp.txt", orig: "texts/proserpine_midas_en.txt" }
   },
@@ -4977,6 +5391,7 @@ const WORKS = [
     year: 1835,
     yearLabel: "1835年刊",
     tags: ["評伝"],
+    contentTags: ["芸術家", "歴史", "異国", "死"],
     chars: 906457,
     modes: { jp: "texts/lives_italy_spain_portugal_jp.txt", orig: "texts/lives_italy_spain_portugal_en.txt" }
   },
@@ -4989,6 +5404,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1889,
     tags: ["評伝"],
+    contentTags: ["女性", "芸術家", "家族", "愛", "喪失"],
     chars: 548320,
     modes: { jp: "texts/mary_shelley_marshall_jp.txt", orig: "texts/mary_shelley_marshall_en.txt" }
   },
@@ -5001,6 +5417,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1808,
     tags: ["詩"],
+    contentTags: ["ユーモア", "旅人", "子供", "異国"],
     chars: 2401,
     modes: { jp: "texts/nongtongpaw_jp.txt", orig: "texts/nongtongpaw_en.txt" }
   },
@@ -5013,6 +5430,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1824,
     tags: ["随筆"],
+    contentTags: ["怪奇", "神秘", "死", "恐怖", "夢"],
     chars: 5347,
     modes: { jp: "texts/on_ghosts_jp.txt", orig: "texts/on_ghosts_en.txt" }
   },
@@ -5025,6 +5443,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1890,
     tags: ["評伝"],
+    contentTags: ["女性", "芸術家", "愛", "喪失", "家族"],
     chars: 172490,
     modes: { jp: "texts/mary_shelley_rossetti_jp.txt", orig: "texts/mary_shelley_rossetti_en.txt" }
   },
@@ -5037,6 +5456,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1835,
     tags: ["長編"],
+    contentTags: ["美", "愛", "欲望", "女性", "芸術"],
     chars: 299215,
     modes: { jp: "texts/mademoiselle_maupin_jp.txt", orig: "texts/mademoiselle_maupin_fr.txt" }
   },
@@ -5049,6 +5469,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1852,
     tags: ["詩集"],
+    contentTags: ["美", "芸術", "愛", "夢"],
     chars: 48653,
     modes: { jp: "texts/emaux_camees_jp.txt", orig: "texts/emaux_camees_fr.txt" }
   },
@@ -5061,6 +5482,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1863,
     tags: ["長編"],
+    contentTags: ["愛", "青春", "貴族", "城・館", "ユーモア"],
     chars: 449947,
     modes: { jp: "texts/capitaine_fracasse_jp.txt", orig: "texts/capitaine_fracasse_fr.txt" }
   },
@@ -5073,6 +5495,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1858,
     tags: ["長編"],
+    contentTags: ["古代", "愛", "死", "歴史", "神秘"],
     chars: 129256,
     modes: { jp: "texts/roman_momie_jp.txt", orig: "texts/roman_momie_fr.txt" }
   },
@@ -5085,6 +5508,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1866,
     tags: ["長編"],
+    contentTags: ["愛", "死", "幻想", "神秘", "夢"],
     chars: 122612,
     modes: { jp: "texts/spirite_jp.txt", orig: "texts/spirite_fr.txt" }
   },
@@ -5097,6 +5521,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1863,
     tags: ["短編"],
+    contentTags: ["幻想", "怪奇", "愛", "夢", "美"],
     chars: 256229,
     modes: { jp: "texts/romans_contes_jp.txt", orig: "texts/romans_contes_fr.txt" }
   },
@@ -5109,6 +5534,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1845,
     tags: ["短編"],
+    contentTags: ["幻想", "怪奇", "愛", "神秘"],
     chars: 304514,
     modes: { jp: "texts/nouvelles_gautier_jp.txt", orig: "texts/nouvelles_gautier_fr.txt" }
   },
@@ -5121,6 +5547,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1833,
     tags: ["短編"],
+    contentTags: ["青春", "芸術", "風刺", "ユーモア", "都市"],
     chars: 208184,
     modes: { jp: "texts/jeunes_france_jp.txt", orig: "texts/jeunes_france_fr.txt" }
   },
@@ -5133,6 +5560,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1852,
     tags: ["短編"],
+    contentTags: ["愛", "欲望", "女性", "ユーモア"],
     chars: 61018,
     modes: { jp: "texts/peau_tigre_jp.txt", orig: "texts/peau_tigre_fr.txt" }
   },
@@ -5145,6 +5573,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1847,
     tags: ["長編"],
+    contentTags: ["愛", "異国", "女性", "青春"],
     chars: 91841,
     modes: { jp: "texts/militona_jp.txt", orig: "texts/militona_fr.txt" }
   },
@@ -5157,6 +5586,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1852,
     tags: ["短編"],
+    contentTags: ["愛", "女性", "青春", "ユーモア"],
     chars: 94524,
     modes: { jp: "texts/trio_romans_jp.txt", orig: "texts/trio_romans_fr.txt" }
   },
@@ -5169,6 +5599,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1855,
     tags: ["長編"],
+    contentTags: ["愛", "女性", "貴族", "ユーモア"],
     chars: 257791,
     modes: { jp: "texts/croix_berny_jp.txt", orig: "texts/croix_berny_fr.txt" }
   },
@@ -5181,6 +5612,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1881,
     tags: ["短編"],
+    contentTags: ["愛", "女性", "青春", "夢"],
     chars: 23201,
     modes: { jp: "texts/mademoiselle_dafne_jp.txt", orig: "texts/mademoiselle_dafne_fr.txt" }
   },
@@ -5193,6 +5625,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1875,
     tags: ["詩集"],
+    contentTags: ["美", "愛", "夢", "青春", "芸術"],
     chars: 147029,
     modes: { jp: "texts/poesies_completes_1_jp.txt", orig: "texts/poesies_completes_1_fr.txt" }
   },
@@ -5205,6 +5638,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1875,
     tags: ["詩集"],
+    contentTags: ["美", "芸術", "愛", "死", "異国"],
     chars: 108848,
     modes: { jp: "texts/poesies_completes_2_jp.txt", orig: "texts/poesies_completes_2_fr.txt" }
   },
@@ -5217,6 +5651,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1872,
     tags: ["戯曲"],
+    contentTags: ["愛", "ユーモア", "芸術", "女性"],
     chars: 127576,
     modes: { jp: "texts/theatre_gautier_jp.txt", orig: "texts/theatre_gautier_fr.txt" }
   },
@@ -5229,6 +5664,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1843,
     tags: ["紀行"],
+    contentTags: ["旅人", "異国", "都市", "美", "歴史"],
     chars: 292722,
     modes: { jp: "texts/voyage_espagne_jp.txt", orig: "texts/voyage_espagne_fr.txt" }
   },
@@ -5241,6 +5677,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1852,
     tags: ["紀行"],
+    contentTags: ["旅人", "異国", "都市", "美", "芸術"],
     chars: 269044,
     modes: { jp: "texts/voyage_italie_jp.txt", orig: "texts/voyage_italie_fr.txt" }
   },
@@ -5253,6 +5690,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1867,
     tags: ["紀行"],
+    contentTags: ["旅人", "異国", "都市", "歴史"],
     chars: 322664,
     modes: { jp: "texts/voyage_russie_jp.txt", orig: "texts/voyage_russie_fr.txt" }
   },
@@ -5265,6 +5703,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1853,
     tags: ["紀行"],
+    contentTags: ["旅人", "異国", "都市", "美", "宗教"],
     chars: 244106,
     modes: { jp: "texts/constantinople_jp.txt", orig: "texts/constantinople_fr.txt" }
   },
@@ -5277,6 +5716,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1877,
     tags: ["随筆"],
+    contentTags: ["異国", "旅人", "美", "歴史", "宗教"],
     chars: 142970,
     modes: { jp: "texts/orient_1_jp.txt", orig: "texts/orient_1_fr.txt" }
   },
@@ -5289,6 +5729,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1877,
     tags: ["随筆"],
+    contentTags: ["異国", "旅人", "美", "都市", "神秘"],
     chars: 150441,
     modes: { jp: "texts/orient_2_jp.txt", orig: "texts/orient_2_fr.txt" }
   },
@@ -5301,6 +5742,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1865,
     tags: ["紀行"],
+    contentTags: ["旅人", "田舎", "美", "孤独"],
     chars: 172100,
     modes: { jp: "texts/loin_paris_jp.txt", orig: "texts/loin_paris_fr.txt" }
   },
@@ -5313,6 +5755,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1865,
     tags: ["紀行"],
+    contentTags: ["旅人", "異国", "ユーモア", "美"],
     chars: 166004,
     modes: { jp: "texts/quand_voyage_jp.txt", orig: "texts/quand_voyage_fr.txt" }
   },
@@ -5325,6 +5768,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1881,
     tags: ["紀行"],
+    contentTags: ["旅人", "田舎", "美", "家族"],
     chars: 138623,
     modes: { jp: "texts/vacances_lundi_jp.txt", orig: "texts/vacances_lundi_fr.txt" }
   },
@@ -5337,6 +5781,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1850,
     tags: ["紀行"],
+    contentTags: ["旅人", "異国", "女性", "ユーモア"],
     chars: 14086,
     modes: { jp: "texts/lettre_presidente_jp.txt", orig: "texts/lettre_presidente_fr.txt" }
   },
@@ -5349,6 +5794,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1845,
     tags: ["紀行"],
+    contentTags: ["旅人", "都市", "美", "歴史", "ユーモア"],
     chars: 127607,
     modes: { jp: "texts/zigzags_jp.txt", orig: "texts/zigzags_fr.txt" }
   },
@@ -5361,6 +5807,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1874,
     tags: ["評論"],
+    contentTags: ["芸術", "青春", "歴史", "美"],
     chars: 226906,
     modes: { jp: "texts/histoire_romantisme_jp.txt", orig: "texts/histoire_romantisme_fr.txt" }
   },
@@ -5373,6 +5820,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1844,
     tags: ["評論"],
+    contentTags: ["芸術", "歴史", "風刺", "ユーモア"],
     chars: 249031,
     modes: { jp: "texts/grotesques_jp.txt", orig: "texts/grotesques_fr.txt" }
   },
@@ -5385,6 +5833,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1874,
     tags: ["評論"],
+    contentTags: ["芸術", "芸術家", "歴史", "美"],
     chars: 307333,
     modes: { jp: "texts/portraits_contemporains_jp.txt", orig: "texts/portraits_contemporains_fr.txt" }
   },
@@ -5397,6 +5846,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1875,
     tags: ["評論"],
+    contentTags: ["芸術", "芸術家", "青春", "歴史"],
     chars: 99848,
     modes: { jp: "texts/portraits_souvenirs_jp.txt", orig: "texts/portraits_souvenirs_fr.txt" }
   },
@@ -5409,6 +5859,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1883,
     tags: ["評論"],
+    contentTags: ["芸術", "芸術家", "美", "歴史"],
     chars: 218342,
     modes: { jp: "texts/souvenirs_theatre_jp.txt", orig: "texts/souvenirs_theatre_fr.txt" }
   },
@@ -5421,6 +5872,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1869,
     tags: ["随筆"],
+    contentTags: ["家族", "ユーモア", "孤独", "美"],
     chars: 34551,
     modes: { jp: "texts/menagerie_intime_jp.txt", orig: "texts/menagerie_intime_fr.txt" }
   },
@@ -5433,6 +5885,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1871,
     tags: ["随筆"],
+    contentTags: ["戦争", "都市", "死", "歴史"],
     chars: 160350,
     modes: { jp: "texts/tableaux_siege_jp.txt", orig: "texts/tableaux_siege_fr.txt" }
   },
@@ -5445,6 +5898,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1880,
     tags: ["評論"],
+    contentTags: ["芸術", "美", "都市", "歴史"],
     chars: 171644,
     modes: { jp: "texts/tableaux_plume_jp.txt", orig: "texts/tableaux_plume_fr.txt" }
   },
@@ -5457,6 +5911,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1880,
     tags: ["評論"],
+    contentTags: ["芸術", "美", "芸術家", "歴史"],
     chars: 127717,
     modes: { jp: "texts/fusains_eaux_fortes_jp.txt", orig: "texts/fusains_eaux_fortes_fr.txt" }
   },
@@ -5469,6 +5924,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1882,
     tags: ["評論"],
+    contentTags: ["芸術", "美", "歴史", "都市"],
     chars: 214391,
     modes: { jp: "texts/guide_louvre_jp.txt", orig: "texts/guide_louvre_fr.txt" }
   },
@@ -5481,6 +5937,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1858,
     tags: ["評論"],
+    contentTags: ["芸術", "歴史", "都市", "美"],
     chars: 325242,
     modes: { jp: "texts/histoire_art_dramatique_1_jp.txt", orig: "texts/histoire_art_dramatique_1_fr.txt" }
   },
@@ -5493,6 +5950,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1858,
     tags: ["評論"],
+    contentTags: ["芸術", "歴史", "都市", "美"],
     chars: 321915,
     modes: { jp: "texts/histoire_art_dramatique_2_jp.txt", orig: "texts/histoire_art_dramatique_2_fr.txt" }
   },
@@ -5505,6 +5963,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1858,
     tags: ["評論"],
+    contentTags: ["芸術", "歴史", "都市", "美"],
     chars: 307965,
     modes: { jp: "texts/histoire_art_dramatique_3_jp.txt", orig: "texts/histoire_art_dramatique_3_fr.txt" }
   },
@@ -5517,6 +5976,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1858,
     tags: ["評論"],
+    contentTags: ["芸術", "歴史", "都市", "美"],
     chars: 372150,
     modes: { jp: "texts/histoire_art_dramatique_4_jp.txt", orig: "texts/histoire_art_dramatique_4_fr.txt" }
   },
@@ -5529,6 +5989,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1858,
     tags: ["評論"],
+    contentTags: ["芸術", "歴史", "都市", "美"],
     chars: 287656,
     modes: { jp: "texts/histoire_art_dramatique_5_jp.txt", orig: "texts/histoire_art_dramatique_5_fr.txt" }
   },
@@ -5541,6 +6002,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1859,
     tags: ["評論"],
+    contentTags: ["芸術", "歴史", "都市", "美"],
     chars: 308911,
     modes: { jp: "texts/histoire_art_dramatique_6_jp.txt", orig: "texts/histoire_art_dramatique_6_fr.txt" }
   },
@@ -5553,6 +6015,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1851,
     tags: ["小説"],
+    contentTags: ["愛", "女性", "貴族", "歴史", "ユーモア"],
     chars: 153341,
     modes: { jp: "texts/partie_carree_jp.txt", orig: "texts/partie_carree_fr.txt" }
   },
@@ -5565,6 +6028,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1847,
     tags: ["小説"],
+    contentTags: ["青春", "愛", "欲望", "都市", "ユーモア"],
     chars: 85222,
     modes: { jp: "texts/roues_innocents_jp.txt", orig: "texts/roues_innocents_fr.txt" }
   },
@@ -5577,6 +6041,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1839,
     tags: ["小説"],
+    contentTags: ["愛", "美", "芸術", "夢", "女性"],
     chars: 39475,
     modes: { jp: "texts/toison_dor_gautier_jp.txt", orig: "texts/toison_dor_gautier_fr.txt" }
   },
@@ -5589,6 +6054,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1890,
     tags: ["戯曲", "詩"],
+    contentTags: ["愛", "美", "芸術", "女性", "神話"],
     chars: 35265,
     modes: { jp: "texts/theatre_en_vers_jp.txt", orig: "texts/theatre_en_vers_fr.txt" }
   },
@@ -5601,6 +6067,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1847,
     tags: ["戯曲"],
+    contentTags: ["愛", "女性", "ユーモア", "貴族"],
     chars: 40454,
     modes: { jp: "texts/regardez_ne_touchez_jp.txt", orig: "texts/regardez_ne_touchez_fr.txt" }
   },
@@ -5613,6 +6080,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1856,
     tags: ["評論"],
+    contentTags: ["芸術", "美", "芸術家", "歴史"],
     chars: 193142,
     modes: { jp: "texts/art_moderne_jp.txt", orig: "texts/art_moderne_fr.txt" }
   },
@@ -5625,6 +6093,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1855,
     tags: ["評論"],
+    contentTags: ["芸術", "美", "異国", "歴史"],
     chars: 200664,
     modes: { jp: "texts/beaux_arts_europe_1_jp.txt", orig: "texts/beaux_arts_europe_1_fr.txt" }
   },
@@ -5637,6 +6106,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1856,
     tags: ["評論"],
+    contentTags: ["芸術", "美", "異国", "歴史"],
     chars: 195257,
     modes: { jp: "texts/beaux_arts_europe_2_jp.txt", orig: "texts/beaux_arts_europe_2_fr.txt" }
   },
@@ -5649,6 +6119,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1861,
     tags: ["評論"],
+    contentTags: ["芸術", "美", "都市", "芸術家"],
     chars: 175147,
     modes: { jp: "texts/abecedaire_salon_1861_jp.txt", orig: "texts/abecedaire_salon_1861_fr.txt" }
   },
@@ -5661,6 +6132,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1847,
     tags: ["評論"],
+    contentTags: ["芸術", "美", "都市", "芸術家"],
     chars: 93742,
     modes: { jp: "texts/salon_1847_jp.txt", orig: "texts/salon_1847_fr.txt" }
   },
@@ -5673,6 +6145,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1859,
     tags: ["評論"],
+    contentTags: ["芸術家", "芸術", "歴史", "都市"],
     chars: 65420,
     modes: { jp: "texts/honore_balzac_jp.txt", orig: "texts/honore_balzac_fr.txt" }
   },
@@ -5685,6 +6158,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1902,
     tags: ["評論"],
+    contentTags: ["芸術家", "芸術", "青春", "歴史"],
     chars: 118990,
     modes: { jp: "texts/victor_hugo_gautier_jp.txt", orig: "texts/victor_hugo_gautier_fr.txt" }
   },
@@ -5697,6 +6171,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1872,
     tags: ["評論"],
+    contentTags: ["芸術家", "芸術", "死", "戦争"],
     chars: 26507,
     modes: { jp: "texts/henri_regnault_jp.txt", orig: "texts/henri_regnault_fr.txt" }
   },
@@ -5709,6 +6184,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1845,
     tags: ["評論"],
+    contentTags: ["美", "女性", "芸術", "都市"],
     chars: 123719,
     modes: { jp: "texts/beautes_opera_jp.txt", orig: "texts/beautes_opera_fr.txt" }
   },
@@ -5721,6 +6197,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1867,
     tags: ["評論"],
+    contentTags: ["芸術家", "狂気", "死", "夢", "青春"],
     chars: 21107,
     modes: { jp: "texts/notice_nerval_jp.txt", orig: "texts/notice_nerval_fr.txt" }
   },
@@ -5733,6 +6210,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1846,
     tags: ["戯曲"],
+    contentTags: ["愛", "女性", "異国", "宗教", "戦争"],
     chars: 45210,
     modes: { jp: "texts/juive_constantine_jp.txt", orig: "texts/juive_constantine_fr.txt" }
   },
@@ -5745,6 +6223,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1843,
     tags: ["戯曲"],
+    contentTags: ["旅人", "異国", "ユーモア", "愛"],
     chars: 43086,
     modes: { jp: "texts/voyage_espagne_vaudeville_jp.txt", orig: "texts/voyage_espagne_vaudeville_fr.txt" }
   },
@@ -5757,6 +6236,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1873,
     tags: ["詩", "関連書"],
+    contentTags: ["死", "喪失", "芸術家", "美"],
     chars: 54510,
     modes: { jp: "texts/tombeau_gautier_jp.txt", orig: "texts/tombeau_gautier_fr.txt" }
   },
@@ -5769,6 +6249,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1874,
     tags: ["評論", "関連書"],
+    contentTags: ["芸術家", "家族", "青春", "喪失"],
     chars: 97616,
     modes: { jp: "texts/gautier_souvenirs_feydeau_jp.txt", orig: "texts/gautier_souvenirs_feydeau_fr.txt" }
   },
@@ -5781,6 +6262,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1879,
     tags: ["評論", "関連書"],
+    contentTags: ["芸術家", "家族", "芸術", "喪失"],
     chars: 180877,
     modes: { jp: "texts/gautier_bergerat_jp.txt", orig: "texts/gautier_bergerat_fr.txt" }
   },
@@ -5793,6 +6275,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1892,
     tags: ["長編"],
+    contentTags: ["死", "喪失", "都市", "愛", "宗教"],
     chars: 50568,
     modes: { jp: "texts/bruges_morte_jp.txt", orig: "texts/bruges_morte_fr.txt" }
   },
@@ -5805,6 +6288,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1897,
     tags: ["長編"],
+    contentTags: ["愛", "都市", "宗教", "芸術家", "喪失"],
     chars: 173425,
     modes: { jp: "texts/carillonneur_jp.txt", orig: "texts/carillonneur_fr.txt" }
   },
@@ -5817,6 +6301,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1898,
     tags: ["中編"],
+    contentTags: ["愛", "海", "田舎", "運命"],
     chars: 31717,
     modes: { jp: "texts/arbre_jp.txt", orig: "texts/arbre_fr.txt" }
   },
@@ -5829,6 +6314,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1895,
     tags: ["中編"],
+    contentTags: ["宗教", "都市", "家族", "孤独"],
     chars: 53948,
     modes: { jp: "texts/vocation_rodenbach_jp.txt", orig: "texts/vocation_rodenbach_fr.txt" }
   },
@@ -5841,6 +6327,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1901,
     tags: ["短編集"],
+    contentTags: ["喪失", "孤独", "都市", "神秘"],
     chars: 114494,
     modes: { jp: "texts/rouet_brumes_jp.txt", orig: "texts/rouet_brumes_fr.txt" }
   },
@@ -5853,6 +6340,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1893,
     tags: ["詩集"],
+    contentTags: ["夢", "美", "孤独", "神秘"],
     chars: 9068,
     modes: { jp: "texts/voyage_yeux_jp.txt", orig: "texts/voyage_yeux_fr.txt" }
   },
@@ -5865,6 +6353,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1891,
     tags: ["詩集"],
+    contentTags: ["孤独", "宗教", "死", "神秘"],
     chars: 44136,
     modes: { jp: "texts/regne_silence_jp.txt", orig: "texts/regne_silence_fr.txt" }
   },
@@ -5877,6 +6366,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1896,
     tags: ["詩集"],
+    contentTags: ["孤独", "家族", "城・館", "喪失"],
     chars: 46242,
     modes: { jp: "texts/vies_encloses_jp.txt", orig: "texts/vies_encloses_fr.txt" }
   },
@@ -5889,6 +6379,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1886,
     tags: ["詩集"],
+    contentTags: ["青春", "美", "宗教", "夢"],
     chars: 32091,
     modes: { jp: "texts/jeunesse_blanche_jp.txt", orig: "texts/jeunesse_blanche_fr.txt" }
   },
@@ -5901,6 +6392,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1879,
     tags: ["詩集"],
+    contentTags: ["喪失", "孤独", "死", "愛"],
     chars: 36802,
     modes: { jp: "texts/tristesses_jp.txt", orig: "texts/tristesses_fr.txt" }
   },
@@ -5913,6 +6405,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1881,
     tags: ["詩集"],
+    contentTags: ["海", "美", "夢", "旅人"],
     chars: 34147,
     modes: { jp: "texts/mer_elegante_jp.txt", orig: "texts/mer_elegante_fr.txt" }
   },
@@ -5925,6 +6418,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1884,
     tags: ["詩集"],
+    contentTags: ["都市", "貴族", "女性", "美"],
     chars: 24568,
     modes: { jp: "texts/hiver_mondain_jp.txt", orig: "texts/hiver_mondain_fr.txt" }
   },
@@ -5937,6 +6431,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1877,
     tags: ["詩集"],
+    contentTags: ["家族", "田舎", "森", "孤独"],
     chars: 28223,
     modes: { jp: "texts/foyer_champs_jp.txt", orig: "texts/foyer_champs_fr.txt" }
   },
@@ -5949,6 +6444,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1899,
     tags: ["評論"],
+    contentTags: ["芸術", "芸術家", "美"],
     chars: 137324,
     modes: { jp: "texts/elite_rodenbach_jp.txt", orig: "texts/elite_rodenbach_fr.txt" }
   },
@@ -5961,6 +6457,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1901,
     tags: ["戯曲"],
+    contentTags: ["愛", "家族", "城・館", "喪失"],
     chars: 43062,
     modes: { jp: "texts/mirage_rodenbach_jp.txt", orig: "texts/mirage_rodenbach_fr.txt" }
   },
@@ -5973,6 +6470,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1885,
     tags: ["伝説集"],
+    contentTags: ["童話・伝説", "怪奇", "愛", "宗教", "中世"],
     chars: 138450,
     modes: { jp: "texts/obras_becquer_1_jp.txt", orig: "texts/obras_becquer_1_es.txt" }
   },
@@ -5985,6 +6483,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1885,
     tags: ["伝説集", "書簡"],
+    contentTags: ["童話・伝説", "怪奇", "旅人", "都市", "歴史"],
     chars: 153488,
     modes: { jp: "texts/obras_becquer_2_jp.txt", orig: "texts/obras_becquer_2_es.txt" }
   },
@@ -5997,6 +6496,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1885,
     tags: ["詩集", "評論"],
+    contentTags: ["愛", "夢", "死", "美", "孤独"],
     chars: 97424,
     modes: { jp: "texts/obras_becquer_3_jp.txt", orig: "texts/obras_becquer_3_es.txt" }
   },
@@ -6009,6 +6509,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1857,
     tags: ["評論"],
+    contentTags: ["宗教", "歴史", "都市", "中世"],
     chars: 83707,
     modes: { jp: "texts/templos_toledo_jp.txt", orig: "texts/templos_toledo_es.txt" }
   },
@@ -6021,6 +6522,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1923,
     tags: ["評論"],
+    contentTags: ["芸術", "都市", "歴史", "旅人"],
     chars: 52181,
     modes: { jp: "texts/paginas_desconocidas_1_jp.txt", orig: "texts/paginas_desconocidas_1_es.txt" }
   },
@@ -6033,6 +6535,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1924,
     tags: ["評論"],
+    contentTags: ["芸術", "愛", "夢", "女性"],
     chars: 96873,
     modes: { jp: "texts/paginas_desconocidas_2_jp.txt", orig: "texts/paginas_desconocidas_2_es.txt" }
   },
@@ -6045,6 +6548,7 @@ const WORKS = [
     addedAt: "2026-12-15",
     year: 1925,
     tags: ["評論"],
+    contentTags: ["歴史", "都市", "宗教", "芸術"],
     chars: 75078,
     modes: { jp: "texts/paginas_desconocidas_3_jp.txt", orig: "texts/paginas_desconocidas_3_es.txt" }
   },
@@ -6057,6 +6561,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1899,
     tags: ["評論"],
+    contentTags: ["芸術", "宗教", "美", "孤独"],
     chars: 4614,
     modes: { jp: "texts/confiteor_jp.txt", orig: "texts/confiteor_pl.txt" }
   },
@@ -6069,6 +6574,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1893,
     tags: ["小説"],
+    contentTags: ["死", "愛", "欲望", "狂気", "官能"],
     chars: 28965,
     modes: { jp: "texts/totenmesse_jp.txt", orig: "texts/totenmesse_de.txt" }
   },
@@ -6081,6 +6587,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1896,
     tags: ["小説"],
+    contentTags: ["愛", "欲望", "罪", "女性", "都市"],
     chars: 286467,
     modes: { jp: "texts/homo_sapiens_prz_jp.txt", orig: "texts/homo_sapiens_prz_de.txt" }
   },
@@ -6093,6 +6600,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1899,
     tags: ["小説"],
+    contentTags: ["革命", "犯罪者", "狂気", "都市", "死"],
     chars: 121723,
     modes: { jp: "texts/dzieci_szatana_jp.txt", orig: "texts/dzieci_szatana_pl.txt" }
   },
@@ -6105,6 +6613,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1903,
     tags: ["戯曲"],
+    contentTags: ["愛", "死", "女性", "孤独"],
     chars: 42373,
     modes: { jp: "texts/snieg_jp.txt", orig: "texts/snieg_pl.txt" }
   },
@@ -6117,6 +6626,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1900,
     tags: ["戯曲"],
+    contentTags: ["愛", "罪", "死", "女性"],
     chars: 32248,
     modes: { jp: "texts/dla_szczescia_jp.txt", orig: "texts/dla_szczescia_pl.txt" }
   },
@@ -6129,6 +6639,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1892,
     tags: ["評論"],
+    contentTags: ["芸術", "孤独", "狂気", "美"],
     chars: 39693,
     modes: { jp: "texts/zur_psychologie_jp.txt", orig: "texts/zur_psychologie_de.txt" }
   },
@@ -6141,6 +6652,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1895,
     tags: ["小説"],
+    contentTags: ["夢", "死", "孤独", "神秘"],
     chars: 26404,
     modes: { jp: "texts/vigilien_jp.txt", orig: "texts/vigilien_de.txt" }
   },
@@ -6153,6 +6665,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1895,
     tags: ["小説"],
+    contentTags: ["罪", "愛", "欲望", "家族", "狂気"],
     chars: 46566,
     modes: { jp: "texts/de_profundis_prz_jp.txt", orig: "texts/de_profundis_prz_de.txt" }
   },
@@ -6165,6 +6678,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1900,
     tags: ["小説"],
+    contentTags: ["愛", "夢", "女性", "神秘", "死"],
     chars: 21207,
     modes: { jp: "texts/epipsychidion_jp.txt", orig: "texts/epipsychidion_de.txt" }
   },
@@ -6177,6 +6691,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1900,
     tags: ["小説"],
+    contentTags: ["愛", "欲望", "夢", "女性", "神秘"],
     chars: 43907,
     modes: { jp: "texts/androgyne_prz_jp.txt", orig: "texts/androgyne_prz_pl.txt" }
   },
@@ -6189,6 +6704,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1918,
     tags: ["小説"],
+    contentTags: ["芸術家", "狂気", "都市", "死", "恐怖"],
     chars: 77070,
     modes: { jp: "texts/der_schrei_jp.txt", orig: "texts/der_schrei_de.txt" }
   },
@@ -6201,6 +6717,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1904,
     tags: ["小説"],
+    contentTags: ["田舎", "運命", "家族", "孤独"],
     chars: 94415,
     modes: { jp: "texts/synowie_ziemi_jp.txt", orig: "texts/synowie_ziemi_pl.txt" }
   },
@@ -6213,6 +6730,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1916,
     tags: ["短編"],
+    contentTags: ["喪失", "孤独", "運命"],
     chars: 88362,
     modes: { jp: "texts/powrot_jp.txt", orig: "texts/powrot_pl.txt" }
   },
@@ -6225,6 +6743,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1914,
     tags: ["戯曲"],
+    contentTags: ["都市", "神秘", "運命", "恐怖"],
     chars: 65462,
     modes: { jp: "texts/miasto_jp.txt", orig: "texts/miasto_pl.txt" }
   },
@@ -6237,6 +6756,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1928,
     tags: ["評論"],
+    contentTags: ["芸術家", "芸術", "青春", "都市"],
     chars: 360204,
     modes: { jp: "texts/moi_wspolczesni_jp.txt", orig: "texts/moi_wspolczesni_pl.txt" }
   },
@@ -6249,6 +6769,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1876,
     tags: ["小説"],
+    contentTags: ["女性", "愛", "貴族", "歴史", "運命"],
     chars: 186927,
     modes: { jp: "texts/marie_grubbe_jp.txt", orig: "texts/marie_grubbe_da.txt" }
   },
@@ -6261,6 +6782,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1880,
     tags: ["小説"],
+    contentTags: ["青春", "愛", "宗教", "死", "孤独"],
     chars: 245349,
     modes: { jp: "texts/niels_lyhne_jp.txt", orig: "texts/niels_lyhne_da.txt" }
   },
@@ -6273,6 +6795,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1919,
     tags: ["詩"],
+    contentTags: ["美", "夢", "愛", "孤独"],
     chars: 17066,
     modes: { jp: "texts/udvalgte_digte_jp.txt", orig: "texts/udvalgte_digte_da.txt" }
   },
@@ -6285,6 +6808,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1893,
     tags: ["評論"],
+    contentTags: ["歴史", "旅人", "運命"],
     chars: 133689,
     modes: { jp: "texts/darwin_jacobsen_jp.txt", orig: "texts/darwin_jacobsen_da.txt" }
   },
@@ -6297,6 +6821,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1889,
     tags: ["小説"],
+    contentTags: ["女性", "愛", "運命", "都市", "家族"],
     chars: 468603,
     modes: { jp: "texts/eline_vere_jp.txt", orig: "texts/eline_vere_nl.txt" }
   },
@@ -6309,6 +6834,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1892,
     tags: ["小説"],
+    contentTags: ["愛", "欲望", "女性", "夢"],
     chars: 84017,
     modes: { jp: "texts/extaze_jp.txt", orig: "texts/extaze_nl.txt" }
   },
@@ -6321,6 +6847,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1898,
     tags: ["小説"],
+    contentTags: ["幻想", "童話・伝説", "愛", "女性", "城・館"],
     chars: 79600,
     modes: { jp: "texts/psyche_couperus_jp.txt", orig: "texts/psyche_couperus_nl.txt" }
   },
@@ -6333,6 +6860,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1904,
     tags: ["小説"],
+    contentTags: ["神話", "古代", "官能", "幻想"],
     chars: 186981,
     modes: { jp: "texts/dionyzos_jp.txt", orig: "texts/dionyzos_nl.txt" }
   },
@@ -6345,6 +6873,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1900,
     tags: ["小説"],
+    contentTags: ["愛", "女性", "家族", "都市", "運命"],
     chars: 214594,
     modes: { jp: "texts/langs_lijnen_jp.txt", orig: "texts/langs_lijnen_nl.txt" }
   },
@@ -6357,6 +6886,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1894,
     tags: ["紀行"],
+    contentTags: ["旅人", "異国", "都市", "歴史"],
     chars: 56985,
     modes: { jp: "texts/reis_impressies_jp.txt", orig: "texts/reis_impressies_nl.txt" }
   },
@@ -6369,6 +6899,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1903,
     tags: ["小説"],
+    contentTags: ["家族", "老い", "死", "都市", "女性"],
     chars: 219665,
     modes: { jp: "texts/dr_adriaan_jp.txt", orig: "texts/dr_adriaan_nl.txt" }
   },
@@ -6381,6 +6912,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1890,
     tags: ["小説"],
+    contentTags: ["運命", "愛", "罪", "死"],
     chars: 117775,
     modes: { jp: "texts/noodlot_jp.txt", orig: "texts/noodlot_nl.txt" }
   },
@@ -6393,6 +6925,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1911,
     tags: ["短編"],
+    contentTags: ["幻想", "美", "芸術", "夢"],
     chars: 18279,
     modes: { jp: "texts/korte_arabesken_jp.txt", orig: "texts/korte_arabesken_nl.txt" }
   },
@@ -6405,6 +6938,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1922,
     tags: ["小説"],
+    contentTags: ["中世", "幻想", "童話・伝説", "貴族"],
     chars: 181032,
     modes: { jp: "texts/zwevende_schaakbord_jp.txt", orig: "texts/zwevende_schaakbord_nl.txt" }
   },
@@ -6417,6 +6951,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1915,
     tags: ["随筆"],
+    contentTags: ["旅人", "異国", "都市", "芸術", "歴史"],
     chars: 64172,
     modes: { jp: "texts/jan_en_florence_jp.txt", orig: "texts/jan_en_florence_nl.txt" }
   },
@@ -6429,6 +6964,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1918,
     tags: ["小説"],
+    contentTags: ["古代", "幻想", "愛", "欲望", "旅人"],
     chars: 112019,
     modes: { jp: "texts/verliefde_ezel_jp.txt", orig: "texts/verliefde_ezel_nl.txt" }
   },
@@ -6441,6 +6977,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1917,
     tags: ["小説"],
+    contentTags: ["古代", "芸術", "都市", "歴史", "愛"],
     chars: 263218,
     modes: { jp: "texts/komedianten_jp.txt", orig: "texts/komedianten_nl.txt" }
   },
@@ -6453,6 +6990,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1893,
     tags: ["小説"],
+    contentTags: ["貴族", "城・館", "家族", "運命"],
     chars: 206182,
     modes: { jp: "texts/majesteit_jp.txt", orig: "texts/majesteit_nl.txt" }
   },
@@ -6465,6 +7003,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1899,
     tags: ["小説"],
+    contentTags: ["童話・伝説", "幻想", "女性", "愛", "城・館"],
     chars: 52954,
     modes: { jp: "texts/fidessa_jp.txt", orig: "texts/fidessa_nl.txt" }
   },
@@ -6477,6 +7016,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1906,
     tags: ["小説"],
+    contentTags: ["古代", "欲望", "官能", "宗教", "歴史"],
     chars: 360688,
     modes: { jp: "texts/berg_van_licht_jp.txt", orig: "texts/berg_van_licht_nl.txt" }
   },
@@ -6489,6 +7029,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1895,
     tags: ["短編"],
+    contentTags: ["宗教", "神秘", "童話・伝説", "愛", "死"],
     chars: 60195,
     modes: { jp: "texts/tri_legendy_jp.txt", orig: "texts/tri_legendy_cs.txt" }
   },
@@ -6501,6 +7042,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1897,
     tags: ["小説"],
+    contentTags: ["夢", "孤独", "神秘", "都市", "芸術家"],
     chars: 83049,
     modes: { jp: "texts/dum_tonouci_hvezdy_jp.txt", orig: "texts/dum_tonouci_hvezdy_cs.txt" }
   },
@@ -6513,6 +7055,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1891,
     tags: ["小説"],
+    contentTags: ["青春", "愛", "異国", "病", "孤独"],
     chars: 136064,
     modes: { jp: "texts/jan_maria_plojhar_1_jp.txt", orig: "texts/jan_maria_plojhar_1_cs.txt" }
   },
@@ -6525,6 +7068,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1891,
     tags: ["小説"],
+    contentTags: ["愛", "死", "異国", "病", "運命"],
     chars: 153047,
     modes: { jp: "texts/jan_maria_plojhar_2_jp.txt", orig: "texts/jan_maria_plojhar_2_cs.txt" }
   },
@@ -6537,6 +7081,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1898,
     tags: ["戯曲"],
+    contentTags: ["愛", "童話・伝説", "森", "神秘", "青春"],
     chars: 57300,
     modes: { jp: "texts/raduz_mahulena_jp.txt", orig: "texts/raduz_mahulena_cs.txt" }
   },
@@ -6549,6 +7094,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1880,
     tags: ["叙事詩"],
+    contentTags: ["神話", "歴史", "戦争", "城・館", "運命"],
     chars: 104893,
     modes: { jp: "texts/vysehrad_jp.txt", orig: "texts/vysehrad_cs.txt" }
   },
@@ -6561,6 +7107,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1882,
     tags: ["短編集"],
+    contentTags: ["幻想", "神秘", "夢", "怪奇", "愛"],
     chars: 191208,
     modes: { jp: "texts/fantasticke_povidky_jp.txt", orig: "texts/fantasticke_povidky_cs.txt" }
   },
@@ -6573,6 +7120,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1876,
     tags: ["小説"],
+    contentTags: ["歴史", "貴族", "愛", "異国", "運命"],
     chars: 229875,
     modes: { jp: "texts/ondrej_cernysev_jp.txt", orig: "texts/ondrej_cernysev_cs.txt" }
   },
@@ -6585,6 +7133,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1880,
     tags: ["小説"],
+    contentTags: ["愛", "中世", "宗教", "病", "童話・伝説"],
     chars: 211228,
     modes: { jp: "texts/amis_amil_jp.txt", orig: "texts/amis_amil_cs.txt" }
   },
@@ -6597,6 +7146,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1884,
     tags: ["小説"],
+    contentTags: ["愛", "異国", "死", "女性", "運命"],
     chars: 90402,
     modes: { jp: "texts/gompaci_komurasaki_jp.txt", orig: "texts/gompaci_komurasaki_cs.txt" }
   },
@@ -6609,6 +7159,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1882,
     tags: ["小説"],
+    contentTags: ["異国", "旅人", "愛", "神秘", "幻想"],
     chars: 143494,
     modes: { jp: "texts/madrana_jp.txt", orig: "texts/madrana_cs.txt" }
   },
@@ -6621,6 +7172,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1892,
     tags: ["短編集"],
+    contentTags: ["古代", "愛", "美", "死", "異国"],
     chars: 219351,
     modes: { jp: "texts/stratonika_jp.txt", orig: "texts/stratonika_cs.txt" }
   },
@@ -6633,6 +7185,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1896,
     tags: ["短編集"],
+    contentTags: ["愛", "異国", "女性", "歴史", "死"],
     chars: 140965,
     modes: { jp: "texts/amparo_jp.txt", orig: "texts/amparo_cs.txt" }
   },
@@ -6645,6 +7198,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1896,
     tags: ["短編集"],
+    contentTags: ["海", "旅人", "神話", "幻想", "童話・伝説"],
     chars: 82094,
     modes: { jp: "texts/maeldun_jp.txt", orig: "texts/maeldun_cs.txt" }
   },
@@ -6657,6 +7211,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1896,
     tags: ["短編集"],
+    contentTags: ["宗教", "神秘", "女性", "死", "童話・伝説"],
     chars: 135668,
     modes: { jp: "texts/kristina_zazracna_jp.txt", orig: "texts/kristina_zazracna_cs.txt" }
   },
@@ -6669,6 +7224,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1894,
     tags: ["短編集"],
+    contentTags: ["歴史", "愛", "異国", "美", "芸術"],
     chars: 231603,
     modes: { jp: "texts/obnovene_obrazy_1_jp.txt", orig: "texts/obnovene_obrazy_1_cs.txt" }
   },
@@ -6681,6 +7237,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1898,
     tags: ["短編集"],
+    contentTags: ["神話", "宗教", "歴史", "死", "神秘"],
     chars: 170381,
     modes: { jp: "texts/soumraku_bohu_jp.txt", orig: "texts/soumraku_bohu_cs.txt" }
   },
@@ -6693,6 +7250,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1889,
     tags: ["短編集"],
+    contentTags: ["愛", "女性", "歴史", "死", "運命"],
     chars: 55473,
     modes: { jp: "texts/letopisy_lasky_1_jp.txt", orig: "texts/letopisy_lasky_1_cs.txt" }
   },
@@ -6705,6 +7263,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1889,
     tags: ["短編集"],
+    contentTags: ["愛", "女性", "異国", "青春", "喪失"],
     chars: 48502,
     modes: { jp: "texts/letopisy_lasky_2_jp.txt", orig: "texts/letopisy_lasky_2_cs.txt" }
   },
@@ -6717,6 +7276,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1889,
     tags: ["短編集"],
+    contentTags: ["愛", "女性", "歴史", "罪", "死"],
     chars: 71155,
     modes: { jp: "texts/letopisy_lasky_3_jp.txt", orig: "texts/letopisy_lasky_3_cs.txt" }
   },
@@ -6729,6 +7289,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1889,
     tags: ["短編集"],
+    contentTags: ["愛", "女性", "神秘", "運命", "喪失"],
     chars: 52442,
     modes: { jp: "texts/letopisy_lasky_4_jp.txt", orig: "texts/letopisy_lasky_4_cs.txt" }
   },
@@ -6741,6 +7302,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1896,
     tags: ["叙事詩"],
+    contentTags: ["中世", "戦争", "歴史", "貴族", "宗教"],
     chars: 303448,
     modes: { jp: "texts/karolinska_1_jp.txt", orig: "texts/karolinska_1_cs.txt" }
   },
@@ -6753,6 +7315,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1896,
     tags: ["叙事詩"],
+    contentTags: ["中世", "戦争", "歴史", "愛", "運命"],
     chars: 111540,
     modes: { jp: "texts/karolinska_2_jp.txt", orig: "texts/karolinska_2_cs.txt" }
   },
@@ -6765,6 +7328,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1886,
     tags: ["叙事詩", "小説"],
+    contentTags: ["神話", "歴史", "女性", "家族", "童話・伝説"],
     chars: 97328,
     modes: { jp: "texts/cech_griselda_jp.txt", orig: "texts/cech_griselda_cs.txt" }
   },
@@ -6777,6 +7341,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1900,
     tags: ["詩集"],
+    contentTags: ["夢", "美", "森", "愛", "孤独"],
     chars: 44909,
     modes: { jp: "texts/nove_basne_jp.txt", orig: "texts/nove_basne_cs.txt" }
   },
@@ -6789,6 +7354,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1893,
     tags: ["戯曲"],
+    contentTags: ["歴史", "愛", "貴族", "運命", "死"],
     chars: 148196,
     modes: { jp: "texts/dramaticka_1_jp.txt", orig: "texts/dramaticka_1_cs.txt" }
   },
@@ -6801,6 +7367,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1896,
     tags: ["戯曲"],
+    contentTags: ["歴史", "愛", "女性", "戦争", "運命"],
     chars: 99907,
     modes: { jp: "texts/dramaticka_2_jp.txt", orig: "texts/dramaticka_2_cs.txt" }
   },
@@ -6813,6 +7380,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1893,
     tags: ["戯曲"],
+    contentTags: ["神話", "歴史", "戦争", "女性", "復讐"],
     chars: 111715,
     modes: { jp: "texts/neklan_libuse_jp.txt", orig: "texts/neklan_libuse_cs.txt" }
   },
@@ -6825,6 +7393,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1907,
     tags: ["伝記"],
+    contentTags: ["芸術家", "青春", "孤独", "旅人", "芸術"],
     chars: 213222,
     modes: { jp: "texts/zeyer_biography_jp.txt", orig: "texts/zeyer_biography_cs.txt" }
   },
@@ -6837,6 +7406,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1901,
     tags: ["評論"],
+    contentTags: ["芸術", "美", "神秘", "夢", "孤独"],
     chars: 83027,
     modes: { jp: "texts/zeyer_criticism_jp.txt", orig: "texts/zeyer_criticism_cs.txt" }
   },
@@ -6849,6 +7419,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1916,
     tags: ["評論"],
+    contentTags: ["芸術", "美", "夢", "孤独", "神秘"],
     chars: 45994,
     modes: { jp: "texts/akkord_zeyer_jp.txt", orig: "texts/akkord_zeyer_cs.txt" }
   },
@@ -6861,6 +7432,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1896,
     tags: ["講演"],
+    contentTags: ["旅人", "都市", "歴史", "芸術"],
     chars: 25903,
     modes: { jp: "texts/vojta_naprstek_jp.txt", orig: "texts/vojta_naprstek_cs.txt" }
   },
@@ -6873,6 +7445,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1911,
     tags: ["短編"],
+    contentTags: ["夢", "死", "罪", "子供", "怪奇"],
     chars: 73866,
     modes: { jp: "texts/delutani_alom_jp.txt", orig: "texts/delutani_alom_hu.txt" }
   },
@@ -6885,6 +7458,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1913,
     tags: ["短編"],
+    contentTags: ["罪", "死", "孤独", "家族"],
     chars: 45194,
     modes: { jp: "texts/schmith_jp.txt", orig: "texts/schmith_hu.txt" }
   },
@@ -6897,6 +7471,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1912,
     tags: ["戯曲"],
+    contentTags: ["子供", "死", "家族", "罪"],
     chars: 27315,
     modes: { jp: "texts/janika_jp.txt", orig: "texts/janika_hu.txt" }
   },
@@ -6909,6 +7484,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1911,
     tags: ["評論"],
+    contentTags: ["芸術", "芸術家", "美"],
     chars: 23696,
     modes: { jp: "texts/zeneszerzo_portrek_jp.txt", orig: "texts/zeneszerzo_portrek_hu.txt" }
   },
@@ -6921,6 +7497,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1913,
     tags: ["短編"],
+    contentTags: ["幻想", "怪奇", "死", "夢", "罪"],
     chars: 230427,
     modes: { jp: "texts/csath_novellai_jp.txt", orig: "texts/csath_novellai_hu.txt" }
   },
@@ -6933,6 +7510,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1914,
     tags: ["小説"],
+    contentTags: ["愛", "欲望", "孤独", "芸術家", "死"],
     chars: 72279,
     modes: { jp: "texts/confissao_lucio_jp.txt", orig: "texts/confissao_lucio_pt.txt" }
   },
@@ -6945,6 +7523,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1914,
     tags: ["詩"],
+    contentTags: ["孤独", "夢", "喪失", "青春"],
     chars: 6453,
     modes: { jp: "texts/dispersao_jp.txt", orig: "texts/dispersao_pt.txt" }
   },
@@ -6957,6 +7536,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1912,
     tags: ["小説"],
+    contentTags: ["狂気", "愛", "罪", "死"],
     chars: 35788,
     modes: { jp: "texts/loucura_jp.txt", orig: "texts/loucura_pt.txt" }
   },
@@ -6969,6 +7549,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1915,
     tags: ["詩", "戯曲"],
+    contentTags: ["芸術", "夢", "神秘", "青春"],
     chars: 38576,
     modes: { jp: "texts/orpheu_1_jp.txt", orig: "texts/orpheu_1_pt.txt" }
   },
@@ -6981,6 +7562,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1915,
     tags: ["詩"],
+    contentTags: ["芸術", "夢", "海", "青春", "神秘"],
     chars: 41652,
     modes: { jp: "texts/orpheu_2_jp.txt", orig: "texts/orpheu_2_pt.txt" }
   },
@@ -6993,6 +7575,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1914,
     tags: ["詩"],
+    contentTags: ["愛", "死", "神秘", "都市", "青春"],
     chars: 38687,
     modes: { jp: "texts/pjesme_matos_jp.txt", orig: "texts/pjesme_matos_hr.txt" }
   },
@@ -7005,6 +7588,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1913,
     tags: ["短編"],
+    contentTags: ["風刺", "ユーモア", "都市", "戦争", "孤独"],
     chars: 229707,
     modes: { jp: "texts/novele_matos_jp.txt", orig: "texts/novele_matos_hr.txt" }
   },
@@ -7017,6 +7601,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1900,
     tags: ["短編"],
+    contentTags: ["孤独", "死", "風刺", "罪"],
     chars: 278291,
     modes: { jp: "texts/pripovijetke_matos_jp.txt", orig: "texts/pripovijetke_matos_hr.txt" }
   },
@@ -7029,6 +7614,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1903,
     tags: ["詩"],
+    contentTags: ["神話", "古代", "森", "死", "愛"],
     chars: 32466,
     modes: { jp: "texts/helkavirsia_jp.txt", orig: "texts/helkavirsia_fi.txt" }
   },
@@ -7041,6 +7627,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1918,
     tags: ["詩"],
+    contentTags: ["革命", "戦争", "運命", "青春"],
     chars: 50258,
     modes: { jp: "texts/vapauden_kirja_jp.txt", orig: "texts/vapauden_kirja_fi.txt" }
   },
@@ -7053,6 +7640,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1911,
     tags: ["戯曲"],
+    contentTags: ["愛", "欲望", "罪", "家族", "古代"],
     chars: 32457,
     modes: { jp: "texts/phaidra_leino_jp.txt", orig: "texts/phaidra_leino_fi.txt" }
   },
@@ -7065,6 +7653,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1910,
     tags: ["戯曲"],
+    contentTags: ["家族", "古代", "神話", "海", "運命"],
     chars: 40314,
     modes: { jp: "texts/iphigeneia_leino_jp.txt", orig: "texts/iphigeneia_leino_fi.txt" }
   },
@@ -7077,6 +7666,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1907,
     tags: ["戯曲"],
+    contentTags: ["革命", "農民", "家族", "歴史", "田舎"],
     chars: 72925,
     modes: { jp: "texts/wilhelm_tell_leino_jp.txt", orig: "texts/wilhelm_tell_leino_fi.txt" }
   },
@@ -7089,6 +7679,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1912,
     tags: ["戯曲"],
+    contentTags: ["愛", "家族", "歴史", "罪", "運命"],
     chars: 44019,
     modes: { jp: "texts/cid_leino_jp.txt", orig: "texts/cid_leino_fi.txt" }
   },
@@ -7101,6 +7692,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1893,
     tags: ["詩"],
+    contentTags: ["孤独", "夢", "神秘", "死", "愛"],
     chars: 10802,
     modes: { jp: "texts/digte_obstfelder_jp.txt", orig: "texts/digte_obstfelder_no.txt" }
   },
@@ -7113,6 +7705,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1889,
     tags: ["風刺"],
+    contentTags: ["風刺", "ユーモア", "歴史", "青春"],
     chars: 9473,
     modes: { jp: "texts/heimskringlam_jp.txt", orig: "texts/heimskringlam_no.txt" }
   },
@@ -7125,6 +7718,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1887,
     tags: ["短編"],
+    contentTags: ["愛", "欲望", "孤独", "病", "女性"],
     chars: 44705,
     modes: { jp: "texts/sensitiva_amorosa_jp.txt", orig: "texts/sensitiva_amorosa_sv.txt" }
   },
@@ -7137,6 +7731,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1884,
     tags: ["詩"],
+    contentTags: ["青春", "美", "田舎", "孤独", "愛"],
     chars: 16747,
     modes: { jp: "texts/dikter_hansson_jp.txt", orig: "texts/dikter_hansson_sv.txt" }
   },
@@ -7149,6 +7744,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1885,
     tags: ["詩"],
+    contentTags: ["夢", "孤独", "美", "神秘", "愛"],
     chars: 21023,
     modes: { jp: "texts/notturno_hansson_jp.txt", orig: "texts/notturno_hansson_sv.txt" }
   },
@@ -7161,6 +7757,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1895,
     tags: ["詩"],
+    contentTags: ["田舎", "青春", "愛", "美", "孤独"],
     chars: 32720,
     modes: { jp: "texts/dikter_vers_prosa_jp.txt", orig: "texts/dikter_vers_prosa_sv.txt" }
   },
@@ -7173,6 +7770,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1906,
     tags: ["詩"],
+    contentTags: ["旅人", "異国", "都市", "家族", "風刺"],
     chars: 31881,
     modes: { jp: "texts/forlofvade_landet_jp.txt", orig: "texts/forlofvade_landet_sv.txt" }
   },
@@ -7185,6 +7783,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1892,
     tags: ["評論"],
+    contentTags: ["芸術", "美", "夢", "神秘"],
     chars: 26370,
     modes: { jp: "texts/materialismen_jp.txt", orig: "texts/materialismen_sv.txt" }
   },
@@ -7197,6 +7796,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1914,
     tags: ["短編"],
+    contentTags: ["女性", "愛", "喪失", "家族", "孤独"],
     chars: 95023,
     modes: { jp: "texts/tidens_kvinnor_jp.txt", orig: "texts/tidens_kvinnor_sv.txt" }
   },
@@ -7209,6 +7809,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1915,
     tags: ["小説"],
+    contentTags: ["青春", "家族", "田舎", "都市", "喪失"],
     chars: 124157,
     modes: { jp: "texts/resan_hem_1_jp.txt", orig: "texts/resan_hem_1_sv.txt" }
   },
@@ -7221,6 +7822,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1915,
     tags: ["小説"],
+    contentTags: ["家族", "喪失", "孤独", "異国", "愛"],
     chars: 105213,
     modes: { jp: "texts/resan_hem_2_jp.txt", orig: "texts/resan_hem_2_sv.txt" }
   },
@@ -7233,6 +7835,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1895,
     tags: ["小説"],
+    contentTags: ["青春", "愛", "欲望", "都市", "死"],
     chars: 58037,
     modes: { jp: "texts/fore_giftermalet_jp.txt", orig: "texts/fore_giftermalet_sv.txt" }
   },
@@ -7245,6 +7848,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1892,
     tags: ["短編"],
+    contentTags: ["愛", "死", "女性", "孤独", "家族"],
     chars: 99294,
     modes: { jp: "texts/karlekens_trangmal_jp.txt", orig: "texts/karlekens_trangmal_sv.txt" }
   },
@@ -7257,6 +7861,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1910,
     tags: ["小説"],
+    contentTags: ["家族", "田舎", "農民", "老い", "喪失"],
     chars: 68717,
     modes: { jp: "texts/rustgarden_jp.txt", orig: "texts/rustgarden_sv.txt" }
   },
@@ -7269,6 +7874,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1903,
     tags: ["小説"],
+    contentTags: ["農民", "田舎", "愛", "青春", "風刺"],
     chars: 104249,
     modes: { jp: "texts/en_uppfostrare_jp.txt", orig: "texts/en_uppfostrare_sv.txt" }
   },
@@ -7281,6 +7887,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1897,
     tags: ["随筆"],
+    contentTags: ["神秘", "夢", "芸術", "幻想", "孤独"],
     chars: 66632,
     modes: { jp: "texts/kaserier_mystik_jp.txt", orig: "texts/kaserier_mystik_sv.txt" }
   },
@@ -7293,6 +7900,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1885,
     tags: ["評論"],
+    contentTags: ["芸術", "女性", "農民", "美"],
     chars: 64820,
     modes: { jp: "texts/literara_silhouetter_jp.txt", orig: "texts/literara_silhouetter_sv.txt" }
   },
@@ -7305,6 +7913,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1912,
     tags: ["詩"],
+    contentTags: ["風刺", "都市", "戦争", "家族"],
     chars: 44267,
     modes: { jp: "texts/folkens_visor_jp.txt", orig: "texts/folkens_visor_sv.txt" }
   },
@@ -7317,6 +7926,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1915,
     tags: ["詩"],
+    contentTags: ["田舎", "家族", "異国", "愛", "老い"],
     chars: 25080,
     modes: { jp: "texts/nya_visor_jp.txt", orig: "texts/nya_visor_sv.txt" }
   },
@@ -7329,6 +7939,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1894,
     tags: ["評論"],
+    contentTags: ["芸術", "宗教", "狂気", "死", "神秘"],
     chars: 133881,
     modes: { jp: "texts/tolke_seere_jp.txt", orig: "texts/tolke_seere_sv.txt" }
   },
@@ -7341,6 +7952,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1891,
     tags: ["評論"],
+    contentTags: ["芸術", "青春", "宗教", "孤独"],
     chars: 85345,
     modes: { jp: "texts/junges_skandinavien_jp.txt", orig: "texts/junges_skandinavien_sv.txt" }
   },
@@ -7353,6 +7965,7 @@ const WORKS = [
     addedAt: "2026-12-16",
     year: 1892,
     tags: ["評論"],
+    contentTags: ["芸術", "狂気", "夢", "孤独", "美"],
     chars: 38668,
     modes: { jp: "texts/psychologie_individuum_jp.txt", orig: "texts/psychologie_individuum_sv.txt" }
   },
@@ -7366,6 +7979,7 @@ const WORKS = [
     year: 1908,
     yearLabel: "未完の断片",
     tags: ["戯曲"],
+    contentTags: ["愛", "欲望", "宗教", "女性", "歴史"],
     chars: 15759,
     modes: {
       jp: "./texts/florentine_sainte_jp.txt",
@@ -7381,6 +7995,7 @@ const WORKS = [
     addedAt: "2026-12-10",
     year: 1883,
     tags: ["戯曲"],
+    contentTags: ["愛", "復讐", "貴族", "歴史", "死"],
     chars: 57740,
     modes: {
       jp: "./texts/duchess_padua_jp.txt",
@@ -7396,6 +8011,7 @@ const WORKS = [
     addedAt: "2026-12-10",
     year: 1880,
     tags: ["戯曲"],
+    contentTags: ["革命", "愛", "女性", "歴史", "死"],
     chars: 48922,
     modes: {
       jp: "./texts/vera_jp.txt",
@@ -7412,6 +8028,7 @@ const WORKS = [
     year: 1909,
     yearLabel: "1881年初版",
     tags: ["詩"],
+    contentTags: ["美", "青春", "愛", "夢", "宗教"],
     chars: 86634,
     modes: {
       jp: "./texts/wilde_poems_jp.txt",
@@ -7427,6 +8044,7 @@ const WORKS = [
     addedAt: "2026-12-10",
     year: 1891,
     tags: ["論文"],
+    contentTags: ["革命", "美", "芸術", "孤独", "風刺"],
     chars: 34526,
     modes: {
       jp: "./texts/soul_of_man_jp.txt",
@@ -7442,6 +8060,7 @@ const WORKS = [
     addedAt: "2026-12-10",
     year: 1891,
     tags: ["評論"],
+    contentTags: ["芸術", "美", "風刺", "夢", "都市"],
     chars: 142032,
     modes: {
       jp: "./texts/intentions_jp.txt",
@@ -7457,6 +8076,7 @@ const WORKS = [
     addedAt: "2026-12-10",
     year: 1905,
     tags: ["書簡"],
+    contentTags: ["孤独", "罪", "宗教", "愛", "喪失"],
     chars: 75060,
     modes: {
       jp: "./texts/de_profundis_jp.txt",
@@ -7472,6 +8092,7 @@ const WORKS = [
     addedAt: "2026-12-10",
     year: 1898,
     tags: ["詩"],
+    contentTags: ["犯罪者", "死", "罪", "孤独", "愛"],
     chars: 9968,
     modes: {
       jp: "./texts/reading_gaol_jp.txt",
@@ -7487,6 +8108,7 @@ const WORKS = [
     addedAt: "2026-12-10",
     year: 1891,
     tags: ["短編集"],
+    contentTags: ["運命", "犯罪者", "風刺", "ユーモア", "貴族"],
     chars: 92453,
     modes: {
       jp: "./texts/savile_jp.txt",
@@ -7502,6 +8124,7 @@ const WORKS = [
     addedAt: "2026-12-10",
     year: 1893,
     tags: ["戯曲"],
+    contentTags: ["女性", "家族", "風刺", "貴族", "罪"],
     chars: 64020,
     modes: {
       jp: "./texts/woman_no_importance_jp.txt",
@@ -7517,6 +8140,7 @@ const WORKS = [
     addedAt: "2026-12-10",
     year: 1892,
     tags: ["戯曲"],
+    contentTags: ["女性", "家族", "風刺", "都市", "貴族"],
     chars: 57225,
     modes: {
       jp: "./texts/windermere_fan_jp.txt",
@@ -7532,6 +8156,7 @@ const WORKS = [
     addedAt: "2026-12-10",
     year: 1895,
     tags: ["戯曲"],
+    contentTags: ["家族", "罪", "風刺", "貴族", "女性"],
     chars: 86466,
     modes: {
       jp: "./texts/ideal_husband_jp.txt",
@@ -7547,6 +8172,7 @@ const WORKS = [
     addedAt: "2026-12-10",
     year: 1895,
     tags: ["戯曲"],
+    contentTags: ["愛", "青春", "ユーモア", "風刺", "貴族"],
     chars: 56740,
     modes: {
       jp: "./texts/earnest_jp.txt",
@@ -7562,6 +8188,7 @@ const WORKS = [
     addedAt: "2026-12-10",
     year: 1893,
     tags: ["戯曲"],
+    contentTags: ["女性", "欲望", "宗教", "死", "古代"],
     chars: 26154,
     modes: {
       jp: "./texts/salome_jp.txt",
@@ -7577,6 +8204,7 @@ const WORKS = [
     addedAt: "2026-12-09",
     year: 1891,
     tags: ["長編", "幻想"],
+    contentTags: ["青春", "美", "欲望", "罪", "幻想"],
     chars: 190523,
     modes: {
       jp: "./texts/dorian_gray_jp.txt",
@@ -7593,6 +8221,7 @@ const WORKS = [
     year: 1843,
     yearLabel: "1839–46",
     tags: ["短編集", "推理", "恐怖"],
+    contentTags: ["推理", "恐怖", "怪奇", "犯罪者", "死"],
     chars: 108779,
     modes: {
       jp: "./texts/poe_tales2_jp.txt",
@@ -7608,6 +8237,7 @@ const WORKS = [
     addedAt: "2026-12-09",
     year: 1885,
     tags: ["長編"],
+    contentTags: ["青春", "欲望", "都市", "女性", "風刺"],
     chars: 255375,
     modes: {
       jp: "./texts/bel_ami_jp.txt",
@@ -7623,6 +8253,7 @@ const WORKS = [
     addedAt: "2026-12-09",
     year: 1864,
     tags: ["長編", "歴史"],
+    contentTags: ["歴史", "革命", "貴族", "田舎", "戦争"],
     chars: 121796,
     modes: {
       jp: "./texts/chevalier_des_touches_jp.txt",
@@ -7638,6 +8269,7 @@ const WORKS = [
     addedAt: "2026-12-09",
     year: 1882,
     tags: ["中編"],
+    contentTags: ["罪", "宗教", "女性", "恐怖", "家族"],
     chars: 92309,
     modes: {
       jp: "./texts/histoire_sans_nom_jp.txt",
@@ -7653,6 +8285,7 @@ const WORKS = [
     addedAt: "2026-12-09",
     year: 1845,
     tags: ["評論"],
+    contentTags: ["美", "貴族", "都市", "孤独"],
     chars: 66359,
     modes: {
       jp: "./texts/dandysme_jp.txt",
@@ -7668,6 +8301,7 @@ const WORKS = [
     addedAt: "2026-12-09",
     year: 1832,
     tags: ["中編"],
+    contentTags: ["愛", "病", "死", "青春", "女性"],
     chars: 22964,
     modes: {
       jp: "./texts/lea_jp.txt",
@@ -7683,6 +8317,7 @@ const WORKS = [
     addedAt: "2026-12-09",
     year: 1831,
     tags: ["短編"],
+    contentTags: ["愛", "罪", "恐怖", "貴族"],
     chars: 17483,
     modes: {
       jp: "./texts/cachet_donyx_jp.txt",
@@ -7698,6 +8333,7 @@ const WORKS = [
     addedAt: "2026-12-09",
     year: 1886,
     tags: ["短編"],
+    contentTags: ["罪", "家族", "城・館", "歴史", "残酷"],
     chars: 11096,
     modes: {
       jp: "./texts/page_histoire_jp.txt",
@@ -7714,6 +8350,7 @@ const WORKS = [
     year: 1890,
     yearLabel: "1836年作",
     tags: ["散文詩"],
+    contentTags: ["愛", "青春", "夢", "美"],
     chars: 31628,
     modes: {
       jp: "./texts/amaidee_jp.txt",
@@ -7729,6 +8366,7 @@ const WORKS = [
     addedAt: "2026-12-09",
     year: 1851,
     tags: ["長編"],
+    contentTags: ["愛", "欲望", "女性", "官能", "貴族"],
     chars: 345844,
     modes: {
       jp: "./texts/vieille_maitresse_jp.txt",
@@ -7744,6 +8382,7 @@ const WORKS = [
     addedAt: "2026-12-09",
     year: 1865,
     tags: ["長編"],
+    contentTags: ["宗教", "聖職者", "罪", "家族", "怪奇"],
     chars: 337358,
     modes: {
       jp: "./texts/pretre_marie_jp.txt",
@@ -7759,6 +8398,7 @@ const WORKS = [
     addedAt: "2026-12-09",
     year: 1825,
     tags: ["詩"],
+    contentTags: ["古代", "戦争", "死", "歴史"],
     chars: 2235,
     modes: {
       jp: "./texts/thermopyles_jp.txt",
@@ -7775,6 +8415,7 @@ const WORKS = [
     year: 1900,
     yearLabel: "1836–38年の日記",
     tags: ["日記"],
+    contentTags: ["孤独", "青春", "都市", "芸術"],
     chars: 141313,
     modes: {
       jp: "./texts/premier_memorandum_jp.txt",
@@ -7790,6 +8431,7 @@ const WORKS = [
     addedAt: "2026-12-10",
     year: 1865,
     tags: ["評論"],
+    contentTags: ["芸術", "愛", "女性"],
     chars: 233883,
     modes: {
       jp: "./texts/romanciers_jp.txt",
@@ -7805,6 +8447,7 @@ const WORKS = [
     addedAt: "2026-12-10",
     year: 1862,
     tags: ["評論"],
+    contentTags: ["芸術", "美", "夢"],
     chars: 225359,
     modes: {
       jp: "./texts/poetes_jp.txt",
@@ -7820,6 +8463,7 @@ const WORKS = [
     addedAt: "2026-12-10",
     year: 1860,
     tags: ["評論"],
+    contentTags: ["宗教", "罪", "芸術"],
     chars: 278895,
     modes: {
       jp: "./texts/philosophes_jp.txt",
@@ -7835,6 +8479,7 @@ const WORKS = [
     addedAt: "2026-12-10",
     year: 1906,
     tags: ["評論"],
+    contentTags: ["歴史", "革命", "貴族", "戦争"],
     chars: 187038,
     modes: {
       jp: "./texts/grande_histoire_jp.txt",
@@ -7850,6 +8495,7 @@ const WORKS = [
     addedAt: "2026-12-10",
     year: 1890,
     tags: ["戯曲"],
+    contentTags: ["愛", "神秘", "宗教", "城・館", "死"],
     chars: 103673,
     modes: {
       jp: "./texts/axel_jp.txt",
@@ -7865,6 +8511,7 @@ const WORKS = [
     addedAt: "2026-12-10",
     year: 1862,
     tags: ["長編"],
+    contentTags: ["女性", "神秘", "古代", "宗教", "異国"],
     chars: 94614,
     modes: {
       jp: "./texts/isis_jp.txt",
@@ -7880,6 +8527,7 @@ const WORKS = [
     addedAt: "2026-12-10",
     year: 1886,
     tags: ["短編集"],
+    contentTags: ["愛", "神秘", "宗教", "夢", "女性"],
     chars: 85829,
     modes: {
       jp: "./texts/amour_supreme_jp.txt",
@@ -7895,6 +8543,7 @@ const WORKS = [
     addedAt: "2026-12-10",
     year: 1886,
     tags: ["中編"],
+    contentTags: ["女性", "異国", "愛", "神秘", "死"],
     chars: 24697,
     modes: {
       jp: "./texts/akedysseril_jp.txt",
@@ -7910,6 +8559,7 @@ const WORKS = [
     addedAt: "2026-12-10",
     year: 1888,
     tags: ["短編集"],
+    contentTags: ["怪奇", "幻想", "風刺", "神秘", "恐怖"],
     chars: 101892,
     modes: {
       jp: "./texts/histoires_insolites_jp.txt",
@@ -7926,6 +8576,7 @@ const WORKS = [
     year: 1896,
     yearLabel: "1865年初演",
     tags: ["戯曲"],
+    contentTags: ["女性", "愛", "歴史", "貴族", "死"],
     chars: 38178,
     modes: {
       jp: "./texts/elen_jp.txt",

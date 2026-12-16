@@ -237,7 +237,8 @@
     currentPage: 1,
     totalPages: 1,
     totalChars: 0,
-    filters: { tag: null, bucket: null, sort: "new" },
+    filters: { tag: null, bucket: null, sort: "new", movement: null, country: null, content: [], limit: 60 },
+    authorMovement: null,
     favorites: loadJSON(STORAGE_KEYS.FAVORITES, []),
     progress: loadJSON(STORAGE_KEYS.PROGRESS, {}),
     memos: loadJSON(STORAGE_KEYS.MEMOS, {}),
@@ -284,6 +285,12 @@
     folioTitle: $("#reader-folio-title"),
     folioPage: $("#reader-folio-page"),
     tagChips: $("#tag-chips"),
+    movementChips: $("#movement-chips"),
+    countryChips: $("#country-chips"),
+    contentChips: $("#content-chips"),
+    worksCount: $("#works-count"),
+    worksMoreBtn: $("#works-more-btn"),
+    authorMovementChips: $("#author-movement-chips"),
     timeChips: $("#time-chips"),
     sortSelect: $("#sort-select"),
     timelineWrap: $("#timeline-wrap"),
@@ -379,13 +386,14 @@
       ? `<span class="work-progress-note">${MODE_LABELS[prog.mode] || "訳文"} ${prog.page}/${prog.totalPages}頁</span>`
       : "";
     const tags = (work.tags || []).map((tg) => `<span class="work-tag">${escapeAttr(tg)}</span>`).join("");
+    const contentTags = (work.contentTags || []).map((tg) => `<span class="work-tag content-tag">${escapeAttr(tg)}</span>`).join("");
     return `
       <article class="work-row" data-theme="${t.theme}">
         <span class="work-no">${workNo(work)}</span>
         <div class="work-main">
           <div class="work-head">
             <h3 class="work-title">${parseRuby(work.title)}</h3>
-            ${tags}
+            ${tags}${contentTags}
           </div>
           <p class="work-meta">
             <span>${author.name} · <i class="work-orig-inline">${escapeAttr(work.originalTitle)}</i></span>
@@ -407,94 +415,105 @@
         <span>
           <span class="plate-name">${author.name}</span>
           <span class="plate-orig">${author.origName}</span>
-          <span class="plate-meta">${author.lifespan} · ${country.name} · 作品 ${count}</span>
+          <span class="plate-meta">${author.lifespan} · ${country.name} · 作品 ${count}${author.movements ? " · " + author.movements.join("／") : ""}</span>
         </span>
         <span class="plate-arrow">→</span>
       </button>`;
   }
 
   /* ---------- 描画 ---------- */
+  const MOVEMENTS = ["ロマン主義","ゴシック","写実主義","自然主義","高踏派","象徴主義","デカダンス","耽美主義","モダニズム"];
+  const CONTENT_TAGS = ["愛","死","夢","狂気","宗教","罪","運命","復讐","喪失","孤独","欲望","美","芸術","青春","老い","家族","女性","芸術家","子供","貴族","農民","聖職者","犯罪者","旅人","都市","田舎","海","森","城・館","異国","古代","中世","歴史","幻想","怪奇","恐怖","神秘","風刺","ユーモア","残酷","官能","病","戦争","革命","推理","童話・伝説","神話"];
+  function chipRow(el, items, isActive, onClick) {
+    if (!el) return;
+    el.innerHTML = items.map((it) => `<button type="button" class="chip ${isActive(it.value) ? "active" : ""}" data-value="${escapeAttr(it.value)}">${escapeAttr(it.label)}</button>`).join("");
+    el.querySelectorAll("[data-value]").forEach((b) => b.addEventListener("click", () => onClick(b.dataset.value)));
+  }
   function renderFilters() {
     const tags = [];
     getWorksData().forEach((w) => (w.tags || []).forEach((tg) => { if (!tags.includes(tg)) tags.push(tg); }));
-    els.tagChips.innerHTML = tags.map((tg) =>
-      `<button type="button" class="chip ${state.filters.tag === tg ? "active" : ""}" data-tag="${escapeAttr(tg)}">${escapeAttr(tg)}</button>`).join("");
-    els.tagChips.querySelectorAll("[data-tag]").forEach((b) =>
-      b.addEventListener("click", () => {
-        state.filters.tag = state.filters.tag === b.dataset.tag ? null : b.dataset.tag;
-        renderFilters(); renderHomeWorks();
-      }));
-    els.timeChips.innerHTML = TIME_BUCKETS.map((bk) =>
-      `<button type="button" class="chip ${state.filters.bucket === bk.id ? "active" : ""}" data-bucket="${bk.id}">${bk.label}</button>`).join("");
-    els.timeChips.querySelectorAll("[data-bucket]").forEach((b) =>
-      b.addEventListener("click", () => {
-        state.filters.bucket = state.filters.bucket === b.dataset.bucket ? null : b.dataset.bucket;
-        renderFilters(); renderHomeWorks();
-      }));
+    chipRow(els.movementChips, MOVEMENTS.map((m) => ({ value: m, label: m })),
+      (v) => state.filters.movement === v,
+      (v) => { state.filters.movement = state.filters.movement === v ? null : v; state.filters.limit = 60; renderFilters(); renderHomeWorks(); });
+    chipRow(els.countryChips, getCountriesData().map((c) => ({ value: c.id, label: c.name })),
+      (v) => state.filters.country === v,
+      (v) => { state.filters.country = state.filters.country === v ? null : v; state.filters.limit = 60; renderFilters(); renderHomeWorks(); });
+    chipRow(els.contentChips, CONTENT_TAGS.map((m) => ({ value: m, label: m })),
+      (v) => state.filters.content.includes(v),
+      (v) => { const i = state.filters.content.indexOf(v); if (i >= 0) state.filters.content.splice(i, 1); else state.filters.content.push(v); state.filters.limit = 60; renderFilters(); renderHomeWorks(); });
+    chipRow(els.tagChips, tags.map((tg) => ({ value: tg, label: tg })),
+      (v) => state.filters.tag === v,
+      (v) => { state.filters.tag = state.filters.tag === v ? null : v; state.filters.limit = 60; renderFilters(); renderHomeWorks(); });
+    chipRow(els.timeChips, TIME_BUCKETS.map((bk) => ({ value: bk.id, label: bk.label })),
+      (v) => state.filters.bucket === v,
+      (v) => { state.filters.bucket = state.filters.bucket === v ? null : v; state.filters.limit = 60; renderFilters(); renderHomeWorks(); });
     if (els.sortSelect) els.sortSelect.value = state.filters.sort;
   }
 
+  const TITLE_YOMI = {
+"notturno_hansson": "やそうきょく", "dikter_vers_prosa": "いんぶんとさんぶんのし", "forlofvade_landet": "やくそくのち", "materialismen": "ぶんがくにおけるゆいぶつろん", "tidens_kvinnor": "じだいのじょせいたち", "resan_hem_1": "ききょうだいいちぶ", "resan_hem_2": "ききょうだいにぶ", "fore_giftermalet": "けっこんのまえに", "karlekens_trangmal": "あいのくきょう", "rustgarden": "のうじょう", "kaserier_mystik": "しんぴしゅぎかんだん", "literara_silhouetter": "ぶんがくてきシルエット", "folkens_visor": "みんしゅうのうた", "nya_visor": "あたらしいうた", "tolke_seere": "かいしゃくしゃとよげんしゃ", "junges_skandinavien": "わかきスカンディナヴィア", "psychologie_individuum": "こせいのしんりがくのために",
+"delutani_alom": "ごごのゆめ", "zeneszerzo_portrek": "さっきょくかのしょうぞう", "dispersao": "さんいつ", "loucura": "きょうき", "novele_matos": "ちゅうへんゆーもあふうし", "vapauden_kirja": "じゆうのしょ",
+"tri_legendy": "じゅうじかのみっつのでんせつ", "dum_tonouci_hvezdy": "しずむほしのいえ", "fantasticke_povidky": "げんそうたんぺんしゅう", "kristina_zazracna": "きせきのクリスティーナ", "obnovene_obrazy_1": "よみがえったかいがいち", "soumraku_bohu": "かみがみのたそがれに", "letopisy_lasky_1": "あいのねんだいきだいいっかん", "letopisy_lasky_2": "あいのねんだいきだいにかん", "letopisy_lasky_3": "あいのねんだいきだいさんかん", "letopisy_lasky_4": "あいのねんだいきだいよんかん", "nove_basne": "しんししゅう", "dramaticka_1": "ぎきょくしゅういち", "dramaticka_2": "ぎきょくしゅうに",
+"totenmesse": "ししゃのミサ", "dzieci_szatana": "あくまのこら", "snieg": "ゆき", "dla_szczescia": "こうふくのために", "zur_psychologie": "こじんのしんりがくのために", "vigilien": "つや", "de_profundis_prz": "しんえんより", "der_schrei": "さけび", "synowie_ziemi": "だいちのこら", "powrot": "きかん", "miasto": "とし", "moi_wspolczesni": "わたしのどうじだいじん", "udvalgte_digte": "しせん", "extaze": "こうこつ", "langs_lijnen": "ぜんじせいのせんにそって", "reis_impressies": "たびのいんしょう", "noodlot": "しゅくめい", "korte_arabesken": "みじかいアラベスク", "zwevende_schaakbord": "うかぶチェスばん", "verliefde_ezel": "こいするろば", "komedianten": "きげきやくしゃたち", "majesteit": "へいか", "berg_van_licht": "ひかりのやま",
+"mirage_rodenbach": "しんきろう",
+"elite_rodenbach": "せいずい",
+"foyer_champs": "ろべとや",
+"hiver_mondain": "しゃこうかいのふゆ",
+"mer_elegante": "ゆうがなうみ",
+"tristesses": "かなしみ",
+"jeunesse_blanche": "しろいせいしゅん",
+"vies_encloses": "とざされたせい",
+"regne_silence": "せいじゃくのしはい",
+"voyage_yeux": "めのなかのたび",
+"rouet_brumes": "きりのいとぐるま",
+"vocation_rodenbach": "しょうめい",
+"arbre": "き",
+"carillonneur": "かねつきおとこ",
+"bruges_morte": "しとぶるーじゅ",
+dowson_poems: "ししゅう", comedy_masks: "かめんのきげき", coeur_double: "にじゅうのこころ", roi_masque_or: "おうごんかめんのおう", croisade_enfants: "こどものじゅうじぐん", vies_imaginaires: "そうぞうじょうのでんき", spicilege: "しゅうすいしゅう", etoile_bois: "きのほし", moeurs_diurnales: "にっかんしぞくのふうぞく", sang_dieux: "かみがみのち", modernites: "きんだいせい", griseries: "とうすい", dans_oratoire: "れいはいどうにて", buveurs_ames: "たましいをのむものたち", sensations_souvenirs: "かんかくとおもいで", demoniaque: "つかれたもの", ombre_ardente: "もえるかげ", ames_automne: "あきのたましい", histoires_masques: "かめんのものがたり", vice_errant: "さまようあくとく", temps_betes: "けものがはなしていたころ", poussieres_paris: "ぱりのちり", propos_ames: "そぼくなたましいのことば", ecole_vieilles: "ろうふじんのがっこう", crime_riches: "ふしゃのはんざい", treteau: "かせつぶたい", theatre_lorrain: "げきじょう", maison_dames: "ふじんのいえ", jonque_doree: "おうごんのじゃんく", princesses_ivoire: "ぞうげととうすいのおうじょたち", poems_ballads1: "しとばらーどだいいっしゅう", poems_ballads2: "しとばらーどだいにしゅう", poems_ballads3: "しとばらーどだいさんしゅう", queen_mother: "おうたいごうとろざもんど", songs_sunrise: "ひのでまえのうた", songs_two_nations: "ふたつのこくみんのうた", century_roundels: "ひゃくのろんでる", midsummer_holiday: "まなつのきゅうじつ", songs_springtides: "はるのおおしおのうた", studies_in_song: "うたのけんきゅう", miscellanies: "ざつろく", the_sisters: "しまい", studies_prose_poetry: "さんぶんとしとのけんきゅう", rosamund_lombards: "ろんばるでぃあのじょおうろざもんど", channel_passage: "かいきょうおうだん", klein_zaches: "こつぁっへす、つうしょうつぃんのーばー", deuxieme_memorandum: "だいにかくしょ", pensees_detachees: "だんそう／じょせいについてのだんぺん", under_the_hill: "おかのした／さんぶんといんぶんのえっせい", beardsley_last_letters: "さいごのしょかん", rossetti_poems: "ししゅう", rossetti_family1: "かぞくしょかんとかいそう だいいっかん", rossetti_family2: "かぞくしょかんとかいそう だいにかん", loves_cross_currents: "あいのぎゃくりゅう", notes_poems_reviews: "しとひひょうについてのかくしょ", border_ballads: "こっきょうばらーど", posthumous_poems: "いこうししゅう", letters1: "しょかんしゅうだいいっかん", letters2: "しょかんしゅうだいにかん", under_microscope: "けんびきょうのしたで",
+polemiques_hier: "きのうのろんそう","une_vie": "おんなのいっしょう", "boule_de_suif": "しぼうのかたまり", "clair_de_lune": "げっこう", "fort_comme_la_mort": "しのように つよく", "la_revolte": "はんぎゃく", "nouveau_monde": "しんせかい", "premieres_poesies": "しょきししゅう", "musee_antiques": "こっとうはくぶつかん", "la_bas": "かなた", "la_cathedrale": "だいせいどう", "en_menage": "ふうふ", "en_rade": "ていはくち", "drageoir": "こうりょうばこ", "a_vau_leau": "ひょうりゅう", "certains": "あるひとびと", "sainte_lydwine": "せいリドヴィナ", "en_route": "きと", "vieilles_actrices": "ろうじょゆうたち", "il_piacere": "かいらく", "libro_vergini": "しょじょのしょ", "poema_paradisiaco": "らくえんのし", "de_tout": "なんでもや", "trois_eglises": "みっつのきょうかいとさんにんのプリミティフ", "trionfo_morte": "しのしょうり", "citta_morta": "しせるみやこ", "la_gloria": "えいこう", "ridicules_temps": "じだいのわらいもの", "fleurs_du_mal": "あくのはな", "paradis": "じんこうらくえん", "curiosites": "びてきちんき", "epaves": "ざんがい", "posthumes": "いこうしゅう", "saison_enfer": "じごくのきせつ", "dernieres_polemiques": "さいごのろんそう", "theatre_contemporain1": "げんだいえんげき だいいちかん", "theatre_contemporain2": "げんだいえんげき だいにかん", "theatre_contemporain3": "げんだいえんげき だいさんかん", "baudelaire_lettres": "しょかんしゅう", "rimbaud_lettres": "しょかんしゅう", "memoranda": "かくしょ", "litterature_etrangere": "さくひんとひとびと がいこくぶんがく", "litterature_epistolaire": "さくひんとひとびと しょかんぶんがく", "memoires_historiques": "さくひんとひとびと れきし ぶんがくかいそうろく", "journalistes_polemistes": "さくひんとひとびと ジャーナリストとろんそうか", "portraits_politiques": "さくひんとひとびと せいじ ぶんがくしょうぞう", "roman_contemporain": "さくひんとひとびと げんだいしょうせつ", "femmes_moralistes": "さくひんとひとびと じょせいとモラリスト", "poesie_poetes": "さくひんとひとびと しとしじん", "voyageurs_romanciers": "さくひんとひとびと りょこうしゃとしょうせつか", "critiques_diverses": "しゅじゅのひひょう", "venus_im_pelz": "けがわをきたヴィーナス", "liebesgeschichten": "せいきごとのこいものがたり", "ideale_zeit": "われらのじだいのりそう", "neuer_hiob": "あたらしいヨブ", "weiblicher_sultan": "おんなスルタン", "tagebuch_weltmann": "せけんじんのにっきから", "soziale_schattenbilder": "しゃかいの かげえ", "werth_kritik": "ひひょうのかちについて", "zur_ehre_gottes": "かみのえいこうのために", "wilde_poems": "ししゅう", "soul_of_man": "しゃかいしゅぎかのにんげんのたましい", "de_profundis": "ごくちゅうき", "ideal_husband": "りそうのおっと", "earnest": "まじめがかんじん", "falscher_hermelin": "にせのしろてん", "republik_weiberfeinde": "おんなぎらいのきょうわこく", "unsere_sclaven": "われらのどれい", "volksgericht": "みんしゅうさいばん", "meine_lebensbeichte": "わたしのじんせいこくはく", "der_emissaer": "ししゃ", "satten_hungrigen": "みちたりたものとうえたもの", "lustige_geschichten": "とうほうのようきなものがたり", "raven_poems": "おおがらすとそのたのし", "poe_tales3": "ぽーたんぺんせいせん だいさんしゅう", "poe_tales4": "ぽーたんぺんせいせん だいよんしゅう", "pym": "あーさー・ごーどん・ぴむのものがたり", "poe_poems2": "ぽーししゅう ほい", "rodman": "じょん・ろっどまんにっし", "notre_coeur": "われらのこころ", "poe_tales5": "ぽーたんぺんせいせん だいごしゅう", "poe_tales6": "ぽーたんぺんせいせん だいろくしゅう", "poe_essays": "ぽーひょうろんしゅう", "soeurs_vatard": "ゔぁたーるしまい", "croquis_parisiens": "ぱりのそびょう", "foules_lourdes": "るるどのぐんしゅう", "la_bievre": "びえーゔるがわとさん＝せゔらん", "figlia_iorio": "よーりおのむすめ", "elegie_romane": "ろーまひか", "pages_catholiques": "かとりっくのぺーじ", "spleen_paris": "ぱりのゆううつ", "art_romantique": "ろまんはげいじゅつ", "rimbaud_poesies": "らんぼーししゅう", "trebutien1": "とるぶてぃあんあてしょかんしゅう だいいっかん", "trebutien2": "とるぶてぃあんあてしょかんしゅう だいにかん", "lettres_bloy": "れおん・ぶろわあてしょかんしゅう", "vermaechtni_kains1": "かいんのいさん だいいっかん", "galizische_geschichten": "がりつぃあものがたり", "judengeschichten": "ゆだやものがたり", "wiener_hofgeschichten": "うぃーんきゅうていものがたり", "russische_hofgeschichten": "ろしあきゅうていものがたり だいいち・にかん", "paradies_dniester": "どにえすとるかはんのらくえん", "graf_donski": "どんすきはくしゃく", "aufstand_gent": "げんとのはんらん", "ungarns_untergang": "はんがりーのめつぼうとおーすとりあのまりあ", "verse_friedrich": "ふりーどりひだいおうのし", "russische_hofgeschichten34": "ろしあきゅうていものがたり だいさん・よんかん", "russische_geschichten": "ろしあものがたり", "polnische_geschichten": "ぽーらんどものがたり", "juedisches_leben": "ことばとえのゆだやせいかつ", "terka": "てるか／ねずみ／ゆきのまりあ", "florentine_sainte": "ふろーれんすのひげき／せいしょうふ", "duchess_padua": "ぱどゔぁのこうしゃくふじん", "reading_gaol": "れでぃんぐろうごくのばらーど", "savile": "あーさー・さゔぃるきょうのはんざい", "woman_no_importance": "つまらぬおんな", "windermere_fan": "うぃんだみあふじんのおうぎ", "elixiere_teufels": "あくまのれいえき", "nachtstuecke": "やけいしゅう", "kater_murr": "おすねこムルのじんせいかん", "theater_direktor": "げきじょうしはいにんのきみょうなくのう", "meister_floh": "のみのおやかた", "letzten_erzaehlungen": "さいごのものがたりしゅう", "gogol_sochineniya1": "ごーごりちょさくしゅう だいいっかん", "gogol_sochineniya2": "ごーごりちょさくしゅう だいにかん", "gogol_sochineniya4": "ごーごりちょさくしゅう だいよんかん", "gogol_sochineniya5": "ごーごりちょさくしゅう だいごかん", "gogol_pisma1": "ごーごりしょかんしゅう だいいっかん", "gogol_pisma2": "ごーごりしょかんしゅう だいにかん", "gogol_pisma3": "ごーごりしょかんしゅう だいさんかん", "gogol_pisma4": "ごーごりしょかんしゅう だいよんかん", "latin_mystique": "しんぴのらてんご", "livre_masques": "かめんのしょ", "livre_masques2": "だいにかめんのしょ", "culture_idees": "かんねんのぶんか", "proses_moroses": "いんうつなさんぶん", "songe_femme": "おんなのゆめ", "chemin_velours": "てんがじゅうのみち", "couleurs": "しきさい", "histoires_magiques": "まほうのものがたり", "pendant_orage": "あらしのあいだ", "belgique_litteraire": "ぶんがくのべるぎー", "pelerin_silence": "ちんもくのじゅんれいしゃ", "vieux_roi": "おいたおう", "probleme_style": "ぶんたいのもんだい", "divertissements": "きばらし", "pas_sable": "すなのうえのあしあと", "petits_crayons": "ちいさなえんぴつが", "petite_ville": "ちいさいまち", "dans_tourmente": "あらしのなかで", "pendant_guerre": "せんそうのあいだ", "coeur_virginal": "しょじょのこころ", "vase_magique": "まほうのつぼ", "pays_lointain": "とおいくにから", "puits_verite": "しんりのいど", "livret_imagier": "そうぞうかのおさっし", "chat_misere": "みじめなねこ", "physique_amour": "あいのぶつりがく", "promenades_litteraires1": "ぶんがくさんぽ だいいっしゅう", "promenades_litteraires2": "ぶんがくさんぽ だいにしゅう", "promenades_litteraires3": "ぶんがくさんぽ だいさんしゅう", "promenades_litteraires4": "ぶんがくさんぽ だいよんしゅう", "promenades_litteraires5": "ぶんがくさんぽ だいごしゅう", "promenades_philosophiques1": "てつがくさんぽ だいいっしゅう", "promenades_philosophiques2": "てつがくさんぽ だいにしゅう", "promenades_philosophiques3": "てつがくさんぽ だいさんしゅう", "dialogues_amateurs": "こうずかたちのたいわ", "nouveaux_dialogues": "しん・こうずかたちのたいわ", "toison_dor": "おうごんのようもう", "paganisme_eternel": "えいえんのいきょう", "jardin_supplices": "せっくのその", "journal_femme_chambre": "じょちゅうセレスティーヌのにっき", "chez_illustre_ecrivain": "こうめいなさっかのいえで", "des_artistes": "げいじゅつかたちについて", "gens_theatre": "えんげきのひとびと", "contes_chaumiere": "いなかやのものがたり", "pipe_cidre": "りんごしゅのおおだる", "mauvais_bergers": "わるいひつじかいたち", "epidemie": "えきびょう", "affaires_sont_affaires": "しょうばいはしょうばい", "portefeuille": "さいふ", "farces_moralites": "しょうげきときょうくんげき", "foyer": "ろべ", "preface_societe_mourante": "しにゆくしゃかいとむせいふしゅぎじょぶん", "comedien": "はいゆう", "marquise_sade": "さどこうしゃくふじん", "jongleuse": "おんなきょくげいし", "hors_nature": "しぜんのそとのものたち", "meneur_louves": "めおおかみのみちびきて", "tour_amour": "あいのとう", "dans_puits": "いどのなかで", "grand_veneur": "だいしゅりょうとうのやど", "refaire_amour": "あいをつくりなおす", "homme_roux": "あかげのおとこ", "le_dessous": "うらがわ", "madame_adonis": "あどにすふじん", "queue_poisson": "さかなのお", "demon_absurde": "ふじょうりのあくま", "grand_saigneur": "だいしゅっけつしゃ", "pourquoi_feministe": "なぜわたしはふぇみにすとではないのか", "rachilde_gaubert": "らしるどでん", "rachilde_david": "ぶんじんらしるどそのさくひん", "last_man": "さいごのにんげん", "six_weeks_tour": "ろくしゅうかんのたびのきろく",
+"tales_stories": "ものがたりとたんぺん",
+"lives_france": "ふらんすぶんじんでん",
+"on_ghosts": "ゆうれいについて",
+"mary_shelley_rossetti": "しぇりーふじんでん",
+"romans_contes": "しょうせつとものがたり",
+"nouvelles_gautier": "たんぺんしゅう",
+"jeunes_france": "わかきふらんすじんたち",
+"peau_tigre": "とらのかわ",
+"trio_romans": "みっつのしょうせつ",
+"poesies_completes_1": "ししゅうぜんしゅうだいいっかん",
+"poesies_completes_2": "ししゅうぜんしゅうだいにかん",
+"theatre_gautier": "げきじょう",
+  "orient_1": "とうほうだいいっかん",
+  "orient_2": "とうほうだいにかん",
+  "quand_voyage": "りょこうするとき",
+  "vacances_lundi": "げつようびのきゅうか",
+  "lettre_presidente": "かいちょうふじんへのてがみ",
+  "portraits_contemporains": "どうじだいじんのしょうぞう",
+  "portraits_souvenirs": "ぶんがくてきしょうぞうとかいそう",
+  "souvenirs_theatre": "えんげきげいじゅつひひょうのかいそう",
+  "menagerie_intime": "みぢかなどうぶつえん",
+  "tableaux_siege": "ほういのえず",
+  "fusains_eaux_fortes": "もくたんとどうはんが",
+  "partie_carree": "しかくいしょうぶ",
+  "roues_innocents": "むじゃきなほうとうしゃたち",
+  "toison_dor_gautier": "きんようもう",
+  "theatre_en_vers": "いんぶんげきじょう",
+  "art_moderne": "きんだいげいじゅつ",
+  "beaux_arts_europe_1": "おうしゅうびじゅつ",
+  "beaux_arts_europe_2": "おうしゅうびじゅつ"};
+  const yomiTitle = (w) => TITLE_YOMI[w.id] || String(w.title || "").replace(/｜[^《]+《([^》]*)》/g, "$1").replace(/｜/g, "");
   function renderHomeWorks() {
     let works = [...getWorksData()];
     const f = state.filters;
     if (f.tag) works = works.filter((w) => (w.tags || []).includes(f.tag));
+    if (f.movement) works = works.filter((w) => (getAuthor(w.authorId).movements || []).includes(f.movement));
+    if (f.country) works = works.filter((w) => w.countryId === f.country);
+    if (f.content && f.content.length) works = works.filter((w) => f.content.every((tg) => (w.contentTags || []).includes(tg)));
     if (f.bucket) {
       const bk = TIME_BUCKETS.find((b) => b.id === f.bucket);
       works = works.filter((w) => { const m = minutesOf(w); return m != null && bk.test(m); });
     }
-    const TITLE_YOMI = {
-  "notturno_hansson": "やそうきょく", "dikter_vers_prosa": "いんぶんとさんぶんのし", "forlofvade_landet": "やくそくのち", "materialismen": "ぶんがくにおけるゆいぶつろん", "tidens_kvinnor": "じだいのじょせいたち", "resan_hem_1": "ききょうだいいちぶ", "resan_hem_2": "ききょうだいにぶ", "fore_giftermalet": "けっこんのまえに", "karlekens_trangmal": "あいのくきょう", "rustgarden": "のうじょう", "kaserier_mystik": "しんぴしゅぎかんだん", "literara_silhouetter": "ぶんがくてきシルエット", "folkens_visor": "みんしゅうのうた", "nya_visor": "あたらしいうた", "tolke_seere": "かいしゃくしゃとよげんしゃ", "junges_skandinavien": "わかきスカンディナヴィア", "psychologie_individuum": "こせいのしんりがくのために",
-  "delutani_alom": "ごごのゆめ", "zeneszerzo_portrek": "さっきょくかのしょうぞう", "dispersao": "さんいつ", "loucura": "きょうき", "novele_matos": "ちゅうへんゆーもあふうし", "vapauden_kirja": "じゆうのしょ",
-  "tri_legendy": "じゅうじかのみっつのでんせつ", "dum_tonouci_hvezdy": "しずむほしのいえ", "fantasticke_povidky": "げんそうたんぺんしゅう", "kristina_zazracna": "きせきのクリスティーナ", "obnovene_obrazy_1": "よみがえったかいがいち", "soumraku_bohu": "かみがみのたそがれに", "letopisy_lasky_1": "あいのねんだいきだいいっかん", "letopisy_lasky_2": "あいのねんだいきだいにかん", "letopisy_lasky_3": "あいのねんだいきだいさんかん", "letopisy_lasky_4": "あいのねんだいきだいよんかん", "nove_basne": "しんししゅう", "dramaticka_1": "ぎきょくしゅういち", "dramaticka_2": "ぎきょくしゅうに",
-  "totenmesse": "ししゃのミサ", "dzieci_szatana": "あくまのこら", "snieg": "ゆき", "dla_szczescia": "こうふくのために", "zur_psychologie": "こじんのしんりがくのために", "vigilien": "つや", "de_profundis_prz": "しんえんより", "der_schrei": "さけび", "synowie_ziemi": "だいちのこら", "powrot": "きかん", "miasto": "とし", "moi_wspolczesni": "わたしのどうじだいじん", "udvalgte_digte": "しせん", "extaze": "こうこつ", "langs_lijnen": "ぜんじせいのせんにそって", "reis_impressies": "たびのいんしょう", "noodlot": "しゅくめい", "korte_arabesken": "みじかいアラベスク", "zwevende_schaakbord": "うかぶチェスばん", "verliefde_ezel": "こいするろば", "komedianten": "きげきやくしゃたち", "majesteit": "へいか", "berg_van_licht": "ひかりのやま",
-  "mirage_rodenbach": "しんきろう",
-  "elite_rodenbach": "せいずい",
-  "foyer_champs": "ろべとや",
-  "hiver_mondain": "しゃこうかいのふゆ",
-  "mer_elegante": "ゆうがなうみ",
-  "tristesses": "かなしみ",
-  "jeunesse_blanche": "しろいせいしゅん",
-  "vies_encloses": "とざされたせい",
-  "regne_silence": "せいじゃくのしはい",
-  "voyage_yeux": "めのなかのたび",
-  "rouet_brumes": "きりのいとぐるま",
-  "vocation_rodenbach": "しょうめい",
-  "arbre": "き",
-  "carillonneur": "かねつきおとこ",
-  "bruges_morte": "しとぶるーじゅ",
-  dowson_poems: "ししゅう", comedy_masks: "かめんのきげき", coeur_double: "にじゅうのこころ", roi_masque_or: "おうごんかめんのおう", croisade_enfants: "こどものじゅうじぐん", vies_imaginaires: "そうぞうじょうのでんき", spicilege: "しゅうすいしゅう", etoile_bois: "きのほし", moeurs_diurnales: "にっかんしぞくのふうぞく", sang_dieux: "かみがみのち", modernites: "きんだいせい", griseries: "とうすい", dans_oratoire: "れいはいどうにて", buveurs_ames: "たましいをのむものたち", sensations_souvenirs: "かんかくとおもいで", demoniaque: "つかれたもの", ombre_ardente: "もえるかげ", ames_automne: "あきのたましい", histoires_masques: "かめんのものがたり", vice_errant: "さまようあくとく", temps_betes: "けものがはなしていたころ", poussieres_paris: "ぱりのちり", propos_ames: "そぼくなたましいのことば", ecole_vieilles: "ろうふじんのがっこう", crime_riches: "ふしゃのはんざい", treteau: "かせつぶたい", theatre_lorrain: "げきじょう", maison_dames: "ふじんのいえ", jonque_doree: "おうごんのじゃんく", princesses_ivoire: "ぞうげととうすいのおうじょたち", poems_ballads1: "しとばらーどだいいっしゅう", poems_ballads2: "しとばらーどだいにしゅう", poems_ballads3: "しとばらーどだいさんしゅう", queen_mother: "おうたいごうとろざもんど", songs_sunrise: "ひのでまえのうた", songs_two_nations: "ふたつのこくみんのうた", century_roundels: "ひゃくのろんでる", midsummer_holiday: "まなつのきゅうじつ", songs_springtides: "はるのおおしおのうた", studies_in_song: "うたのけんきゅう", miscellanies: "ざつろく", the_sisters: "しまい", studies_prose_poetry: "さんぶんとしとのけんきゅう", rosamund_lombards: "ろんばるでぃあのじょおうろざもんど", channel_passage: "かいきょうおうだん", klein_zaches: "こつぁっへす、つうしょうつぃんのーばー", deuxieme_memorandum: "だいにかくしょ", pensees_detachees: "だんそう／じょせいについてのだんぺん", under_the_hill: "おかのした／さんぶんといんぶんのえっせい", beardsley_last_letters: "さいごのしょかん", rossetti_poems: "ししゅう", rossetti_family1: "かぞくしょかんとかいそう だいいっかん", rossetti_family2: "かぞくしょかんとかいそう だいにかん", loves_cross_currents: "あいのぎゃくりゅう", notes_poems_reviews: "しとひひょうについてのかくしょ", border_ballads: "こっきょうばらーど", posthumous_poems: "いこうししゅう", letters1: "しょかんしゅうだいいっかん", letters2: "しょかんしゅうだいにかん", under_microscope: "けんびきょうのしたで",
-  polemiques_hier: "きのうのろんそう","une_vie": "おんなのいっしょう", "boule_de_suif": "しぼうのかたまり", "clair_de_lune": "げっこう", "fort_comme_la_mort": "しのように つよく", "la_revolte": "はんぎゃく", "nouveau_monde": "しんせかい", "premieres_poesies": "しょきししゅう", "musee_antiques": "こっとうはくぶつかん", "la_bas": "かなた", "la_cathedrale": "だいせいどう", "en_menage": "ふうふ", "en_rade": "ていはくち", "drageoir": "こうりょうばこ", "a_vau_leau": "ひょうりゅう", "certains": "あるひとびと", "sainte_lydwine": "せいリドヴィナ", "en_route": "きと", "vieilles_actrices": "ろうじょゆうたち", "il_piacere": "かいらく", "libro_vergini": "しょじょのしょ", "poema_paradisiaco": "らくえんのし", "de_tout": "なんでもや", "trois_eglises": "みっつのきょうかいとさんにんのプリミティフ", "trionfo_morte": "しのしょうり", "citta_morta": "しせるみやこ", "la_gloria": "えいこう", "ridicules_temps": "じだいのわらいもの", "fleurs_du_mal": "あくのはな", "paradis": "じんこうらくえん", "curiosites": "びてきちんき", "epaves": "ざんがい", "posthumes": "いこうしゅう", "saison_enfer": "じごくのきせつ", "dernieres_polemiques": "さいごのろんそう", "theatre_contemporain1": "げんだいえんげき だいいちかん", "theatre_contemporain2": "げんだいえんげき だいにかん", "theatre_contemporain3": "げんだいえんげき だいさんかん", "baudelaire_lettres": "しょかんしゅう", "rimbaud_lettres": "しょかんしゅう", "memoranda": "かくしょ", "litterature_etrangere": "さくひんとひとびと がいこくぶんがく", "litterature_epistolaire": "さくひんとひとびと しょかんぶんがく", "memoires_historiques": "さくひんとひとびと れきし ぶんがくかいそうろく", "journalistes_polemistes": "さくひんとひとびと ジャーナリストとろんそうか", "portraits_politiques": "さくひんとひとびと せいじ ぶんがくしょうぞう", "roman_contemporain": "さくひんとひとびと げんだいしょうせつ", "femmes_moralistes": "さくひんとひとびと じょせいとモラリスト", "poesie_poetes": "さくひんとひとびと しとしじん", "voyageurs_romanciers": "さくひんとひとびと りょこうしゃとしょうせつか", "critiques_diverses": "しゅじゅのひひょう", "venus_im_pelz": "けがわをきたヴィーナス", "liebesgeschichten": "せいきごとのこいものがたり", "ideale_zeit": "われらのじだいのりそう", "neuer_hiob": "あたらしいヨブ", "weiblicher_sultan": "おんなスルタン", "tagebuch_weltmann": "せけんじんのにっきから", "soziale_schattenbilder": "しゃかいの かげえ", "werth_kritik": "ひひょうのかちについて", "zur_ehre_gottes": "かみのえいこうのために", "wilde_poems": "ししゅう", "soul_of_man": "しゃかいしゅぎかのにんげんのたましい", "de_profundis": "ごくちゅうき", "ideal_husband": "りそうのおっと", "earnest": "まじめがかんじん", "falscher_hermelin": "にせのしろてん", "republik_weiberfeinde": "おんなぎらいのきょうわこく", "unsere_sclaven": "われらのどれい", "volksgericht": "みんしゅうさいばん", "meine_lebensbeichte": "わたしのじんせいこくはく", "der_emissaer": "ししゃ", "satten_hungrigen": "みちたりたものとうえたもの", "lustige_geschichten": "とうほうのようきなものがたり", "raven_poems": "おおがらすとそのたのし", "poe_tales3": "ぽーたんぺんせいせん だいさんしゅう", "poe_tales4": "ぽーたんぺんせいせん だいよんしゅう", "pym": "あーさー・ごーどん・ぴむのものがたり", "poe_poems2": "ぽーししゅう ほい", "rodman": "じょん・ろっどまんにっし", "notre_coeur": "われらのこころ", "poe_tales5": "ぽーたんぺんせいせん だいごしゅう", "poe_tales6": "ぽーたんぺんせいせん だいろくしゅう", "poe_essays": "ぽーひょうろんしゅう", "soeurs_vatard": "ゔぁたーるしまい", "croquis_parisiens": "ぱりのそびょう", "foules_lourdes": "るるどのぐんしゅう", "la_bievre": "びえーゔるがわとさん＝せゔらん", "figlia_iorio": "よーりおのむすめ", "elegie_romane": "ろーまひか", "pages_catholiques": "かとりっくのぺーじ", "spleen_paris": "ぱりのゆううつ", "art_romantique": "ろまんはげいじゅつ", "rimbaud_poesies": "らんぼーししゅう", "trebutien1": "とるぶてぃあんあてしょかんしゅう だいいっかん", "trebutien2": "とるぶてぃあんあてしょかんしゅう だいにかん", "lettres_bloy": "れおん・ぶろわあてしょかんしゅう", "vermaechtni_kains1": "かいんのいさん だいいっかん", "galizische_geschichten": "がりつぃあものがたり", "judengeschichten": "ゆだやものがたり", "wiener_hofgeschichten": "うぃーんきゅうていものがたり", "russische_hofgeschichten": "ろしあきゅうていものがたり だいいち・にかん", "paradies_dniester": "どにえすとるかはんのらくえん", "graf_donski": "どんすきはくしゃく", "aufstand_gent": "げんとのはんらん", "ungarns_untergang": "はんがりーのめつぼうとおーすとりあのまりあ", "verse_friedrich": "ふりーどりひだいおうのし", "russische_hofgeschichten34": "ろしあきゅうていものがたり だいさん・よんかん", "russische_geschichten": "ろしあものがたり", "polnische_geschichten": "ぽーらんどものがたり", "juedisches_leben": "ことばとえのゆだやせいかつ", "terka": "てるか／ねずみ／ゆきのまりあ", "florentine_sainte": "ふろーれんすのひげき／せいしょうふ", "duchess_padua": "ぱどゔぁのこうしゃくふじん", "reading_gaol": "れでぃんぐろうごくのばらーど", "savile": "あーさー・さゔぃるきょうのはんざい", "woman_no_importance": "つまらぬおんな", "windermere_fan": "うぃんだみあふじんのおうぎ", "elixiere_teufels": "あくまのれいえき", "nachtstuecke": "やけいしゅう", "kater_murr": "おすねこムルのじんせいかん", "theater_direktor": "げきじょうしはいにんのきみょうなくのう", "meister_floh": "のみのおやかた", "letzten_erzaehlungen": "さいごのものがたりしゅう", "gogol_sochineniya1": "ごーごりちょさくしゅう だいいっかん", "gogol_sochineniya2": "ごーごりちょさくしゅう だいにかん", "gogol_sochineniya4": "ごーごりちょさくしゅう だいよんかん", "gogol_sochineniya5": "ごーごりちょさくしゅう だいごかん", "gogol_pisma1": "ごーごりしょかんしゅう だいいっかん", "gogol_pisma2": "ごーごりしょかんしゅう だいにかん", "gogol_pisma3": "ごーごりしょかんしゅう だいさんかん", "gogol_pisma4": "ごーごりしょかんしゅう だいよんかん", "latin_mystique": "しんぴのらてんご", "livre_masques": "かめんのしょ", "livre_masques2": "だいにかめんのしょ", "culture_idees": "かんねんのぶんか", "proses_moroses": "いんうつなさんぶん", "songe_femme": "おんなのゆめ", "chemin_velours": "てんがじゅうのみち", "couleurs": "しきさい", "histoires_magiques": "まほうのものがたり", "pendant_orage": "あらしのあいだ", "belgique_litteraire": "ぶんがくのべるぎー", "pelerin_silence": "ちんもくのじゅんれいしゃ", "vieux_roi": "おいたおう", "probleme_style": "ぶんたいのもんだい", "divertissements": "きばらし", "pas_sable": "すなのうえのあしあと", "petits_crayons": "ちいさなえんぴつが", "petite_ville": "ちいさいまち", "dans_tourmente": "あらしのなかで", "pendant_guerre": "せんそうのあいだ", "coeur_virginal": "しょじょのこころ", "vase_magique": "まほうのつぼ", "pays_lointain": "とおいくにから", "puits_verite": "しんりのいど", "livret_imagier": "そうぞうかのおさっし", "chat_misere": "みじめなねこ", "physique_amour": "あいのぶつりがく", "promenades_litteraires1": "ぶんがくさんぽ だいいっしゅう", "promenades_litteraires2": "ぶんがくさんぽ だいにしゅう", "promenades_litteraires3": "ぶんがくさんぽ だいさんしゅう", "promenades_litteraires4": "ぶんがくさんぽ だいよんしゅう", "promenades_litteraires5": "ぶんがくさんぽ だいごしゅう", "promenades_philosophiques1": "てつがくさんぽ だいいっしゅう", "promenades_philosophiques2": "てつがくさんぽ だいにしゅう", "promenades_philosophiques3": "てつがくさんぽ だいさんしゅう", "dialogues_amateurs": "こうずかたちのたいわ", "nouveaux_dialogues": "しん・こうずかたちのたいわ", "toison_dor": "おうごんのようもう", "paganisme_eternel": "えいえんのいきょう", "jardin_supplices": "せっくのその", "journal_femme_chambre": "じょちゅうセレスティーヌのにっき", "chez_illustre_ecrivain": "こうめいなさっかのいえで", "des_artistes": "げいじゅつかたちについて", "gens_theatre": "えんげきのひとびと", "contes_chaumiere": "いなかやのものがたり", "pipe_cidre": "りんごしゅのおおだる", "mauvais_bergers": "わるいひつじかいたち", "epidemie": "えきびょう", "affaires_sont_affaires": "しょうばいはしょうばい", "portefeuille": "さいふ", "farces_moralites": "しょうげきときょうくんげき", "foyer": "ろべ", "preface_societe_mourante": "しにゆくしゃかいとむせいふしゅぎじょぶん", "comedien": "はいゆう", "marquise_sade": "さどこうしゃくふじん", "jongleuse": "おんなきょくげいし", "hors_nature": "しぜんのそとのものたち", "meneur_louves": "めおおかみのみちびきて", "tour_amour": "あいのとう", "dans_puits": "いどのなかで", "grand_veneur": "だいしゅりょうとうのやど", "refaire_amour": "あいをつくりなおす", "homme_roux": "あかげのおとこ", "le_dessous": "うらがわ", "madame_adonis": "あどにすふじん", "queue_poisson": "さかなのお", "demon_absurde": "ふじょうりのあくま", "grand_saigneur": "だいしゅっけつしゃ", "pourquoi_feministe": "なぜわたしはふぇみにすとではないのか", "rachilde_gaubert": "らしるどでん", "rachilde_david": "ぶんじんらしるどそのさくひん", "last_man": "さいごのにんげん", "six_weeks_tour": "ろくしゅうかんのたびのきろく",
-  "tales_stories": "ものがたりとたんぺん",
-  "lives_france": "ふらんすぶんじんでん",
-  "on_ghosts": "ゆうれいについて",
-  "mary_shelley_rossetti": "しぇりーふじんでん",
-  "romans_contes": "しょうせつとものがたり",
-  "nouvelles_gautier": "たんぺんしゅう",
-  "jeunes_france": "わかきふらんすじんたち",
-  "peau_tigre": "とらのかわ",
-  "trio_romans": "みっつのしょうせつ",
-  "poesies_completes_1": "ししゅうぜんしゅうだいいっかん",
-  "poesies_completes_2": "ししゅうぜんしゅうだいにかん",
-  "theatre_gautier": "げきじょう",
-    "orient_1": "とうほうだいいっかん",
-    "orient_2": "とうほうだいにかん",
-    "quand_voyage": "りょこうするとき",
-    "vacances_lundi": "げつようびのきゅうか",
-    "lettre_presidente": "かいちょうふじんへのてがみ",
-    "portraits_contemporains": "どうじだいじんのしょうぞう",
-    "portraits_souvenirs": "ぶんがくてきしょうぞうとかいそう",
-    "souvenirs_theatre": "えんげきげいじゅつひひょうのかいそう",
-    "menagerie_intime": "みぢかなどうぶつえん",
-    "tableaux_siege": "ほういのえず",
-    "fusains_eaux_fortes": "もくたんとどうはんが",
-    "partie_carree": "しかくいしょうぶ",
-    "roues_innocents": "むじゃきなほうとうしゃたち",
-    "toison_dor_gautier": "きんようもう",
-    "theatre_en_vers": "いんぶんげきじょう",
-    "art_moderne": "きんだいげいじゅつ",
-    "beaux_arts_europe_1": "おうしゅうびじゅつ",
-    "beaux_arts_europe_2": "おうしゅうびじゅつ"};
-    const yomiTitle = (w) => TITLE_YOMI[w.id] || String(w.title || "").replace(/｜[^《]+《([^》]*)》/g, "$1").replace(/｜/g, "");
     if (f.sort === "year") works.sort((a, b) => (a.year || 9999) - (b.year || 9999));
     else if (f.sort === "year-desc") works.sort((a, b) => (b.year || 0) - (a.year || 0));
     else if (f.sort === "title") works.sort((a, b) => yomiTitle(a).localeCompare(yomiTitle(b), "ja"));
@@ -504,9 +523,16 @@
     else if (f.sort === "short") works.sort((a, b) => (a.chars || Infinity) - (b.chars || Infinity));
     else if (f.sort === "long") works.sort((a, b) => (b.chars || 0) - (a.chars || 0));
     else works.sort((a, b) => (a.addedAt < b.addedAt ? 1 : -1));
+    if (els.worksCount) els.worksCount.textContent = `${works.length} 冊`;
+    const shown = works.slice(0, f.limit || 60);
     els.homeWorks.innerHTML = works.length
-      ? works.map(workRowHTML).join("")
+      ? shown.map(workRowHTML).join("")
       : `<p class="empty-note">条件に合う標本は見つかりませんでした。</p>`;
+    if (els.worksMoreBtn) {
+      els.worksMoreBtn.classList.toggle("hidden", works.length <= shown.length);
+      els.worksMoreBtn.textContent = `もっと見る（残り ${works.length - shown.length} 冊）`;
+      els.worksMoreBtn.onclick = () => { state.filters.limit = (state.filters.limit || 60) + 60; renderHomeWorks(); };
+    }
   }
 
   function renderHome() {
@@ -561,23 +587,24 @@
       els.searchList.innerHTML = "";
       return;
     }
+    const terms = q.split(/[\s　]+/).filter(Boolean);
     const matches = getWorksData().filter((w) => {
       const author = getAuthor(w.authorId);
       const country = getCountry(w.countryId);
-      const target = [stripRuby(w.title), w.originalTitle, author.name, author.origName, country.name, country.en, (w.tags || []).join(" "), w.yearLabel || (w.year ? String(w.year) : "")]
+      const target = [stripRuby(w.title), TITLE_YOMI[w.id] || "", w.originalTitle, author.name, author.origName, country.name, country.en, (w.tags || []).join(" "), (w.contentTags || []).join(" "), (author.movements || []).join(" "), w.yearLabel || (w.year ? String(w.year) : "")]
         .join(" ").toLowerCase();
-      return target.includes(q);
+      return terms.every((t) => target.includes(t));
     });
     els.searchSection.classList.remove("hidden");
     els.searchList.innerHTML = matches.length
-      ? matches.map(workRowHTML).join("")
+      ? matches.slice(0, 120).map(workRowHTML).join("") + (matches.length > 120 ? `<p class="empty-note">ほか ${matches.length - 120} 冊あります。言葉を足して絞ってみてください。</p>` : "")
       : `<p class="empty-note">「${els.searchInput.value.trim()}」に合う標本は見つかりませんでした。</p>`;
   }
 
   function renderTimeline() {
-    const MIN = 1800, MAX = 1905, SPAN = MAX - MIN;
+    const years = getWorksData().map((w) => w.year).filter(Boolean); const MIN = 1770, MAX = Math.max(1955, ...years), SPAN = MAX - MIN;
     const pct = (y) => (((y - MIN) / SPAN) * 100).toFixed(2) + "%";
-    const ticks = [1800, 1825, 1850, 1875, 1900].map((y) =>
+    const ticks = [1800, 1825, 1850, 1875, 1900, 1925, 1950].filter((y) => y <= MAX).map((y) =>
       `<span class="tl-tick" style="left:${pct(y)}">${y}</span>`).join("");
     const rows = getAuthorsData().map((a) => {
       const m = /(\d{4})\D+(\d{4})/.exec(a.lifespan || "");
@@ -618,9 +645,13 @@
 
   function renderAuthors() {
     const all = getAuthorsData();
-    const list = state.selectedCountryId
+    let list = state.selectedCountryId
       ? all.filter((a) => a.countryId === state.selectedCountryId)
       : all;
+    if (state.authorMovement) list = list.filter((a) => (a.movements || []).includes(state.authorMovement));
+    chipRow(els.authorMovementChips, MOVEMENTS.map((m) => ({ value: m, label: m })),
+      (v) => state.authorMovement === v,
+      (v) => { state.authorMovement = state.authorMovement === v ? null : v; renderAuthors(); });
     const country = state.selectedCountryId ? getCountry(state.selectedCountryId) : null;
     els.authorsTitle.textContent = country ? `${country.name}の作家` : "作家";
     els.authorsLede.textContent = country
@@ -643,7 +674,7 @@
     els.authorDetailMotif.innerHTML = t.motif;
     els.authorDetailName.textContent = author.name;
     els.authorDetailOrig.textContent = author.origName;
-    els.authorDetailMeta.textContent = `${author.lifespan} · ${country.name}`;
+    els.authorDetailMeta.textContent = `${author.lifespan} · ${country.name}${author.movements ? " · " + author.movements.join("／") : ""}`;
     const works = getWorksData().filter((w) => w.authorId === author.id);
     els.authorDetailWorks.innerHTML = works.length
       ? works.map(workRowHTML).join("")
@@ -765,6 +796,7 @@
           const info = prog.totalPages > 1 ? `${MODE_LABELS[prog.mode]} ${prog.page}/${prog.totalPages}頁` : MODE_LABELS[prog.mode];
           const pct = prog.totalPages > 1 ? Math.min(100, Math.round((prog.page / prog.totalPages) * 100)) : 0;
           const tags = (work.tags || []).map((tg) => `<span class="work-tag">${escapeAttr(tg)}</span>`).join("");
+    const contentTags = (work.contentTags || []).map((tg) => `<span class="work-tag content-tag">${escapeAttr(tg)}</span>`).join("");
           return `
             <article class="history-row" data-theme="${t.theme}">
               <div class="history-main">
@@ -1024,6 +1056,7 @@ const fileUrl = work.modes && work.modes[chosenMode];
 
 state.activeWorkId = work.id;
 state.activeMode = chosenMode;
+try { history.replaceState(null, "", `#work=${work.id}`); } catch (e) {}
 state.readerLayout = getDefaultLayoutForMode(chosenMode);
 
 const author = getAuthor(work.authorId);
@@ -1114,6 +1147,7 @@ saveProgress(state.currentPage, state.totalPages);
 function closeReader() {
 if (state.activeWorkId) saveProgress(state.currentPage, state.totalPages);
 state.activeWorkId = null;
+try { history.replaceState(null, "", location.pathname + location.search); } catch (e) {}
 closeTOC();
 closeMemoDrawer();
 els.readerOverlay.classList.add("hidden");
@@ -1197,8 +1231,8 @@ const query = q.trim().toLowerCase();
 cmdItems = [];
 getWorksData().forEach((w) => {
 const author = getAuthor(w.authorId);
-const hay = [stripRuby(w.title), w.originalTitle, author.name, author.origName].join(" ").toLowerCase();
-if (!query || hay.includes(query)) {
+const hay = [stripRuby(w.title), TITLE_YOMI[w.id] || "", w.originalTitle, author.name, author.origName, (w.contentTags||[]).join(" "), (author.movements||[]).join(" ")].join(" ").toLowerCase();
+if (!query || query.split(/[\s　]+/).every((t) => hay.includes(t))) {
 cmdItems.push({ kind: "WORK", name: stripRuby(w.title), sub: `${w.originalTitle} — ${author.name}`, run: () => openReader(w.id, "jp")});
 }
 });
@@ -1410,4 +1444,33 @@ document.querySelectorAll(".size-btn").forEach((b) =>
 b.classList.toggle("active", b.dataset.size === state.fontSize));
 bindEvents();
 renderHome();
+(function initShelfIOAndHash() {
+  const exp = document.querySelector("#shelf-export-btn");
+  const imp = document.querySelector("#shelf-import-input");
+  if (exp) exp.addEventListener("click", () => {
+    const data = { favorites: state.favorites, progress: state.progress, memos: state.memos };
+    const blob = new Blob([JSON.stringify(data, null, 2)], { type: "application/json" });
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = "biblioteko-bookshelf.json";
+    a.click();
+    URL.revokeObjectURL(a.href);
+    toast("本棚の記録を書き出しました");
+  });
+  if (imp) imp.addEventListener("change", async () => {
+    const file = imp.files && imp.files[0];
+    if (!file) return;
+    try {
+      const data = JSON.parse(await file.text());
+      if (Array.isArray(data.favorites)) { state.favorites = data.favorites; saveJSON(STORAGE_KEYS.FAVORITES, state.favorites); }
+      if (data.progress && typeof data.progress === "object") { state.progress = data.progress; saveJSON(STORAGE_KEYS.PROGRESS, state.progress); }
+      if (data.memos && typeof data.memos === "object") { state.memos = data.memos; saveJSON(STORAGE_KEYS.MEMOS, state.memos); }
+      renderHome(); renderBookshelf();
+      toast("本棚の記録を読み込みました");
+    } catch (e) { toast("読み込めませんでした"); }
+    imp.value = "";
+  });
+  const m = /#work=([A-Za-z0-9_\-]+)/.exec(location.hash || "");
+  if (m && getWorksData().some((w) => w.id === m[1])) openReader(m[1], "jp");
+})();
 })();
