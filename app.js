@@ -156,6 +156,9 @@
     linden: svgWrap(
       `<path d="M24 42 V22 M24 22 C14 22 10 14 12 6 C20 8 24 14 24 22 C24 14 28 8 36 6 C38 14 34 22 24 22 Z M18 42 H30"/>`
     ),
+    mimosa: svgWrap(
+      `<path d="M24 42 L24 18 M24 26 C16 22 14 14 16 8 M24 22 C32 18 34 10 32 6 M18 14 C14 12 12 8 13 5 M30 12 C34 10 36 6 35 4"/><circle cx="16" cy="8" r="2.5"/><circle cx="32" cy="6" r="2.5"/>`
+    ),
     cross: svgWrap(
       `<path d="M24 6 L24 42 M14 16 L34 16 M20 10 L28 10 M20 38 L28 38"/>`
     ),
@@ -203,7 +206,8 @@
     sa_carneiro: { theme: "ouro", motif: MOTIFS.lyre },
     matos: { theme: "gric", motif: MOTIFS.linden },
     leino: { theme: "helka", motif: MOTIFS.kantele },
-    obstfelder: { theme: "kors", motif: MOTIFS.cross }
+    obstfelder: { theme: "kors", motif: MOTIFS.cross },
+    hansson: { theme: "sensitiva", motif: MOTIFS.mimosa }
   };
   const DEFAULT_THEME = { theme: "", motif: MOTIFS.fern };
   const themeOf = (authorId) => AUTHOR_THEMES[authorId] || DEFAULT_THEME;
@@ -439,6 +443,7 @@
       works = works.filter((w) => { const m = minutesOf(w); return m != null && bk.test(m); });
     }
     const TITLE_YOMI = {
+  "notturno_hansson": "やそうきょく", "dikter_vers_prosa": "いんぶんとさんぶんのし", "forlofvade_landet": "やくそくのち", "materialismen": "ぶんがくにおけるゆいぶつろん", "tidens_kvinnor": "じだいのじょせいたち", "resan_hem_1": "ききょうだいいちぶ", "resan_hem_2": "ききょうだいにぶ", "fore_giftermalet": "けっこんのまえに", "karlekens_trangmal": "あいのくきょう", "rustgarden": "のうじょう", "kaserier_mystik": "しんぴしゅぎかんだん", "literara_silhouetter": "ぶんがくてきシルエット", "folkens_visor": "みんしゅうのうた", "nya_visor": "あたらしいうた", "tolke_seere": "かいしゃくしゃとよげんしゃ", "junges_skandinavien": "わかきスカンディナヴィア", "psychologie_individuum": "こせいのしんりがくのために",
   "delutani_alom": "ごごのゆめ", "zeneszerzo_portrek": "さっきょくかのしょうぞう", "dispersao": "さんいつ", "loucura": "きょうき", "novele_matos": "ちゅうへんゆーもあふうし", "vapauden_kirja": "じゆうのしょ",
   "tri_legendy": "じゅうじかのみっつのでんせつ", "dum_tonouci_hvezdy": "しずむほしのいえ", "fantasticke_povidky": "げんそうたんぺんしゅう", "kristina_zazracna": "きせきのクリスティーナ", "obnovene_obrazy_1": "よみがえったかいがいち", "soumraku_bohu": "かみがみのたそがれに", "letopisy_lasky_1": "あいのねんだいきだいいっかん", "letopisy_lasky_2": "あいのねんだいきだいにかん", "letopisy_lasky_3": "あいのねんだいきだいさんかん", "letopisy_lasky_4": "あいのねんだいきだいよんかん", "nove_basne": "しんししゅう", "dramaticka_1": "ぎきょくしゅういち", "dramaticka_2": "ぎきょくしゅうに",
   "totenmesse": "ししゃのミサ", "dzieci_szatana": "あくまのこら", "snieg": "ゆき", "dla_szczescia": "こうふくのために", "zur_psychologie": "こじんのしんりがくのために", "vigilien": "つや", "de_profundis_prz": "しんえんより", "der_schrei": "さけび", "synowie_ziemi": "だいちのこら", "powrot": "きかん", "miasto": "とし", "moi_wspolczesni": "わたしのどうじだいじん", "udvalgte_digte": "しせん", "extaze": "こうこつ", "langs_lijnen": "ぜんじせいのせんにそって", "reis_impressies": "たびのいんしょう", "noodlot": "しゅくめい", "korte_arabesken": "みじかいアラベスク", "zwevende_schaakbord": "うかぶチェスばん", "verliefde_ezel": "こいするろば", "komedianten": "きげきやくしゃたち", "majesteit": "へいか", "berg_van_licht": "ひかりのやま",

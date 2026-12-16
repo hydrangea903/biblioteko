@@ -16,7 +16,8 @@ const COUNTRIES = [
   { id: "portugal", name: "ポルトガル", en: "PORTUGAL" },
   { id: "croatia", name: "クロアチア", en: "CROATIA" },
   { id: "finland", name: "フィンランド", en: "FINLAND" },
-  { id: "norway", name: "ノルウェー", en: "NORWAY" }
+  { id: "norway", name: "ノルウェー", en: "NORWAY" },
+  { id: "sweden", name: "スウェーデン", en: "SWEDEN" }
 ];
 
 const AUTHORS = [
@@ -257,6 +258,13 @@ const AUTHORS = [
     name: "シグビョルン・オブストフェルダー",
     origName: "Sigbjørn Obstfelder",
     lifespan: "1866–1900"
+  },
+  {
+    id: "hansson",
+    countryId: "sweden",
+    name: "オーラ・ハンソン",
+    origName: "Ola Hansson",
+    lifespan: "1860–1925"
   }
 ];
 
@@ -7107,6 +7115,246 @@ const WORKS = [
     tags: ["風刺"],
     chars: 9473,
     modes: { jp: "texts/heimskringlam_jp.txt", orig: "texts/heimskringlam_no.txt" }
+  },
+  {
+    id: "sensitiva_amorosa",
+    title: "センシティーヴァ・アモローサ",
+    originalTitle: "Sensitiva amorosa",
+    authorId: "hansson",
+    countryId: "sweden",
+    addedAt: "2026-12-16",
+    year: 1887,
+    tags: ["短編"],
+    chars: 44705,
+    modes: { jp: "texts/sensitiva_amorosa_jp.txt", orig: "texts/sensitiva_amorosa_sv.txt" }
+  },
+  {
+    id: "dikter_hansson",
+    title: "ハンソン詩集",
+    originalTitle: "Dikter",
+    authorId: "hansson",
+    countryId: "sweden",
+    addedAt: "2026-12-16",
+    year: 1884,
+    tags: ["詩"],
+    chars: 16747,
+    modes: { jp: "texts/dikter_hansson_jp.txt", orig: "texts/dikter_hansson_sv.txt" }
+  },
+  {
+    id: "notturno_hansson",
+    title: "夜想曲",
+    originalTitle: "Notturno",
+    authorId: "hansson",
+    countryId: "sweden",
+    addedAt: "2026-12-16",
+    year: 1885,
+    tags: ["詩"],
+    chars: 21023,
+    modes: { jp: "texts/notturno_hansson_jp.txt", orig: "texts/notturno_hansson_sv.txt" }
+  },
+  {
+    id: "dikter_vers_prosa",
+    title: "韻文と散文の詩",
+    originalTitle: "Dikter på vers och prosa",
+    authorId: "hansson",
+    countryId: "sweden",
+    addedAt: "2026-12-16",
+    year: 1895,
+    tags: ["詩"],
+    chars: 32720,
+    modes: { jp: "texts/dikter_vers_prosa_jp.txt", orig: "texts/dikter_vers_prosa_sv.txt" }
+  },
+  {
+    id: "forlofvade_landet",
+    title: "約束の地",
+    originalTitle: "Det förlofvade landet",
+    authorId: "hansson",
+    countryId: "sweden",
+    addedAt: "2026-12-16",
+    year: 1906,
+    tags: ["詩"],
+    chars: 31881,
+    modes: { jp: "texts/forlofvade_landet_jp.txt", orig: "texts/forlofvade_landet_sv.txt" }
+  },
+  {
+    id: "materialismen",
+    title: "文学における唯物論",
+    originalTitle: "Materialismen i skönlitteraturen",
+    authorId: "hansson",
+    countryId: "sweden",
+    addedAt: "2026-12-16",
+    year: 1892,
+    tags: ["評論"],
+    chars: 26370,
+    modes: { jp: "texts/materialismen_jp.txt", orig: "texts/materialismen_sv.txt" }
+  },
+  {
+    id: "tidens_kvinnor",
+    title: "時代の女性たち",
+    originalTitle: "Tidens kvinnor",
+    authorId: "hansson",
+    countryId: "sweden",
+    addedAt: "2026-12-16",
+    year: 1914,
+    tags: ["短編"],
+    chars: 95023,
+    modes: { jp: "texts/tidens_kvinnor_jp.txt", orig: "texts/tidens_kvinnor_sv.txt" }
+  },
+  {
+    id: "resan_hem_1",
+    title: "帰郷 第一部",
+    originalTitle: "Resan hem I",
+    authorId: "hansson",
+    countryId: "sweden",
+    addedAt: "2026-12-16",
+    year: 1915,
+    tags: ["小説"],
+    chars: 124157,
+    modes: { jp: "texts/resan_hem_1_jp.txt", orig: "texts/resan_hem_1_sv.txt" }
+  },
+  {
+    id: "resan_hem_2",
+    title: "帰郷 第二部",
+    originalTitle: "Resan hem II",
+    authorId: "hansson",
+    countryId: "sweden",
+    addedAt: "2026-12-16",
+    year: 1915,
+    tags: ["小説"],
+    chars: 105213,
+    modes: { jp: "texts/resan_hem_2_jp.txt", orig: "texts/resan_hem_2_sv.txt" }
+  },
+  {
+    id: "fore_giftermalet",
+    title: "結婚の前に",
+    originalTitle: "Före giftermålet",
+    authorId: "hansson",
+    countryId: "sweden",
+    addedAt: "2026-12-16",
+    year: 1895,
+    tags: ["小説"],
+    chars: 58037,
+    modes: { jp: "texts/fore_giftermalet_jp.txt", orig: "texts/fore_giftermalet_sv.txt" }
+  },
+  {
+    id: "karlekens_trangmal",
+    title: "愛の苦境",
+    originalTitle: "Kärlekens trångmål",
+    authorId: "hansson",
+    countryId: "sweden",
+    addedAt: "2026-12-16",
+    year: 1892,
+    tags: ["短編"],
+    chars: 99294,
+    modes: { jp: "texts/karlekens_trangmal_jp.txt", orig: "texts/karlekens_trangmal_sv.txt" }
+  },
+  {
+    id: "rustgarden",
+    title: "農場",
+    originalTitle: "Rustgården",
+    authorId: "hansson",
+    countryId: "sweden",
+    addedAt: "2026-12-16",
+    year: 1910,
+    tags: ["小説"],
+    chars: 68717,
+    modes: { jp: "texts/rustgarden_jp.txt", orig: "texts/rustgarden_sv.txt" }
+  },
+  {
+    id: "en_uppfostrare",
+    title: "ある教育者",
+    originalTitle: "En uppfostrare",
+    authorId: "hansson",
+    countryId: "sweden",
+    addedAt: "2026-12-16",
+    year: 1903,
+    tags: ["小説"],
+    chars: 104249,
+    modes: { jp: "texts/en_uppfostrare_jp.txt", orig: "texts/en_uppfostrare_sv.txt" }
+  },
+  {
+    id: "kaserier_mystik",
+    title: "神秘主義閑談",
+    originalTitle: "Kåserier i mystik",
+    authorId: "hansson",
+    countryId: "sweden",
+    addedAt: "2026-12-16",
+    year: 1897,
+    tags: ["随筆"],
+    chars: 66632,
+    modes: { jp: "texts/kaserier_mystik_jp.txt", orig: "texts/kaserier_mystik_sv.txt" }
+  },
+  {
+    id: "literara_silhouetter",
+    title: "文学的シルエット",
+    originalTitle: "Literära silhouetter",
+    authorId: "hansson",
+    countryId: "sweden",
+    addedAt: "2026-12-16",
+    year: 1885,
+    tags: ["評論"],
+    chars: 64820,
+    modes: { jp: "texts/literara_silhouetter_jp.txt", orig: "texts/literara_silhouetter_sv.txt" }
+  },
+  {
+    id: "folkens_visor",
+    title: "民衆の歌",
+    originalTitle: "Folkens visor",
+    authorId: "hansson",
+    countryId: "sweden",
+    addedAt: "2026-12-16",
+    year: 1912,
+    tags: ["詩"],
+    chars: 44267,
+    modes: { jp: "texts/folkens_visor_jp.txt", orig: "texts/folkens_visor_sv.txt" }
+  },
+  {
+    id: "nya_visor",
+    title: "新しい歌",
+    originalTitle: "Nya visor",
+    authorId: "hansson",
+    countryId: "sweden",
+    addedAt: "2026-12-16",
+    year: 1915,
+    tags: ["詩"],
+    chars: 25080,
+    modes: { jp: "texts/nya_visor_jp.txt", orig: "texts/nya_visor_sv.txt" }
+  },
+  {
+    id: "tolke_seere",
+    title: "解釈者と預言者",
+    originalTitle: "Tolke og seere",
+    authorId: "hansson",
+    countryId: "sweden",
+    addedAt: "2026-12-16",
+    year: 1894,
+    tags: ["評論"],
+    chars: 133881,
+    modes: { jp: "texts/tolke_seere_jp.txt", orig: "texts/tolke_seere_sv.txt" }
+  },
+  {
+    id: "junges_skandinavien",
+    title: "若きスカンディナヴィア",
+    originalTitle: "Das junge Skandinavien",
+    authorId: "hansson",
+    countryId: "sweden",
+    addedAt: "2026-12-16",
+    year: 1891,
+    tags: ["評論"],
+    chars: 85345,
+    modes: { jp: "texts/junges_skandinavien_jp.txt", orig: "texts/junges_skandinavien_sv.txt" }
+  },
+  {
+    id: "psychologie_individuum",
+    title: "個性の心理学のために",
+    originalTitle: "Zur Psychologie des Individuums",
+    authorId: "hansson",
+    countryId: "sweden",
+    addedAt: "2026-12-16",
+    year: 1892,
+    tags: ["評論"],
+    chars: 38668,
+    modes: { jp: "texts/psychologie_individuum_jp.txt", orig: "texts/psychologie_individuum_sv.txt" }
   },
   {
     id: "florentine_sainte",
