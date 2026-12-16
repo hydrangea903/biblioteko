@@ -12,7 +12,11 @@ const COUNTRIES = [
   { id: "denmark", name: "デンマーク", en: "DENMARK" },
   { id: "netherlands", name: "オランダ", en: "NETHERLANDS" },
   { id: "czechia", name: "チェコ", en: "CZECHIA" },
-  { id: "hungary", name: "ハンガリー", en: "HUNGARY" }
+  { id: "hungary", name: "ハンガリー", en: "HUNGARY" },
+  { id: "portugal", name: "ポルトガル", en: "PORTUGAL" },
+  { id: "croatia", name: "クロアチア", en: "CROATIA" },
+  { id: "finland", name: "フィンランド", en: "FINLAND" },
+  { id: "norway", name: "ノルウェー", en: "NORWAY" }
 ];
 
 const AUTHORS = [
@@ -225,6 +229,34 @@ const AUTHORS = [
     name: "チャート・ゲーザ",
     origName: "Géza Csáth",
     lifespan: "1887–1919"
+  },
+  {
+    id: "sa_carneiro",
+    countryId: "portugal",
+    name: "マリオ・デ・サ＝カルネイロ",
+    origName: "Mário de Sá-Carneiro",
+    lifespan: "1890–1916"
+  },
+  {
+    id: "matos",
+    countryId: "croatia",
+    name: "アントゥン・グスタヴ・マトシュ",
+    origName: "Antun Gustav Matoš",
+    lifespan: "1873–1914"
+  },
+  {
+    id: "leino",
+    countryId: "finland",
+    name: "エイノ・レイーノ",
+    origName: "Eino Leino",
+    lifespan: "1878–1926"
+  },
+  {
+    id: "obstfelder",
+    countryId: "norway",
+    name: "シグビョルン・オブストフェルダー",
+    origName: "Sigbjørn Obstfelder",
+    lifespan: "1866–1900"
   }
 ];
 
@@ -6883,6 +6915,198 @@ const WORKS = [
     tags: ["短編"],
     chars: 230427,
     modes: { jp: "texts/csath_novellai_jp.txt", orig: "texts/csath_novellai_hu.txt" }
+  },
+  {
+    id: "confissao_lucio",
+    title: "ルシオの告白",
+    originalTitle: "A Confissão de Lúcio",
+    authorId: "sa_carneiro",
+    countryId: "portugal",
+    addedAt: "2026-12-16",
+    year: 1914,
+    tags: ["小説"],
+    chars: 72279,
+    modes: { jp: "texts/confissao_lucio_jp.txt", orig: "texts/confissao_lucio_pt.txt" }
+  },
+  {
+    id: "dispersao",
+    title: "散逸",
+    originalTitle: "Dispersão",
+    authorId: "sa_carneiro",
+    countryId: "portugal",
+    addedAt: "2026-12-16",
+    year: 1914,
+    tags: ["詩"],
+    chars: 6453,
+    modes: { jp: "texts/dispersao_jp.txt", orig: "texts/dispersao_pt.txt" }
+  },
+  {
+    id: "loucura",
+    title: "狂気…",
+    originalTitle: "Loucura...",
+    authorId: "sa_carneiro",
+    countryId: "portugal",
+    addedAt: "2026-12-16",
+    year: 1912,
+    tags: ["小説"],
+    chars: 35788,
+    modes: { jp: "texts/loucura_jp.txt", orig: "texts/loucura_pt.txt" }
+  },
+  {
+    id: "orpheu_1",
+    title: "オルフェウ第一号",
+    originalTitle: "Orpheu Nº1",
+    authorId: "sa_carneiro",
+    countryId: "portugal",
+    addedAt: "2026-12-16",
+    year: 1915,
+    tags: ["詩", "戯曲"],
+    chars: 38576,
+    modes: { jp: "texts/orpheu_1_jp.txt", orig: "texts/orpheu_1_pt.txt" }
+  },
+  {
+    id: "orpheu_2",
+    title: "オルフェウ第二号",
+    originalTitle: "Orpheu Nº2",
+    authorId: "sa_carneiro",
+    countryId: "portugal",
+    addedAt: "2026-12-16",
+    year: 1915,
+    tags: ["詩"],
+    chars: 41652,
+    modes: { jp: "texts/orpheu_2_jp.txt", orig: "texts/orpheu_2_pt.txt" }
+  },
+  {
+    id: "pjesme_matos",
+    title: "マトシュ詩集",
+    originalTitle: "Pjesme",
+    authorId: "matos",
+    countryId: "croatia",
+    addedAt: "2026-12-16",
+    year: 1914,
+    tags: ["詩"],
+    chars: 38687,
+    modes: { jp: "texts/pjesme_matos_jp.txt", orig: "texts/pjesme_matos_hr.txt" }
+  },
+  {
+    id: "novele_matos",
+    title: "中編・ユーモア・風刺",
+    originalTitle: "Novele, humoreske, satire",
+    authorId: "matos",
+    countryId: "croatia",
+    addedAt: "2026-12-16",
+    year: 1913,
+    tags: ["短編"],
+    chars: 229707,
+    modes: { jp: "texts/novele_matos_jp.txt", orig: "texts/novele_matos_hr.txt" }
+  },
+  {
+    id: "pripovijetke_matos",
+    title: "マトシュ短編集",
+    originalTitle: "Pripovijetke",
+    authorId: "matos",
+    countryId: "croatia",
+    addedAt: "2026-12-16",
+    year: 1900,
+    tags: ["短編"],
+    chars: 278291,
+    modes: { jp: "texts/pripovijetke_matos_jp.txt", orig: "texts/pripovijetke_matos_hr.txt" }
+  },
+  {
+    id: "helkavirsia",
+    title: "ヘルカヴィルシア",
+    originalTitle: "Helkavirsiä",
+    authorId: "leino",
+    countryId: "finland",
+    addedAt: "2026-12-16",
+    year: 1903,
+    tags: ["詩"],
+    chars: 32466,
+    modes: { jp: "texts/helkavirsia_jp.txt", orig: "texts/helkavirsia_fi.txt" }
+  },
+  {
+    id: "vapauden_kirja",
+    title: "自由の書",
+    originalTitle: "Vapauden kirja",
+    authorId: "leino",
+    countryId: "finland",
+    addedAt: "2026-12-16",
+    year: 1918,
+    tags: ["詩"],
+    chars: 50258,
+    modes: { jp: "texts/vapauden_kirja_jp.txt", orig: "texts/vapauden_kirja_fi.txt" }
+  },
+  {
+    id: "phaidra_leino",
+    title: "パイドラー",
+    originalTitle: "Phaidra",
+    authorId: "leino",
+    countryId: "finland",
+    addedAt: "2026-12-16",
+    year: 1911,
+    tags: ["戯曲"],
+    chars: 32457,
+    modes: { jp: "texts/phaidra_leino_jp.txt", orig: "texts/phaidra_leino_fi.txt" }
+  },
+  {
+    id: "iphigeneia_leino",
+    title: "タウリス島のイフィゲネイア",
+    originalTitle: "Iphigeneia Tauriissa",
+    authorId: "leino",
+    countryId: "finland",
+    addedAt: "2026-12-16",
+    year: 1910,
+    tags: ["戯曲"],
+    chars: 40314,
+    modes: { jp: "texts/iphigeneia_leino_jp.txt", orig: "texts/iphigeneia_leino_fi.txt" }
+  },
+  {
+    id: "wilhelm_tell_leino",
+    title: "ヴィルヘルム・テル",
+    originalTitle: "Wilhelm Tell",
+    authorId: "leino",
+    countryId: "finland",
+    addedAt: "2026-12-16",
+    year: 1907,
+    tags: ["戯曲"],
+    chars: 72925,
+    modes: { jp: "texts/wilhelm_tell_leino_jp.txt", orig: "texts/wilhelm_tell_leino_fi.txt" }
+  },
+  {
+    id: "cid_leino",
+    title: "シッド",
+    originalTitle: "Cid",
+    authorId: "leino",
+    countryId: "finland",
+    addedAt: "2026-12-16",
+    year: 1912,
+    tags: ["戯曲"],
+    chars: 44019,
+    modes: { jp: "texts/cid_leino_jp.txt", orig: "texts/cid_leino_fi.txt" }
+  },
+  {
+    id: "digte_obstfelder",
+    title: "オブストフェルダー詩集",
+    originalTitle: "Digte",
+    authorId: "obstfelder",
+    countryId: "norway",
+    addedAt: "2026-12-16",
+    year: 1893,
+    tags: ["詩"],
+    chars: 10802,
+    modes: { jp: "texts/digte_obstfelder_jp.txt", orig: "texts/digte_obstfelder_no.txt" }
+  },
+  {
+    id: "heimskringlam",
+    title: "ヘイムスクリングラム",
+    originalTitle: "Heimskringlam",
+    authorId: "obstfelder",
+    countryId: "norway",
+    addedAt: "2026-12-16",
+    year: 1889,
+    tags: ["風刺"],
+    chars: 9473,
+    modes: { jp: "texts/heimskringlam_jp.txt", orig: "texts/heimskringlam_no.txt" }
   },
   {
     id: "florentine_sainte",

@@ -150,6 +150,18 @@
     lily2: svgWrap(
       `<path d="M24 6 C27 13 27 20 24 26 C21 20 21 13 24 6 Z"/><path d="M12 14 C18 16 22 20 24 26 C17 26 13 22 12 14 Z M36 14 C30 16 26 20 24 26 C31 26 35 22 36 14 Z"/><path d="M24 26 V44"/>`
     ),
+    lyre: svgWrap(
+      `<path d="M14 6 C14 20 17 30 24 34 C31 30 34 20 34 6 M14 6 H34 M19 12 V30 M24 12 V33 M29 12 V30 M18 42 H30 M24 34 V42"/>`
+    ),
+    linden: svgWrap(
+      `<path d="M24 42 V22 M24 22 C14 22 10 14 12 6 C20 8 24 14 24 22 C24 14 28 8 36 6 C38 14 34 22 24 22 Z M18 42 H30"/>`
+    ),
+    cross: svgWrap(
+      `<path d="M24 6 L24 42 M14 16 L34 16 M20 10 L28 10 M20 38 L28 38"/>`
+    ),
+    kantele: svgWrap(
+      `<path d="M10 38 C10 20 20 10 38 8 L38 38 Z M16 34 L34 14 M20 36 L36 20 M14 30 L30 12"/>`
+    ),
     cameo: svgWrap(
       `<ellipse cx="24" cy="24" rx="13" ry="18"/><ellipse cx="24" cy="24" rx="9.5" ry="14"/>` +
       `<path d="M28 14 C23 14 20 18 20 22 C20 24 21 25 20 27 L23 28 C22 31 24 34 28 34"/>`
@@ -187,7 +199,11 @@
     jacobsen: { theme: "fjord", motif: MOTIFS.rose },
     couperus: { theme: "parel", motif: MOTIFS.lotus },
     zeyer: { theme: "bohemia", motif: MOTIFS.star },
-    csath: { theme: "opium", motif: MOTIFS.lily2 }
+    csath: { theme: "opium", motif: MOTIFS.lily2 },
+    sa_carneiro: { theme: "ouro", motif: MOTIFS.lyre },
+    matos: { theme: "gric", motif: MOTIFS.linden },
+    leino: { theme: "helka", motif: MOTIFS.kantele },
+    obstfelder: { theme: "kors", motif: MOTIFS.cross }
   };
   const DEFAULT_THEME = { theme: "", motif: MOTIFS.fern };
   const themeOf = (authorId) => AUTHOR_THEMES[authorId] || DEFAULT_THEME;
@@ -423,6 +439,7 @@
       works = works.filter((w) => { const m = minutesOf(w); return m != null && bk.test(m); });
     }
     const TITLE_YOMI = {
+  "delutani_alom": "ごごのゆめ", "zeneszerzo_portrek": "さっきょくかのしょうぞう", "dispersao": "さんいつ", "loucura": "きょうき", "novele_matos": "ちゅうへんゆーもあふうし", "vapauden_kirja": "じゆうのしょ",
   "tri_legendy": "じゅうじかのみっつのでんせつ", "dum_tonouci_hvezdy": "しずむほしのいえ", "fantasticke_povidky": "げんそうたんぺんしゅう", "kristina_zazracna": "きせきのクリスティーナ", "obnovene_obrazy_1": "よみがえったかいがいち", "soumraku_bohu": "かみがみのたそがれに", "letopisy_lasky_1": "あいのねんだいきだいいっかん", "letopisy_lasky_2": "あいのねんだいきだいにかん", "letopisy_lasky_3": "あいのねんだいきだいさんかん", "letopisy_lasky_4": "あいのねんだいきだいよんかん", "nove_basne": "しんししゅう", "dramaticka_1": "ぎきょくしゅういち", "dramaticka_2": "ぎきょくしゅうに",
   "totenmesse": "ししゃのミサ", "dzieci_szatana": "あくまのこら", "snieg": "ゆき", "dla_szczescia": "こうふくのために", "zur_psychologie": "こじんのしんりがくのために", "vigilien": "つや", "de_profundis_prz": "しんえんより", "der_schrei": "さけび", "synowie_ziemi": "だいちのこら", "powrot": "きかん", "miasto": "とし", "moi_wspolczesni": "わたしのどうじだいじん", "udvalgte_digte": "しせん", "extaze": "こうこつ", "langs_lijnen": "ぜんじせいのせんにそって", "reis_impressies": "たびのいんしょう", "noodlot": "しゅくめい", "korte_arabesken": "みじかいアラベスク", "zwevende_schaakbord": "うかぶチェスばん", "verliefde_ezel": "こいするろば", "komedianten": "きげきやくしゃたち", "majesteit": "へいか", "berg_van_licht": "ひかりのやま",
   "mirage_rodenbach": "しんきろう",
