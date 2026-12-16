@@ -6,7 +6,8 @@ const COUNTRIES = [
   { id: "russia", name: "ロシア", en: "RUSSIA" },
   { id: "italy", name: "イタリア", en: "ITALY" },
   { id: "austria", name: "オーストリア", en: "AUSTRIA" },
-  { id: "belgium", name: "ベルギー", en: "BELGIUM" }
+  { id: "belgium", name: "ベルギー", en: "BELGIUM" },
+  { id: "spain", name: "スペイン", en: "SPAIN" }
 ];
 
 const AUTHORS = [
@@ -177,6 +178,13 @@ const AUTHORS = [
     name: "ジョルジュ・ローデンバック",
     origName: "Georges Rodenbach",
     lifespan: "1855–1898"
+  },
+  {
+    id: "becquer",
+    countryId: "spain",
+    name: "グスタボ・アドルフォ・ベッケル",
+    origName: "Gustavo Adolfo Bécquer",
+    lifespan: "1836–1870"
   }
 ];
 
@@ -5875,6 +5883,90 @@ const WORKS = [
     tags: ["戯曲"],
     chars: 43062,
     modes: { jp: "texts/mirage_rodenbach_jp.txt", orig: "texts/mirage_rodenbach_fr.txt" }
+  },
+  {
+    id: "obras_becquer_1",
+    title: "ベッケル作品集 第一巻",
+    originalTitle: "Obras de Gustavo A. Bécquer, tomo primero",
+    authorId: "becquer",
+    countryId: "spain",
+    addedAt: "2026-12-15",
+    year: 1885,
+    tags: ["伝説集"],
+    chars: 138450,
+    modes: { jp: "texts/obras_becquer_1_jp.txt", orig: "texts/obras_becquer_1_es.txt" }
+  },
+  {
+    id: "obras_becquer_2",
+    title: "ベッケル作品集 第二巻",
+    originalTitle: "Obras de Gustavo A. Bécquer, tomo segundo",
+    authorId: "becquer",
+    countryId: "spain",
+    addedAt: "2026-12-15",
+    year: 1885,
+    tags: ["伝説集", "書簡"],
+    chars: 153488,
+    modes: { jp: "texts/obras_becquer_2_jp.txt", orig: "texts/obras_becquer_2_es.txt" }
+  },
+  {
+    id: "obras_becquer_3",
+    title: "ベッケル作品集 第三巻",
+    originalTitle: "Obras de Gustavo A. Bécquer, tomo tercero",
+    authorId: "becquer",
+    countryId: "spain",
+    addedAt: "2026-12-15",
+    year: 1885,
+    tags: ["詩集", "評論"],
+    chars: 97424,
+    modes: { jp: "texts/obras_becquer_3_jp.txt", orig: "texts/obras_becquer_3_es.txt" }
+  },
+  {
+    id: "templos_toledo",
+    title: "スペイン聖堂史 トレド",
+    originalTitle: "Historia de los templos de España: Toledo",
+    authorId: "becquer",
+    countryId: "spain",
+    addedAt: "2026-12-15",
+    year: 1857,
+    tags: ["評論"],
+    chars: 83707,
+    modes: { jp: "texts/templos_toledo_jp.txt", orig: "texts/templos_toledo_es.txt" }
+  },
+  {
+    id: "paginas_desconocidas_1",
+    title: "未知のページ 第一巻",
+    originalTitle: "Páginas desconocidas I",
+    authorId: "becquer",
+    countryId: "spain",
+    addedAt: "2026-12-15",
+    year: 1923,
+    tags: ["評論"],
+    chars: 52181,
+    modes: { jp: "texts/paginas_desconocidas_1_jp.txt", orig: "texts/paginas_desconocidas_1_es.txt" }
+  },
+  {
+    id: "paginas_desconocidas_2",
+    title: "未知のページ 第二巻",
+    originalTitle: "Páginas desconocidas II",
+    authorId: "becquer",
+    countryId: "spain",
+    addedAt: "2026-12-15",
+    year: 1924,
+    tags: ["評論"],
+    chars: 96873,
+    modes: { jp: "texts/paginas_desconocidas_2_jp.txt", orig: "texts/paginas_desconocidas_2_es.txt" }
+  },
+  {
+    id: "paginas_desconocidas_3",
+    title: "未知のページ 第三巻",
+    originalTitle: "Páginas desconocidas III",
+    authorId: "becquer",
+    countryId: "spain",
+    addedAt: "2026-12-15",
+    year: 1925,
+    tags: ["評論"],
+    chars: 75078,
+    modes: { jp: "texts/paginas_desconocidas_3_jp.txt", orig: "texts/paginas_desconocidas_3_es.txt" }
   },
   {
     id: "florentine_sainte",
