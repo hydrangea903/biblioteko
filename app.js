@@ -144,6 +144,12 @@
     candle: svgWrap(
       `<path d="M24 4 C27 9 27 13 24 16 C21 13 21 9 24 4 Z"/><path d="M19 20 H29 V42 H19 Z"/><path d="M14 42 H34 M19 28 C22 30 26 30 29 28"/>`
     ),
+    star: svgWrap(
+      `<path d="M24 6 L27 19 L41 19 L30 27 L34 41 L24 33 L14 41 L18 27 L7 19 L21 19 Z"/><path d="M8 44 C16 40 32 40 40 44"/>`
+    ),
+    lily2: svgWrap(
+      `<path d="M24 6 C27 13 27 20 24 26 C21 20 21 13 24 6 Z"/><path d="M12 14 C18 16 22 20 24 26 C17 26 13 22 12 14 Z M36 14 C30 16 26 20 24 26 C31 26 35 22 36 14 Z"/><path d="M24 26 V44"/>`
+    ),
     cameo: svgWrap(
       `<ellipse cx="24" cy="24" rx="13" ry="18"/><ellipse cx="24" cy="24" rx="9.5" ry="14"/>` +
       `<path d="M28 14 C23 14 20 18 20 22 C20 24 21 25 20 27 L23 28 C22 31 24 34 28 34"/>`
@@ -179,7 +185,9 @@
     becquer: { theme: "luna", motif: MOTIFS.olive },
     przybyszewski: { theme: "messe", motif: MOTIFS.candle },
     jacobsen: { theme: "fjord", motif: MOTIFS.rose },
-    couperus: { theme: "parel", motif: MOTIFS.lotus }
+    couperus: { theme: "parel", motif: MOTIFS.lotus },
+    zeyer: { theme: "bohemia", motif: MOTIFS.star },
+    csath: { theme: "opium", motif: MOTIFS.lily2 }
   };
   const DEFAULT_THEME = { theme: "", motif: MOTIFS.fern };
   const themeOf = (authorId) => AUTHOR_THEMES[authorId] || DEFAULT_THEME;
@@ -415,6 +423,7 @@
       works = works.filter((w) => { const m = minutesOf(w); return m != null && bk.test(m); });
     }
     const TITLE_YOMI = {
+  "tri_legendy": "じゅうじかのみっつのでんせつ", "dum_tonouci_hvezdy": "しずむほしのいえ", "fantasticke_povidky": "げんそうたんぺんしゅう", "kristina_zazracna": "きせきのクリスティーナ", "obnovene_obrazy_1": "よみがえったかいがいち", "soumraku_bohu": "かみがみのたそがれに", "letopisy_lasky_1": "あいのねんだいきだいいっかん", "letopisy_lasky_2": "あいのねんだいきだいにかん", "letopisy_lasky_3": "あいのねんだいきだいさんかん", "letopisy_lasky_4": "あいのねんだいきだいよんかん", "nove_basne": "しんししゅう", "dramaticka_1": "ぎきょくしゅういち", "dramaticka_2": "ぎきょくしゅうに",
   "totenmesse": "ししゃのミサ", "dzieci_szatana": "あくまのこら", "snieg": "ゆき", "dla_szczescia": "こうふくのために", "zur_psychologie": "こじんのしんりがくのために", "vigilien": "つや", "de_profundis_prz": "しんえんより", "der_schrei": "さけび", "synowie_ziemi": "だいちのこら", "powrot": "きかん", "miasto": "とし", "moi_wspolczesni": "わたしのどうじだいじん", "udvalgte_digte": "しせん", "extaze": "こうこつ", "langs_lijnen": "ぜんじせいのせんにそって", "reis_impressies": "たびのいんしょう", "noodlot": "しゅくめい", "korte_arabesken": "みじかいアラベスク", "zwevende_schaakbord": "うかぶチェスばん", "verliefde_ezel": "こいするろば", "komedianten": "きげきやくしゃたち", "majesteit": "へいか", "berg_van_licht": "ひかりのやま",
   "mirage_rodenbach": "しんきろう",
   "elite_rodenbach": "せいずい",
