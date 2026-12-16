@@ -148,7 +148,17 @@
           <h2 id="authors-title" class="page-title">作家</h2>
           <p id="authors-lede" class="page-lede">作家ごとに、標本の空気は変わります。</p>
         </header>
-        <div class="filter-row author-filter-row"><span class="filter-label">文学運動</span><div id="author-movement-chips" class="chip-row"></div></div><div id="authors-list" class="plate-grid"></div>
+        <div class="filter-row author-filter-row"><span class="filter-label">文学運動</span><div id="author-movement-chips" class="chip-row"></div>
+          <label class="sort-wrap"><span class="filter-label">並び替え</span>
+            <select id="author-sort-select" class="sort-select">
+              <option value="birth">生年が古い順</option>
+              <option value="birth-desc">生年が新しい順</option>
+              <option value="name">名前順</option>
+              <option value="works">作品が多い順</option>
+              <option value="country">国順</option>
+            </select>
+          </label>
+        </div><div id="authors-list" class="plate-grid"></div>
       </section>
 
       <!-- 4. 作家詳細 -->

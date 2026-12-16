@@ -165,6 +165,9 @@
     kantele: svgWrap(
       `<path d="M10 38 C10 20 20 10 38 8 L38 38 Z M16 34 L34 14 M20 36 L36 20 M14 30 L30 12"/>`
     ),
+    sun: svgWrap(
+      `<circle cx="24" cy="24" r="8"/><path d="M24 4 V10 M24 38 V44 M4 24 H10 M38 24 H44 M10 10 L14 14 M34 34 L38 38 M38 10 L34 14 M14 34 L10 38"/>`
+    ),
     cameo: svgWrap(
       `<ellipse cx="24" cy="24" rx="13" ry="18"/><ellipse cx="24" cy="24" rx="9.5" ry="14"/>` +
       `<path d="M28 14 C23 14 20 18 20 22 C20 24 21 25 20 27 L23 28 C22 31 24 34 28 34"/>`
@@ -207,7 +210,8 @@
     matos: { theme: "gric", motif: MOTIFS.linden },
     leino: { theme: "helka", motif: MOTIFS.kantele },
     obstfelder: { theme: "kors", motif: MOTIFS.cross },
-    hansson: { theme: "sensitiva", motif: MOTIFS.mimosa }
+    hansson: { theme: "sensitiva", motif: MOTIFS.mimosa },
+    lugones: { theme: "pampa", motif: MOTIFS.sun }
   };
   const DEFAULT_THEME = { theme: "", motif: MOTIFS.fern };
   const themeOf = (authorId) => AUTHOR_THEMES[authorId] || DEFAULT_THEME;
@@ -239,6 +243,7 @@
     totalChars: 0,
     filters: { tag: null, bucket: null, sort: "new", movement: null, country: null, content: [], limit: 60 },
     authorMovement: null,
+    authorSort: "birth",
     favorites: loadJSON(STORAGE_KEYS.FAVORITES, []),
     progress: loadJSON(STORAGE_KEYS.PROGRESS, {}),
     memos: loadJSON(STORAGE_KEYS.MEMOS, {}),
@@ -291,6 +296,7 @@
     worksCount: $("#works-count"),
     worksMoreBtn: $("#works-more-btn"),
     authorMovementChips: $("#author-movement-chips"),
+    authorSortSelect: $("#author-sort-select"),
     timeChips: $("#time-chips"),
     sortSelect: $("#sort-select"),
     timelineWrap: $("#timeline-wrap"),
@@ -422,7 +428,7 @@
   }
 
   /* ---------- 描画 ---------- */
-  const MOVEMENTS = ["ロマン主義","ゴシック","写実主義","自然主義","高踏派","象徴主義","デカダンス","耽美主義","モダニズム"];
+  const MOVEMENTS = ["ロマン主義","ゴシック","写実主義","自然主義","高踏派","象徴主義","デカダンス","耽美主義","モダニズム","モダニスモ"];
   const CONTENT_TAGS = ["愛","死","夢","狂気","宗教","罪","運命","復讐","喪失","孤独","欲望","美","芸術","青春","老い","家族","女性","芸術家","子供","貴族","農民","聖職者","犯罪者","旅人","都市","田舎","海","森","城・館","異国","古代","中世","歴史","幻想","怪奇","恐怖","神秘","風刺","ユーモア","残酷","官能","病","戦争","革命","推理","童話・伝説","神話"];
   function chipRow(el, items, isActive, onClick) {
     if (!el) return;
@@ -451,6 +457,8 @@
   }
 
   const TITLE_YOMI = {
+"odas_seculares": "せいきのしょうが", "problema_feminista": "じょせいもんだい", "crepusculos_jardin": "にわのたそがれ", "poemas_solariegos": "こきょうのし",
+"fuerzas_extranas": "きみょうなちから", "cuentos_fatales": "しゅくめいのものがたり", "angel_sombra": "かげのてんし", "lunario_sentimental": "かんしょうげっれき", "montanas_oro": "きんのやまやま", "libro_fiel": "ちゅうじつのしょ", "cuentos_lugones": "たんぺんしゅう", "imperio_jesuitico": "イエズスかいていこく", "historia_sarmiento": "サルミエントでん", "elogio_ameghino": "アメギーノさん", "mi_beligerancia": "わがこうせん", "industrias_atenas": "アテナイのさんぎょう", "libro_paisajes": "ふうけいのしょ",
 "notturno_hansson": "やそうきょく", "dikter_vers_prosa": "いんぶんとさんぶんのし", "forlofvade_landet": "やくそくのち", "materialismen": "ぶんがくにおけるゆいぶつろん", "tidens_kvinnor": "じだいのじょせいたち", "resan_hem_1": "ききょうだいいちぶ", "resan_hem_2": "ききょうだいにぶ", "fore_giftermalet": "けっこんのまえに", "karlekens_trangmal": "あいのくきょう", "rustgarden": "のうじょう", "kaserier_mystik": "しんぴしゅぎかんだん", "literara_silhouetter": "ぶんがくてきシルエット", "folkens_visor": "みんしゅうのうた", "nya_visor": "あたらしいうた", "tolke_seere": "かいしゃくしゃとよげんしゃ", "junges_skandinavien": "わかきスカンディナヴィア", "psychologie_individuum": "こせいのしんりがくのために",
 "delutani_alom": "ごごのゆめ", "zeneszerzo_portrek": "さっきょくかのしょうぞう", "dispersao": "さんいつ", "loucura": "きょうき", "novele_matos": "ちゅうへんゆーもあふうし", "vapauden_kirja": "じゆうのしょ",
 "tri_legendy": "じゅうじかのみっつのでんせつ", "dum_tonouci_hvezdy": "しずむほしのいえ", "fantasticke_povidky": "げんそうたんぺんしゅう", "kristina_zazracna": "きせきのクリスティーナ", "obnovene_obrazy_1": "よみがえったかいがいち", "soumraku_bohu": "かみがみのたそがれに", "letopisy_lasky_1": "あいのねんだいきだいいっかん", "letopisy_lasky_2": "あいのねんだいきだいにかん", "letopisy_lasky_3": "あいのねんだいきだいさんかん", "letopisy_lasky_4": "あいのねんだいきだいよんかん", "nove_basne": "しんししゅう", "dramaticka_1": "ぎきょくしゅういち", "dramaticka_2": "ぎきょくしゅうに",
@@ -649,6 +657,18 @@ polemiques_hier: "きのうのろんそう","une_vie": "おんなのいっしょ
       ? all.filter((a) => a.countryId === state.selectedCountryId)
       : all;
     if (state.authorMovement) list = list.filter((a) => (a.movements || []).includes(state.authorMovement));
+    const birthYear = (a) => { const m = /(\d{4})/.exec(a.lifespan || ""); return m ? +m[1] : 9999; };
+    const workCount = (a) => getWorksData().filter((w) => w.authorId === a.id).length;
+    list = [...list];
+    if (state.authorSort === "birth") list.sort((a, b) => birthYear(a) - birthYear(b));
+    else if (state.authorSort === "birth-desc") list.sort((a, b) => birthYear(b) - birthYear(a));
+    else if (state.authorSort === "name") list.sort((a, b) => a.name.localeCompare(b.name, "ja"));
+    else if (state.authorSort === "works") list.sort((a, b) => workCount(b) - workCount(a));
+    else if (state.authorSort === "country") list.sort((a, b) => getCountry(a.countryId).name.localeCompare(getCountry(b.countryId).name, "ja") || birthYear(a) - birthYear(b));
+    if (els.authorSortSelect) {
+      els.authorSortSelect.value = state.authorSort;
+      els.authorSortSelect.onchange = () => { state.authorSort = els.authorSortSelect.value; renderAuthors(); };
+    }
     chipRow(els.authorMovementChips, MOVEMENTS.map((m) => ({ value: m, label: m })),
       (v) => state.authorMovement === v,
       (v) => { state.authorMovement = state.authorMovement === v ? null : v; renderAuthors(); });
