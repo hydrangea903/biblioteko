@@ -9,7 +9,8 @@ const COUNTRIES = [
   { id: "belgium", name: "ベルギー", en: "BELGIUM" },
   { id: "spain", name: "スペイン", en: "SPAIN" },
   { id: "poland", name: "ポーランド", en: "POLAND" },
-  { id: "denmark", name: "デンマーク", en: "DENMARK" }
+  { id: "denmark", name: "デンマーク", en: "DENMARK" },
+  { id: "netherlands", name: "オランダ", en: "NETHERLANDS" }
 ];
 
 const AUTHORS = [
@@ -201,6 +202,13 @@ const AUTHORS = [
     name: "イェンス・ペーター・ヤコブセン",
     origName: "Jens Peter Jacobsen",
     lifespan: "1847–1885"
+  },
+  {
+    id: "couperus",
+    countryId: "netherlands",
+    name: "ルイス・クーペルス",
+    origName: "Louis Couperus",
+    lifespan: "1863–1923"
   }
 ];
 
@@ -6223,6 +6231,198 @@ const WORKS = [
     tags: ["評論"],
     chars: 133689,
     modes: { jp: "texts/darwin_jacobsen_jp.txt", orig: "texts/darwin_jacobsen_da.txt" }
+  },
+  {
+    id: "eline_vere",
+    title: "エリーネ・フェーレ",
+    originalTitle: "Eline Vere",
+    authorId: "couperus",
+    countryId: "netherlands",
+    addedAt: "2026-12-16",
+    year: 1889,
+    tags: ["小説"],
+    chars: 468603,
+    modes: { jp: "texts/eline_vere_jp.txt", orig: "texts/eline_vere_nl.txt" }
+  },
+  {
+    id: "extaze",
+    title: "恍惚",
+    originalTitle: "Extaze",
+    authorId: "couperus",
+    countryId: "netherlands",
+    addedAt: "2026-12-16",
+    year: 1892,
+    tags: ["小説"],
+    chars: 84017,
+    modes: { jp: "texts/extaze_jp.txt", orig: "texts/extaze_nl.txt" }
+  },
+  {
+    id: "psyche_couperus",
+    title: "プシュケー",
+    originalTitle: "Psyche",
+    authorId: "couperus",
+    countryId: "netherlands",
+    addedAt: "2026-12-16",
+    year: 1898,
+    tags: ["小説"],
+    chars: 79600,
+    modes: { jp: "texts/psyche_couperus_jp.txt", orig: "texts/psyche_couperus_nl.txt" }
+  },
+  {
+    id: "dionyzos",
+    title: "ディオニューソス",
+    originalTitle: "Dionyzos",
+    authorId: "couperus",
+    countryId: "netherlands",
+    addedAt: "2026-12-16",
+    year: 1904,
+    tags: ["小説"],
+    chars: 186981,
+    modes: { jp: "texts/dionyzos_jp.txt", orig: "texts/dionyzos_nl.txt" }
+  },
+  {
+    id: "langs_lijnen",
+    title: "漸次性の線に沿って",
+    originalTitle: "Langs lijnen van geleidelijkheid",
+    authorId: "couperus",
+    countryId: "netherlands",
+    addedAt: "2026-12-16",
+    year: 1900,
+    tags: ["小説"],
+    chars: 214594,
+    modes: { jp: "texts/langs_lijnen_jp.txt", orig: "texts/langs_lijnen_nl.txt" }
+  },
+  {
+    id: "reis_impressies",
+    title: "旅の印象",
+    originalTitle: "Reis-impressies",
+    authorId: "couperus",
+    countryId: "netherlands",
+    addedAt: "2026-12-16",
+    year: 1894,
+    tags: ["紀行"],
+    chars: 56985,
+    modes: { jp: "texts/reis_impressies_jp.txt", orig: "texts/reis_impressies_nl.txt" }
+  },
+  {
+    id: "dr_adriaan",
+    title: "アドリアーン博士",
+    originalTitle: "Dr. Adriaan",
+    authorId: "couperus",
+    countryId: "netherlands",
+    addedAt: "2026-12-16",
+    year: 1903,
+    tags: ["小説"],
+    chars: 219665,
+    modes: { jp: "texts/dr_adriaan_jp.txt", orig: "texts/dr_adriaan_nl.txt" }
+  },
+  {
+    id: "noodlot",
+    title: "宿命",
+    originalTitle: "Noodlot",
+    authorId: "couperus",
+    countryId: "netherlands",
+    addedAt: "2026-12-16",
+    year: 1890,
+    tags: ["小説"],
+    chars: 117775,
+    modes: { jp: "texts/noodlot_jp.txt", orig: "texts/noodlot_nl.txt" }
+  },
+  {
+    id: "korte_arabesken",
+    title: "短いアラベスク",
+    originalTitle: "Korte Arabesken",
+    authorId: "couperus",
+    countryId: "netherlands",
+    addedAt: "2026-12-16",
+    year: 1911,
+    tags: ["短編"],
+    chars: 18279,
+    modes: { jp: "texts/korte_arabesken_jp.txt", orig: "texts/korte_arabesken_nl.txt" }
+  },
+  {
+    id: "zwevende_schaakbord",
+    title: "浮かぶチェス盤",
+    originalTitle: "Het zwevende schaakbord",
+    authorId: "couperus",
+    countryId: "netherlands",
+    addedAt: "2026-12-16",
+    year: 1922,
+    tags: ["小説"],
+    chars: 181032,
+    modes: { jp: "texts/zwevende_schaakbord_jp.txt", orig: "texts/zwevende_schaakbord_nl.txt" }
+  },
+  {
+    id: "jan_en_florence",
+    title: "ヤンとフローレンス",
+    originalTitle: "Jan en Florence",
+    authorId: "couperus",
+    countryId: "netherlands",
+    addedAt: "2026-12-16",
+    year: 1915,
+    tags: ["随筆"],
+    chars: 64172,
+    modes: { jp: "texts/jan_en_florence_jp.txt", orig: "texts/jan_en_florence_nl.txt" }
+  },
+  {
+    id: "verliefde_ezel",
+    title: "恋する驢馬",
+    originalTitle: "De verliefde ezel",
+    authorId: "couperus",
+    countryId: "netherlands",
+    addedAt: "2026-12-16",
+    year: 1918,
+    tags: ["小説"],
+    chars: 112019,
+    modes: { jp: "texts/verliefde_ezel_jp.txt", orig: "texts/verliefde_ezel_nl.txt" }
+  },
+  {
+    id: "komedianten",
+    title: "喜劇役者たち",
+    originalTitle: "De komedianten",
+    authorId: "couperus",
+    countryId: "netherlands",
+    addedAt: "2026-12-16",
+    year: 1917,
+    tags: ["小説"],
+    chars: 263218,
+    modes: { jp: "texts/komedianten_jp.txt", orig: "texts/komedianten_nl.txt" }
+  },
+  {
+    id: "majesteit",
+    title: "陛下",
+    originalTitle: "Majesteit",
+    authorId: "couperus",
+    countryId: "netherlands",
+    addedAt: "2026-12-16",
+    year: 1893,
+    tags: ["小説"],
+    chars: 206182,
+    modes: { jp: "texts/majesteit_jp.txt", orig: "texts/majesteit_nl.txt" }
+  },
+  {
+    id: "fidessa",
+    title: "フィデッサ",
+    originalTitle: "Fidessa",
+    authorId: "couperus",
+    countryId: "netherlands",
+    addedAt: "2026-12-16",
+    year: 1899,
+    tags: ["小説"],
+    chars: 52954,
+    modes: { jp: "texts/fidessa_jp.txt", orig: "texts/fidessa_nl.txt" }
+  },
+  {
+    id: "berg_van_licht",
+    title: "光の山",
+    originalTitle: "De Berg van Licht",
+    authorId: "couperus",
+    countryId: "netherlands",
+    addedAt: "2026-12-16",
+    year: 1906,
+    tags: ["小説"],
+    chars: 360688,
+    modes: { jp: "texts/berg_van_licht_jp.txt", orig: "texts/berg_van_licht_nl.txt" }
   },
   {
     id: "florentine_sainte",

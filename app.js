@@ -135,6 +135,9 @@
     olive: svgWrap(
       `<path d="M10 42 C16 30 26 16 38 6"/><path d="M18 30 C12 30 8 26 7 20 C13 20 17 24 18 30 Z"/><path d="M26 20 C20 20 16 16 15 10 C21 10 25 14 26 20 Z"/><circle cx="30" cy="30" r="4"/><circle cx="22" cy="38" r="4"/>`
     ),
+    lotus: svgWrap(
+      `<path d="M24 10 C28 16 28 24 24 30 C20 24 20 16 24 10 Z M12 20 C18 20 22 24 24 30 C18 30 13 27 12 20 Z M36 20 C30 20 26 24 24 30 C30 30 35 27 36 20 Z M10 38 C16 34 32 34 38 38"/>`
+    ),
     rose: svgWrap(
       `<circle cx="24" cy="18" r="8"/><path d="M24 26 V42 M24 34 C18 32 15 28 15 24 M24 36 C30 34 33 30 33 26"/>`
     ),
@@ -175,7 +178,8 @@
     rodenbach: { theme: "canal", motif: MOTIFS.swan },
     becquer: { theme: "luna", motif: MOTIFS.olive },
     przybyszewski: { theme: "messe", motif: MOTIFS.candle },
-    jacobsen: { theme: "fjord", motif: MOTIFS.rose }
+    jacobsen: { theme: "fjord", motif: MOTIFS.rose },
+    couperus: { theme: "parel", motif: MOTIFS.lotus }
   };
   const DEFAULT_THEME = { theme: "", motif: MOTIFS.fern };
   const themeOf = (authorId) => AUTHOR_THEMES[authorId] || DEFAULT_THEME;
@@ -411,6 +415,7 @@
       works = works.filter((w) => { const m = minutesOf(w); return m != null && bk.test(m); });
     }
     const TITLE_YOMI = {
+  "totenmesse": "ししゃのミサ", "dzieci_szatana": "あくまのこら", "snieg": "ゆき", "dla_szczescia": "こうふくのために", "zur_psychologie": "こじんのしんりがくのために", "vigilien": "つや", "de_profundis_prz": "しんえんより", "der_schrei": "さけび", "synowie_ziemi": "だいちのこら", "powrot": "きかん", "miasto": "とし", "moi_wspolczesni": "わたしのどうじだいじん", "udvalgte_digte": "しせん", "extaze": "こうこつ", "langs_lijnen": "ぜんじせいのせんにそって", "reis_impressies": "たびのいんしょう", "noodlot": "しゅくめい", "korte_arabesken": "みじかいアラベスク", "zwevende_schaakbord": "うかぶチェスばん", "verliefde_ezel": "こいするろば", "komedianten": "きげきやくしゃたち", "majesteit": "へいか", "berg_van_licht": "ひかりのやま",
   "mirage_rodenbach": "しんきろう",
   "elite_rodenbach": "せいずい",
   "foyer_champs": "ろべとや",

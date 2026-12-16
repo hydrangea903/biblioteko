@@ -51,6 +51,7 @@
 [data-theme="luna"] { --acc: #5d6650; --acc-ink: #3a4033; --acc-bg: #e9ebe2; --acc-line: #b3bba4; }
 [data-theme="messe"] { --acc: #8a6a2f; --acc-ink: #4d3a17; --acc-bg: #f0e8d8; --acc-line: #c9b183; }
 [data-theme="fjord"] { --acc: #7a5a6b; --acc-ink: #4a3542; --acc-bg: #efe6ea; --acc-line: #c4a8b5; }
+[data-theme="parel"] { --acc: #6b7a7d; --acc-ink: #3d4a4d; --acc-bg: #e8eeee; --acc-line: #a8b8ba; }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
 
