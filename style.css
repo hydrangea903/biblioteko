@@ -49,6 +49,7 @@
 [data-theme="email"] { --acc: #1f6f6b; --acc-ink: #123f3d; --acc-bg: #e2efec; --acc-line: #9fc4bd; }
 [data-theme="canal"] { --acc: #4a5d6b; --acc-ink: #2e3d47; --acc-bg: #e6ebee; --acc-line: #a8b8c2; }
 [data-theme="luna"] { --acc: #5d6650; --acc-ink: #3a4033; --acc-bg: #e9ebe2; --acc-line: #b3bba4; }
+[data-theme="messe"] { --acc: #8a6a2f; --acc-ink: #4d3a17; --acc-bg: #f0e8d8; --acc-line: #c9b183; }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
 

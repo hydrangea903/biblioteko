@@ -7,7 +7,8 @@ const COUNTRIES = [
   { id: "italy", name: "イタリア", en: "ITALY" },
   { id: "austria", name: "オーストリア", en: "AUSTRIA" },
   { id: "belgium", name: "ベルギー", en: "BELGIUM" },
-  { id: "spain", name: "スペイン", en: "SPAIN" }
+  { id: "spain", name: "スペイン", en: "SPAIN" },
+  { id: "poland", name: "ポーランド", en: "POLAND" }
 ];
 
 const AUTHORS = [
@@ -185,6 +186,13 @@ const AUTHORS = [
     name: "グスタボ・アドルフォ・ベッケル",
     origName: "Gustavo Adolfo Bécquer",
     lifespan: "1836–1870"
+  },
+  {
+    id: "przybyszewski",
+    countryId: "poland",
+    name: "スタニスワフ・プシビシェフスキ",
+    origName: "Stanisław Przybyszewski",
+    lifespan: "1868–1927"
   }
 ];
 
@@ -5967,6 +5975,198 @@ const WORKS = [
     tags: ["評論"],
     chars: 75078,
     modes: { jp: "texts/paginas_desconocidas_3_jp.txt", orig: "texts/paginas_desconocidas_3_es.txt" }
+  },
+  {
+    id: "confiteor",
+    title: "コンフィテオル",
+    originalTitle: "Confiteor",
+    authorId: "przybyszewski",
+    countryId: "poland",
+    addedAt: "2026-12-16",
+    year: 1899,
+    tags: ["評論"],
+    chars: 4614,
+    modes: { jp: "texts/confiteor_jp.txt", orig: "texts/confiteor_pl.txt" }
+  },
+  {
+    id: "totenmesse",
+    title: "死者のミサ",
+    originalTitle: "Totenmesse",
+    authorId: "przybyszewski",
+    countryId: "poland",
+    addedAt: "2026-12-16",
+    year: 1893,
+    tags: ["小説"],
+    chars: 28965,
+    modes: { jp: "texts/totenmesse_jp.txt", orig: "texts/totenmesse_de.txt" }
+  },
+  {
+    id: "homo_sapiens_prz",
+    title: "ホモ・サピエンス",
+    originalTitle: "Homo Sapiens",
+    authorId: "przybyszewski",
+    countryId: "poland",
+    addedAt: "2026-12-16",
+    year: 1896,
+    tags: ["小説"],
+    chars: 286467,
+    modes: { jp: "texts/homo_sapiens_prz_jp.txt", orig: "texts/homo_sapiens_prz_de.txt" }
+  },
+  {
+    id: "dzieci_szatana",
+    title: "悪魔の子ら",
+    originalTitle: "Dzieci szatana",
+    authorId: "przybyszewski",
+    countryId: "poland",
+    addedAt: "2026-12-16",
+    year: 1899,
+    tags: ["小説"],
+    chars: 121723,
+    modes: { jp: "texts/dzieci_szatana_jp.txt", orig: "texts/dzieci_szatana_pl.txt" }
+  },
+  {
+    id: "snieg",
+    title: "雪",
+    originalTitle: "Śnieg",
+    authorId: "przybyszewski",
+    countryId: "poland",
+    addedAt: "2026-12-16",
+    year: 1903,
+    tags: ["戯曲"],
+    chars: 42373,
+    modes: { jp: "texts/snieg_jp.txt", orig: "texts/snieg_pl.txt" }
+  },
+  {
+    id: "dla_szczescia",
+    title: "幸福のために",
+    originalTitle: "Dla szczęścia",
+    authorId: "przybyszewski",
+    countryId: "poland",
+    addedAt: "2026-12-16",
+    year: 1900,
+    tags: ["戯曲"],
+    chars: 32248,
+    modes: { jp: "texts/dla_szczescia_jp.txt", orig: "texts/dla_szczescia_pl.txt" }
+  },
+  {
+    id: "zur_psychologie",
+    title: "個人の心理学のために",
+    originalTitle: "Zur Psychologie des Individuums",
+    authorId: "przybyszewski",
+    countryId: "poland",
+    addedAt: "2026-12-16",
+    year: 1892,
+    tags: ["評論"],
+    chars: 39693,
+    modes: { jp: "texts/zur_psychologie_jp.txt", orig: "texts/zur_psychologie_de.txt" }
+  },
+  {
+    id: "vigilien",
+    title: "通夜",
+    originalTitle: "Vigilien",
+    authorId: "przybyszewski",
+    countryId: "poland",
+    addedAt: "2026-12-16",
+    year: 1895,
+    tags: ["小説"],
+    chars: 26404,
+    modes: { jp: "texts/vigilien_jp.txt", orig: "texts/vigilien_de.txt" }
+  },
+  {
+    id: "de_profundis_prz",
+    title: "深淵より",
+    originalTitle: "De profundis",
+    authorId: "przybyszewski",
+    countryId: "poland",
+    addedAt: "2026-12-16",
+    year: 1895,
+    tags: ["小説"],
+    chars: 46566,
+    modes: { jp: "texts/de_profundis_prz_jp.txt", orig: "texts/de_profundis_prz_de.txt" }
+  },
+  {
+    id: "epipsychidion",
+    title: "エピプシュキディオン",
+    originalTitle: "Epipsychidion",
+    authorId: "przybyszewski",
+    countryId: "poland",
+    addedAt: "2026-12-16",
+    year: 1900,
+    tags: ["小説"],
+    chars: 21207,
+    modes: { jp: "texts/epipsychidion_jp.txt", orig: "texts/epipsychidion_de.txt" }
+  },
+  {
+    id: "androgyne_prz",
+    title: "アンドロギュヌス",
+    originalTitle: "Androgyne",
+    authorId: "przybyszewski",
+    countryId: "poland",
+    addedAt: "2026-12-16",
+    year: 1900,
+    tags: ["小説"],
+    chars: 43907,
+    modes: { jp: "texts/androgyne_prz_jp.txt", orig: "texts/androgyne_prz_pl.txt" }
+  },
+  {
+    id: "der_schrei",
+    title: "叫び",
+    originalTitle: "Der Schrei",
+    authorId: "przybyszewski",
+    countryId: "poland",
+    addedAt: "2026-12-16",
+    year: 1918,
+    tags: ["小説"],
+    chars: 77070,
+    modes: { jp: "texts/der_schrei_jp.txt", orig: "texts/der_schrei_de.txt" }
+  },
+  {
+    id: "synowie_ziemi",
+    title: "大地の子ら",
+    originalTitle: "Synowie ziemi",
+    authorId: "przybyszewski",
+    countryId: "poland",
+    addedAt: "2026-12-16",
+    year: 1904,
+    tags: ["小説"],
+    chars: 94415,
+    modes: { jp: "texts/synowie_ziemi_jp.txt", orig: "texts/synowie_ziemi_pl.txt" }
+  },
+  {
+    id: "powrot",
+    title: "帰還",
+    originalTitle: "Powrót",
+    authorId: "przybyszewski",
+    countryId: "poland",
+    addedAt: "2026-12-16",
+    year: 1916,
+    tags: ["短編"],
+    chars: 88362,
+    modes: { jp: "texts/powrot_jp.txt", orig: "texts/powrot_pl.txt" }
+  },
+  {
+    id: "miasto",
+    title: "都市",
+    originalTitle: "Miasto",
+    authorId: "przybyszewski",
+    countryId: "poland",
+    addedAt: "2026-12-16",
+    year: 1914,
+    tags: ["戯曲"],
+    chars: 65462,
+    modes: { jp: "texts/miasto_jp.txt", orig: "texts/miasto_pl.txt" }
+  },
+  {
+    id: "moi_wspolczesni",
+    title: "私の同時代人",
+    originalTitle: "Moi współcześni",
+    authorId: "przybyszewski",
+    countryId: "poland",
+    addedAt: "2026-12-16",
+    year: 1928,
+    tags: ["評論"],
+    chars: 360204,
+    modes: { jp: "texts/moi_wspolczesni_jp.txt", orig: "texts/moi_wspolczesni_pl.txt" }
   },
   {
     id: "florentine_sainte",
