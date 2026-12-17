@@ -138,6 +138,18 @@
     lotus: svgWrap(
       `<path d="M24 10 C28 16 28 24 24 30 C20 24 20 16 24 10 Z M12 20 C18 20 22 24 24 30 C18 30 13 27 12 20 Z M36 20 C30 20 26 24 24 30 C30 30 35 27 36 20 Z M10 38 C16 34 32 34 38 38"/>`
     ),
+    book: svgWrap(
+      `<path d="M24 12 C19 8 12 8 8 10 V38 C12 36 19 36 24 40 C29 36 36 36 40 38 V10 C36 8 29 8 24 12 Z"/>` +
+      `<path d="M24 12 V40"/>`
+    ),
+    eiffel: svgWrap(
+      `<path d="M24 6 L30 42 M24 6 L18 42 M18 42 A8 6 0 0 1 30 42"/>` +
+      `<path d="M20 28 H28 M22 16 H26"/>`
+    ),
+    shell: svgWrap(
+      `<path d="M24 8 L38 34 A16 16 0 0 1 10 34 Z"/>` +
+      `<path d="M24 8 V36 M16 14 L20 36 M32 14 L28 36"/>`
+    ),
     rose: svgWrap(
       `<circle cx="24" cy="18" r="8"/><path d="M24 26 V42 M24 34 C18 32 15 28 15 24 M24 36 C30 34 33 30 33 26"/>`
     ),
@@ -164,6 +176,38 @@
     ),
     kantele: svgWrap(
       `<path d="M10 38 C10 20 20 10 38 8 L38 38 Z M16 34 L34 14 M20 36 L36 20 M14 30 L30 12"/>`
+    ),
+    rose: svgWrap(
+      `<path d="M24 8 V40 M12 20 H36"/>` +
+      `<circle cx="24" cy="20" r="6"/>` +
+      `<path d="M24 14 C27 17 27 23 24 26 C21 23 21 17 24 14 Z"/>`
+    ),
+    flame: svgWrap(
+      `<path d="M24 6 C28 14 34 18 34 27 A10 10 0 1 1 14 27 C14 18 20 14 24 6 Z"/>` +
+      `<path d="M24 22 C26 26 28 28 28 32 A4 4 0 1 1 20 32 C20 28 22 26 24 22 Z"/>`
+    ),
+    gear: svgWrap(
+      `<circle cx="24" cy="24" r="7"/>` +
+      `<path d="M24 6 V14 M24 34 V42 M6 24 H14 M34 24 H42 M11 11 L17 17 M31 31 L37 37 M37 11 L31 17 M17 31 L11 37"/>` +
+      `<circle cx="24" cy="24" r="14"/>`
+    ),
+    lantern: svgWrap(
+      `<path d="M20 6 H28 M24 6 V10"/>` +
+      `<path d="M16 12 H32 L34 36 H14 Z"/>` +
+      `<circle cx="24" cy="24" r="5"/>` +
+      `<path d="M14 36 H34 M18 42 H30 M16 12 L14 36 M32 12 L34 36"/>`
+    ),
+    sofa: svgWrap(
+      `<path d="M10 30 V18 C10 14 13 12 16 12 H32 C35 12 38 14 38 18 V30"/>` +
+      `<path d="M6 30 C6 26 10 25 12 28 V34 H36 V28 C38 25 42 26 42 30 V38 H6 Z"/>` +
+      `<path d="M12 38 V42 M36 38 V42 M16 24 H32"/>`
+    ),
+    letter: svgWrap(
+      `<rect x="7" y="13" width="34" height="23"/><path d="M7 14 L24 27 L41 14"/>` +
+      `<circle cx="24" cy="31" r="3.4"/><path d="M24 28.5 V33.5 M21.8 31 H26.2"/>`
+    ),
+    key: svgWrap(
+      `<circle cx="15" cy="15" r="8"/><path d="M21 21 L40 40 M33 33 L39 27 M37 37 L43 31"/>`
     ),
     sun: svgWrap(
       `<circle cx="24" cy="24" r="8"/><path d="M24 4 V10 M24 38 V44 M4 24 H10 M38 24 H44 M10 10 L14 14 M34 34 L38 38 M38 10 L34 14 M14 34 L10 38"/>`
@@ -211,7 +255,17 @@
     leino: { theme: "helka", motif: MOTIFS.kantele },
     obstfelder: { theme: "kors", motif: MOTIFS.cross },
     hansson: { theme: "sensitiva", motif: MOTIFS.mimosa },
-    lugones: { theme: "pampa", motif: MOTIFS.sun }
+    lugones: { theme: "pampa", motif: MOTIFS.sun },
+    sade: { theme: "bastille", motif: MOTIFS.key },
+    laclos: { theme: "cachet", motif: MOTIFS.letter },
+    crebillon: { theme: "sopha", motif: MOTIFS.sofa },
+    restif: { theme: "lanterne", motif: MOTIFS.lantern },
+    diderot: { theme: "encyclopedie", motif: MOTIFS.gear },
+    mirabeau: { theme: "tribune", motif: MOTIFS.flame },
+    peladan: { theme: "rose_croix", motif: MOTIFS.rose },
+    louys: { theme: "aphrodite", motif: MOTIFS.shell },
+    apollinaire: { theme: "calligramme", motif: MOTIFS.eiffel },
+    uzanne: { theme: "bibliophile", motif: MOTIFS.book }
   };
   const DEFAULT_THEME = { theme: "", motif: MOTIFS.fern };
   const themeOf = (authorId) => AUTHOR_THEMES[authorId] || DEFAULT_THEME;
@@ -428,7 +482,7 @@
   }
 
   /* ---------- 描画 ---------- */
-  const MOVEMENTS = ["ロマン主義","ゴシック","写実主義","自然主義","高踏派","象徴主義","デカダンス","耽美主義","モダニズム","モダニスモ"];
+  const MOVEMENTS = ["ロマン主義","ゴシック","写実主義","自然主義","高踏派","象徴主義","デカダンス","耽美主義","モダニズム","モダニスモ","リベルタン文学"];
   const CONTENT_TAGS = ["愛","死","夢","狂気","宗教","罪","運命","復讐","喪失","孤独","欲望","美","芸術","青春","老い","家族","女性","芸術家","子供","貴族","農民","聖職者","犯罪者","旅人","都市","田舎","海","森","城・館","異国","古代","中世","歴史","幻想","怪奇","恐怖","神秘","風刺","ユーモア","残酷","官能","病","戦争","革命","推理","童話・伝説","神話"];
   function chipRow(el, items, isActive, onClick) {
     if (!el) return;
@@ -457,6 +511,8 @@
   }
 
   const TITLE_YOMI = {
+"crimes_amour": "あいのつみ", "historiettes_sade": "しょうわ・ものがたり・ファブリオしゅう", "correspondance_inedite": "みかんしょかんしゅう", "cahiers_personnels": "こじんてちょう", "textes_politiques_sade": "せいじぶんしょにへん", "marquis_sade_janin": "サドこうしゃく", "liaisons_dangereuses": "きけんなかんけい", "education_femmes": "じょせいきょういくについて", "egarements_coeur": "こころとせいしんのまよい", "nuit_moment": "よるとしゅんかん", "derniere_aventure": "よんじゅうごさいおとこのさいごのぼうけん", "vie_mon_pere": "ちちのしょうがい", "paysan_perverti": "だらくしたのうみん", "jacques_fataliste": "うんめいろんしゃジャックとそのしゅじん", "bijoux_indiscrets": "ふきんしんなほうせきほか", "religieuse_diderot": "しゅうどうじょほか", "curieuse": "こうきしんのおんな", "initiation_sentimentale": "かんじょうのてほどき", "son_altesse_femme": "じょせいでんか",
+"dorci": "ドルシ、あるいはうんめいのきみょうさ", "oxtiern": "オクスティエルン、あるいはほうとうのふこう", "chansons_bilitis": "ビリティスのうた", 
 "odas_seculares": "せいきのしょうが", "problema_feminista": "じょせいもんだい", "crepusculos_jardin": "にわのたそがれ", "poemas_solariegos": "こきょうのし",
 "fuerzas_extranas": "きみょうなちから", "cuentos_fatales": "しゅくめいのものがたり", "angel_sombra": "かげのてんし", "lunario_sentimental": "かんしょうげっれき", "montanas_oro": "きんのやまやま", "libro_fiel": "ちゅうじつのしょ", "cuentos_lugones": "たんぺんしゅう", "imperio_jesuitico": "イエズスかいていこく", "historia_sarmiento": "サルミエントでん", "elogio_ameghino": "アメギーノさん", "mi_beligerancia": "わがこうせん", "industrias_atenas": "アテナイのさんぎょう", "libro_paisajes": "ふうけいのしょ",
 "notturno_hansson": "やそうきょく", "dikter_vers_prosa": "いんぶんとさんぶんのし", "forlofvade_landet": "やくそくのち", "materialismen": "ぶんがくにおけるゆいぶつろん", "tidens_kvinnor": "じだいのじょせいたち", "resan_hem_1": "ききょうだいいちぶ", "resan_hem_2": "ききょうだいにぶ", "fore_giftermalet": "けっこんのまえに", "karlekens_trangmal": "あいのくきょう", "rustgarden": "のうじょう", "kaserier_mystik": "しんぴしゅぎかんだん", "literara_silhouetter": "ぶんがくてきシルエット", "folkens_visor": "みんしゅうのうた", "nya_visor": "あたらしいうた", "tolke_seere": "かいしゃくしゃとよげんしゃ", "junges_skandinavien": "わかきスカンディナヴィア", "psychologie_individuum": "こせいのしんりがくのために",

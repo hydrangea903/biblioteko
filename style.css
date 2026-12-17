@@ -58,6 +58,8 @@
 [data-theme="helka"] { --acc: #3f5a4a; --acc-ink: #24382d; --acc-bg: #e9f0ea; --acc-line: #9db8a6; }
 [data-theme="kors"] { --acc: #7a3b3b; --acc-ink: #4a2222; --acc-bg: #f3e9e9; --acc-line: #c49a9a; }
 [data-theme="sensitiva"] { --acc: #8a5a7a; --acc-ink: #55354a; --acc-bg: #f3eaf0; --acc-line: #c8a3bc; }
+[data-theme="bastille"] { --acc: #6e2434; --acc-ink: #43141f; --acc-bg: #f1e6e4; --acc-line: #c09aa2; }
+[data-theme="cachet"] { --acc: #7a2e2e; --acc-ink: #4a1c1c; --acc-bg: #f3e9e4; --acc-line: #c4a09a; }
 [data-theme="pampa"] { --acc: #a06a1e; --acc-ink: #65420f; --acc-bg: #f4ecd8; --acc-line: #d3ba84; }
 [data-theme="bohemia"] { --acc: #8a2f35; --acc-ink: #571e22; --acc-bg: #f2e4e2; --acc-line: #c49a9c; }
 
@@ -1318,3 +1320,11 @@ body::before {
 @media (max-width: 640px) { body::before { inset: 5px; } .hero-arch svg { height: 48px; } }
 .shelf-io { display:flex; gap:10px; flex-wrap:wrap; margin:16px 0 6px; }
 .shelf-import-label { cursor:pointer; }
+[data-theme="sopha"] { --acc: #5a6b7a; --acc-ink: #33414d; --acc-bg: #e9edf0; --acc-line: #a8b6c0; }
+[data-theme="lanterne"] { --acc: #8a6a2f; --acc-ink: #54401a; --acc-bg: #f3ecd9; --acc-line: #c9b384; }
+[data-theme="encyclopedie"] { --acc: #4a4a52; --acc-ink: #2c2c33; --acc-bg: #ececf0; --acc-line: #a8a8b4; }
+[data-theme="tribune"] { --acc: #7a3b2e; --acc-ink: #4a241c; --acc-bg: #f3e9e4; --acc-line: #c4a09a; }
+[data-theme="rose_croix"] { --acc: #6e2a3a; --acc-ink: #431a24; --acc-bg: #f2e7e9; --acc-line: #c09aa2; }
+[data-theme="aphrodite"] { --acc: #8a5a6b; --acc-ink: #55354a; --acc-bg: #f3eaf0; --acc-line: #c8a3bc; }
+[data-theme="calligramme"] { --acc: #4a5d7a; --acc-ink: #2c3a4d; --acc-bg: #e9edf3; --acc-line: #a8b6c8; }
+[data-theme="bibliophile"] { --acc: #6b5a3a; --acc-ink: #42371f; --acc-bg: #f3eee2; --acc-line: #c4b896; }
