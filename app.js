@@ -87,6 +87,24 @@
       `<path d="M20 18 C14 15 10 15 8 18 C10 21 14 21 20 18 Z"/><path d="M28 18 C34 15 38 15 40 18 C38 21 34 21 28 18 Z"/>` +
       `<path d="M24 34 C24 38 24 41 24 44"/>`
     ),
+    fan: svgWrap(
+      `<path d="M24 40 L8 18 A19 19 0 0 1 40 18 Z"/>` +
+      `<path d="M24 40 L14 14 M24 40 L24 10 M24 40 L34 14"/>`
+    ),
+    castle: svgWrap(
+      `<path d="M14 42 V20 h4 v-4 h4 v4 h4 v-4 h4 v4 h4 v22 Z"/>` +
+      `<path d="M21 42 V34 a3 3 0 0 1 6 0 V42"/>`
+    ),
+    ghost: svgWrap(
+      `<path d="M15 42 V24 a9 9 0 0 1 18 0 V42 l-4.5 -4 -4.5 4 -4.5 -4 Z"/>` +
+      `<circle cx="20" cy="24" r="1.6"/><circle cx="28" cy="24" r="1.6"/>`
+    ),
+    horn: svgWrap(
+      `<path d="M14 12 a10 14 0 1 0 20 0 a6 9 0 1 1 -12 0 a3 4 0 1 0 6 0"/>`
+    ),
+    sign: svgWrap(
+      `<path d="M24 42 V22 M24 22 c-8 -2 -10 -10 -6 -14 M24 22 c8 -2 10 -10 6 -14 M24 22 v-10"/>`
+    ),
     mask: svgWrap(
       `<path d="M8 14 C14 9 34 9 40 14 C40 26 33 36 24 38 C15 36 8 26 8 14 Z"/>` +
       `<path d="M14 20 C16 18 19 18 21 20 C19 22 16 22 14 20 Z"/><path d="M27 20 C29 18 32 18 34 20 C32 22 29 22 27 20 Z"/>` +
@@ -137,6 +155,17 @@
     ),
     lotus: svgWrap(
       `<path d="M24 10 C28 16 28 24 24 30 C20 24 20 16 24 10 Z M12 20 C18 20 22 24 24 30 C18 30 13 27 12 20 Z M36 20 C30 20 26 24 24 30 C30 30 35 27 36 20 Z M10 38 C16 34 32 34 38 38"/>`
+    ),
+    mask: svgWrap(
+      `<path d="M8 16 C14 12 34 12 40 16 C40 28 33 36 24 36 C15 36 8 28 8 16 Z"/>` +
+      `<ellipse cx="17" cy="22" rx="3" ry="2"/><ellipse cx="31" cy="22" rx="3" ry="2"/>`
+    ),
+    moon: svgWrap(
+      `<path d="M32 8 A17 17 0 1 0 32 40 A13 13 0 1 1 32 8 Z"/>`
+    ),
+    quill: svgWrap(
+      `<path d="M38 10 C26 12 14 24 11 38 L8 40 L10 37 C12 24 24 12 38 10 Z"/>` +
+      `<path d="M11 38 C18 28 28 18 36 12"/>`
     ),
     book: svgWrap(
       `<path d="M24 12 C19 8 12 8 8 10 V38 C12 36 19 36 24 40 C29 36 36 36 40 38 V10 C36 8 29 8 24 12 Z"/>` +
@@ -265,7 +294,15 @@
     peladan: { theme: "rose_croix", motif: MOTIFS.rose },
     louys: { theme: "aphrodite", motif: MOTIFS.shell },
     apollinaire: { theme: "calligramme", motif: MOTIFS.eiffel },
-    uzanne: { theme: "bibliophile", motif: MOTIFS.book }
+    uzanne: { theme: "bibliophile", motif: MOTIFS.book },
+    voltaire: { theme: "ferney", motif: MOTIFS.quill },
+    denon: { theme: "lendemain", motif: MOTIFS.moon },
+    chamfort: { theme: "maximes", motif: MOTIFS.mask },
+    merimee: { theme: "carmen", motif: MOTIFS.fan },
+    lefanu: { theme: "carmilla", motif: MOTIFS.castle },
+    vernon_lee: { theme: "hauntings", motif: MOTIFS.ghost },
+    machen: { theme: "pan", motif: MOTIFS.horn },
+    chambers: { theme: "yellow", motif: MOTIFS.sign }
   };
   const DEFAULT_THEME = { theme: "", motif: MOTIFS.fern };
   const themeOf = (authorId) => AUTHOR_THEMES[authorId] || DEFAULT_THEME;
@@ -511,6 +548,9 @@
   }
 
   const TITLE_YOMI = {
+"phantom_lover": "ゆうれいこいびと", "great_god_pan": "おおいなるかみパン", "king_in_yellow": "きいろごろものおう", "oblat": "しゅうどういんせいかつ", "art_moderne_huysmans": "げんだいげいじゅつ", "innocente": "つみなきもの", "vergini_rocce": "いわのしょじょたち", "sensations_histoire": "さくひんとひとびと／れきしのかんかく", "bas_bleus": "さくひんとひとびと／あおくつしたたち", "historiens_barbey": "さくひんとひとびと／れきしかたち", "sensations_art": "さくひんとひとびと／げいじゅつのかんかく", "romanciers_hier": "さくひんとひとびと／きのうきょうのしょうせつか", "de_histoire_barbey": "さくひんとひとびと／れきしについて", "ce_qui_ne_meurt_pas": "しなないもの", "lettres_amie_barbey": "ゆうじんへのてがみ", "prophetes_passe": "かこのよげんしゃたち", "amour_impossible": "ふかのうなあい／ハンニバルのゆびわ", "poussieres_barbey": "ちり", "vie_comedienne": "じょゆうのしょうがい", "revelateur_globe": "せかいのけいじしゃ／コロンブス",
+"point_lendemain": "あすはない",
+"romans_voltaire": "てつがくてきコントしゅう",
 "crimes_amour": "あいのつみ", "historiettes_sade": "しょうわ・ものがたり・ファブリオしゅう", "correspondance_inedite": "みかんしょかんしゅう", "cahiers_personnels": "こじんてちょう", "textes_politiques_sade": "せいじぶんしょにへん", "marquis_sade_janin": "サドこうしゃく", "liaisons_dangereuses": "きけんなかんけい", "education_femmes": "じょせいきょういくについて", "egarements_coeur": "こころとせいしんのまよい", "nuit_moment": "よるとしゅんかん", "derniere_aventure": "よんじゅうごさいおとこのさいごのぼうけん", "vie_mon_pere": "ちちのしょうがい", "paysan_perverti": "だらくしたのうみん", "jacques_fataliste": "うんめいろんしゃジャックとそのしゅじん", "bijoux_indiscrets": "ふきんしんなほうせきほか", "religieuse_diderot": "しゅうどうじょほか", "curieuse": "こうきしんのおんな", "initiation_sentimentale": "かんじょうのてほどき", "son_altesse_femme": "じょせいでんか",
 "dorci": "ドルシ、あるいはうんめいのきみょうさ", "oxtiern": "オクスティエルン、あるいはほうとうのふこう", "chansons_bilitis": "ビリティスのうた", 
 "odas_seculares": "せいきのしょうが", "problema_feminista": "じょせいもんだい", "crepusculos_jardin": "にわのたそがれ", "poemas_solariegos": "こきょうのし",

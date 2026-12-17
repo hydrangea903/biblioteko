@@ -1328,3 +1328,11 @@ body::before {
 [data-theme="aphrodite"] { --acc: #8a5a6b; --acc-ink: #55354a; --acc-bg: #f3eaf0; --acc-line: #c8a3bc; }
 [data-theme="calligramme"] { --acc: #4a5d7a; --acc-ink: #2c3a4d; --acc-bg: #e9edf3; --acc-line: #a8b6c8; }
 [data-theme="bibliophile"] { --acc: #6b5a3a; --acc-ink: #42371f; --acc-bg: #f3eee2; --acc-line: #c4b896; }
+[data-theme="ferney"] { --acc: #5a6b4a; --acc-ink: #36422c; --acc-bg: #eef0e6; --acc-line: #b0bc9c; }
+[data-theme="lendemain"] { --acc: #7a5a6b; --acc-ink: #4a3540; --acc-bg: #f3eaf0; --acc-line: #c8a3bc; }
+[data-theme="maximes"] { --acc: #6b4a3a; --acc-ink: #42301f; --acc-bg: #f3ece4; --acc-line: #c4a896; }
+[data-theme="carmen"] { --acc: #8a3a2e; --acc-ink: #54241c; --acc-bg: #f3e9e4; --acc-line: #c4a09a; }
+[data-theme="carmilla"] { --acc: #5a3a5e; --acc-ink: #37223a; --acc-bg: #f0eaf2; --acc-line: #b49ac0; }
+[data-theme="hauntings"] { --acc: #6b5a7a; --acc-ink: #42354d; --acc-bg: #f0ebf3; --acc-line: #b8a6c4; }
+[data-theme="pan"] { --acc: #3f5a3a; --acc-ink: #243822; --acc-bg: #e9f0e6; --acc-line: #9db89a; }
+[data-theme="yellow"] { --acc: #9a7b24; --acc-ink: #5f4a12; --acc-bg: #f4eedd; --acc-line: #cbb87e; }
