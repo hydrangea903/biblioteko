@@ -1336,3 +1336,29 @@ body::before {
 [data-theme="hauntings"] { --acc: #6b5a7a; --acc-ink: #42354d; --acc-bg: #f0ebf3; --acc-line: #b8a6c4; }
 [data-theme="pan"] { --acc: #3f5a3a; --acc-ink: #243822; --acc-bg: #e9f0e6; --acc-line: #9db89a; }
 [data-theme="yellow"] { --acc: #9a7b24; --acc-ink: #5f4a12; --acc-bg: #f4eedd; --acc-line: #cbb87e; }
+
+[data-theme="diable"] { --acc: #7a2e35; --acc-ink: #4d1c22; --acc-bg: #f3e8e4; --acc-line: #c39a92; }
+
+[data-theme="manon"] { --acc: #8a5a6b; --acc-ink: #5a3844; --acc-bg: #f4e9ec; --acc-line: #c8a3ae; }
+
+[data-theme="tanzai"] { --acc: #6b5a7a; --acc-ink: #443852; --acc-bg: #eeeaf2; --acc-line: #b3a6c2; }
+
+[data-theme="marianne"] { --acc: #5a7a6e; --acc-ink: #384f46; --acc-bg: #e9f0ec; --acc-line: #a6c0b4; }
+
+[data-theme="desespere"] { --acc: #4a4a52; --acc-ink: #2e2e34; --acc-bg: #ececf0; --acc-line: #a8a8b2; }
+
+[data-theme="oiseaux"] { --acc: #4a6b8a; --acc-ink: #2e4458; --acc-bg: #e8eff4; --acc-line: #a3bccd; }
+
+[data-theme="infante"] { --acc: #7a6b8a; --acc-ink: #4f4458; --acc-bg: #efecf2; --acc-line: #b8aec2; }
+
+[data-theme="flamandes"] { --acc: #6b7a4a; --acc-ink: #444f2e; --acc-bg: #eef0e6; --acc-line: #b0bc9c; }
+
+[data-theme="possede"] { --acc: #7a4a3a; --acc-ink: #4f2e24; --acc-bg: #f2e9e6; --acc-line: #c2a69c; }
+
+[data-theme="dark_angel"] { --acc: #3a3a52; --acc-ink: #242434; --acc-bg: #e9e9f0; --acc-line: #a6a6bc; }
+
+[data-theme="borderland"] { --acc: #4a5a6b; --acc-ink: #2e3a44; --acc-bg: #e9edf0; --acc-line: #a6b2bc; }
+
+[data-theme="dracula"] { --acc: #5a2e35; --acc-ink: #3a1c22; --acc-bg: #f0e6e8; --acc-line: #bc9aa0; }
+
+[data-theme="hyde"] { --acc: #3e4a3a; --acc-ink: #283024; --acc-bg: #e9ece6; --acc-line: #a8b2a2; }

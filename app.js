@@ -160,6 +160,10 @@
       `<path d="M8 16 C14 12 34 12 40 16 C40 28 33 36 24 36 C15 36 8 28 8 16 Z"/>` +
       `<ellipse cx="17" cy="22" rx="3" ry="2"/><ellipse cx="31" cy="22" rx="3" ry="2"/>`
     ),
+    camel: svgWrap(
+      `<path d="M10 38 C12 28 18 24 24 26 C28 20 34 18 38 22 L40 28 C36 30 32 30 30 34 L32 40 M14 40 L16 32"/>` +
+      `<circle cx="36" cy="24" r="1.6"/>`
+    ),
     moon: svgWrap(
       `<path d="M32 8 A17 17 0 1 0 32 40 A13 13 0 1 1 32 8 Z"/>`
     ),
@@ -295,6 +299,18 @@
     louys: { theme: "aphrodite", motif: MOTIFS.shell },
     apollinaire: { theme: "calligramme", motif: MOTIFS.eiffel },
     uzanne: { theme: "bibliophile", motif: MOTIFS.book },
+    marivaux: { theme: "marianne", motif: MOTIFS.letter },
+    bloy: { theme: "desespere", motif: MOTIFS.cross },
+    mendes: { theme: "oiseaux", motif: MOTIFS.swan },
+    samain: { theme: "infante", motif: MOTIFS.rose },
+    verhaeren: { theme: "flamandes", motif: MOTIFS.wheat },
+    lemonnier: { theme: "possede", motif: MOTIFS.flame },
+    lionel_johnson: { theme: "dark_angel", motif: MOTIFS.candle },
+    hodgson: { theme: "borderland", motif: MOTIFS.castle },
+    stoker: { theme: "dracula", motif: MOTIFS.castle },
+    stevenson: { theme: "hyde", motif: MOTIFS.mask },
+    prevost: { theme: "manon", motif: MOTIFS.rose },
+    cazotte: { theme: "diable", motif: MOTIFS.camel },
     voltaire: { theme: "ferney", motif: MOTIFS.quill },
     denon: { theme: "lendemain", motif: MOTIFS.moon },
     chamfort: { theme: "maximes", motif: MOTIFS.mask },
