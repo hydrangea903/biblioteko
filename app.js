@@ -210,7 +210,7 @@
     kantele: svgWrap(
       `<path d="M10 38 C10 20 20 10 38 8 L38 38 Z M16 34 L34 14 M20 36 L36 20 M14 30 L30 12"/>`
     ),
-    rose: svgWrap(
+    rosecross: svgWrap(
       `<path d="M24 8 V40 M12 20 H36"/>` +
       `<circle cx="24" cy="20" r="6"/>` +
       `<path d="M24 14 C27 17 27 23 24 26 C21 23 21 17 24 14 Z"/>`
@@ -311,7 +311,7 @@
     restif: { theme: "lanterne", motif: MOTIFS.lantern },
     diderot: { theme: "encyclopedie", motif: MOTIFS.gear },
     mirabeau: { theme: "tribune", motif: MOTIFS.flame },
-    peladan: { theme: "rose_croix", motif: MOTIFS.rose },
+    peladan: { theme: "rose_croix", motif: MOTIFS.rosecross },
     louys: { theme: "aphrodite", motif: MOTIFS.shell },
     apollinaire: { theme: "calligramme", motif: MOTIFS.eiffel },
     uzanne: { theme: "bibliophile", motif: MOTIFS.book },
