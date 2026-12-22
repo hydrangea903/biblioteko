@@ -1386,3 +1386,34 @@ body::before {
 [data-theme="willows"] { --acc: #3a5a4a; --acc-ink: #24382e; --acc-bg: #e8f0ec; --acc-line: #a2bcac; }
 
 [data-theme="rhadamiste"] { --acc: #6b3a3a; --acc-ink: #442424; --acc-bg: #f0e6e6; --acc-line: #b89c9c; }
+
+[data-theme="aurelia"] { --acc: #4a3a6b; --acc-ink: #2e2444; --acc-bg: #eceaf2; --acc-line: #a89cc2; }
+
+[data-theme="screw"] { --acc: #3a4a5a; --acc-ink: #242e38; --acc-bg: #e8edf0; --acc-line: #a2b0bc; }
+
+[data-theme="baron"] { --acc: #5a4a3a; --acc-ink: #382e24; --acc-bg: #f0ece6; --acc-line: #bcae9c; }
+
+/* ---------- Halftone を少し（2026-12-22） ---------- */
+/* 飾りは縁と見出し周りだけ。本文・リーダーにはかけない */
+.hero::before {
+  content: ""; position: absolute; inset: -10px -20px auto -20px; height: 190px;
+  pointer-events: none; z-index: 0;
+  background-image: radial-gradient(circle, rgba(164,131,47,0.34) 1.15px, transparent 1.3px);
+  background-size: 9px 9px;
+  -webkit-mask-image: linear-gradient(to bottom, rgba(0,0,0,0.85), transparent 88%);
+  mask-image: linear-gradient(to bottom, rgba(0,0,0,0.85), transparent 88%);
+}
+.hero > * { position: relative; z-index: 1; }
+.block-title {
+  background-image: radial-gradient(circle, rgba(70,84,60,0.20) 1px, transparent 1.15px);
+  background-size: 8px 8px;
+  background-position: right center;
+  background-repeat: repeat-x;
+}
+.plate-motif, .author-motif {
+  background-image: radial-gradient(circle, rgba(164,131,47,0.16) 1px, transparent 1.15px);
+  background-size: 7px 7px;
+}
+@media (max-width: 640px) {
+  .hero::before { height: 140px; background-size: 8px 8px; }
+}
