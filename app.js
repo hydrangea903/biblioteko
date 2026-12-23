@@ -282,7 +282,20 @@
     crystal: svgWrap(`<path d="M24 5 L36 20 L24 43 L12 20 Z"/><path d="M12 20 H36 M24 5 L19 20 L24 43 M24 5 L29 20 L24 43"/>`),
     saturn: svgWrap(`<circle cx="24" cy="24" r="9"/><ellipse cx="24" cy="26" rx="19" ry="6" transform="rotate(-16 24 26)"/><circle cx="24" cy="24" r="2.4"/>`),
     dice: svgWrap(`<rect x="11" y="11" width="26" height="26" rx="4"/><circle cx="18" cy="18" r="2.2"/><circle cx="30" cy="18" r="2.2"/><circle cx="24" cy="24" r="2.2"/><circle cx="18" cy="30" r="2.2"/><circle cx="30" cy="30" r="2.2"/>`),
-    door: svgWrap(`<path d="M15 44 V12 a9 9 0 0 1 18 0 V44"/><path d="M20 44 V16 a4 4 0 0 1 8 0 V44"/><circle cx="29" cy="29" r="1.8"/><path d="M9 44 H39"/>`)
+    door: svgWrap(`<path d="M15 44 V12 a9 9 0 0 1 18 0 V44"/><path d="M20 44 V16 a4 4 0 0 1 8 0 V44"/><circle cx="29" cy="29" r="1.8"/><path d="M9 44 H39"/>`),
+    anchor: svgWrap(`<circle cx="24" cy="10" r="4"/><path d="M24 14 V40 M14 20 H34 M8 30 C10 39 17 43 24 43 C31 43 38 39 40 30 M8 30 L6 38 M8 30 L15 34 M40 30 L42 38 M40 30 L33 34"/>`),
+    box: svgWrap(`<rect x="9" y="18" width="30" height="22"/><path d="M9 18 L15 9 H33 L39 18 M15 9 L15 18 M33 9 L33 18 M9 27 H39"/><circle cx="24" cy="27" r="3"/>`),
+    chalice2: svgWrap(`<path d="M14 6 H34 C34 14 30 19 24 19 C18 19 14 14 14 6 Z"/><path d="M24 19 V32 M15 42 H33 M24 32 C20 35 17 38 15 42 M24 32 C28 35 31 38 33 42"/><circle cx="24" cy="12" r="2.4"/>`),
+    olivebranch: svgWrap(`<path d="M14 42 C18 30 26 18 38 8"/><path d="M22 30 C17 29 13 26 12 21 C17 22 21 25 22 30 Z"/><path d="M29 20 C24 19 20 16 19 11 C24 12 28 15 29 20 Z"/><circle cx="27" cy="33" r="3"/><circle cx="34" cy="26" r="3"/>`),
+    shepherd: svgWrap(`<path d="M30 44 V14 a6 6 0 1 1 6 6"/><path d="M14 44 C14 36 20 32 26 34 L34 36 L32 44 Z"/><circle cx="15" cy="35" r="3"/>`),
+    window: svgWrap(`<rect x="13" y="6" width="22" height="34"/><path d="M24 6 V40 M13 23 H35"/><path d="M17 36 L31 10"/>`),
+    crab: svgWrap(`<ellipse cx="24" cy="28" rx="9" ry="6"/><circle cx="20" cy="21" r="1.8"/><circle cx="28" cy="21" r="1.8"/><path d="M15 24 C9 22 6 17 7 11 C12 12 15 16 16 20 M33 24 C39 22 42 17 41 11 C36 12 33 16 32 20 M16 32 L9 38 M32 32 L39 38"/>`),
+    owl: svgWrap(`<path d="M14 12 C14 6 20 8 24 12 C28 8 34 6 34 12 V30 C34 38 29 43 24 43 C19 43 14 38 14 30 Z"/><circle cx="19" cy="20" r="3.4"/><circle cx="29" cy="20" r="3.4"/><path d="M24 25 L22 29 H26 Z"/>`),
+    pattern: svgWrap(`<path d="M10 42 C10 30 20 30 20 20 C20 12 12 12 12 6 M24 42 C24 30 34 30 34 20 C34 12 26 12 26 6 M38 42 V18"/>`),
+    skullflower: svgWrap(`<circle cx="24" cy="17" r="9"/><circle cx="20" cy="16" r="2.2"/><circle cx="28" cy="16" r="2.2"/><path d="M21 25 V30 M27 25 V30 M24 30 V43 M24 37 C19 36 16 33 15 29"/>`),
+    rose2: svgWrap(`<path d="M24 24 C16 24 12 18 14 11 C20 8 27 11 28 17 C29 22 24 24 21 21 C18 18 20 13 24 14"/><path d="M24 24 C23 31 25 37 23 44 M23.5 35 L17 31 M23.8 39 L30 35"/>`),
+    pencil: svgWrap(`<path d="M34 6 L42 14 L20 36 L10 40 L14 30 Z"/><path d="M30 10 L38 18 M14 30 L20 36"/>`),
+    alembic: svgWrap(`<path d="M20 6 H28 M24 6 V14"/><path d="M18 14 H30 L36 34 a4 4 0 0 1 -4 6 H16 a4 4 0 0 1 -4 -6 Z"/><path d="M15 31 H33"/><circle cx="21" cy="36" r="1.6"/><circle cx="27" cy="34" r="1.2"/>`)
 
   };
 
@@ -373,7 +386,20 @@
     lautreamont: { theme: "poesies", motif: MOTIFS.crystal },
     verlaine: { theme: "saturne", motif: MOTIFS.saturn },
     mallarme: { theme: "divagations", motif: MOTIFS.dice },
-    benson: { theme: "tower_room", motif: MOTIFS.door }
+    benson: { theme: "tower_room", motif: MOTIFS.door },
+    corbiere: { theme: "amours_jaunes", motif: MOTIFS.anchor },
+    cros: { theme: "coffret", motif: MOTIFS.box },
+    shiel: { theme: "zaleski", motif: MOTIFS.chalice2 },
+    oliphant: { theme: "beleaguered", motif: MOTIFS.olivebranch },
+    hogg: { theme: "justified", motif: MOTIFS.shepherd },
+    riddell: { theme: "uninhabited", motif: MOTIFS.window },
+    hearn: { theme: "kwaidan", motif: MOTIFS.crab },
+    bierce: { theme: "carcosa", motif: MOTIFS.owl },
+    gilman: { theme: "wallpaper", motif: MOTIFS.pattern },
+    tarchetti: { theme: "fosca", motif: MOTIFS.skullflower },
+    valle_inclan: { theme: "sonata", motif: MOTIFS.rose2 },
+    hamsun: { theme: "sult", motif: MOTIFS.pencil },
+    strindberg: { theme: "inferno", motif: MOTIFS.alembic }
   };
   const DEFAULT_THEME = { theme: "", motif: MOTIFS.fern };
   const themeOf = (authorId) => AUTHOR_THEMES[authorId] || DEFAULT_THEME;
