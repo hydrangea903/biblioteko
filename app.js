@@ -273,6 +273,9 @@
     scroll: svgWrap(`<path d="M14 8 H36 V36 C36 41 30 42 28 38 C26 35 29 32 32 33"/><path d="M14 8 C10 8 9 14 13 15 L36 15"/><path d="M18 22 H32 M18 28 H30"/>`),
     willow: svgWrap(`<path d="M24 44 V24 M24 24 C16 22 12 14 13 6 M24 24 C32 22 36 14 35 6 M24 28 C18 27 14 22 14 16 M24 28 C30 27 34 22 34 16"/>`),
     dagger: svgWrap(`<path d="M38 6 L18 26 M14 22 L26 34 M20 28 L14 40 L10 36 Z M32 10 L38 16"/>`),
+    lobster: svgWrap(`<path d="M24 14 V38 M18 20 C12 16 8 10 9 5 C14 7 18 11 19 16 M30 20 C36 16 40 10 39 5 C34 7 30 11 29 16 M18 28 L12 32 M30 28 L36 32 M20 38 L16 44 M28 38 L32 44"/>`),
+    screw: svgWrap(`<path d="M24 6 V42 M16 12 H32 M16 20 H32 M16 28 H32 M16 36 H32"/>`),
+    shield: svgWrap(`<path d="M24 5 L40 10 V24 C40 34 33 40 24 44 C15 40 8 34 8 24 V10 Z"/><path d="M24 12 V36 M16 20 H32"/>`),
     wing: svgWrap(`<path d="M12 42 C12 24 22 10 40 6 C38 24 28 38 12 42 Z"/><path d="M14 38 C22 28 30 18 38 10 M20 34 C24 26 28 20 34 15"/>`)
 
   };
@@ -346,6 +349,9 @@
     mr_james: { theme: "antiquary", motif: MOTIFS.scroll },
     blackwood: { theme: "willows", motif: MOTIFS.willow },
     crebillon_pere: { theme: "rhadamiste", motif: MOTIFS.dagger },
+    nerval: { theme: "aurelia", motif: MOTIFS.lobster },
+    henry_james: { theme: "screw", motif: MOTIFS.screw },
+    reeve: { theme: "baron", motif: MOTIFS.shield },
     prevost: { theme: "manon", motif: MOTIFS.camellia },
     cazotte: { theme: "diable", motif: MOTIFS.camel },
     voltaire: { theme: "ferney", motif: MOTIFS.quill },
@@ -425,6 +431,7 @@
     readerOverlay: $("#reader-overlay"),
     readerViewport: $("#reader-viewport"),
     readerBook: $("#reader-book"),
+    readerLoading: $("#reader-loading"),
     readerHeaderTitle: $("#reader-header-title"),
     readerHeaderAuthor: $("#reader-header-author"),
     readerBookmarkBtn: $("#reader-bookmark-btn"),
@@ -467,7 +474,10 @@
   const getCountry = (id) => getCountriesData().find((c) => c.id === id) || { name: "その他", en: "OTHER" };
 
   function parseRuby(text) {
-    const escaped = String(text || "")
+    const s = String(text || "");
+    /* 高速パス：大半の行はルビもHTML特殊文字も含まないので、そのまま返す */
+    if (s.indexOf("｜") === -1 && s.indexOf("&") === -1 && s.indexOf("<") === -1 && s.indexOf(">") === -1) return s;
+    const escaped = s
       .replace(/&/g, "&amp;")
       .replace(/</g, "&lt;")
       .replace(/>/g, "&gt;");
@@ -1063,6 +1073,46 @@ polemiques_hier: "きのうのろんそう","une_vie": "おんなのいっしょ
 リーダー
 ============================================================ */
 let chapterAnchors = [];
+let chapterAnchorsStale = true;
+let currentChapters = [];
+let readerBookWidth = 0; /* recalculatePaginationで確定した本文全幅。ページ送りでscrollWidthを読み直さない */
+let readerOpenToken = 0; /* 開き直し・閉じる操作と非同期fetchの競合防止 */
+let readerContentReady = false; /* 本文の位置が確定して見せてよい状態か */
+const READER_CACHE_MAX = 4;
+const readerTextCache = new Map(); /* fileUrl -> Promise<string> */
+const readerParsedCache = new Map(); /* workId__mode -> { bodyHTML, chapters, totalChars } */
+function readerCachePut(map, key, value) {
+if (map.has(key)) map.delete(key);
+map.set(key, value);
+while (map.size > READER_CACHE_MAX) map.delete(map.keys().next().value);
+}
+function fetchReaderText(fileUrl) {
+let promise = readerTextCache.get(fileUrl);
+if (promise) {
+readerCachePut(readerTextCache, fileUrl, promise);
+return promise;
+}
+promise = fetch(fileUrl).then((res) => {
+if (!res.ok) throw new Error(`HTTP ${res.status}`);
+return res.text();
+});
+readerCachePut(readerTextCache, fileUrl, promise);
+promise.catch(() => {
+if (readerTextCache.get(fileUrl) === promise) readerTextCache.delete(fileUrl);
+});
+return promise;
+}
+/* ネタバレ防止のヴェール：ページ位置が確定するまで本文を一切見せない。
+   縦書きはtransform未適用だと左端＝最終ページが見えてしまうため。 */
+function setReaderLoading(loading) {
+els.readerOverlay.classList.toggle("is-loading", loading);
+if (els.readerLoading) els.readerLoading.classList.toggle("hidden", !loading);
+}
+function revealReader(token) {
+requestAnimationFrame(() => {
+if (token === undefined || token === readerOpenToken) setReaderLoading(false);
+});
+}
 const isHorizontalScroll = () => state.readerLayout === "horizontal-scroll";
 const getDefaultLayoutForMode = (mode) => (mode === "orig"? "horizontal-scroll": "vertical-page");
 const getPageWidth = () => Math.max(1, els.readerViewport.clientWidth || window.innerWidth);
@@ -1120,8 +1170,10 @@ if (cover) {
 
 const pageW = getPageWidth();
 const bookW = Math.max(pageW, els.readerBook.scrollWidth);
+readerBookWidth = bookW;
 state.totalPages = Math.max(1, Math.ceil(bookW / pageW));
-rebuildChapterAnchors(pageW);
+/* 見出しアンカーは目次を開くまで計算しない（詩集では見出しが200件近くある） */
+chapterAnchorsStale = true;
 if (state.currentPage > state.totalPages) state.currentPage = state.totalPages;
 applyPageTransform(state.currentPage, false);
 updatePageIndicator();
@@ -1130,7 +1182,7 @@ updatePageIndicator();
 function applyPageTransform(pageNum, animate = true) {
 if (isHorizontalScroll()) return;
 const pageW = getPageWidth();
-const bookW = Math.max(pageW, els.readerBook.scrollWidth);
+const bookW = Math.max(pageW, readerBookWidth || els.readerBook.scrollWidth);
 const maxShift = Math.max(0, bookW - pageW);
 const offset = Math.max(0, maxShift - (pageNum - 1) * pageW);
 if (!animate) els.readerBook.classList.add("no-anim");
@@ -1142,6 +1194,7 @@ requestAnimationFrame(() => els.readerBook.classList.remove("no-anim"));
 }
 
 function goToPage(pageNum, animate = true) {
+if (!readerContentReady) return;
 if (isHorizontalScroll()) {
 const step = Math.max(160, Math.round(els.readerViewport.clientHeight * 0.75));
 const direction = pageNum > state.currentPage? 1: -1;
@@ -1184,6 +1237,7 @@ const distFromStart = Math.max(0, bookRect.right - hRect.right);
 const page = Math.min(state.totalPages, Math.max(1, Math.floor(distFromStart / pw) + 1));
 return { id: h.id, page};
 });
+chapterAnchorsStale = false;
 }
 
 function toggleReaderLayout() {
@@ -1192,7 +1246,13 @@ applyReaderLayoutClass();
 els.readerViewport.scrollTop = 0;
 state.currentPage = 1;
 if (!isHorizontalScroll()) {
-requestAnimationFrame(() => requestAnimationFrame(recalculatePagination));
+/* transformが確定するまでヴェールで隠し、同じタスク内で位置決めする。
+   rAF待ちの間に最終ページが描画されるのを防ぐ。 */
+setReaderLoading(true);
+if (readerContentReady) {
+recalculatePagination();
+revealReader();
+}
 } else {
 els.readerBook.style.transform = "none";
 /* 縦書き用に合わせた実寸指定を外し、横書きのCSSに戻す */
@@ -1201,7 +1261,10 @@ els.readerBook.style.paddingRight = "";
 els.readerBook.style.paddingLeft = "";
 const coverEl = els.readerBook.querySelector(".reader-cover");
 if (coverEl) coverEl.style.width = "";
-syncScrollProgressIndicator();
+if (readerContentReady) {
+setReaderLoading(false);
+requestAnimationFrame(syncScrollProgressIndicator);
+}
 }
 }
 
@@ -1212,8 +1275,12 @@ document.body.classList.add(`font-size-${size}`);
 document.querySelectorAll(".size-btn").forEach((b) =>
 b.classList.toggle("active", b.dataset.size === size));
 try { localStorage.setItem(STORAGE_KEYS.FONT_SIZE, size);} catch (e) {}
-if (state.activeWorkId &&!isHorizontalScroll()) {
-requestAnimationFrame(recalculatePagination);
+if (state.activeWorkId && readerContentReady && !isHorizontalScroll()) {
+/* 文字サイズ変更で旧transformのまま描画されると別ページが見えるため、
+   ヴェールの下で同じタスク内に再計算する */
+setReaderLoading(true);
+recalculatePagination();
+revealReader();
 }
 }
 
@@ -1222,6 +1289,8 @@ const work = getWorksData().find((w) => w.id === workId);
 if (!work) return;
 const chosenMode = work.modes && work.modes[mode]? mode: getFirstAvailableMode(work);
 const fileUrl = work.modes && work.modes[chosenMode];
+const token = ++readerOpenToken;
+readerContentReady = false;
 
 state.activeWorkId = work.id;
 state.activeMode = chosenMode;
@@ -1245,76 +1314,125 @@ if (els.folioTitle) els.folioTitle.textContent = stripRuby(work.title);
 state.totalChars = 0;
 els.readerHeaderAuthor.textContent = `${author.name} · ${work.originalTitle}`;
 updateBookmarkButton();
+closeTOC();
+closeMemoDrawer();
+currentChapters = [];
+chapterAnchors = [];
+chapterAnchorsStale = true;
 
+/* ヴェールを先にかけてから開く。本文は位置が確定するまで一切見せない */
+setReaderLoading(true);
 els.readerOverlay.classList.remove("hidden");
 document.body.style.overflow = "hidden";
 setBarsVisible(true);
 els.readerViewport.scrollTop = 0;
 els.readerBook.classList.add("no-anim");
 els.readerBook.style.transform = isHorizontalScroll()? "none": "translateX(0px)";
-els.readerBook.innerHTML = `<p class="reader-paragraph">本文を読み込んでいます…</p>`;
+els.readerBook.innerHTML = "";
+/* ヴェールを1フレーム描画させてから重い処理に入る（キャッシュ命中時も固まって見えないように） */
+await new Promise((resolve) => requestAnimationFrame(resolve));
+if (token !== readerOpenToken) return;
 
-let rawText = "";
-if (fileUrl) {
-try {
-const res = await fetch(fileUrl);
-if (!res.ok) throw new Error(`HTTP ${res.status}`);
-rawText = await res.text();
-} catch (err) {
-els.readerBook.innerHTML = `<p class="reader-paragraph">テキストファイル（${fileUrl}）を読み込めませんでした。</p>`;
-renderTOC([]);
-return;
-}
-} else {
+const cacheKey = getProgressKey(work.id, chosenMode);
+let parsed = readerParsedCache.get(cacheKey);
+if (parsed) readerCachePut(readerParsedCache, cacheKey, parsed);
+
+if (!parsed) {
+if (!fileUrl) {
 els.readerBook.innerHTML = `<p class="reader-paragraph">このモードの本文はまだ登録されていません。</p>`;
-renderTOC([]);
+readerContentReady = true;
+revealReader(token);
 return;
 }
+let rawText = "";
+try {
+rawText = await fetchReaderText(fileUrl);
+} catch (err) {
+if (token !== readerOpenToken) return;
+els.readerBook.innerHTML = `<p class="reader-paragraph">テキストファイル（${fileUrl}）を読み込めませんでした。</p>`;
+readerContentReady = true;
+revealReader(token);
+return;
+}
+if (token !== readerOpenToken) return;
 
-state.totalChars = rawText.replace(/\s/g, "").length;
-const lines = rawText.split(/\r?\n+/).map((l) => l.trim()).filter(Boolean);
 const chapters = [];
-let bodyHTML = `
+const parts = [`
 <section class="reader-cover">
 <div class="cover-label">Specimen ${workNo(work)} — ${country.en}</div>
 <div class="cover-motif">${t.motif}</div>
 <div class="cover-country-author">${country.name}　${author.name}（${modeLabel}）</div>
 <h1 class="cover-title">${parseRuby(work.title)}</h1>
 <div class="cover-orig">${escapeAttr(work.originalTitle)}</div>
-</section>`;
-
-lines.forEach((line, idx) => {
+</section>`];
+let totalChars = 0;
+const rawLines = rawText.split("\n");
+for (let idx = 0; idx < rawLines.length; idx++) {
+const line = rawLines[idx].trim();
+if (!line) continue;
+for (let i = 0; i < line.length; i++) {
+const code = line.charCodeAt(i);
+if (code > 32 && code !== 0x3000 && code !== 0x00a0) totalChars++;
+}
 if (line.startsWith("## ")) {
 const headingText = line.replace(/^##\s+/, "");
 const chId = `ch-${idx}`;
 chapters.push({ id: chId, title: stripRuby(headingText)});
-bodyHTML += `<h2 id="${chId}" class="reader-chapter-heading">${parseRuby(headingText)}</h2>`;
+parts.push(`<h2 id="${chId}" class="reader-chapter-heading">${parseRuby(headingText)}</h2>`);
 } else {
-bodyHTML += `<p class="reader-paragraph">${parseRuby(line)}</p>`;
+parts.push(`<p class="reader-paragraph">${parseRuby(line)}</p>`);
 }
-});
+}
+parsed = { bodyHTML: parts.join(""), chapters, totalChars };
+readerCachePut(readerParsedCache, cacheKey, parsed);
+}
 
-els.readerBook.innerHTML = bodyHTML;
-renderTOC(chapters);
+state.totalChars = parsed.totalChars;
+currentChapters = parsed.chapters;
+/* ここから位置確定までは同一タスク内で行い、途中で描画させない。
+   目次リストの構築も開くまで遅らせる（見出しが200件近くある本があるため） */
+els.readerBook.innerHTML = parsed.bodyHTML;
+chapterAnchors = [];
+chapterAnchorsStale = true;
 
 if (isHorizontalScroll()) {
 state.currentPage = 1;
 state.totalPages = 1;
-syncScrollProgressIndicator();
+els.readerViewport.scrollTop = 0;
+readerContentReady = true;
 saveProgress(1, 1);
+revealReader(token);
+/* scrollHeight読み取りによる全レイアウトを初回描画の後ろへ回す */
+requestAnimationFrame(() => {
+if (token === readerOpenToken && isHorizontalScroll()) syncScrollProgressIndicator();
+});
 return;
 }
 
 const saved = state.progress[getProgressKey(work.id, chosenMode)];
 state.currentPage = saved && saved.page? Math.max(1, saved.page): 1;
-requestAnimationFrame(() => requestAnimationFrame(() => {
 recalculatePagination();
+readerContentReady = true;
 saveProgress(state.currentPage, state.totalPages);
-}));
+revealReader(token);
+/* Webフォント到着で字幅が変わるとページ境界がずれるため、読み込み中だった場合だけ
+   ヴェールの下で再計算する（既に読み込み済みなら何もしない） */
+if (document.fonts && document.fonts.status === "loading") {
+document.fonts.ready.then(() => {
+if (token === readerOpenToken && readerContentReady && !isHorizontalScroll()) {
+setReaderLoading(true);
+recalculatePagination();
+revealReader(token);
+}
+});
+}
 }
 
 function closeReader() {
-if (state.activeWorkId) saveProgress(state.currentPage, state.totalPages);
+if (state.activeWorkId && readerContentReady) saveProgress(state.currentPage, state.totalPages);
+readerOpenToken++;
+readerContentReady = false;
+setReaderLoading(false);
 state.activeWorkId = null;
 try { history.replaceState(null, "", location.pathname + location.search); } catch (e) {}
 closeTOC();
@@ -1343,20 +1461,19 @@ if (!chapters.length) {
 els.tocList.innerHTML = `<li class="toc-item">目次はありません</li>`;
 return;
 }
+const pageById = new Map(chapterAnchors.map((a) => [a.id, a.page]));
 els.tocList.innerHTML = chapters.map((ch) => {
-const anchor = chapterAnchors.find((a) => a.id === ch.id);
-const page = anchor? `<span class="toc-page">${anchor.page}頁</span>`: "";
-return `<li><button type="button" class="toc-item" data-chapter="${ch.id}"><span>${ch.title}</span>${page}</button></li>`;
+const pageNum = pageById.get(ch.id);
+const page = pageNum? `<span class="toc-page">${pageNum}頁</span>`: "";
+return `<li><button type="button" class="toc-item" data-chapter="${ch.id}"><span>${parseRuby(ch.title)}</span>${page}</button></li>`;
 }).join("");
 }
 function refreshTOC() {
-const chapters = Array.from(els.readerBook.querySelectorAll(".reader-chapter-heading"))
-.map((h) => ({ id: h.id, title: h.textContent}));
-renderTOC(chapters);
+renderTOC(currentChapters);
 }
 function openTOC() {
 closeMemoDrawer();
-if (!isHorizontalScroll()) rebuildChapterAnchors();
+if (!isHorizontalScroll() && chapterAnchorsStale) rebuildChapterAnchors();
 refreshTOC();
 els.tocDrawer.classList.remove("hidden");
 els.tocBackdrop.classList.remove("hidden");
@@ -1372,6 +1489,7 @@ const el = document.getElementById(id);
 if (el) el.scrollIntoView({ behavior: "smooth", block: "start"});
 return;
 }
+if (chapterAnchorsStale) rebuildChapterAnchors();
 const anchor = chapterAnchors.find((a) => a.id === id);
 if (anchor) goToPage(anchor.page, true);
 }
@@ -1566,9 +1684,19 @@ setBarsVisible(!state.barsVisible);
 
 let resizeTimer = null;
 window.addEventListener("resize", () => {
-if (!state.activeWorkId || isHorizontalScroll()) return;
+if (!state.activeWorkId || !readerContentReady || isHorizontalScroll()) return;
+/* 旧transformのまま新しい幅で描画されると別ページが見えるため、
+   再計算が終わるまでヴェールで隠す */
+setReaderLoading(true);
 clearTimeout(resizeTimer);
-resizeTimer = setTimeout(recalculatePagination, 180);
+resizeTimer = setTimeout(() => {
+if (!state.activeWorkId || !readerContentReady || isHorizontalScroll()) {
+setReaderLoading(false);
+return;
+}
+recalculatePagination();
+revealReader();
+}, 180);
 });
 
 /* コマンドパレット */

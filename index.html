@@ -258,6 +258,11 @@
         <article id="reader-book" class="reader-book"></article>
       </div>
 
+      <!-- ページ位置が確定するまで本文を隠すヴェール（最終ページのネタバレ防止） -->
+      <div id="reader-loading" class="reader-loading hidden" aria-live="polite">
+        <span class="reader-loading-label">本文を読み込んでいます…</span>
+      </div>
+
       <div id="reader-folio-title" class="reader-folio reader-folio-title" aria-hidden="true"></div>
       <div id="reader-folio-page" class="reader-folio reader-folio-page" aria-hidden="true"></div>
 

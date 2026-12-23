@@ -796,6 +796,26 @@ a { color: var(--green); }
 }
 
 .reader-viewport { position: relative; width: 100%; height: 100dvh; z-index: 51; }
+/* 読み込みヴェール：位置確定まで本文を見せない（バーより下、タップ層より上） */
+.reader-loading {
+  position: absolute;
+  inset: 0;
+  z-index: 56;
+  display: grid;
+  place-items: center;
+  background: var(--paper);
+  color: var(--ink-soft);
+}
+.reader-loading-label {
+  font-size: 0.92rem;
+  letter-spacing: 0.14em;
+  border: 1px solid var(--acc-line);
+  box-shadow: inset 0 0 0 4px var(--paper), inset 0 0 0 5px var(--acc-line);
+  background: var(--acc-bg);
+  padding: 22px 30px;
+}
+.reader-overlay.is-loading .reader-book { visibility: hidden; }
+.reader-overlay.is-loading .reader-folio { opacity: 0; }
 .reader-tap-layer {
   position: absolute;
   inset: 0;
@@ -820,7 +840,8 @@ a { color: var(--green); }
   letter-spacing: 0.05em;
   line-break: strict;
   color: var(--ink);
-  will-change: transform;
+  /* will-changeは付けない：本文全幅（数万〜数十万px）の巨大レイヤーを
+     常駐させると、とくにスマホでメモリと描画が重くなるため */
   transition: transform 0.26s cubic-bezier(0.22, 1, 0.36, 1);
 }
 .reader-overlay.layout-vertical-page .reader-book.no-anim { transition: none; }
@@ -913,7 +934,12 @@ a { color: var(--green); }
 }
 .reader-overlay.layout-horizontal-scroll .cover-country-author { margin: 0; }
 .reader-overlay.layout-horizontal-scroll .cover-title { margin: 0; font-size: 1.7em; }
-.reader-overlay.layout-horizontal-scroll .reader-paragraph { margin: 0 0 1.4em; }
+.reader-overlay.layout-horizontal-scroll .reader-paragraph {
+  margin: 0 0 1.4em;
+  /* 画面外の段落のレイアウト・描画を遅らせ、長い本の初回表示を軽くする */
+  content-visibility: auto;
+  contain-intrinsic-size: auto 8em;
+}
 .reader-overlay.layout-horizontal-scroll .reader-chapter-heading {
   font-size: 1.3em;
   font-weight: 700;
