@@ -1443,3 +1443,10 @@ body::before {
 @media (max-width: 640px) {
   .hero::before { height: 140px; background-size: 8px 8px; }
 }
+
+[data-theme="smarra"] { --acc: #3a3f6b; --acc-ink: #25294a; --acc-bg: #e8e9f2; --acc-line: #a8abc6; }
+[data-theme="gaspard"] { --acc: #4a3a2e; --acc-ink: #32261e; --acc-bg: #efe9e2; --acc-line: #c2b2a2; }
+[data-theme="poesies"] { --acc: #2e4a5a; --acc-ink: #1e3442; --acc-bg: #e6eef2; --acc-line: #a2bcc9; }
+[data-theme="saturne"] { --acc: #6b5a3a; --acc-ink: #4a3d26; --acc-bg: #f2ecdc; --acc-line: #cbb98a; }
+[data-theme="divagations"] { --acc: #5a4a6b; --acc-ink: #3d324a; --acc-bg: #eeeaf2; --acc-line: #b8aec9; }
+[data-theme="tower_room"] { --acc: #3f4a3a; --acc-ink: #2a3328; --acc-bg: #e9ede6; --acc-line: #aeb8a6; }

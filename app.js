@@ -276,7 +276,13 @@
     lobster: svgWrap(`<path d="M24 14 V38 M18 20 C12 16 8 10 9 5 C14 7 18 11 19 16 M30 20 C36 16 40 10 39 5 C34 7 30 11 29 16 M18 28 L12 32 M30 28 L36 32 M20 38 L16 44 M28 38 L32 44"/>`),
     screw: svgWrap(`<path d="M24 6 V42 M16 12 H32 M16 20 H32 M16 28 H32 M16 36 H32"/>`),
     shield: svgWrap(`<path d="M24 5 L40 10 V24 C40 34 33 40 24 44 C15 40 8 34 8 24 V10 Z"/><path d="M24 12 V36 M16 20 H32"/>`),
-    wing: svgWrap(`<path d="M12 42 C12 24 22 10 40 6 C38 24 28 38 12 42 Z"/><path d="M14 38 C22 28 30 18 38 10 M20 34 C24 26 28 20 34 15"/>`)
+    wing: svgWrap(`<path d="M12 42 C12 24 22 10 40 6 C38 24 28 38 12 42 Z"/><path d="M14 38 C22 28 30 18 38 10 M20 34 C24 26 28 20 34 15"/>`),
+    cloud: svgWrap(`<path d="M14 36 a8 8 0 0 1 1-15 a11 11 0 0 1 21 3 a7 7 0 0 1 -2 12 Z"/><path d="M18 42 h14"/>`),
+    gargoyle: svgWrap(`<path d="M14 10 L20 16 M34 10 L28 16"/><circle cx="24" cy="24" r="10"/><circle cx="20" cy="22" r="1.6"/><circle cx="28" cy="22" r="1.6"/><path d="M19 30 C22 33 26 33 29 30 M12 42 C16 36 32 36 36 42"/>`),
+    crystal: svgWrap(`<path d="M24 5 L36 20 L24 43 L12 20 Z"/><path d="M12 20 H36 M24 5 L19 20 L24 43 M24 5 L29 20 L24 43"/>`),
+    saturn: svgWrap(`<circle cx="24" cy="24" r="9"/><ellipse cx="24" cy="26" rx="19" ry="6" transform="rotate(-16 24 26)"/><circle cx="24" cy="24" r="2.4"/>`),
+    dice: svgWrap(`<rect x="11" y="11" width="26" height="26" rx="4"/><circle cx="18" cy="18" r="2.2"/><circle cx="30" cy="18" r="2.2"/><circle cx="24" cy="24" r="2.2"/><circle cx="18" cy="30" r="2.2"/><circle cx="30" cy="30" r="2.2"/>`),
+    door: svgWrap(`<path d="M15 44 V12 a9 9 0 0 1 18 0 V44"/><path d="M20 44 V16 a4 4 0 0 1 8 0 V44"/><circle cx="29" cy="29" r="1.8"/><path d="M9 44 H39"/>`)
 
   };
 
@@ -361,7 +367,13 @@
     lefanu: { theme: "carmilla", motif: MOTIFS.castle },
     vernon_lee: { theme: "hauntings", motif: MOTIFS.ghost },
     machen: { theme: "pan", motif: MOTIFS.horn },
-    chambers: { theme: "yellow", motif: MOTIFS.sign }
+    chambers: { theme: "yellow", motif: MOTIFS.sign },
+    nodier: { theme: "smarra", motif: MOTIFS.cloud },
+    bertrand: { theme: "gaspard", motif: MOTIFS.gargoyle },
+    lautreamont: { theme: "poesies", motif: MOTIFS.crystal },
+    verlaine: { theme: "saturne", motif: MOTIFS.saturn },
+    mallarme: { theme: "divagations", motif: MOTIFS.dice },
+    benson: { theme: "tower_room", motif: MOTIFS.door }
   };
   const DEFAULT_THEME = { theme: "", motif: MOTIFS.fern };
   const themeOf = (authorId) => AUTHOR_THEMES[authorId] || DEFAULT_THEME;
