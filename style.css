@@ -1463,3 +1463,21 @@ body::before {
 [data-theme="sonata"] { --acc: #7a3a2e; --acc-ink: #2e2a24; --acc-bg: #f0ece2; --acc-line: #b8b0a0; }
 [data-theme="sult"] { --acc: #3a5a6b; --acc-ink: #2e2a24; --acc-bg: #f0ece2; --acc-line: #b8b0a0; }
 [data-theme="inferno"] { --acc: #6b2e2e; --acc-ink: #2e2a24; --acc-bg: #f0ece2; --acc-line: #b8b0a0; }
+[data-theme="secret_rose"] { --acc: #6b3a4a; --acc-ink: #2e2a24; --acc-bg: #f0ece2; --acc-line: #b8b0a0; }
+[data-theme="gustl"] { --acc: #4a3a5a; --acc-ink: #2e2a24; --acc-bg: #f0ece2; --acc-line: #b8b0a0; }
+[data-theme="red_laugh"] { --acc: #7a2e2e; --acc-ink: #2e2a24; --acc-bg: #f0ece2; --acc-line: #b8b0a0; }
+[data-theme="doktor_glas"] { --acc: #3a5a5a; --acc-ink: #2e2a24; --acc-bg: #f0ece2; --acc-line: #b8b0a0; }
+[data-theme="mattia"] { --acc: #5a4a2e; --acc-ink: #2e2a24; --acc-bg: #f0ece2; --acc-line: #b8b0a0; }
+[data-theme="niebla"] { --acc: #4a5568; --acc-ink: #2e2a24; --acc-bg: #f0ece2; --acc-line: #b8b0a0; }
+[data-theme="eve"] { --acc: #5a6b3a; --acc-ink: #2e2a24; --acc-bg: #f0ece2; --acc-line: #b8b0a0; }
+[data-theme="bekentenis"] { --acc: #3a3a4a; --acc-ink: #2e2a24; --acc-bg: #f0ece2; --acc-line: #b8b0a0; }
+[data-theme="kantilena"] { --acc: #6b4a2e; --acc-ink: #2e2a24; --acc-bg: #f0ece2; --acc-line: #b8b0a0; }
+
+[data-theme="confessions"] { --acc: #5a4a6b; --acc-ink: #2e2a24; --acc-bg: #f0ece2; --acc-line: #b8b0a0; }
+[data-theme="manse"] { --acc: #4a5a3a; --acc-ink: #2e2a24; --acc-bg: #f0ece2; --acc-line: #b8b0a0; }
+[data-theme="fonissa"] { --acc: #3a4a5a; --acc-ink: #2e2a24; --acc-bg: #f0ece2; --acc-line: #b8b0a0; }
+[data-theme="dionis"] { --acc: #4a3a6b; --acc-ink: #2e2a24; --acc-bg: #f0ece2; --acc-line: #b8b0a0; }
+[data-theme="mensagem"] { --acc: #6b5a2e; --acc-ink: #2e2a24; --acc-bg: #f0ece2; --acc-line: #b8b0a0; }
+[data-theme="ulloa"] { --acc: #5a3a2e; --acc-ink: #2e2a24; --acc-bg: #f0ece2; --acc-line: #b8b0a0; }
+[data-theme="basilio"] { --acc: #3a5a4a; --acc-ink: #2e2a24; --acc-bg: #f0ece2; --acc-line: #b8b0a0; }
+[data-theme="irre"] { --acc: #7a3a1e; --acc-ink: #2e2a24; --acc-bg: #f0ece2; --acc-line: #b8b0a0; }

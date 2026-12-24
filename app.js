@@ -295,7 +295,24 @@
     skullflower: svgWrap(`<circle cx="24" cy="17" r="9"/><circle cx="20" cy="16" r="2.2"/><circle cx="28" cy="16" r="2.2"/><path d="M21 25 V30 M27 25 V30 M24 30 V43 M24 37 C19 36 16 33 15 29"/>`),
     rose2: svgWrap(`<path d="M24 24 C16 24 12 18 14 11 C20 8 27 11 28 17 C29 22 24 24 21 21 C18 18 20 13 24 14"/><path d="M24 24 C23 31 25 37 23 44 M23.5 35 L17 31 M23.8 39 L30 35"/>`),
     pencil: svgWrap(`<path d="M34 6 L42 14 L20 36 L10 40 L14 30 Z"/><path d="M30 10 L38 18 M14 30 L20 36"/>`),
-    alembic: svgWrap(`<path d="M20 6 H28 M24 6 V14"/><path d="M18 14 H30 L36 34 a4 4 0 0 1 -4 6 H16 a4 4 0 0 1 -4 -6 Z"/><path d="M15 31 H33"/><circle cx="21" cy="36" r="1.6"/><circle cx="27" cy="34" r="1.2"/>`)
+    alembic: svgWrap(`<path d="M20 6 H28 M24 6 V14"/><path d="M18 14 H30 L36 34 a4 4 0 0 1 -4 6 H16 a4 4 0 0 1 -4 -6 Z"/><path d="M15 31 H33"/><circle cx="21" cy="36" r="1.6"/><circle cx="27" cy="34" r="1.2"/>`),
+    secretrose: svgWrap(`<path d="M24 22 C17 22 13 16 15 9 C21 6 28 9 29 15 C30 20 25 22 22 19 C19 16 21 11 25 12"/><path d="M24 22 C23 29 25 36 23 44 M23.5 34 L16 30 M23.8 38 L31 34 M15 9 L12 5 M29 15 L34 12"/>`),
+    sabre: svgWrap(`<path d="M12 40 C22 30 32 18 38 6 C39 16 32 30 18 40 Z"/><path d="M10 34 L16 40 M8 42 L14 36"/><circle cx="9" cy="43" r="2"/>`),
+    laughsun: svgWrap(`<circle cx="24" cy="24" r="10"/><path d="M24 4 V9 M24 39 V44 M4 24 H9 M39 24 H44 M10 10 L14 14 M34 34 L38 38 M38 10 L34 14 M14 34 L10 38"/><path d="M17 27 C20 31 28 31 31 27"/><circle cx="20" cy="21" r="1.4"/><circle cx="28" cy="21" r="1.4"/>`),
+    medicinebottle: svgWrap(`<path d="M20 6 H28 M21 6 V13 L17 18 V40 a3 3 0 0 0 3 3 H28 a3 3 0 0 0 3-3 V18 L27 13 V6"/><path d="M17 27 H31 M24 22 V32 M19 27 H29"/>`),
+    puppet: svgWrap(`<circle cx="24" cy="14" r="6"/><path d="M24 20 V32 M14 25 L34 25 M24 32 L17 43 M24 32 L31 43"/><path d="M8 6 L14 25 M40 6 L34 25 M24 3 V8"/>`),
+    mist: svgWrap(`<path d="M10 16 C16 12 22 20 28 16 C33 13 37 15 40 17 M8 25 C14 21 20 29 26 25 C31 22 35 24 38 26 M12 34 C18 30 24 38 30 34 C34 31 37 33 40 35"/><circle cx="24" cy="8" r="3"/>`),
+    apple: svgWrap(`<path d="M24 16 C20 11 11 12 10 21 C9 31 17 42 24 40 C31 42 39 31 38 21 C37 12 28 11 24 16 Z"/><path d="M24 16 C24 11 26 7 30 5 M26 10 C30 6 35 6 37 8 C35 12 30 13 26 10 Z"/>`),
+    waxseal: svgWrap(`<rect x="9" y="13" width="30" height="22"/><path d="M9 14 L24 26 L39 14"/><circle cx="24" cy="33" r="5"/><path d="M24 30 V36 M21 33 H27"/>`),
+    violin: svgWrap(`<path d="M18 28 C11 30 10 40 16 43 C21 45 27 42 27 36 C27 31 22 29 20 25 L34 8"/><path d="M30 6 L38 12 M34 8 L27 36 M15 34 C17 36 17 38 15 40 M24 33 C26 35 26 37 24 39"/>`),
+    palette: svgWrap(`<circle cx="24" cy="24" r="16"/><circle cx="18" cy="18" r="2.5"/><circle cx="28" cy="16" r="2.5"/><circle cx="32" cy="26" r="2.5"/><path d="M14 34 C20 30 24 36 30 34"/>`),
+    moss: svgWrap(`<path d="M8 38 C8 28 16 24 24 24 C32 24 40 28 40 38 Z"/><path d="M14 38 V30 M24 38 V26 M34 38 V30"/><circle cx="14" cy="27" r="2"/><circle cx="24" cy="23" r="2"/><circle cx="34" cy="27" r="2"/>`),
+    well: svgWrap(`<path d="M12 20 H36 M14 20 V40 H34 V20 M10 20 L24 8 L38 20 M24 12 V28"/><circle cx="24" cy="32" r="4"/>`),
+    moonflower: svgWrap(`<circle cx="32" cy="14" r="7"/><path d="M36 9 a7 7 0 1 0 3 10 a8 8 0 0 1-3-10 Z"/><path d="M18 42 V28 M18 34 C12 34 10 28 10 24 C16 24 18 28 18 34 M18 30 C24 30 26 25 26 21 C20 21 18 25 18 30"/>`),
+    shieldcross: svgWrap(`<path d="M24 5 L38 10 V24 C38 34 32 40 24 44 C16 40 10 34 10 24 V10 Z"/><path d="M24 14 V34 M16 22 H32"/>`),
+    manor: svgWrap(`<path d="M10 42 V22 L24 10 L38 22 V42 Z"/><path d="M18 42 V30 H30 V42 M24 10 V5 M20 5 H28"/><circle cx="24" cy="24" r="3"/>`),
+    cuco: svgWrap(`<circle cx="24" cy="28" r="13"/><path d="M24 28 L24 19 M24 28 L31 31 M14 18 L24 8 L34 18 M18 12 H30"/>`),
+    sunface: svgWrap(`<circle cx="24" cy="24" r="11"/><path d="M24 4 V9 M24 39 V44 M4 24 H9 M39 24 H44 M10 10 L14 14 M34 34 L38 38 M38 10 L34 14 M14 34 L10 38"/><path d="M18 27 C21 24 27 24 30 27"/><circle cx="20" cy="21" r="1.4"/><circle cx="28" cy="21" r="1.4"/>`)
 
   };
 
@@ -399,7 +416,24 @@
     tarchetti: { theme: "fosca", motif: MOTIFS.skullflower },
     valle_inclan: { theme: "sonata", motif: MOTIFS.rose2 },
     hamsun: { theme: "sult", motif: MOTIFS.pencil },
-    strindberg: { theme: "inferno", motif: MOTIFS.alembic }
+    strindberg: { theme: "inferno", motif: MOTIFS.alembic },
+    yeats: { theme: "secret_rose", motif: MOTIFS.secretrose },
+    schnitzler: { theme: "gustl", motif: MOTIFS.sabre },
+    andreyev: { theme: "red_laugh", motif: MOTIFS.laughsun },
+    soderberg: { theme: "doktor_glas", motif: MOTIFS.medicinebottle },
+    pirandello: { theme: "mattia", motif: MOTIFS.puppet },
+    unamuno: { theme: "niebla", motif: MOTIFS.mist },
+    lerberghe: { theme: "eve", motif: MOTIFS.apple },
+    emants: { theme: "bekentenis", motif: MOTIFS.waxseal },
+    hlavacek: { theme: "kantilena", motif: MOTIFS.violin },
+    george_moore: { theme: "confessions", motif: MOTIFS.palette },
+    hawthorne: { theme: "manse", motif: MOTIFS.moss },
+    papadiamantis: { theme: "fonissa", motif: MOTIFS.well },
+    eminescu: { theme: "dionis", motif: MOTIFS.moonflower },
+    pessoa: { theme: "mensagem", motif: MOTIFS.shieldcross },
+    pardo_bazan: { theme: "ulloa", motif: MOTIFS.manor },
+    eca_queiros: { theme: "basilio", motif: MOTIFS.cuco },
+    heym: { theme: "irre", motif: MOTIFS.sunface }
   };
   const DEFAULT_THEME = { theme: "", motif: MOTIFS.fern };
   const themeOf = (authorId) => AUTHOR_THEMES[authorId] || DEFAULT_THEME;
@@ -620,7 +654,7 @@
   }
 
   /* ---------- 描画 ---------- */
-  const MOVEMENTS = ["ロマン主義","ゴシック","写実主義","自然主義","高踏派","象徴主義","デカダンス","耽美主義","モダニズム","モダニスモ","リベルタン文学"];
+  const MOVEMENTS = ["ロマン主義","ゴシック","写実主義","自然主義","高踏派","象徴主義","デカダンス","耽美主義","モダニズム","モダニスモ","リベルタン文学","表現主義"];
   const CONTENT_TAGS = ["愛","死","夢","狂気","宗教","罪","運命","復讐","喪失","孤独","欲望","美","芸術","青春","老い","家族","女性","芸術家","子供","貴族","農民","聖職者","犯罪者","旅人","都市","田舎","海","森","城・館","異国","古代","中世","歴史","幻想","怪奇","恐怖","神秘","風刺","ユーモア","残酷","官能","病","戦争","革命","推理","童話・伝説","神話"];
   function chipRow(el, items, isActive, onClick) {
     if (!el) return;
