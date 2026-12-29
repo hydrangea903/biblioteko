@@ -312,7 +312,25 @@
     shieldcross: svgWrap(`<path d="M24 5 L38 10 V24 C38 34 32 40 24 44 C16 40 10 34 10 24 V10 Z"/><path d="M24 14 V34 M16 22 H32"/>`),
     manor: svgWrap(`<path d="M10 42 V22 L24 10 L38 22 V42 Z"/><path d="M18 42 V30 H30 V42 M24 10 V5 M20 5 H28"/><circle cx="24" cy="24" r="3"/>`),
     cuco: svgWrap(`<circle cx="24" cy="28" r="13"/><path d="M24 28 L24 19 M24 28 L31 31 M14 18 L24 8 L34 18 M18 12 H30"/>`),
-    sunface: svgWrap(`<circle cx="24" cy="24" r="11"/><path d="M24 4 V9 M24 39 V44 M4 24 H9 M39 24 H44 M10 10 L14 14 M34 34 L38 38 M38 10 L34 14 M14 34 L10 38"/><path d="M18 27 C21 24 27 24 30 27"/><circle cx="20" cy="21" r="1.4"/><circle cx="28" cy="21" r="1.4"/>`)
+    sunface: svgWrap(`<circle cx="24" cy="24" r="11"/><path d="M24 4 V9 M24 39 V44 M4 24 H9 M39 24 H44 M10 10 L14 14 M34 34 L38 38 M38 10 L34 14 M14 34 L10 38"/><path d="M18 27 C21 24 27 24 30 27"/><circle cx="20" cy="21" r="1.4"/><circle cx="28" cy="21" r="1.4"/>`),
+    jiandeng: svgWrap(`<path d="M18 8 h12 l-2 14 h-8 Z"/><path d="M24 22 v6 M16 42 h16 M24 28 v14"/><path d="M12 14 l7 5 M36 14 l-7 5"/>`),
+    wildgrass: svgWrap(`<path d="M14 44 C14 32 12 20 6 12 M24 44 V8 M34 44 C34 32 36 20 42 12 M19 44 C19 34 17 24 13 18 M29 44 C29 34 31 24 35 18"/>`),
+    plumrain: svgWrap(`<circle cx="18" cy="14" r="6"/><circle cx="30" cy="14" r="6"/><circle cx="24" cy="22" r="6"/><path d="M14 34 l-2 6 M24 36 v6 M34 34 l2 6"/>`),
+    tombstone: svgWrap(`<path d="M16 44 V16 a8 8 0 0 1 16 0 V44"/><path d="M10 44 h28 M20 24 h8 M24 20 v10"/>`),
+    brokenwing: svgWrap(`<path d="M10 38 C18 20 30 10 42 8 C40 20 34 30 24 36 L30 30 L22 38 L28 34"/><path d="M10 38 L6 44"/>`),
+    pianoflame: svgWrap(`<path d="M10 34 h28 v8 h-28 Z M16 34 v8 M22 34 v8 M28 34 v8 M34 34 v8"/><path d="M24 8 C20 14 18 18 20 24 a5 5 0 0 0 9 0 C30 18 27 13 24 8 Z"/>`),
+    steelyard: svgWrap(`<path d="M10 14 h28 M24 14 v6 M14 20 l-4 8 h8 Z M34 20 l-4 8 h8 Z M24 20 v18 M16 42 h16"/>`),
+    stonearch: svgWrap(`<path d="M10 44 V24 a14 14 0 0 1 28 0 V44"/><path d="M17 44 V26 a7 7 0 0 1 14 0 V44 M8 44 h32"/>`),
+    dome: svgWrap(`<path d="M10 38 a14 14 0 0 1 28 0"/><path d="M24 24 v-8 M20 12 a4 4 0 1 0 6 4"/><path d="M8 38 h32 M14 38 v6 M24 38 v6 M34 38 v6 M10 44 h28"/>`),
+    goldenlotus: svgWrap(`<path d="M24 36 C18 30 16 20 18 10 C22 16 24 22 24 28 C24 22 26 16 30 10 C32 20 30 30 24 36 Z"/><path d="M8 30 C14 28 19 30 22 35 C16 38 10 36 8 30 Z M40 30 C34 28 29 30 26 35 C32 38 38 36 40 30 Z M12 42 h24"/>`),
+    claycart: svgWrap(`<path d="M10 26 h24 l-4 10 h-16 Z"/><circle cx="17" cy="40" r="4"/><circle cx="31" cy="40" r="4"/><path d="M34 26 l8 -8"/>`),
+    shadowowl: svgWrap(`<ellipse cx="24" cy="24" rx="13" ry="17"/><circle cx="19" cy="20" r="3.4"/><circle cx="29" cy="20" r="3.4"/><path d="M22 27 h4 l-2 3 Z M14 12 l4 4 M34 12 l-4 4"/>`),
+    hoopoe: svgWrap(`<path d="M14 36 C16 24 24 16 34 14 L42 10 L35 18 C36 28 30 38 20 40 Z"/><path d="M20 16 C18 10 20 5 24 3 M25 15 C25 9 28 5 32 4"/><circle cx="31" cy="19" r="1.6"/><path d="M20 40 v5 M26 39 v5"/>`),
+    brokenmask: svgWrap(`<path d="M8 14 C14 9 20 8 24 10 L22 20 L26 26 L23 38 C15 36 8 26 8 14 Z"/><path d="M24 10 C30 8 36 9 40 14 C40 26 33 36 25 38 L27 27 L23 21 Z"/><circle cx="16" cy="20" r="1.8"/><circle cx="33" cy="20" r="1.8"/>`),
+    snake: svgWrap(`<path d="M12 38 C22 38 12 28 22 26 C32 24 24 14 34 12"/><path d="M34 12 l6 -4 M34 12 l7 1"/><circle cx="32" cy="13" r="1.4"/>`),
+    dragon: svgWrap(`<path d="M12 40 C10 26 18 16 30 14 L38 8 L36 16 C40 22 36 30 28 30 L34 36 L24 34 C20 40 14 42 12 40 Z"/><circle cx="32" cy="16" r="1.6"/><path d="M18 22 l-6 -4 M20 30 l-7 1"/>`),
+    goldmountain: svgWrap(`<path d="M6 42 L20 16 L28 28 L34 18 L44 42 Z"/><path d="M20 16 l-3 6 M20 16 l4 5"/><circle cx="38" cy="10" r="3.4"/>`),
+    brokenring: svgWrap(`<path d="M16 12 a13 13 0 1 0 14 4"/><path d="M31 8 l4 6 M35 14 l-6 1"/><circle cx="24" cy="10" r="3"/>`)
 
   };
 
@@ -433,7 +451,25 @@
     pessoa: { theme: "mensagem", motif: MOTIFS.shieldcross },
     pardo_bazan: { theme: "ulloa", motif: MOTIFS.manor },
     eca_queiros: { theme: "basilio", motif: MOTIFS.cuco },
-    heym: { theme: "irre", motif: MOTIFS.sunface }
+    heym: { theme: "irre", motif: MOTIFS.sunface },
+    quyou: { theme: "jiandeng", motif: MOTIFS.jiandeng },
+    luxun: { theme: "yecao", motif: MOTIFS.wildgrass },
+    yudafu: { theme: "chenlun", motif: MOTIFS.plumrain },
+    mushiying: { theme: "gongmu", motif: MOTIFS.tombstone },
+    yi_sang: { theme: "nalgae", motif: MOTIFS.brokenwing },
+    kim_dongin: { theme: "gwangyeom", motif: MOTIFS.pianoflame },
+    lai_he: { theme: "chengzai", motif: MOTIFS.steelyard },
+    tagore: { theme: "gitanjali", motif: MOTIFS.stonearch },
+    rokeya: { theme: "sultana", motif: MOTIFS.dome },
+    naidu: { theme: "threshold", motif: MOTIFS.goldenlotus },
+    shudraka: { theme: "claycart", motif: MOTIFS.claycart },
+    hedayat: { theme: "bufkur", motif: MOTIFS.shadowowl },
+    attar: { theme: "mantiq", motif: MOTIFS.hoopoe },
+    gibran: { theme: "madman", motif: MOTIFS.brokenmask },
+    vazha_pshavela: { theme: "vazha", motif: MOTIFS.snake },
+    nguyen_du_vn: { theme: "truyenky", motif: MOTIFS.dragon },
+    sunthorn_phu: { theme: "nirat", motif: MOTIFS.goldmountain },
+    merari_siregar: { theme: "azab", motif: MOTIFS.brokenring }
   };
   const DEFAULT_THEME = { theme: "", motif: MOTIFS.fern };
   const themeOf = (authorId) => AUTHOR_THEMES[authorId] || DEFAULT_THEME;
@@ -655,7 +691,7 @@
   }
 
   /* ---------- 描画 ---------- */
-  const MOVEMENTS = ["ロマン主義","ゴシック","写実主義","自然主義","高踏派","象徴主義","デカダンス","耽美主義","モダニズム","モダニスモ","リベルタン文学","表現主義"];
+  const MOVEMENTS = ["ロマン主義","ゴシック","写実主義","自然主義","高踏派","象徴主義","デカダンス","耽美主義","モダニズム","モダニスモ","リベルタン文学","表現主義","志怪・伝奇","スーフィー文学"];
   const CONTENT_TAGS = ["愛","死","夢","狂気","宗教","罪","運命","復讐","喪失","孤独","欲望","美","芸術","青春","老い","家族","女性","芸術家","子供","貴族","農民","聖職者","犯罪者","旅人","都市","田舎","海","森","城・館","異国","古代","中世","歴史","幻想","怪奇","恐怖","神秘","風刺","ユーモア","残酷","官能","病","戦争","革命","推理","童話・伝説","神話"];
   function chipRow(el, items, isActive, onClick) {
     if (!el) return;
