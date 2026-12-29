@@ -330,7 +330,27 @@
     snake: svgWrap(`<path d="M12 38 C22 38 12 28 22 26 C32 24 24 14 34 12"/><path d="M34 12 l6 -4 M34 12 l7 1"/><circle cx="32" cy="13" r="1.4"/>`),
     dragon: svgWrap(`<path d="M12 40 C10 26 18 16 30 14 L38 8 L36 16 C40 22 36 30 28 30 L34 36 L24 34 C20 40 14 42 12 40 Z"/><circle cx="32" cy="16" r="1.6"/><path d="M18 22 l-6 -4 M20 30 l-7 1"/>`),
     goldmountain: svgWrap(`<path d="M6 42 L20 16 L28 28 L34 18 L44 42 Z"/><path d="M20 16 l-3 6 M20 16 l4 5"/><circle cx="38" cy="10" r="3.4"/>`),
-    brokenring: svgWrap(`<path d="M16 12 a13 13 0 1 0 14 4"/><path d="M31 8 l4 6 M35 14 l-6 1"/><circle cx="24" cy="10" r="3"/>`)
+    brokenring: svgWrap(`<path d="M16 12 a13 13 0 1 0 14 4"/><path d="M31 8 l4 6 M35 14 l-6 1"/><circle cx="24" cy="10" r="3"/>`),
+    papyrus: svgWrap(`<path d="M14 6 h20 M14 6 v32 M34 6 v32 M14 38 h20"/><path d="M19 14 h10 M19 21 h10 M19 28 h7"/><circle cx="14" cy="6" r="2.4"/><circle cx="34" cy="6" r="2.4"/>`),
+    tear: svgWrap(`<path d="M24 5 C24 5 12 20 12 29 a12 12 0 0 0 24 0 C36 20 24 5 24 5 Z"/><path d="M18 30 a6 6 0 0 0 5 6"/>`),
+    gazelle: svgWrap(`<path d="M18 42 V24 M30 42 V24 M14 24 h20"/><path d="M20 24 C16 16 14 10 15 4 M28 24 C32 16 34 10 33 4"/><circle cx="24" cy="27" r="2"/>`),
+    ladder: svgWrap(`<path d="M17 44 V6 M31 44 V6 M17 14 h14 M17 23 h14 M17 32 h14"/><path d="M24 6 l-4 -3 M24 6 l4 -3"/>`),
+    tortoise: svgWrap(`<path d="M8 34 a16 12 0 0 1 32 0 Z"/><path d="M16 26 l6 6 M28 24 l-4 8 M36 30 h6 a3 3 0 0 1 -3 4"/><path d="M14 38 v4 M32 38 v4"/>`),
+    spiderweb: svgWrap(`<path d="M24 24 L24 5 M24 24 L41 12 M24 24 L43 30 M24 24 L34 43 M24 24 L14 43 M24 24 L5 30 M24 24 L7 12"/><path d="M15 15 a13 13 0 0 1 18 0 M11 24 a15 15 0 0 0 26 8 M17 35 a10 10 0 0 1 -6 -11"/><circle cx="24" cy="24" r="2.2"/>`),
+    baobab: svgWrap(`<path d="M20 44 C21 34 21 26 19 18 M28 44 C27 34 27 26 29 18 M19 18 C14 14 10 12 6 12 M29 18 C34 14 38 12 42 12 M24 17 V7 M19 18 C17 12 16 9 13 6 M29 18 C31 12 32 9 35 6"/><path d="M14 44 h20"/>`),
+    kora: svgWrap(`<circle cx="24" cy="34" r="10"/><path d="M24 24 V5 M17 8 h14"/><path d="M19 24 L14 6 M29 24 L34 6"/>`),
+    ark: svgWrap(`<rect x="10" y="20" width="28" height="16"/><path d="M10 20 l4 -6 h20 l4 6 M14 36 v6 M34 36 v6"/><circle cx="24" cy="28" r="3"/>`),
+    dhow: svgWrap(`<path d="M24 5 v26 M24 7 C32 13 36 20 37 29 L24 29"/><path d="M8 36 C14 40 34 40 42 34 L38 42 H14 Z"/>`),
+    brokenarch: svgWrap(`<path d="M10 44 V24 a14 14 0 0 1 12 -13 M38 44 V26 a14 14 0 0 0 -6 -11"/><path d="M24 11 l-3 6 5 3 -4 6"/>`),
+    acacia: svgWrap(`<path d="M24 44 V22 M24 30 C18 26 14 24 8 24 M24 26 C30 22 36 20 42 21"/><path d="M6 20 a20 6 0 0 1 36 -2"/>`),
+    lion: svgWrap(`<circle cx="24" cy="24" r="9"/><path d="M24 7 v5 M24 36 v5 M7 24 h5 M36 24 h5 M12 12 l4 4 M36 12 l-4 4 M12 36 l4 -4 M36 36 l-4 -4"/><circle cx="21" cy="22" r="1.2"/><circle cx="27" cy="22" r="1.2"/>`),
+    nightbird: svgWrap(`<path d="M8 30 C16 18 28 12 40 14 C34 18 32 22 33 27 C26 24 18 26 12 34 Z"/><circle cx="34" cy="17" r="1.4"/><path d="M14 38 l-3 6 M20 36 l-1 7"/>`),
+    fishhook: svgWrap(`<path d="M30 5 v24 a10 10 0 1 1 -16 -8"/><path d="M14 21 l-4 -7 M14 21 l7 -3"/><circle cx="30" cy="5" r="2"/>`),
+    gardenhat: svgWrap(`<path d="M6 32 a18 5 0 0 0 36 0 a18 5 0 0 0 -36 0"/><path d="M15 30 a9 9 0 0 1 18 0"/><path d="M15 27 h18"/>`),
+    axe: svgWrap(`<path d="M14 44 L34 12"/><path d="M28 8 C36 6 42 10 43 17 C37 15 31 17 27 21 Z"/>`),
+    emu: svgWrap(`<path d="M16 44 V30 M24 44 V30"/><path d="M10 30 a12 9 0 0 1 22 -4 l8 -12"/><circle cx="42" cy="12" r="2.6"/><path d="M44 13 l5 2"/>`),
+    volcano: svgWrap(`<path d="M6 42 L19 16 h10 L42 42 Z"/><path d="M19 16 l5 6 5 -6"/><path d="M24 10 c-3 -3 3 -4 0 -7"/>`),
+    canoe: svgWrap(`<path d="M5 30 C14 38 34 38 43 28 L38 40 H12 Z"/><path d="M24 30 V10 M24 12 l10 10 H24"/>`)
 
   };
 
@@ -469,7 +489,27 @@
     vazha_pshavela: { theme: "vazha", motif: MOTIFS.snake },
     nguyen_du_vn: { theme: "truyenky", motif: MOTIFS.dragon },
     sunthorn_phu: { theme: "nirat", motif: MOTIFS.goldmountain },
-    merari_siregar: { theme: "azab", motif: MOTIFS.brokenring }
+    merari_siregar: { theme: "azab", motif: MOTIFS.brokenring },
+    egyptian_tales: { theme: "papyrus", motif: MOTIFS.papyrus },
+    manfaluti: { theme: "tear", motif: MOTIFS.tear },
+    shawqi: { theme: "gazelle", motif: MOTIFS.gazelle },
+    perpetua: { theme: "ladder", motif: MOTIFS.ladder },
+    southern_nigeria_tellers: { theme: "tortoise", motif: MOTIFS.tortoise },
+    akan_tellers: { theme: "spiderweb", motif: MOTIFS.spiderweb },
+    hayford: { theme: "baobab", motif: MOTIFS.baobab },
+    manding_griots: { theme: "kora", motif: MOTIFS.kora },
+    ethiopian_tradition: { theme: "ark", motif: MOTIFS.ark },
+    zanzibar_tellers: { theme: "dhow", motif: MOTIFS.dhow },
+    sayyid_abdallah: { theme: "brokenarch", motif: MOTIFS.brokenarch },
+    schreiner: { theme: "acacia", motif: MOTIFS.acacia },
+    plaatje: { theme: "lion", motif: MOTIFS.lion },
+    rabearivelo: { theme: "nightbird", motif: MOTIFS.nightbird },
+    maori_tradition: { theme: "fishhook", motif: MOTIFS.fishhook },
+    mansfield: { theme: "gardenhat", motif: MOTIFS.gardenhat },
+    baynton: { theme: "axe", motif: MOTIFS.axe },
+    yuwaalaraay_tellers: { theme: "emu", motif: MOTIFS.emu },
+    kalakaua: { theme: "volcano", motif: MOTIFS.volcano },
+    fiji_tellers: { theme: "canoe", motif: MOTIFS.canoe }
   };
   const DEFAULT_THEME = { theme: "", motif: MOTIFS.fern };
   const themeOf = (authorId) => AUTHOR_THEMES[authorId] || DEFAULT_THEME;
@@ -691,7 +731,7 @@
   }
 
   /* ---------- 描画 ---------- */
-  const MOVEMENTS = ["ロマン主義","ゴシック","写実主義","自然主義","高踏派","象徴主義","デカダンス","耽美主義","モダニズム","モダニスモ","リベルタン文学","表現主義","志怪・伝奇","スーフィー文学"];
+  const MOVEMENTS = ["ロマン主義","ゴシック","写実主義","自然主義","高踏派","象徴主義","デカダンス","耽美主義","モダニズム","モダニスモ","リベルタン文学","表現主義","志怪・伝奇","スーフィー文学","口承文学"];
   const CONTENT_TAGS = ["愛","死","夢","狂気","宗教","罪","運命","復讐","喪失","孤独","欲望","美","芸術","青春","老い","家族","女性","芸術家","子供","貴族","農民","聖職者","犯罪者","旅人","都市","田舎","海","森","城・館","異国","古代","中世","歴史","幻想","怪奇","恐怖","神秘","風刺","ユーモア","残酷","官能","病","戦争","革命","推理","童話・伝説","神話"];
   function chipRow(el, items, isActive, onClick) {
     if (!el) return;
