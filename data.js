@@ -902,6 +902,8 @@ const WORKS = [
     year: 1884,
     tags: ["短編", "風刺", "運命"],
     contentTags: ["女性", "運命", "都市", "欲望", "風刺"],
+    synopsis: "舞踏会のために借りた首飾をなくした夫婦が、十年かけて借金を返す。パリの小市民の虚栄と運命の皮肉。",
+    motifs: ["首飾", "舞踏会", "借金", "夫婦", "虚栄", "パリ", "運命"],
     chars: 16026,
     image: "./assets/necklace-vial.jpg",
     imageAlt: "古楽譜の上に置かれた、深紅の液体の入った銀の小瓶ペンダント",
@@ -984,6 +986,8 @@ const WORKS = [
     year: 1845,
     tags: ["詩", "怪奇", "喪失"],
     contentTags: ["死", "喪失", "怪奇", "夢", "孤独"],
+    synopsis: "大鴉、レノーア、夢の国、海にある都などを収める詩集。死と喪失と夢に取り憑かれた声の標本。",
+    motifs: ["詩集", "大鴉", "死", "喪失", "夢", "孤独", "怪奇", "海の都"],
     chars: 44695,
     modes: {
       jp: "./texts/raven_poems_jp.txt",
@@ -1000,6 +1004,8 @@ const WORKS = [
     year: 1883,
     tags: ["短編", "残酷", "幻想", "風刺"],
     contentTags: ["残酷", "幻想", "風刺", "死", "神秘"],
+    synopsis: "死者への愛、栄光を測る機械、処刑の秘密などを集めた残酷で幻想的な短編集。科学と神秘と風刺が交錯する。",
+    motifs: ["短編集", "残酷", "幻想", "死", "機械", "処刑", "風刺", "神秘"],
     chars: 195513,
     image: "./assets/gate-roses.jpg",
     imageAlt: "古い石壁の前にある錬鉄の門に絡む深紅の薔薇",
@@ -1018,6 +1024,8 @@ const WORKS = [
     year: 1874,
     tags: ["短編", "犯罪", "愛", "復讐"],
     contentTags: ["女性", "愛", "復讐", "罪", "残酷"],
+    synopsis: "ノルマンディーの貴族社会で、愛と復讐と罪に生きた女たちの六つの物語。語り手が噂と告白を拾い集める。",
+    motifs: ["貴族", "女", "復讐", "告白", "田舎", "噂", "罪"],
     chars: 244489,
     modes: {
       jp: "./texts/les_diaboliques_jp.txt",
@@ -1034,6 +1042,8 @@ const WORKS = [
     year: 1888,
     tags: ["童話", "愛", "献身"],
     contentTags: ["童話・伝説", "愛", "子供", "死", "都市"],
+    synopsis: "金箔の王子の像と、渡りを遅らせたツバメが、貧しい人々へ宝石と金箔を運ぶ童話集。",
+    motifs: ["王子", "像", "ツバメ", "宝石", "貧しい人々", "童話", "自己犠牲"],
     chars: 37834,
     modes: {
       jp: "./texts/happy_prince_jp.txt",
@@ -1050,6 +1060,8 @@ const WORKS = [
     year: 1891,
     tags: ["童話", "美", "運命"],
     contentTags: ["童話・伝説", "美", "運命", "子供", "死"],
+    synopsis: "若い王、王女の誕生日、漁師とその魂、星の子を収めるワイルドの童話集。美と運命、子どもの死と愛を描く。",
+    motifs: ["童話集", "王", "王女", "漁師", "魂", "星の子", "美", "運命"],
     chars: 66705,
     modes: {
       jp: "./texts/pomegranates_jp.txt",
@@ -1066,6 +1078,8 @@ const WORKS = [
     year: 1881,
     tags: ["短編", "人間模様", "風刺"],
     contentTags: ["女性", "田舎", "宗教", "風刺", "ユーモア"],
+    synopsis: "田舎の娼家メゾン・テリエの女たちが、初聖体拝領の式へ出かける表題作ほか、家族と女と田舎を描く短編集。",
+    motifs: ["娼家", "女たち", "田舎", "初聖体", "家族", "風刺", "短編集"],
     chars: 108363,
     modes: {
       jp: "./texts/maison_tellier_jp.txt",
@@ -1083,6 +1097,8 @@ const WORKS = [
     yearLabel: "1841–1849",
     tags: ["短編", "怪奇", "探偵", "恐怖"],
     contentTags: ["怪奇", "恐怖", "推理", "死", "狂気"],
+    synopsis: "黒猫、アッシャー家の崩壊、赤死病の仮面、告げ口心臓、モルグ街の殺人を収める短編集。狂気と推理と恐怖の標本集。",
+    motifs: ["短編集", "黒猫", "屋敷", "仮面", "心臓", "殺人", "狂気", "推理"],
     chars: 68716,
     modes: {
       jp: "./texts/poe_tales_jp.txt",
@@ -1099,6 +1115,8 @@ const WORKS = [
     year: 1888,
     tags: ["短編", "残酷", "幻想", "風刺"],
     contentTags: ["残酷", "幻想", "風刺", "神秘", "死"],
+    synopsis: "希望による拷問、寄宿学校の女友だち、ナタリア修道女などを集めた短編集。彼方からの言葉と題する散文が添えられる。",
+    motifs: ["短編集", "残酷", "拷問", "寄宿学校", "修道女", "幻想", "死", "神秘"],
     chars: 106424,
     modes: {
       jp: "./texts/nouveaux_contes_jp.txt",
@@ -1115,6 +1133,8 @@ const WORKS = [
     year: 1887,
     tags: ["短編", "中編", "風刺", "幻想"],
     contentTags: ["風刺", "幻想", "ユーモア", "残酷", "都市"],
+    synopsis: "白鳥殺しや地震の利用を論じるトリビュラ・ボノメ博士をめぐる風刺的な物語集。クレール・ルノワールが含まれる。",
+    motifs: ["短編集", "博士", "白鳥", "風刺", "幻想", "ユーモア", "都市", "残酷"],
     chars: 85843,
     modes: {
       jp: "./texts/tribulat_bonhomet_jp.txt",
@@ -1131,6 +1151,8 @@ const WORKS = [
     year: 1854,
     tags: ["長編", "歴史", "怪奇"],
     contentTags: ["宗教", "怪奇", "田舎", "農民", "革命"],
+    synopsis: "ノルマンディーの村で、王党派の神父への思いと呪いの噂に取り憑かれた人妻ジャンヌの物語。革命の傷と田舎の信仰が絡み合う。",
+    motifs: ["ノルマンディー", "人妻", "神父", "呪い", "革命", "田舎", "信仰"],
     chars: 176255,
     modes: {
       jp: "./texts/ensorcelee_jp.txt",
@@ -1147,6 +1169,8 @@ const WORKS = [
     year: 1886,
     tags: ["長編", "SF", "幻想"],
     contentTags: ["女性", "愛", "幻想", "神秘", "夢"],
+    synopsis: "美しいが魂のない女に絶望した青年貴族のために、発明家エディソンが人造の女アンドレイドを作る。",
+    motifs: ["人造人間", "人形", "発明家", "貴族", "理想の女", "科学", "恋"],
     chars: 230360,
     modes: {
       jp: "./texts/eve_future_jp.txt",
@@ -1164,6 +1188,8 @@ const WORKS = [
     yearLabel: "1833–44年",
     tags: ["短編集"],
     contentTags: ["怪奇", "恐怖", "死", "狂気", "神秘"],
+    synopsis: "マリー・ロジェの謎、ベレニス、モレラ、大渦巻への落下、早すぎた埋葬などを収める短編集。死と神秘と恐怖の物語。",
+    motifs: ["短編集", "謎", "女", "大渦巻", "埋葬", "死", "神秘", "恐怖"],
     chars: 101199,
     modes: {
       jp: "./texts/poe_tales3_jp.txt",
@@ -1181,6 +1207,8 @@ const WORKS = [
     yearLabel: "1832–49年",
     tags: ["短編集"],
     contentTags: ["怪奇", "恐怖", "推理", "神秘", "死"],
+    synopsis: "群集の人、ヴァルデマール氏、飛び蛙、天邪鬼、催眠術の啓示などを収める短編集。都市と復讐と神秘の標本集。",
+    motifs: ["短編集", "群集", "催眠術", "蛙", "復讐", "神秘", "恐怖", "都市"],
     chars: 59360,
     modes: {
       jp: "./texts/poe_tales4_jp.txt",
@@ -1197,6 +1225,8 @@ const WORKS = [
     year: 1838,
     tags: ["長編"],
     contentTags: ["海", "旅人", "恐怖", "異国", "怪奇"],
+    synopsis: "青年ピムが船で南へ向かい、難破と飢餓と異国の島と白い世界へ進んでいく海洋冒険長編。",
+    motifs: ["海", "船", "難破", "旅", "異国", "恐怖", "南極", "冒険"],
     chars: 150560,
     modes: {
       jp: "./texts/pym_jp.txt",
@@ -1213,6 +1243,8 @@ const WORKS = [
     year: 1848,
     tags: ["散文詩"],
     contentTags: ["神秘", "夢", "宗教", "美", "孤独"],
+    synopsis: "物質と精神の宇宙の起源と帰結を論じる散文詩。神と宇宙と魂をめぐる思索の記録。",
+    motifs: ["散文詩", "宇宙", "神", "神秘", "魂", "思索", "夢"],
     chars: 93240,
     modes: {
       jp: "./texts/eureka_jp.txt",
@@ -1230,6 +1262,8 @@ const WORKS = [
     yearLabel: "1846–49年",
     tags: ["詩"],
     contentTags: ["夢", "死", "愛", "美", "孤独"],
+    synopsis: "アナベル・リー、鐘、エルドラド、夢の中の夢などを収める詩集補遺。愛と死と夢の声の標本。",
+    motifs: ["詩集", "愛", "死", "夢", "鐘", "孤独", "美"],
     chars: 7915,
     modes: {
       jp: "./texts/poe_poems2_jp.txt",
@@ -1247,6 +1281,8 @@ const WORKS = [
     yearLabel: "未完",
     tags: ["長編"],
     contentTags: ["旅人", "森", "異国", "歴史", "孤独"],
+    synopsis: "ミズーリ川上流へ向かう探検隊の旅を日誌形式で描く長編。森と異国と孤独な旅人の記録。",
+    motifs: ["日誌", "探検", "川", "森", "旅人", "異国", "歴史"],
     chars: 60874,
     modes: {
       jp: "./texts/rodman_jp.txt",
@@ -1263,6 +1299,8 @@ const WORKS = [
     year: 1883,
     tags: ["長編"],
     contentTags: ["女性", "家族", "田舎", "喪失", "老い"],
+    synopsis: "ノルマンディーの娘ジャンヌが結婚し、夫の裏切りと息子への愛に人生をすり減らしていく。田舎の館で老いていく女の一生。",
+    motifs: ["女", "結婚", "夫", "息子", "ノルマンディー", "館", "老い", "家族"],
     chars: 168840,
     modes: {
       jp: "./texts/une_vie_jp.txt",
@@ -1279,6 +1317,8 @@ const WORKS = [
     year: 1880,
     tags: ["短編集"],
     contentTags: ["女性", "戦争", "風刺", "旅人", "欲望"],
+    synopsis: "普仏戦争下、馬車で逃げる一行の中で娼婦だけが犠牲を強いられる表題作ほか、戦争と女と風刺の短編集。",
+    motifs: ["戦争", "馬車", "娼婦", "犠牲", "風刺", "旅人", "短編集"],
     chars: 89323,
     modes: {
       jp: "./texts/boule_de_suif_jp.txt",
@@ -1295,6 +1335,8 @@ const WORKS = [
     year: 1884,
     tags: ["短編集"],
     contentTags: ["愛", "田舎", "宗教", "夢", "女性"],
+    synopsis: "月光の下で愛に目覚める司祭の表題作ほか、田舎と宗教、女と幽霊をめぐる短編集。",
+    motifs: ["月光", "司祭", "愛", "田舎", "宗教", "女", "幽霊", "短編集"],
     chars: 96046,
     modes: {
       jp: "./texts/clair_de_lune_jp.txt",
@@ -1311,6 +1353,8 @@ const WORKS = [
     year: 1884,
     tags: ["短編集"],
     contentTags: ["女性", "愛", "芸術家", "田舎", "死"],
+    synopsis: "画家に恋したイギリス人女性ミス・ハリエットの表題作ほか、相続や驢馬、ジュール伯父など田舎と家族の短編集。",
+    motifs: ["女", "画家", "恋", "田舎", "相続", "家族", "死", "短編集"],
     chars: 119018,
     modes: {
       jp: "./texts/miss_harriet_jp.txt",
@@ -1327,6 +1371,8 @@ const WORKS = [
     year: 1887,
     tags: ["長編"],
     contentTags: ["愛", "欲望", "家族", "都市", "風刺"],
+    synopsis: "温泉地モントリオルで、銀行家の投機と人妻クリスティアーヌの恋が並行して進む。金と愛と欲望の長編。",
+    motifs: ["温泉", "銀行家", "投機", "人妻", "恋", "金", "欲望"],
     chars: 191658,
     modes: {
       jp: "./texts/mont_oriol_jp.txt",
@@ -1343,6 +1389,8 @@ const WORKS = [
     year: 1887,
     tags: ["短編集"],
     contentTags: ["狂気", "恐怖", "怪奇", "孤独", "夢"],
+    synopsis: "見えない存在オルラに取り憑かれた男の日記。水やミルクが消え、鏡の中の自分の姿まで奪われていく。",
+    motifs: ["見えない存在", "日記", "鏡", "取り憑かれる", "狂気", "孤独"],
     chars: 98652,
     modes: {
       jp: "./texts/le_horla_jp.txt",
@@ -1359,6 +1407,8 @@ const WORKS = [
     year: 1888,
     tags: ["長編"],
     contentTags: ["家族", "海", "罪", "孤独", "青春"],
+    synopsis: "港町ル・アーヴルの兄弟。弟ジャンだけに遺産が入り、兄ピエールは出生の秘密を疑い始める。",
+    motifs: ["兄弟", "港町", "遺産", "出生の秘密", "家族", "海", "嫉妬"],
     chars: 111363,
     modes: {
       jp: "./texts/pierre_et_jean_jp.txt",
@@ -1375,6 +1425,8 @@ const WORKS = [
     year: 1889,
     tags: ["長編"],
     contentTags: ["愛", "老い", "芸術家", "女性", "死"],
+    synopsis: "老いた画家オリヴィエが、長年の恋人の娘に亡き若さの面影を見て取り憑かれる。愛と老いと死の長編。",
+    motifs: ["画家", "恋人", "娘", "老い", "愛", "嫉妬", "死"],
     chars: 164436,
     modes: {
       jp: "./texts/fort_comme_la_mort_jp.txt",
@@ -1391,6 +1443,8 @@ const WORKS = [
     year: 1890,
     tags: ["長編"],
     contentTags: ["愛", "女性", "孤独", "都市", "欲望"],
+    synopsis: "パリの社交界の女ミシェルに恋したマリオルが、報われない愛と孤独に沈んでいく長編。",
+    motifs: ["パリ", "社交界", "女", "恋", "孤独", "欲望", "愛"],
     chars: 136078,
     modes: {
       jp: "./texts/notre_coeur_jp.txt",
@@ -1407,6 +1461,8 @@ const WORKS = [
     year: 1884,
     tags: ["短編集"],
     contentTags: ["女性", "青春", "愛", "都市", "家族"],
+    synopsis: "高級娼婦の娘イヴェットが、母の世界と自らの恋の間で揺れる表題作ほか、都市と女と家族の短編集。",
+    motifs: ["娘", "母", "恋", "都市", "女", "青春", "家族", "短編集"],
     chars: 95899,
     modes: {
       jp: "./texts/yvette_jp.txt",
@@ -1424,6 +1480,8 @@ const WORKS = [
     yearLabel: "1832–45年",
     tags: ["短編集"],
     contentTags: ["怪奇", "恐怖", "死", "狂気", "推理"],
+    synopsis: "ペスト王、息の喪失、ミイラとの論争、影、沈黙などを収める短編集。滑稽と怪奇と死の標本集。",
+    motifs: ["短編集", "ペスト", "ミイラ", "影", "沈黙", "怪奇", "ユーモア", "死"],
     chars: 61496,
     modes: {
       jp: "./texts/poe_tales5_jp.txt",
@@ -1441,6 +1499,8 @@ const WORKS = [
     yearLabel: "1835–49年",
     tags: ["短編集"],
     contentTags: ["怪奇", "恐怖", "神秘", "死", "夢"],
+    synopsis: "ハンス・プファアルの月への冒険、気球騒動、妖精の島、アルンハイムの地所などを収める短編集。空想科学と風景美の物語。",
+    motifs: ["短編集", "月", "気球", "妖精", "庭園", "幻想", "夢", "冒険"],
     chars: 104734,
     modes: {
       jp: "./texts/poe_tales6_jp.txt",
@@ -1458,6 +1518,8 @@ const WORKS = [
     yearLabel: "1846–50年",
     tags: ["評論"],
     contentTags: ["芸術", "美", "夢", "神秘", "孤独"],
+    synopsis: "詩の原理、構成の哲学、韻律の原理を収める評論集。美と詩の作り方をめぐる思索。",
+    motifs: ["評論", "詩", "美", "構成", "韻律", "芸術", "思索"],
     chars: 62718,
     modes: {
       jp: "./texts/poe_essays_jp.txt",
@@ -1474,6 +1536,8 @@ const WORKS = [
     year: 1870,
     tags: ["戯曲"],
     contentTags: ["女性", "家族", "欲望", "風刺", "都市"],
+    synopsis: "ブルジョワの夫との生活に反逆し、家を出ようとする妻を描く戯曲。家族と欲望と都市の風刺が主題になる。",
+    motifs: ["戯曲", "妻", "夫", "反逆", "家族", "都市", "風刺"],
     chars: 27737,
     modes: {
       jp: "./texts/la_revolte_jp.txt",
@@ -1490,6 +1554,8 @@ const WORKS = [
     year: 1880,
     tags: ["戯曲"],
     contentTags: ["歴史", "異国", "戦争", "革命", "旅人"],
+    synopsis: "アメリカの独立をめぐる歴史を舞台にした戯曲。異国と戦争と革命が主題になる。",
+    motifs: ["戯曲", "アメリカ", "独立", "戦争", "革命", "歴史", "異国"],
     chars: 97879,
     modes: {
       jp: "./texts/nouveau_monde_jp.txt",
@@ -1506,6 +1572,8 @@ const WORKS = [
     year: 1890,
     tags: ["評論"],
     contentTags: ["芸術", "風刺", "都市", "美", "夢"],
+    synopsis: "通り過ぎる人々と題して、芸術と都市と美をめぐる評論集。夢と風刺が主題になる。",
+    motifs: ["評論", "芸術", "都市", "美", "夢", "風刺"],
     chars: 103181,
     modes: {
       jp: "./texts/chez_les_passants_jp.txt",
@@ -1523,6 +1591,8 @@ const WORKS = [
     yearLabel: "1856–58年作",
     tags: ["詩"],
     contentTags: ["夢", "愛", "美", "青春", "宗教"],
+    synopsis: "若き日の夢と愛と美をうたう初期詩集。青春と宗教へのまなざしが含まれる。",
+    motifs: ["詩集", "青春", "夢", "愛", "美", "宗教"],
     chars: 48472,
     modes: {
       jp: "./texts/premieres_poesies_jp.txt",
@@ -1539,6 +1609,8 @@ const WORKS = [
     year: 1884,
     tags: ["評論"],
     contentTags: ["貴族", "田舎", "老い", "歴史"],
+    synopsis: "田舎に残る老いた貴族たちの姿を、骨董品の陳列のように眺める評論集。歴史と老いの標本。",
+    motifs: ["貴族", "田舎", "老い", "歴史", "評論", "骨董"],
     chars: 28286,
     modes: {
       jp: "./texts/musee_antiques_jp.txt",
@@ -1555,6 +1627,8 @@ const WORKS = [
     year: 1884,
     tags: ["長編"],
     contentTags: ["孤独", "美", "芸術", "欲望", "病"],
+    synopsis: "貴族デ・ゼッサントが世を捨て、郊外の家に香水と宝石と本と絵画だけの人工の楽園を作る。",
+    motifs: ["貴族", "隠遁", "人工楽園", "香水", "宝石", "退廃", "孤独", "美"],
     chars: 160170,
     modes: { jp: "texts/a_rebours_jp.txt", orig: "texts/a_rebours_fr.txt" }
   },
@@ -1568,6 +1642,8 @@ const WORKS = [
     year: 1891,
     tags: ["長編"],
     contentTags: ["宗教", "神秘", "罪", "芸術家", "恐怖"],
+    synopsis: "作家デュルタルが中世のジル・ド・レを調べるうち、現代パリのオカルトと悪魔崇拝の世界に触れていく。",
+    motifs: ["作家", "中世", "ジル・ド・レ", "悪魔崇拝", "パリ", "オカルト", "宗教", "罪"],
     chars: 210579,
     modes: { jp: "texts/la_bas_jp.txt", orig: "texts/la_bas_fr.txt" }
   },
@@ -1581,6 +1657,8 @@ const WORKS = [
     year: 1898,
     tags: ["長編"],
     contentTags: ["宗教", "芸術", "神秘", "中世", "孤独"],
+    synopsis: "デュルタルがシャルトル大聖堂の傍に住み、石とステンドグラスと象徴の体系を読み解きながら信仰へ近づく。",
+    motifs: ["大聖堂", "シャルトル", "象徴", "ステンドグラス", "中世", "信仰", "芸術"],
     chars: 291385,
     modes: { jp: "texts/la_cathedrale_jp.txt", orig: "texts/la_cathedrale_fr.txt" }
   },
@@ -1594,6 +1672,8 @@ const WORKS = [
     year: 1879,
     tags: ["長編"],
     contentTags: ["女性", "都市", "家族", "青春", "愛"],
+    synopsis: "パリで働くヴァタール姉妹セリーヌとデジレの恋愛と日常を、労働者の街の風景の中で描く。",
+    motifs: ["姉妹", "パリ", "労働者", "恋愛", "家族", "青春", "都市"],
     chars: 142805,
     modes: { jp: "texts/soeurs_vatard_jp.txt", orig: "texts/soeurs_vatard_fr.txt" }
   },
@@ -1607,6 +1687,8 @@ const WORKS = [
     year: 1881,
     tags: ["長編"],
     contentTags: ["家族", "愛", "都市", "孤独", "女性"],
+    synopsis: "作家アンドレは妻の裏切りを知って家を出るが、独身生活にも安らぎを見いだせない。画家の友人とのパリ暮らしが並行する。",
+    motifs: ["夫婦", "作家", "画家", "パリ", "裏切り", "孤独", "結婚"],
     chars: 183119,
     modes: { jp: "texts/en_menage_jp.txt", orig: "texts/en_menage_fr.txt" }
   },
@@ -1620,6 +1702,8 @@ const WORKS = [
     year: 1887,
     tags: ["長編"],
     contentTags: ["田舎", "孤独", "夢", "家族", "城・館"],
+    synopsis: "病気の妻とともに田舎の荒れた城に滞在するジャックが、退屈な日々と鮮烈な夢のあいだを行き来する。",
+    motifs: ["城", "田舎", "妻", "病気", "夢", "退屈", "孤独"],
     chars: 111814,
     modes: { jp: "texts/en_rade_jp.txt", orig: "texts/en_rade_fr.txt" }
   },
@@ -1633,6 +1717,8 @@ const WORKS = [
     year: 1874,
     tags: ["散文詩"],
     contentTags: ["美", "芸術", "夢", "都市", "官能"],
+    synopsis: "日本のロココ、燻製の鰊、マルゴ王妃など、物と絵と官能の場面を並べた散文詩集。",
+    motifs: ["散文詩", "物", "絵画", "官能", "パリ", "美", "夢"],
     chars: 44562,
     modes: { jp: "texts/drageoir_jp.txt", orig: "texts/drageoir_fr.txt" }
   },
@@ -1646,6 +1732,8 @@ const WORKS = [
     year: 1880,
     tags: ["素描"],
     contentTags: ["都市", "美", "孤独", "旅人"],
+    synopsis: "パリの通り、店、酒場、人々の姿を短い素描で切り取る都市の標本集。",
+    motifs: ["パリ", "素描", "通り", "酒場", "群衆", "都市", "孤独"],
     chars: 52625,
     modes: { jp: "texts/croquis_parisiens_jp.txt", orig: "texts/croquis_parisiens_fr.txt" }
   },
@@ -1659,6 +1747,8 @@ const WORKS = [
     year: 1882,
     tags: ["中編"],
     contentTags: ["孤独", "都市", "老い", "運命", "病"],
+    synopsis: "平凡な役人フォランタンが、まずい食事と消化不良と退屈な日常に流されていく。",
+    motifs: ["役人", "食事", "消化不良", "退屈", "パリ", "孤独", "日常"],
     chars: 34182,
     modes: { jp: "texts/a_vau_leau_jp.txt", orig: "texts/a_vau_leau_fr.txt" },
   },
@@ -1672,6 +1762,8 @@ const WORKS = [
     year: 1887,
     tags: ["中編"],
     contentTags: ["家族", "罪", "女性", "死", "運命"],
+    synopsis: "家族の死と罪と責任をめぐる選択に置かれた人々を描く中編。",
+    motifs: ["家族", "死", "罪", "責任", "選択", "女性", "運命"],
     chars: 40373,
     modes: { jp: "texts/un_dilemme_jp.txt", orig: "texts/un_dilemme_fr.txt" },
   },
@@ -1685,6 +1777,8 @@ const WORKS = [
     year: 1889,
     tags: ["評論"],
     contentTags: ["芸術", "芸術家", "美", "都市"],
+    synopsis: "モロー、ドガら同時代の芸術家と作品を論じる美術評論集。",
+    motifs: ["美術評論", "画家", "芸術家", "パリ", "美", "絵画"],
     chars: 73590,
     modes: { jp: "texts/certains_jp.txt", orig: "texts/certains_fr.txt" },
   },
@@ -1698,6 +1792,8 @@ const WORKS = [
     year: 1901,
     tags: ["聖人伝"],
     contentTags: ["宗教", "病", "死", "女性", "神秘"],
+    synopsis: "病に臥せり続けた中世オランダの聖女リドヴィナの苦しみと信仰を描く聖人伝。",
+    motifs: ["聖女", "病気", "中世", "オランダ", "信仰", "苦しみ", "神秘"],
     chars: 185165,
     modes: { jp: "texts/sainte_lydwine_jp.txt", orig: "texts/sainte_lydwine_fr.txt" },
   },
@@ -1711,6 +1807,8 @@ const WORKS = [
     year: 1895,
     tags: ["長編"],
     contentTags: ["宗教", "孤独", "罪", "神秘", "旅人"],
+    synopsis: "デュルタルがトラピスト修道院に滞在し、典礼と沈黙の中でカトリックへの回心を深めていく。",
+    motifs: ["修道院", "回心", "典礼", "沈黙", "信仰", "罪", "旅"],
     chars: 271714,
     modes: { jp: "texts/en_route_jp.txt", orig: "texts/en_route_fr.txt" },
   },
@@ -1724,6 +1822,8 @@ const WORKS = [
     year: 1906,
     tags: ["紀行"],
     contentTags: ["宗教", "旅人", "病", "神秘", "都市"],
+    synopsis: "巡礼地ルルドに集まる病者と群衆、奇跡への期待と幻滅を観察する紀行。",
+    motifs: ["ルルド", "巡礼", "群衆", "病気", "奇跡", "信仰", "紀行"],
     chars: 141961,
     modes: { jp: "texts/foules_lourdes_jp.txt", orig: "texts/foules_lourdes_fr.txt" },
   },
@@ -1737,6 +1837,8 @@ const WORKS = [
     year: 1898,
     tags: ["素描"],
     contentTags: ["都市", "宗教", "歴史", "美", "孤独"],
+    synopsis: "パリを流れるビエーヴル川とサン＝セヴラン教会をめぐる、都市と歴史の素描。",
+    motifs: ["パリ", "川", "教会", "歴史", "素描", "都市", "孤独"],
     chars: 53293,
     modes: { jp: "texts/la_bievre_jp.txt", orig: "texts/la_bievre_fr.txt" },
   },
@@ -1750,6 +1852,8 @@ const WORKS = [
     year: 1884,
     tags: ["評論"],
     contentTags: ["女性", "芸術家", "老い", "芸術", "美"],
+    synopsis: "舞台を去った老女優たちと、老いてなお残る美について論じる評論。芸術家としての女の生涯を眺める。",
+    motifs: ["女優", "老い", "舞台", "美", "芸術家", "評論"],
     chars: 14214,
     modes: { jp: "texts/vieilles_actrices_jp.txt", orig: "texts/vieilles_actrices_fr.txt" },
   },
@@ -1763,6 +1867,8 @@ const WORKS = [
     year: 1889,
     tags: ["長編"],
     contentTags: ["愛", "欲望", "美", "芸術", "都市"],
+    synopsis: "ローマの貴族青年アンドレアが、美と快楽に溺れながら二人の女の間で揺れる長編。芸術と欲望の都が、彼の空虚を映す。",
+    motifs: ["ローマ", "貴族", "青年", "快楽", "美", "恋", "芸術"],
     chars: 256928,
     modes: { jp: "texts/il_piacere_jp.txt", orig: "texts/il_piacere_it.txt" },
   },
@@ -1776,6 +1882,8 @@ const WORKS = [
     year: 1891,
     tags: ["中編"],
     contentTags: ["罪", "犯罪者", "家族", "孤独", "都市"],
+    synopsis: "気弱な男ジョヴァンニが、妻と友人の支配に押し潰されていく中編。家庭の屈辱と罪の告白が、都市の影で深まる。",
+    motifs: ["夫", "妻", "友人", "屈辱", "告白", "家庭", "都市"],
     chars: 51583,
     modes: { jp: "texts/giovanni_episcopo_jp.txt", orig: "texts/giovanni_episcopo_it.txt" },
   },
@@ -1789,6 +1897,8 @@ const WORKS = [
     year: 1884,
     tags: ["短編集"],
     contentTags: ["女性", "宗教", "欲望", "田舎", "残酷"],
+    synopsis: "修道院へ向かう処女たちや、田舎の女たちの欲望と宗教を描く短編集。清らかさの標本に、残酷な現実が触れる。",
+    motifs: ["処女", "修道院", "女", "宗教", "田舎", "欲望", "短編集"],
     chars: 70945,
     modes: { jp: "texts/libro_vergini_jp.txt", orig: "texts/libro_vergini_it.txt" },
   },
@@ -1802,6 +1912,8 @@ const WORKS = [
     year: 1886,
     tags: ["短編集"],
     contentTags: ["宗教", "田舎", "農民", "残酷", "欲望"],
+    synopsis: "アブルッツォの農民社会で、宗教の熱狂と欲望と暴力が噴き出す短編集。聖人の祭り、未亡人、殉教などが荒い土地に並ぶ。",
+    motifs: ["農民", "宗教", "祭り", "田舎", "暴力", "欲望", "短編集"],
     chars: 162822,
     modes: { jp: "texts/san_pantaleone_jp.txt", orig: "texts/san_pantaleone_it.txt" },
   },
@@ -1815,6 +1927,8 @@ const WORKS = [
     year: 1904,
     tags: ["戯曲"],
     contentTags: ["愛", "女性", "田舎", "宗教", "死"],
+    synopsis: "山村の男が、逃れてきた女ミーラをかくまい、村の掟と家族の反対に抗う戯曲。愛と迷信と犠牲が、田舎の宗教の中で燃える。",
+    motifs: ["戯曲", "山村", "女", "愛", "迷信", "家族", "宗教"],
     chars: 53735,
     modes: { jp: "texts/figlia_iorio_jp.txt", orig: "texts/figlia_iorio_it.txt" },
   },
@@ -1828,6 +1942,8 @@ const WORKS = [
     year: 1892,
     tags: ["詩"],
     contentTags: ["愛", "美", "都市", "歴史", "欲望"],
+    synopsis: "ローマの遺跡と恋人を重ねて歌う悲歌集。古代の都の美と、愛の移ろいが同じ韻律に沈む。",
+    motifs: ["詩", "ローマ", "悲歌", "遺跡", "恋", "古代", "美"],
     chars: 18029,
     modes: { jp: "texts/elegie_romane_jp.txt", orig: "texts/elegie_romane_it.txt" },
   },
@@ -1841,6 +1957,8 @@ const WORKS = [
     year: 1893,
     tags: ["詩"],
     contentTags: ["愛", "欲望", "死", "美", "夢"],
+    synopsis: "楽園への憧れと、愛と死の影を歌う詩集。夢のような庭園に、欲望と喪失の気配が漂う。",
+    motifs: ["詩", "楽園", "庭園", "愛", "死", "夢", "欲望"],
     chars: 39461,
     modes: { jp: "texts/poema_paradisiaco_jp.txt", orig: "texts/poema_paradisiaco_it.txt" },
   },
@@ -1854,6 +1972,8 @@ const WORKS = [
     year: 1903,
     tags: ["詩"],
     contentTags: ["神話", "海", "美", "青春", "芸術"],
+    synopsis: "ギリシャへ船旅する詩人が、海と神話と青春の力を歌う長詩。異国の光の中で、自己の再生が試みられる。",
+    motifs: ["詩", "ギリシャ", "海", "船旅", "神話", "青春", "美"],
     chars: 99068,
     modes: { jp: "texts/maia_jp.txt", orig: "texts/maia_it.txt" },
   },
@@ -1867,6 +1987,8 @@ const WORKS = [
     year: 1903,
     tags: ["詩"],
     contentTags: ["海", "森", "美", "夢", "神話"],
+    synopsis: "トスカーナの夏、海と松林と雨を歌う詩集。自然の感覚が神話の姿を借りて、夢のように溶け合う。",
+    motifs: ["詩", "夏", "海", "松林", "雨", "神話", "夢"],
     chars: 80177,
     modes: { jp: "texts/alcyone_jp.txt", orig: "texts/alcyone_it.txt" },
   },
@@ -1880,6 +2002,8 @@ const WORKS = [
     year: 1876,
     tags: ["長編"],
     contentTags: ["女性", "都市", "愛", "欲望", "罪"],
+    synopsis: "パリの女優であり娼婦でもあるマルタと、彼女を取り巻く男たちの関係を描く自然主義小説。",
+    motifs: ["女優", "娼婦", "パリ", "恋愛", "欲望", "都市", "女性"],
     chars: 52903,
     modes: { jp: "texts/marthe_jp.txt", orig: "texts/marthe_fr.txt" },
   },
@@ -1893,6 +2017,8 @@ const WORKS = [
     year: 1902,
     tags: ["随筆"],
     contentTags: ["都市", "芸術", "美", "孤独", "風刺"],
+    synopsis: "都市、芸術、日常の事物をめぐる随筆を集めた一冊。",
+    motifs: ["随筆", "パリ", "芸術", "日常", "美", "風刺", "孤独"],
     chars: 137138,
     modes: { jp: "texts/de_tout_jp.txt", orig: "texts/de_tout_fr.txt" },
   },
@@ -1906,6 +2032,8 @@ const WORKS = [
     year: 1908,
     tags: ["評論"],
     contentTags: ["宗教", "芸術", "中世", "美", "歴史"],
+    synopsis: "三つの教会と三人のプリミティフ画家をめぐる、宗教芸術についての評論。",
+    motifs: ["教会", "プリミティフ", "絵画", "宗教芸術", "中世", "評論"],
     chars: 85459,
     modes: { jp: "texts/trois_eglises_jp.txt", orig: "texts/trois_eglises_fr.txt" },
   },
@@ -1919,6 +2047,8 @@ const WORKS = [
     year: 1899,
     tags: ["選集"],
     contentTags: ["宗教", "神秘", "芸術", "孤独", "美"],
+    synopsis: "信仰と神秘と芸術をめぐるカトリック的な頁を集めた選集。",
+    motifs: ["カトリック", "信仰", "神秘", "芸術", "選集", "孤独"],
     chars: 255571,
     modes: { jp: "texts/pages_catholiques_jp.txt", orig: "texts/pages_catholiques_fr.txt" },
   },
@@ -1932,6 +2062,8 @@ const WORKS = [
     year: 1894,
     tags: ["長編"],
     contentTags: ["死", "愛", "欲望", "孤独", "病"],
+    synopsis: "恋人イポーリタへの愛に取り憑かれた男が、病と死の観念に蝕まれていく長編。欲望の果てに、破滅の美学が育つ。",
+    motifs: ["恋人", "愛", "死", "病", "欲望", "孤独", "破滅"],
     chars: 277071,
     modes: { jp: "texts/trionfo_morte_jp.txt", orig: "texts/trionfo_morte_it.txt" },
   },
@@ -1945,6 +2077,8 @@ const WORKS = [
     year: 1898,
     tags: ["戯曲"],
     contentTags: ["古代", "死", "欲望", "家族", "歴史"],
+    synopsis: "ミケーネの発掘地で、古代の墓と禁じられた欲望が掘り起こされる戯曲。兄妹と夫婦の関係に、死せる都の呪いが重なる。",
+    motifs: ["戯曲", "発掘", "古代", "墓", "兄妹", "夫婦", "欲望"],
     chars: 74742,
     modes: { jp: "texts/citta_morta_jp.txt", orig: "texts/citta_morta_it.txt" },
   },
@@ -1958,6 +2092,8 @@ const WORKS = [
     year: 1899,
     tags: ["戯曲"],
     contentTags: ["革命", "都市", "欲望", "運命", "愛"],
+    synopsis: "革命と権力をめぐり、政治家と女の野心がぶつかる戯曲。栄光への欲望が、都市と愛を巻き込んでいく。",
+    motifs: ["戯曲", "革命", "権力", "野心", "女", "都市", "栄光"],
     chars: 58638,
     modes: { jp: "texts/la_gloria_jp.txt", orig: "texts/la_gloria_it.txt" },
   },
@@ -1971,6 +2107,8 @@ const WORKS = [
     year: 1883,
     tags: ["評論"],
     contentTags: ["風刺", "貴族", "都市", "ユーモア"],
+    synopsis: "同時代の社交界と貴族社会の滑稽さを風刺する評論集。都市の流行と虚栄を笑う。",
+    motifs: ["風刺", "貴族", "社交界", "都市", "流行", "評論"],
     chars: 146725,
     modes: { jp: "texts/ridicules_temps_jp.txt", orig: "texts/ridicules_temps_fr.txt" },
   },
@@ -1984,6 +2122,8 @@ const WORKS = [
     year: 1880,
     tags: ["評論"],
     contentTags: ["芸術", "美", "歴史", "異国"],
+    synopsis: "ゲーテとディドロ、二人の作家の芸術と思想を対比して論じる評論。",
+    motifs: ["ゲーテ", "ディドロ", "芸術", "思想", "評論", "外国文学"],
     chars: 121816,
     modes: { jp: "texts/goethe_diderot_jp.txt", orig: "texts/goethe_diderot_fr.txt" },
   },
@@ -1998,6 +2138,8 @@ const WORKS = [
     yearLabel: "1861年版",
     tags: ["詩"],
     contentTags: ["罪", "美", "死", "愛", "都市"],
+    synopsis: "パリの憂鬱と罪と美を歌う詩集。腐敗した都市の中に、永遠の美と救いへの渇望が同居する。",
+    motifs: ["詩", "パリ", "都市", "罪", "美", "憂鬱", "死", "愛"],
     chars: 55266,
     modes: { jp: "texts/fleurs_du_mal_jp.txt", orig: "texts/fleurs_du_mal_fr.txt" },
   },
@@ -2011,6 +2153,8 @@ const WORKS = [
     year: 1869,
     tags: ["散文詩"],
     contentTags: ["都市", "孤独", "夢", "幻想", "風刺"],
+    synopsis: "散文詩で描くパリの群衆と孤独。窓辺の老女、玩具、月、異邦人など、都市の小さな場面の標本集。",
+    motifs: ["散文詩", "パリ", "群衆", "孤独", "窓", "月", "都市"],
     chars: 61682,
     modes: { jp: "texts/spleen_paris_jp.txt", orig: "texts/spleen_paris_fr.txt" },
   },
@@ -2024,6 +2168,8 @@ const WORKS = [
     year: 1860,
     tags: ["評論"],
     contentTags: ["夢", "幻想", "病", "欲望", "神秘"],
+    synopsis: "阿片と大麻がもたらす人工の楽園と、その代償を論じる評論。夢と幻想と意志の崩壊の記録。",
+    motifs: ["阿片", "大麻", "人工楽園", "夢", "幻想", "評論", "病"],
     chars: 116910,
     modes: { jp: "texts/paradis_jp.txt", orig: "texts/paradis_fr.txt" },
   },
@@ -2037,6 +2183,8 @@ const WORKS = [
     year: 1847,
     tags: ["中編"],
     contentTags: ["愛", "女性", "芸術家", "欲望", "都市"],
+    synopsis: "詩人サミュエル・クラーメルが、踊り子ファンファルロへの恋と策略に溺れる中編。芸術家気取りの青年の虚栄。",
+    motifs: ["詩人", "踊り子", "恋", "パリ", "虚栄", "芸術家", "中編"],
     chars: 25341,
     modes: { jp: "texts/fanfarlo_jp.txt", orig: "texts/fanfarlo_fr.txt" },
   },
@@ -2050,6 +2198,8 @@ const WORKS = [
     year: 1868,
     tags: ["評論"],
     contentTags: ["美", "芸術", "都市", "歴史"],
+    synopsis: "サロン展評をはじめ、絵画と都市の美を論じる美術批評集。現代性の美学を説く文章が集まる。",
+    motifs: ["美術批評", "絵画", "サロン", "美", "都市", "現代性", "評論"],
     chars: 238282,
     modes: { jp: "texts/curiosites_jp.txt", orig: "texts/curiosites_fr.txt" },
   },
@@ -2063,6 +2213,8 @@ const WORKS = [
     year: 1869,
     tags: ["評論"],
     contentTags: ["美", "芸術", "歴史", "夢"],
+    synopsis: "ドラクロワらロマン派の芸術家と文学を論じる批評集。想像力と美の理論が展開される。",
+    motifs: ["ロマン派", "絵画", "文学", "想像力", "美", "批評", "ドラクロワ"],
     chars: 238053,
     modes: { jp: "texts/art_romantique_jp.txt", orig: "texts/art_romantique_fr.txt" },
   },
@@ -2076,6 +2228,8 @@ const WORKS = [
     year: 1866,
     tags: ["詩"],
     contentTags: ["罪", "愛", "死", "官能", "女性"],
+    synopsis: "『悪の華』から削除された詩などを集めた詩集。罪と官能と死の主題が濃く現れる。",
+    motifs: ["詩集", "罪", "官能", "死", "愛", "女", "削除詩"],
     chars: 14597,
     modes: { jp: "texts/epaves_jp.txt", orig: "texts/epaves_fr.txt" },
   },
@@ -2089,6 +2243,8 @@ const WORKS = [
     year: 1908,
     tags: ["日記・断片"],
     contentTags: ["孤独", "都市", "美", "芸術", "夢"],
+    synopsis: "日記断片『赤裸の心』など、死後に残された覚書と断片の集。孤独と都市と美への思索の標本。",
+    motifs: ["日記", "断片", "覚書", "孤独", "都市", "美", "遺稿"],
     chars: 221463,
     modes: { jp: "texts/posthumes_jp.txt", orig: "texts/posthumes_fr.txt" },
   },
@@ -2103,6 +2259,8 @@ const WORKS = [
     yearLabel: "1869–72年作",
     tags: ["詩"],
     contentTags: ["青春", "夢", "幻想", "旅人", "海"],
+    synopsis: "酔いどれ船など、少年詩人ランボーの韻文詩を集めた詩集。青春と夢、幻想と旅、海への憧れをうたう。",
+    motifs: ["詩集", "少年詩人", "船", "青春", "夢", "幻想", "旅", "海"],
     chars: 34909,
     modes: { jp: "texts/rimbaud_poesies_jp.txt", orig: "texts/rimbaud_poesies_fr.txt" },
   },
@@ -2116,6 +2274,8 @@ const WORKS = [
     year: 1873,
     tags: ["散文詩"],
     contentTags: ["青春", "罪", "孤独", "夢", "宗教"],
+    synopsis: "若い詩人が自らの反逆と恋と地獄めぐりを告白する散文詩。信仰と芸術と逃走の記録。",
+    motifs: ["散文詩", "詩人", "反逆", "告白", "地獄", "青春", "逃走"],
     chars: 19312,
     modes: { jp: "texts/saison_enfer_jp.txt", orig: "texts/saison_enfer_fr.txt" },
   },
@@ -2129,6 +2289,8 @@ const WORKS = [
     year: 1886,
     tags: ["散文詩"],
     contentTags: ["夢", "幻想", "都市", "青春", "神秘"],
+    synopsis: "大洪水の後、幼年期、都市の幻影などを描くランボーの散文詩集。夢と幻想、神秘的なイメージの標本集。",
+    motifs: ["散文詩集", "夢", "幻想", "都市", "幼年期", "神秘", "青春"],
     chars: 38070,
     modes: { jp: "texts/illuminations_jp.txt", orig: "texts/illuminations_fr.txt" },
   },
@@ -2143,6 +2305,8 @@ const WORKS = [
     yearLabel: "1871–72年作",
     tags: ["詩"],
     contentTags: ["ユーモア", "風刺", "青春", "都市", "官能"],
+    synopsis: "パリの詩人仲間が回し書きした戯れの詩のアルバム。ランボーら若い詩人たちのパロディと風刺、ユーモアを収める。",
+    motifs: ["詩集", "パリ", "詩人仲間", "パロディ", "風刺", "ユーモア", "青春"],
     chars: 3649,
     modes: { jp: "texts/album_zutique_jp.txt", orig: "texts/album_zutique_fr.txt" },
   },
@@ -2156,6 +2320,8 @@ const WORKS = [
     year: 1891,
     tags: ["評論"],
     contentTags: ["風刺", "宗教", "芸術"],
+    synopsis: "宗教と芸術をめぐる論争を集めた、晩年の論戦の記録。",
+    motifs: ["論争", "宗教", "芸術", "風刺", "評論", "晩年"],
     chars: 145046,
     modes: { jp: "texts/dernieres_polemiques_jp.txt", orig: "texts/dernieres_polemiques_fr.txt" },
   },
@@ -2170,6 +2336,8 @@ const WORKS = [
     yearLabel: "1866–68年評",
     tags: ["評論"],
     contentTags: ["芸術", "美", "都市"],
+    synopsis: "同時代のパリ演劇を論じた劇評集の第一巻。舞台と俳優と観客の姿を記録する。",
+    motifs: ["演劇", "劇評", "パリ", "舞台", "俳優", "評論"],
     chars: 148082,
     modes: { jp: "texts/theatre_contemporain1_jp.txt", orig: "texts/theatre_contemporain1_fr.txt" },
   },
@@ -2184,6 +2352,8 @@ const WORKS = [
     yearLabel: "1868–69年評",
     tags: ["評論"],
     contentTags: ["芸術", "美", "都市"],
+    synopsis: "同時代のパリ演劇を論じた劇評集の第二巻。舞台と俳優と観客の姿を記録する。",
+    motifs: ["演劇", "劇評", "パリ", "舞台", "俳優", "評論"],
     chars: 149637,
     modes: { jp: "texts/theatre_contemporain2_jp.txt", orig: "texts/theatre_contemporain2_fr.txt" },
   },
@@ -2198,6 +2368,8 @@ const WORKS = [
     yearLabel: "1869–70年評",
     tags: ["評論"],
     contentTags: ["芸術", "美", "都市"],
+    synopsis: "同時代のパリ演劇を論じた劇評集の第三巻。舞台と俳優と観客の姿を記録する。",
+    motifs: ["演劇", "劇評", "パリ", "舞台", "俳優", "評論"],
     chars: 158168,
     modes: { jp: "texts/theatre_contemporain3_jp.txt", orig: "texts/theatre_contemporain3_fr.txt" },
   },
@@ -2212,6 +2384,8 @@ const WORKS = [
     yearLabel: "1841–66年書簡",
     tags: ["書簡"],
     contentTags: ["家族", "孤独", "芸術家", "病", "喪失"],
+    synopsis: "母や出版社や友人へ宛てた書簡集。借金と病と詩作の苦闘が、家族への訴えとともに綴られる。",
+    motifs: ["書簡", "母", "借金", "病", "詩人", "家族", "孤独"],
     chars: 294649,
     modes: { jp: "texts/baudelaire_lettres_jp.txt", orig: "texts/baudelaire_lettres_fr.txt" },
   },
@@ -2226,6 +2400,8 @@ const WORKS = [
     yearLabel: "1875–91年書簡",
     tags: ["書簡"],
     contentTags: ["旅人", "異国", "家族", "青春", "孤独"],
+    synopsis: "家族や友人へ宛てたランボーの書簡集。詩人としての青春から、異国を旅する商人としての日々までをたどる。",
+    motifs: ["書簡集", "手紙", "家族", "旅人", "異国", "青春", "孤独"],
     chars: 106788,
     modes: { jp: "texts/rimbaud_lettres_jp.txt", orig: "texts/rimbaud_lettres_fr.txt" },
   },
@@ -2240,6 +2416,8 @@ const WORKS = [
     yearLabel: "1856・58年日記",
     tags: ["日記"],
     contentTags: ["孤独", "青春", "都市", "美"],
+    synopsis: "若き日の孤独と都市生活、美への渇望を書き留めた日記。",
+    motifs: ["日記", "孤独", "青春", "都市", "美", "覚書"],
     chars: 70835,
     modes: { jp: "texts/memoranda_jp.txt", orig: "texts/memoranda_fr.txt" }
   },
@@ -2254,6 +2432,8 @@ const WORKS = [
     yearLabel: "1832–52年書簡",
     tags: ["書簡"],
     contentTags: ["孤独", "芸術", "宗教", "田舎"],
+    synopsis: "友人トルブティアンに宛てた書簡集の第一巻。芸術と宗教と田舎の生活が語られる。",
+    motifs: ["書簡", "友人", "芸術", "宗教", "田舎", "孤独"],
     chars: 219475,
     modes: { jp: "texts/trebutien1_jp.txt", orig: "texts/trebutien1_fr.txt" }
   },
@@ -2268,6 +2448,8 @@ const WORKS = [
     yearLabel: "1852–56年書簡",
     tags: ["書簡"],
     contentTags: ["孤独", "芸術", "宗教", "田舎"],
+    synopsis: "友人トルブティアンに宛てた書簡集の第二巻。芸術と宗教と田舎の生活が語られる。",
+    motifs: ["書簡", "友人", "芸術", "宗教", "田舎", "孤独"],
     chars: 199233,
     modes: { jp: "texts/trebutien2_jp.txt", orig: "texts/trebutien2_fr.txt" }
   },
@@ -2282,6 +2464,8 @@ const WORKS = [
     yearLabel: "1872–78年書簡",
     tags: ["書簡"],
     contentTags: ["宗教", "孤独", "芸術"],
+    synopsis: "作家レオン・ブロワに宛てた書簡集。宗教と芸術をめぐる師弟のような交わり。",
+    motifs: ["書簡", "ブロワ", "宗教", "芸術", "師弟", "孤独"],
     chars: 62154,
     modes: { jp: "texts/bloy_jp.txt", orig: "texts/bloy_fr.txt" }
   },
@@ -2295,6 +2479,8 @@ const WORKS = [
     year: 1891,
     tags: ["評論"],
     contentTags: ["異国", "芸術", "歴史"],
+    synopsis: "外国文学の作品と作家を論じた『作品と人々』の一巻。異国の文学への批評の標本集。",
+    motifs: ["外国文学", "評論", "異国", "作家", "歴史", "批評"],
     chars: 212925,
     modes: { jp: "texts/litterature_etrangere_jp.txt", orig: "texts/litterature_etrangere_fr.txt" }
   },
@@ -2308,6 +2494,8 @@ const WORKS = [
     year: 1893,
     tags: ["評論"],
     contentTags: ["芸術", "歴史", "孤独"],
+    synopsis: "書簡文学の作品と書き手たちを論じた『作品と人々』の一巻。手紙という形式への批評。",
+    motifs: ["書簡", "手紙", "評論", "文学史", "孤独", "批評"],
     chars: 195405,
     modes: { jp: "texts/litterature_epistolaire_jp.txt", orig: "texts/litterature_epistolaire_fr.txt" }
   },
@@ -2321,6 +2509,8 @@ const WORKS = [
     year: 1893,
     tags: ["評論"],
     contentTags: ["歴史", "革命", "貴族"],
+    synopsis: "歴史と文学の回想録を論じた『作品と人々』の一巻。革命と貴族の時代の記録を読む。",
+    motifs: ["回想録", "歴史", "革命", "貴族", "評論", "記録"],
     chars: 180050,
     modes: { jp: "texts/memoires_historiques_jp.txt", orig: "texts/memoires_historiques_fr.txt" }
   },
@@ -2334,6 +2524,8 @@ const WORKS = [
     year: 1895,
     tags: ["評論"],
     contentTags: ["風刺", "都市", "革命"],
+    synopsis: "ジャーナリストと論争家たちを論じた『作品と人々』の一巻。新聞と風刺の時代の肖像集。",
+    motifs: ["ジャーナリスト", "論争", "新聞", "風刺", "都市", "評論"],
     chars: 178836,
     modes: { jp: "texts/journalistes_polemistes_jp.txt", orig: "texts/journalistes_polemistes_fr.txt" }
   },
@@ -2347,6 +2539,8 @@ const WORKS = [
     year: 1898,
     tags: ["評論"],
     contentTags: ["歴史", "貴族", "革命"],
+    synopsis: "政治と文学の人物肖像を集めた『作品と人々』の一巻。革命後の時代の顔ぶれを描く。",
+    motifs: ["肖像", "政治", "文学", "歴史", "貴族", "評論"],
     chars: 167046,
     modes: { jp: "texts/portraits_politiques_jp.txt", orig: "texts/portraits_politiques_fr.txt" }
   },
@@ -2360,6 +2554,8 @@ const WORKS = [
     year: 1902,
     tags: ["評論"],
     contentTags: ["芸術", "女性", "愛", "都市"],
+    synopsis: "同時代の小説を論じた『作品と人々』の一巻。都市と愛と女を描く小説への批評。",
+    motifs: ["小説", "現代小説", "都市", "愛", "女", "評論"],
     chars: 152274,
     modes: { jp: "texts/roman_contemporain_jp.txt", orig: "texts/roman_contemporain_fr.txt" }
   },
@@ -2373,6 +2569,8 @@ const WORKS = [
     year: 1906,
     tags: ["評論"],
     contentTags: ["女性", "芸術", "罪", "宗教"],
+    synopsis: "女性作家とモラリストたちを論じた『作品と人々』の一巻。罪と宗教と女の文筆をめぐる批評。",
+    motifs: ["女性作家", "モラリスト", "罪", "宗教", "評論", "女"],
     chars: 175750,
     modes: { jp: "texts/femmes_moralistes_jp.txt", orig: "texts/femmes_moralistes_fr.txt" }
   },
@@ -2386,6 +2584,8 @@ const WORKS = [
     year: 1906,
     tags: ["評論"],
     contentTags: ["芸術", "美", "夢"],
+    synopsis: "詩と詩人たちを論じた『作品と人々』の一巻。美と夢を歌う声への批評集。",
+    motifs: ["詩", "詩人", "美", "夢", "評論", "批評"],
     chars: 166821,
     modes: { jp: "texts/poesie_poetes_jp.txt", orig: "texts/poesie_poetes_fr.txt" }
   },
@@ -2399,6 +2599,8 @@ const WORKS = [
     year: 1908,
     tags: ["評論"],
     contentTags: ["旅人", "異国", "芸術"],
+    synopsis: "旅行者と小説家たちを論じた『作品と人々』の一巻。異国への旅と物語の交わりを読む。",
+    motifs: ["旅行者", "小説家", "異国", "旅", "評論", "物語"],
     chars: 146057,
     modes: { jp: "texts/voyageurs_romanciers_jp.txt", orig: "texts/voyageurs_romanciers_fr.txt" }
   },
@@ -2412,6 +2614,8 @@ const WORKS = [
     year: 1909,
     tags: ["評論"],
     contentTags: ["芸術", "美", "風刺"],
+    synopsis: "芸術と美をめぐる種々の批評を集めた評論集。風刺の効いた短い論考の標本。",
+    motifs: ["批評", "芸術", "美", "風刺", "評論", "論考"],
     chars: 176863,
     modes: { jp: "texts/critiques_diverses_jp.txt", orig: "texts/critiques_diverses_fr.txt" }
   },
@@ -2425,6 +2629,8 @@ const WORKS = [
     year: 1870,
     tags: ["中編"],
     contentTags: ["愛", "欲望", "女性", "官能", "残酷"],
+    synopsis: "セヴェリーンが未亡人ヴァンダと契約を結び、毛皮を着た彼女の奴隷として仕える。愛と支配と鞭をめぐる中編。",
+    motifs: ["毛皮", "未亡人", "契約", "奴隷", "鞭", "支配", "愛"],
     chars: 92406,
     modes: { jp: "texts/venus_im_pelz_jp.txt", orig: "texts/venus_im_pelz_de.txt" }
   },
@@ -2439,6 +2645,8 @@ const WORKS = [
     yearLabel: "1878年版",
     tags: ["短編集"],
     contentTags: ["罪", "運命", "死", "愛", "残酷"],
+    synopsis: "カインの遺産を主題に、放浪者やコロメアのドン・ファンなど、罪と愛と死をめぐる物語を集めた短編集。",
+    motifs: ["カイン", "放浪者", "ドン・ファン", "罪", "愛", "死", "月夜", "短編集"],
     chars: 158507,
     modes: { jp: "texts/vermaechtni_kains1_jp.txt", orig: "texts/vermaechtni_kains1_de.txt" }
   },
@@ -2452,6 +2660,8 @@ const WORKS = [
     year: 1877,
     tags: ["短編集"],
     contentTags: ["田舎", "農民", "異国", "愛", "家族"],
+    synopsis: "ガリツィアを舞台に、盗賊、司祭、ニヒリストの女など、東方の村と町の人々を描く短編集。",
+    motifs: ["ガリツィア", "盗賊", "司祭", "村", "農民", "東方", "短編集"],
     chars: 100857,
     modes: { jp: "texts/galizische_geschichten_jp.txt", orig: "texts/galizische_geschichten_de.txt" }
   },
@@ -2465,6 +2675,8 @@ const WORKS = [
     year: 1878,
     tags: ["短編集"],
     contentTags: ["異国", "宗教", "家族", "田舎", "愛"],
+    synopsis: "東方のユダヤ人社会を舞台に、家族と信仰と愛をめぐる物語を集めた短編集。",
+    motifs: ["ユダヤ人", "家族", "信仰", "村", "愛", "東方", "短編集"],
     chars: 46811,
     modes: { jp: "texts/judengeschichten_jp.txt", orig: "texts/judengeschichten_de.txt" }
   },
@@ -2478,6 +2690,8 @@ const WORKS = [
     year: 1877,
     tags: ["短編集"],
     contentTags: ["愛", "女性", "歴史", "欲望", "運命"],
+    synopsis: "異なる世紀を舞台に、ツァーリーナやポンパドゥール夫人など、歴史上の女たちと恋をめぐる短編集。",
+    motifs: ["恋", "歴史", "女", "宮廷", "運命", "世紀", "短編集"],
     chars: 205138,
     modes: { jp: "texts/liebesgeschichten_jp.txt", orig: "texts/liebesgeschichten_de.txt" }
   },
@@ -2491,6 +2705,8 @@ const WORKS = [
     year: 1877,
     tags: ["短編集"],
     contentTags: ["貴族", "都市", "歴史", "愛", "城・館"],
+    synopsis: "ウィーンの宮廷を舞台に、マリア・テレジアの時代の貴族と愛と陰謀を描く短編集。",
+    motifs: ["ウィーン", "宮廷", "貴族", "マリア・テレジア", "愛", "歴史", "短編集"],
     chars: 175777,
     modes: { jp: "texts/wiener_hofgeschichten_jp.txt", orig: "texts/wiener_hofgeschichten_de.txt" }
   },
@@ -2504,6 +2720,8 @@ const WORKS = [
     year: 1877,
     tags: ["短編集"],
     contentTags: ["貴族", "歴史", "異国", "愛", "城・館"],
+    synopsis: "ロシア宮廷を舞台に、ピョートル大帝の最期や氷の宮殿の結婚式など、貴族と愛と復讐の短編集。",
+    motifs: ["ロシア", "宮廷", "貴族", "氷の宮殿", "結婚", "復讐", "短編集"],
     chars: 200640,
     modes: { jp: "texts/russische_hofgeschichten_jp.txt", orig: "texts/russische_hofgeschichten_de.txt" }
   },
@@ -2517,6 +2735,8 @@ const WORKS = [
     year: 1882,
     tags: ["中編"],
     contentTags: ["田舎", "愛", "家族", "異国", "農民"],
+    synopsis: "ドニエストル河畔の田舎を舞台に、家族と愛と農民の暮らしを描く中編。",
+    motifs: ["ドニエストル", "河畔", "田舎", "家族", "愛", "農民", "東方"],
     chars: 47593,
     modes: { jp: "texts/paradies_dniester_jp.txt", orig: "texts/paradies_dniester_de.txt" }
   },
@@ -2530,6 +2750,8 @@ const WORKS = [
     year: 1882,
     tags: ["長編"],
     contentTags: ["異国", "宗教", "愛", "女性", "歴史"],
+    synopsis: "東方を舞台に、宗教と愛と女の運命をめぐる歴史長編。",
+    motifs: ["東方", "宗教", "愛", "女", "歴史", "運命", "異国"],
     chars: 99609,
     modes: { jp: "texts/hasara_raba_jp.txt", orig: "texts/hasara_raba_de.txt" }
   },
@@ -2544,6 +2766,8 @@ const WORKS = [
     yearLabel: "1875年版",
     tags: ["長編"],
     contentTags: ["都市", "欲望", "風刺", "青春", "愛"],
+    synopsis: "都市の若者たちの欲望と愛を、時代の理想への風刺として描く長編。",
+    motifs: ["都市", "青春", "欲望", "愛", "風刺", "理想", "時代"],
     chars: 202390,
     modes: { jp: "texts/ideale_zeit_jp.txt", orig: "texts/ideale_zeit_de.txt" }
   },
@@ -2557,6 +2781,8 @@ const WORKS = [
     year: 1878,
     tags: ["長編"],
     contentTags: ["宗教", "運命", "孤独", "家族", "罪"],
+    synopsis: "信仰と運命の試練に置かれた男と家族を、ヨブの名に重ねて描く長編。",
+    motifs: ["ヨブ", "信仰", "試練", "運命", "家族", "孤独", "罪"],
     chars: 150574,
     modes: { jp: "texts/neuer_hiob_jp.txt", orig: "texts/neuer_hiob_de.txt" }
   },
@@ -2571,6 +2797,8 @@ const WORKS = [
     yearLabel: "1877年版",
     tags: ["長編"],
     contentTags: ["女性", "貴族", "歴史", "欲望", "残酷"],
+    synopsis: "権力と欲望と残酷さをまとった女の支配者をめぐる歴史長編。",
+    motifs: ["女", "支配者", "権力", "欲望", "残酷", "貴族", "歴史"],
     chars: 266144,
     modes: { jp: "texts/weiblicher_sultan_jp.txt", orig: "texts/weiblicher_sultan_de.txt" }
   },
@@ -2584,6 +2812,8 @@ const WORKS = [
     year: 1864,
     tags: ["長編"],
     contentTags: ["貴族", "田舎", "革命", "歴史", "愛"],
+    synopsis: "一八四六年のガリツィアを舞台に、伯爵と田舎の貴族社会、革命の影と愛を描く長編。",
+    motifs: ["伯爵", "ガリツィア", "貴族", "田舎", "革命", "愛", "歴史"],
     chars: 221939,
     modes: { jp: "texts/graf_donski_jp.txt", orig: "texts/graf_donski_de.txt" }
   },
@@ -2597,6 +2827,8 @@ const WORKS = [
     year: 1857,
     tags: ["歴史"],
     contentTags: ["革命", "歴史", "都市", "戦争", "貴族"],
+    synopsis: "皇帝カール五世の時代、ゲントの都市反乱を扱った歴史書。",
+    motifs: ["ゲント", "反乱", "皇帝", "都市", "戦争", "歴史", "貴族"],
     chars: 305891,
     modes: { jp: "texts/aufstand_gent_jp.txt", orig: "texts/aufstand_gent_de.txt" }
   },
@@ -2610,6 +2842,8 @@ const WORKS = [
     year: 1862,
     tags: ["歴史"],
     contentTags: ["歴史", "戦争", "貴族", "女性", "異国"],
+    synopsis: "ハンガリーの滅亡と、オーストリアのマリアをめぐる歴史を扱った書物。",
+    motifs: ["ハンガリー", "滅亡", "マリア", "オーストリア", "戦争", "貴族", "歴史"],
     chars: 112608,
     modes: { jp: "texts/ungarns_untergang_jp.txt", orig: "texts/ungarns_untergang_de.txt" }
   },
@@ -2623,6 +2857,8 @@ const WORKS = [
     year: 1864,
     tags: ["戯曲"],
     contentTags: ["貴族", "歴史", "芸術", "ユーモア", "戦争"],
+    synopsis: "フリードリヒ大王の詩をめぐる、宮廷と芸術とユーモアの戯曲。",
+    motifs: ["フリードリヒ大王", "詩", "宮廷", "芸術", "ユーモア", "戯曲", "歴史"],
     chars: 51846,
     modes: { jp: "texts/verse_friedrich_jp.txt", orig: "texts/verse_friedrich_de.txt" }
   },
@@ -2636,6 +2872,8 @@ const WORKS = [
     year: 1870,
     tags: ["随筆"],
     contentTags: ["都市", "貴族", "愛", "風刺", "孤独"],
+    synopsis: "都市の社交界に生きる世間人の日記という形で、貴族社会と愛を風刺する随筆。",
+    motifs: ["日記", "世間人", "都市", "社交界", "貴族", "愛", "風刺"],
     chars: 94268,
     modes: { jp: "texts/tagebuch_weltmann_jp.txt", orig: "texts/tagebuch_weltmann_de.txt" }
   },
@@ -2649,6 +2887,8 @@ const WORKS = [
     year: 1873,
     tags: ["短編集"],
     contentTags: ["都市", "家族", "罪", "風刺", "孤独"],
+    synopsis: "都市と田舎の社会の影を、密使、殺人、幽霊、身分違いの結婚など多彩な短編で描く短編集。",
+    motifs: ["社会", "影", "密使", "殺人", "幽霊", "結婚", "風刺", "短編集"],
     chars: 117989,
     modes: { jp: "texts/soziale_schattenbilder_jp.txt", orig: "texts/soziale_schattenbilder_de.txt" }
   },
@@ -2662,6 +2902,8 @@ const WORKS = [
     year: 1873,
     tags: ["評論"],
     contentTags: ["芸術", "風刺", "孤独"],
+    synopsis: "批評の価値とは何かを論じる評論。",
+    motifs: ["批評", "価値", "芸術", "文学", "風刺", "評論"],
     chars: 51433,
     modes: { jp: "texts/werth_kritik_jp.txt", orig: "texts/werth_kritik_de.txt" }
   },
@@ -2675,6 +2917,8 @@ const WORKS = [
     year: 1877,
     tags: ["長編"],
     contentTags: ["宗教", "聖職者", "罪", "愛", "家族"],
+    synopsis: "神の栄光の名のもとに、聖職者と家族、罪と愛が絡み合う長編。",
+    motifs: ["神", "聖職者", "宗教", "罪", "愛", "家族", "栄光"],
     chars: 89388,
     modes: { jp: "texts/zur_ehre_gottes_jp.txt", orig: "texts/zur_ehre_gottes_de.txt" }
   },
@@ -2688,6 +2932,8 @@ const WORKS = [
     year: 1877,
     tags: ["短編集"],
     contentTags: ["貴族", "歴史", "異国", "愛", "城・館"],
+    synopsis: "ロシア宮廷を舞台に、ポチョムキンや女帝、エルミタージュの夜会など、寵臣と愛と権力の短編集。",
+    motifs: ["ロシア", "宮廷", "女帝", "寵臣", "エルミタージュ", "愛", "権力", "短編集"],
     chars: 201715,
     modes: { jp: "texts/russische_hofgeschichten34_jp.txt", orig: "texts/russische_hofgeschichten34_de.txt" }
   },
@@ -2701,6 +2947,8 @@ const WORKS = [
     year: 1877,
     tags: ["短編集"],
     contentTags: ["異国", "田舎", "愛", "家族", "歴史"],
+    synopsis: "ロシアを舞台に、氷の宮殿の結婚式や婦人の決闘など、愛と復讐と家族をめぐる短編集。",
+    motifs: ["ロシア", "氷の宮殿", "結婚", "決闘", "復讐", "愛", "短編集"],
     chars: 200555,
     modes: { jp: "texts/russische_geschichten_jp.txt", orig: "texts/russische_geschichten_de.txt" }
   },
@@ -2714,6 +2962,8 @@ const WORKS = [
     year: 1873,
     tags: ["短編集"],
     contentTags: ["愛", "女性", "欲望", "官能", "風刺"],
+    synopsis: "愛と女と欲望をめぐり、鞭や分身、売られる女など官能と風刺の短編を集めた短編集。",
+    motifs: ["白貂", "愛", "女", "欲望", "鞭", "分身", "風刺", "短編集"],
     chars: 128487,
     modes: { jp: "texts/falscher_hermelin_jp.txt", orig: "texts/falscher_hermelin_de.txt" }
   },
@@ -2727,6 +2977,8 @@ const WORKS = [
     year: 1878,
     tags: ["長編"],
     contentTags: ["女性", "風刺", "都市", "欲望", "ユーモア"],
+    synopsis: "女嫌いの男たちが作る共和国を、都市と欲望への風刺として描く長編。",
+    motifs: ["女嫌い", "共和国", "都市", "欲望", "風刺", "ユーモア", "男たち"],
     chars: 271088,
     modes: { jp: "texts/republik_weiberfeinde_jp.txt", orig: "texts/republik_weiberfeinde_de.txt" }
   },
@@ -2740,6 +2992,8 @@ const WORKS = [
     year: 1872,
     tags: ["戯曲"],
     contentTags: ["家族", "欲望", "風刺", "都市", "女性"],
+    synopsis: "家族と都市の暮らしの中で、欲望と支配に縛られる人々を風刺する戯曲。",
+    motifs: ["奴隷", "家族", "都市", "欲望", "支配", "風刺", "戯曲"],
     chars: 61246,
     modes: { jp: "texts/unsere_sclaven_jp.txt", orig: "texts/unsere_sclaven_de.txt" }
   },
@@ -2753,6 +3007,8 @@ const WORKS = [
     year: 1882,
     tags: ["中編"],
     contentTags: ["田舎", "農民", "罪", "復讐", "家族"],
+    synopsis: "田舎の農民社会で、罪と復讐と家族をめぐって民衆の裁きが問われる中編。",
+    motifs: ["民衆裁判", "農民", "田舎", "罪", "復讐", "家族", "裁き"],
     chars: 59533,
     modes: { jp: "texts/volksgericht_jp.txt", orig: "texts/volksgericht_de.txt" }
   },
@@ -2766,6 +3022,8 @@ const WORKS = [
     year: 1887,
     tags: ["短編集"],
     contentTags: ["異国", "田舎", "貴族", "愛", "歴史"],
+    synopsis: "ポーランドを舞台に、貴族と家族、結婚と愛と贖罪をめぐる短編集。",
+    motifs: ["ポーランド", "貴族", "家族", "結婚", "愛", "贖罪", "短編集"],
     chars: 141378,
     modes: { jp: "texts/polnische_geschichten_jp.txt", orig: "texts/polnische_geschichten_de.txt" }
   },
@@ -2779,6 +3037,8 @@ const WORKS = [
     year: 1898,
     tags: ["短編集"],
     contentTags: ["異国", "宗教", "家族", "田舎", "歴史"],
+    synopsis: "東方のユダヤ人の暮らしを、ラビや家族、信仰と結婚の物語で描く短編集。",
+    motifs: ["ユダヤ人", "暮らし", "ラビ", "家族", "信仰", "結婚", "短編集"],
     chars: 140253,
     modes: { jp: "texts/juedisches_leben_jp.txt", orig: "texts/juedisches_leben_de.txt" }
   },
@@ -2792,6 +3052,8 @@ const WORKS = [
     year: 1906,
     tags: ["回想録"],
     contentTags: ["家族", "愛", "女性", "芸術家", "孤独"],
+    synopsis: "作者が自らの人生と家族、愛と女たち、芸術家としての歩みを告白する回想録。",
+    motifs: ["回想録", "告白", "人生", "家族", "愛", "女", "芸術家"],
     chars: 335675,
     modes: { jp: "texts/meine_lebensbeichte_jp.txt", orig: "texts/meine_lebensbeichte_de.txt" }
   },
@@ -2805,6 +3067,8 @@ const WORKS = [
     year: 1863,
     tags: ["長編"],
     contentTags: ["革命", "歴史", "旅人", "貴族", "運命"],
+    synopsis: "革命と歴史の渦中で、使者として旅する男と貴族社会の運命を描く長編。",
+    motifs: ["使者", "革命", "旅人", "貴族", "運命", "歴史", "長編"],
     chars: 76008,
     modes: { jp: "texts/der_emissaer_jp.txt", orig: "texts/der_emissaer_de.txt" }
   },
@@ -2818,6 +3082,8 @@ const WORKS = [
     year: 1894,
     tags: ["長編"],
     contentTags: ["都市", "欲望", "家族", "罪", "風刺"],
+    synopsis: "都市で満ち足りた者と飢えた者の対比を通して、欲望と家族と罪を風刺する長編。",
+    motifs: ["都市", "貧富", "欲望", "家族", "罪", "風刺", "飢え"],
     chars: 223047,
     modes: { jp: "texts/satten_hungrigen_jp.txt", orig: "texts/satten_hungrigen_de.txt" }
   },
@@ -2831,6 +3097,8 @@ const WORKS = [
     year: 1894,
     tags: ["短編集"],
     contentTags: ["女性", "愛", "田舎", "家族", "死"],
+    synopsis: "テルカ、鼠、雪のマリアの三編で、女と愛と家族、死を描く短編集。",
+    motifs: ["女", "鼠", "雪", "愛", "家族", "田舎", "死", "短編集"],
     chars: 97625,
     modes: { jp: "texts/terka_jp.txt", orig: "texts/terka_de.txt" }
   },
@@ -2844,6 +3112,8 @@ const WORKS = [
     year: 1893,
     tags: ["短編集"],
     contentTags: ["異国", "ユーモア", "愛", "田舎", "家族"],
+    synopsis: "東方を舞台に、逃亡者や放蕩息子、雪に閉ざされた人々など、ユーモアと愛の短編集。",
+    motifs: ["東方", "ユーモア", "逃亡者", "放蕩息子", "雪", "愛", "短編集"],
     chars: 146718,
     modes: { jp: "texts/lustige_geschichten_jp.txt", orig: "texts/lustige_geschichten_de.txt" }
   },
@@ -2858,6 +3128,8 @@ const WORKS = [
     yearLabel: "1814–15年",
     tags: ["短編集"],
     contentTags: ["幻想", "芸術家", "夢", "怪奇", "芸術"],
+    synopsis: "騎士グルック、ドン・ファン、黄金の壺などを収める初期短編集。芸術家と夢と怪奇が、日常の裏側を開く。",
+    motifs: ["短編集", "芸術家", "夢", "怪奇", "黄金の壺", "音楽", "幻想"],
     chars: 319593,
     modes: { jp: "texts/phantasiestuecke_jp.txt", orig: "texts/phantasiestuecke_de.txt" }
   },
@@ -2871,6 +3143,8 @@ const WORKS = [
     year: 1817,
     tags: ["短編集"],
     contentTags: ["怪奇", "恐怖", "狂気", "夢", "幻想"],
+    synopsis: "砂男、荒れた家、石の心臓などを収める怪奇短編集。目玉を奪う噂、狂気、夢の恐怖が夜の標本になる。",
+    motifs: ["短編集", "砂男", "怪奇", "狂気", "夢", "恐怖", "夜"],
     chars: 277131,
     modes: { jp: "texts/nachtstuecke_jp.txt", orig: "texts/nachtstuecke_de.txt" }
   },
@@ -2885,6 +3159,8 @@ const WORKS = [
     yearLabel: "1815–16年",
     tags: ["長編"],
     contentTags: ["罪", "宗教", "狂気", "怪奇", "聖職者"],
+    synopsis: "修道士メダルドゥスが、悪魔の霊液を飲んで罪と狂気の旅に出る長編。分身と宗教と欲望が、告白の形で絡み合う。",
+    motifs: ["修道士", "悪魔", "霊液", "分身", "罪", "狂気", "告白"],
     chars: 283346,
     modes: { jp: "texts/elixiere_teufels_jp.txt", orig: "texts/elixiere_teufels_de.txt" }
   },
@@ -2899,6 +3175,8 @@ const WORKS = [
     yearLabel: "1819–21年",
     tags: ["短編集"],
     contentTags: ["幻想", "童話・伝説", "芸術家", "夢", "怪奇"],
+    synopsis: "友人たちが集まって物語を語り合う枠組みの短編集。胡桃割り人形、自動人形、鉱山の話など、幻想と芸術が並ぶ。",
+    motifs: ["短編集", "語り合い", "人形", "自動人形", "鉱山", "幻想", "芸術家"],
     chars: 1003153,
     modes: { jp: "texts/serapions_brueder_jp.txt", orig: "texts/serapions_brueder_de.txt" }
   },
@@ -2913,6 +3191,8 @@ const WORKS = [
     yearLabel: "1819–21年",
     tags: ["長編"],
     contentTags: ["ユーモア", "芸術家", "風刺", "愛", "城・館"],
+    synopsis: "文筆家の牡猫ムルの自伝と、楽長クライスラーの伝記が混ざり合う長編。猫の虚栄と芸術家の苦悩が、風刺の二重奏になる。",
+    motifs: ["猫", "自伝", "楽長", "芸術家", "風刺", "ユーモア", "城"],
     chars: 370624,
     modes: { jp: "texts/kater_murr_jp.txt", orig: "texts/kater_murr_de.txt" }
   },
@@ -2926,6 +3206,8 @@ const WORKS = [
     year: 1821,
     tags: ["中編"],
     contentTags: ["幻想", "夢", "愛", "都市", "ユーモア"],
+    synopsis: "ローマの謝肉祭で、俳優とお針子が王女と王子の夢に取り憑かれる中編。仮面と分身と愛が、幻想の舞台で入れ替わる。",
+    motifs: ["謝肉祭", "ローマ", "俳優", "王女", "仮面", "分身", "夢"],
     chars: 123653,
     modes: { jp: "texts/prinzessin_brambilla_jp.txt", orig: "texts/prinzessin_brambilla_de.txt" }
   },
@@ -2939,6 +3221,8 @@ const WORKS = [
     year: 1819,
     tags: ["評論"],
     contentTags: ["芸術", "風刺", "ユーモア", "芸術家"],
+    synopsis: "劇場支配人の苦悩を通して、演劇と芸術の理想を論じる一冊。舞台裏の風刺とユーモアに、芸術家の本音が混じる。",
+    motifs: ["劇場", "支配人", "演劇", "芸術", "風刺", "舞台裏", "評論"],
     chars: 99290,
     modes: { jp: "texts/theater_direktor_jp.txt", orig: "texts/theater_direktor_de.txt" }
   },
@@ -2952,6 +3236,8 @@ const WORKS = [
     year: 1822,
     tags: ["中編"],
     contentTags: ["幻想", "童話・伝説", "夢", "愛", "ユーモア"],
+    synopsis: "蚤の親方と、レンズを通して人の心を読む青年をめぐる幻想中編。童話の仕掛けに、愛と風刺と夢が入る。",
+    motifs: ["蚤", "幻想", "童話", "レンズ", "愛", "風刺", "夢"],
     chars: 133014,
     modes: { jp: "texts/meister_floh_jp.txt", orig: "texts/meister_floh_de.txt" }
   },
@@ -2965,6 +3251,8 @@ const WORKS = [
     year: 1819,
     tags: ["中編"],
     contentTags: ["童話・伝説", "風刺", "幻想", "青春", "愛"],
+    synopsis: "醜い小男ツァッヘスが、妖精の魔法で他人の功績を自分のものに見せかける中編。青春と愛と、出世の風刺が童話の形を取る。",
+    motifs: ["小男", "妖精", "魔法", "出世", "風刺", "童話", "愛"],
     chars: 95579,
     modes: { jp: "texts/klein_zaches_jp.txt", orig: "texts/klein_zaches_de.txt" }
   },
@@ -2978,6 +3266,8 @@ const WORKS = [
     year: 1825,
     tags: ["短編集"],
     contentTags: ["幻想", "怪奇", "夢", "芸術家", "死"],
+    synopsis: "二重の者、盗賊たち、元素の精霊などを収める遺稿短編集。幻想と怪奇と芸術家の影が、最後の物語に残る。",
+    motifs: ["短編集", "分身", "盗賊", "精霊", "怪奇", "幻想", "遺稿"],
     chars: 337508,
     modes: { jp: "texts/letzten_erzaehlungen_jp.txt", orig: "texts/letzten_erzaehlungen_de.txt" }
   },
@@ -2991,6 +3281,8 @@ const WORKS = [
     year: 1839,
     tags: ["伝記・書簡"],
     contentTags: ["芸術家", "孤独", "病", "家族", "夢"],
+    synopsis: "ホフマンの生涯と遺稿を集めた伝記・書簡集。芸術家としての孤独、病、夢の記録が、作品の裏側を照らす。",
+    motifs: ["伝記", "書簡", "芸術家", "孤独", "病", "夢", "遺稿"],
     chars: 450437,
     modes: { jp: "texts/hoffmann_leben_jp.txt", orig: "texts/hoffmann_leben_de.txt" }
   },
@@ -3004,6 +3296,8 @@ const WORKS = [
     year: 1835,
     tags: ["短編集"],
     contentTags: ["田舎", "農民", "怪奇", "歴史", "ユーモア"],
+    synopsis: "昔気質の地主たち、コサックのタラス・ブーリバ、怪奇譚ヴィイ、二人のイワンの喧嘩を収めるゴーゴリの短編集。ウクライナの田舎と歴史、ユーモアを描く。",
+    motifs: ["短編集", "ウクライナ", "地主", "コサック", "怪奇", "喧嘩", "田舎", "ユーモア"],
     chars: 172455,
     modes: { jp: "texts/mirgorod_jp.txt", orig: "texts/mirgorod_ru.txt" }
   },
@@ -3017,6 +3311,8 @@ const WORKS = [
     year: 1896,
     tags: ["著作集"],
     contentTags: ["青春", "夢", "田舎", "幻想", "歴史"],
+    synopsis: "ゴーゴリ著作集の第一巻。青春と夢、田舎と幻想、歴史をめぐる作品を収める。",
+    motifs: ["著作集", "青春", "夢", "田舎", "幻想", "歴史"],
     chars: 373990,
     modes: { jp: "texts/gogol_sochineniya1_jp.txt", orig: "texts/gogol_sochineniya1_ru.txt" }
   },
@@ -3030,6 +3326,8 @@ const WORKS = [
     year: 1889,
     tags: ["著作集"],
     contentTags: ["都市", "風刺", "幻想", "ユーモア", "孤独"],
+    synopsis: "ゴーゴリ著作集の第二巻。都市と風刺、幻想とユーモア、孤独をめぐる作品を収める。",
+    motifs: ["著作集", "都市", "風刺", "幻想", "ユーモア", "孤独"],
     chars: 818793,
     modes: { jp: "texts/gogol_sochineniya2_jp.txt", orig: "texts/gogol_sochineniya2_ru.txt" }
   },
@@ -3043,6 +3341,8 @@ const WORKS = [
     year: 1896,
     tags: ["著作集"],
     contentTags: ["田舎", "風刺", "旅人", "死", "ユーモア"],
+    synopsis: "ゴーゴリ著作集の第四巻。田舎と風刺、旅人と死、ユーモアをめぐる作品を収める。",
+    motifs: ["著作集", "田舎", "風刺", "旅人", "死", "ユーモア"],
     chars: 522206,
     modes: { jp: "texts/gogol_sochineniya4_jp.txt", orig: "texts/gogol_sochineniya4_ru.txt" }
   },
@@ -3056,6 +3356,8 @@ const WORKS = [
     year: 1896,
     tags: ["著作集"],
     contentTags: ["宗教", "罪", "死", "病", "家族"],
+    synopsis: "ゴーゴリ著作集の第五巻。宗教と罪、死と病、家族をめぐる作品を収める。",
+    motifs: ["著作集", "宗教", "罪", "死", "病", "家族"],
     chars: 346453,
     modes: { jp: "texts/gogol_sochineniya5_jp.txt", orig: "texts/gogol_sochineniya5_ru.txt" }
   },
@@ -3070,6 +3372,8 @@ const WORKS = [
     yearLabel: "1831–32年",
     tags: ["短編集"],
     contentTags: ["田舎", "農民", "童話・伝説", "怪奇", "ユーモア"],
+    synopsis: "ウクライナの村ディカーニカ近郷の夜話として語られるゴーゴリの短編集。市の賑わい、クリスマス前夜、溺死した娘など、農民と怪奇とユーモアの物語集。",
+    motifs: ["短編集", "ウクライナ", "村", "農民", "怪奇", "クリスマス", "市", "ユーモア"],
     chars: 199204,
     modes: { jp: "texts/dikanka_jp.txt", orig: "texts/dikanka_ru.txt" }
   },
@@ -3084,6 +3388,8 @@ const WORKS = [
     yearLabel: "1820–39年書簡",
     tags: ["書簡"],
     contentTags: ["家族", "青春", "芸術家", "異国", "孤独"],
+    synopsis: "ゴーゴリ書簡集の第一巻。家族への手紙を中心に、青春と芸術家としての歩み、異国と孤独を綴る。",
+    motifs: ["書簡集", "手紙", "家族", "青春", "芸術家", "異国", "孤独"],
     chars: 664268,
     modes: { jp: "texts/gogol_pisma1_jp.txt", orig: "texts/gogol_pisma1_ru.txt" }
   },
@@ -3098,6 +3404,8 @@ const WORKS = [
     yearLabel: "1839–44年書簡",
     tags: ["書簡"],
     contentTags: ["芸術家", "異国", "宗教", "孤独", "病"],
+    synopsis: "ゴーゴリ書簡集の第二巻。異国での暮らしと芸術、宗教と孤独、病をめぐる手紙を収める。",
+    motifs: ["書簡集", "手紙", "芸術家", "異国", "宗教", "孤独", "病"],
     chars: 644976,
     modes: { jp: "texts/gogol_pisma2_jp.txt", orig: "texts/gogol_pisma2_ru.txt" }
   },
@@ -3112,6 +3420,8 @@ const WORKS = [
     yearLabel: "1845–47年書簡",
     tags: ["書簡"],
     contentTags: ["芸術家", "宗教", "孤独", "病", "家族"],
+    synopsis: "ゴーゴリ書簡集の第三巻。芸術と宗教、孤独と病、家族をめぐる手紙を収める。",
+    motifs: ["書簡集", "手紙", "芸術家", "宗教", "孤独", "病", "家族"],
     chars: 546707,
     modes: { jp: "texts/gogol_pisma3_jp.txt", orig: "texts/gogol_pisma3_ru.txt" }
   },
@@ -3126,6 +3436,8 @@ const WORKS = [
     yearLabel: "1847–52年書簡",
     tags: ["書簡"],
     contentTags: ["宗教", "死", "病", "孤独", "芸術家"],
+    synopsis: "ゴーゴリ書簡集の第四巻。宗教と死、病と孤独をめぐる晩年の手紙を収める。",
+    motifs: ["書簡集", "手紙", "宗教", "死", "病", "孤独", "芸術家"],
     chars: 596322,
     modes: { jp: "texts/gogol_pisma4_jp.txt", orig: "texts/gogol_pisma4_ru.txt" }
   },
@@ -3139,6 +3451,8 @@ const WORKS = [
     year: 1854,
     tags: ["伝記"],
     contentTags: ["芸術家", "孤独", "宗教", "病"],
+    synopsis: "ゴーゴリの生涯をたどる伝記的試論。芸術家としての孤独と宗教、病に触れる。",
+    motifs: ["伝記", "芸術家", "生涯", "孤独", "宗教", "病"],
     chars: 194388,
     modes: { jp: "texts/gogol_opyt_jp.txt", orig: "texts/gogol_opyt_ru.txt" }
   },
@@ -3152,6 +3466,8 @@ const WORKS = [
     year: 1856,
     tags: ["伝記"],
     contentTags: ["芸術家", "青春", "家族", "田舎"],
+    synopsis: "ゴーゴリの生涯についての覚書の第一巻。青春と家族、田舎での日々と芸術家としての出発をたどる。",
+    motifs: ["伝記", "覚書", "芸術家", "青春", "家族", "田舎"],
     chars: 326965,
     modes: { jp: "texts/gogol_zapiski1_jp.txt", orig: "texts/gogol_zapiski1_ru.txt" }
   },
@@ -3165,6 +3481,8 @@ const WORKS = [
     year: 1856,
     tags: ["伝記"],
     contentTags: ["芸術家", "宗教", "病", "死", "孤独"],
+    synopsis: "ゴーゴリの生涯についての覚書の第二巻。宗教と病、死と孤独に彩られた後半生をたどる。",
+    motifs: ["伝記", "覚書", "芸術家", "宗教", "病", "死", "孤独"],
     chars: 272202,
     modes: { jp: "texts/gogol_zapiski2_jp.txt", orig: "texts/gogol_zapiski2_ru.txt" }
   },
@@ -3178,6 +3496,8 @@ const WORKS = [
     year: 1889,
     tags: ["評論"],
     contentTags: ["風刺", "宗教", "歴史"],
+    synopsis: "過去の宗教・歴史論争を振り返る評論集。昨日の論戦の記録。",
+    motifs: ["論争", "宗教", "歴史", "風刺", "評論", "論戦"],
     chars: 143822,
     modes: { jp: "texts/polemiques_hier_jp.txt", orig: "texts/polemiques_hier_fr.txt" }
   },
@@ -3192,6 +3512,8 @@ const WORKS = [
     yearLabel: "1838–39年・1864年日記",
     tags: ["日記"],
     contentTags: ["孤独", "芸術", "都市"],
+    synopsis: "孤独と芸術と都市生活を書き留めた第二の覚書。日記の形の自己記録。",
+    motifs: ["日記", "覚書", "孤独", "芸術", "都市", "自己記録"],
     chars: 143128,
     modes: { jp: "texts/deuxieme_memorandum_jp.txt", orig: "texts/deuxieme_memorandum_fr.txt" }
   },
@@ -3205,6 +3527,8 @@ const WORKS = [
     year: 1889,
     tags: ["随筆"],
     contentTags: ["女性", "愛", "欲望", "美"],
+    synopsis: "女性と愛と欲望についての断片的な思索を集めた随筆。短い警句の標本集。",
+    motifs: ["断想", "女性", "愛", "欲望", "美", "警句"],
     chars: 19489,
     modes: { jp: "texts/pensees_detachees_jp.txt", orig: "texts/pensees_detachees_fr.txt" }
   },
@@ -3218,6 +3542,8 @@ const WORKS = [
     year: 1904,
     tags: ["小説・詩"],
     contentTags: ["欲望", "美", "幻想", "官能", "芸術"],
+    synopsis: "ヴィーナスの丘に滞在するタンホイザーを描く未完の小説『丘の下』と、散文・韻文のエッセイを収めるビアズリーの作品集。欲望と美、幻想と官能に満ちる。",
+    motifs: ["小説", "エッセイ", "ヴィーナス", "丘", "欲望", "美", "幻想", "官能"],
     chars: 24158,
     modes: { jp: "texts/under_the_hill_jp.txt", orig: "texts/under_the_hill_en.txt" }
   },
@@ -3231,6 +3557,8 @@ const WORKS = [
     year: 1907,
     tags: ["小説"],
     contentTags: ["欲望", "宗教", "罪", "官能", "神話"],
+    synopsis: "騎士タンホイザーがヴィーナスの丘で官能の日々に溺れるビアズリーの小説。欲望と宗教、罪と神話を描く。",
+    motifs: ["小説", "騎士", "ヴィーナス", "丘", "欲望", "宗教", "罪", "神話"],
     chars: 27591,
     modes: { jp: "texts/venus_tannhauser_jp.txt", orig: "texts/venus_tannhauser_en.txt" }
   },
@@ -3244,6 +3572,8 @@ const WORKS = [
     year: 1904,
     tags: ["書簡"],
     contentTags: ["病", "死", "芸術", "家族", "青春"],
+    synopsis: "病床のビアズリーが家族や出版者へ宛てた最後の書簡集。芸術と病、死を前にした若い画家の日々を綴る。",
+    motifs: ["書簡集", "手紙", "画家", "病", "死", "芸術", "家族", "青春"],
     chars: 79622,
     modes: { jp: "texts/beardsley_last_letters_jp.txt", orig: "texts/beardsley_last_letters_en.txt" }
   },
@@ -3257,6 +3587,8 @@ const WORKS = [
     year: 1870,
     tags: ["詩"],
     contentTags: ["愛", "死", "美", "女性", "中世"],
+    synopsis: "愛と死と美しい女たちを、中世的な象徴と官能で歌う詩集。肖像画のような詩が並ぶ。",
+    motifs: ["詩集", "愛", "死", "女", "中世", "美", "象徴"],
     chars: 94216,
     modes: { jp: "texts/rossetti_poems_jp.txt", orig: "texts/rossetti_poems_en.txt" }
   },
@@ -3270,6 +3602,8 @@ const WORKS = [
     year: 1881,
     tags: ["詩"],
     contentTags: ["愛", "死", "美", "神秘", "中世"],
+    synopsis: "バラードと、愛の記録であるソネット連作『生命の家』を含む詩集。神秘と中世の幻影が漂う。",
+    motifs: ["バラード", "ソネット", "愛", "中世", "神秘", "死", "詩集"],
     chars: 81372,
     modes: { jp: "texts/ballads_sonnets_jp.txt", orig: "texts/ballads_sonnets_en.txt" }
   },
@@ -3283,6 +3617,8 @@ const WORKS = [
     year: 1874,
     tags: ["詩・翻訳"],
     contentTags: ["愛", "宗教", "中世", "芸術", "歴史"],
+    synopsis: "ダンテとその同時代のイタリア詩人たちの詩を英訳した集。宮廷風恋愛と中世の信仰が主題となる。",
+    motifs: ["ダンテ", "翻訳詩", "中世", "イタリア", "恋愛", "信仰", "詩集"],
     chars: 235872,
     modes: { jp: "texts/dante_circle_jp.txt", orig: "texts/dante_circle_en.txt" }
   },
@@ -3296,6 +3632,8 @@ const WORKS = [
     year: 1895,
     tags: ["伝記"],
     contentTags: ["家族", "芸術", "青春", "美"],
+    synopsis: "弟ウィリアムによる伝記と家族書簡の第一巻。画家詩人の青春とラファエル前派の結成が描かれる。",
+    motifs: ["伝記", "家族書簡", "画家", "詩人", "青春", "ラファエル前派", "ロンドン"],
     chars: 433986,
     modes: { jp: "texts/rossetti_family1_jp.txt", orig: "texts/rossetti_family1_en.txt" }
   },
@@ -3309,6 +3647,8 @@ const WORKS = [
     year: 1895,
     tags: ["伝記", "書簡"],
     contentTags: ["家族", "芸術", "愛", "病", "死"],
+    synopsis: "伝記と家族書簡の第二巻。愛と病と死に彩られた後半生と、芸術家たちの交友が綴られる。",
+    motifs: ["伝記", "家族書簡", "愛", "病", "死", "芸術家", "交友"],
     chars: 390380,
     modes: { jp: "texts/rossetti_family2_jp.txt", orig: "texts/rossetti_family2_en.txt" }
   },
@@ -3322,6 +3662,8 @@ const WORKS = [
     year: 1897,
     tags: ["書簡"],
     contentTags: ["芸術", "青春", "美", "都市"],
+    synopsis: "詩人ウィリアム・アリンガムへ宛てた書簡集。若き画家詩人の芸術観と交友とロンドンの日常がうかがえる。",
+    motifs: ["書簡", "詩人", "画家", "交友", "ロンドン", "芸術", "青春"],
     chars: 199992,
     modes: { jp: "texts/letters_allingham_jp.txt", orig: "texts/letters_allingham_en.txt" }
   },
@@ -3335,6 +3677,8 @@ const WORKS = [
     year: 1906,
     tags: ["詩"],
     contentTags: ["愛", "死", "青春", "美", "喪失"],
+    synopsis: "愛と死、青春の喪失と美を、短い抒情詩で歌う詩集。晩祷や影の庭など、儚さの標本集。",
+    motifs: ["詩", "愛", "死", "青春", "喪失", "美", "影", "晩祷"],
     chars: 53021,
     modes: { jp: "texts/dowson_poems_jp.txt", orig: "texts/dowson_poems_en.txt" }
   },
@@ -3348,6 +3692,8 @@ const WORKS = [
     year: 1895,
     tags: ["短編集"],
     contentTags: ["愛", "女性", "喪失", "孤独"],
+    synopsis: "成功した男の日記や良心の問題など、愛と女と喪失をめぐる感傷の短編集。",
+    motifs: ["日記", "良心", "愛", "女", "喪失", "孤独", "短編集"],
     chars: 65829,
     modes: { jp: "texts/dilemmas_jp.txt", orig: "texts/dilemmas_en.txt" }
   },
@@ -3361,6 +3707,8 @@ const WORKS = [
     year: 1893,
     tags: ["長編"],
     contentTags: ["芸術", "愛", "都市", "青春", "喪失"],
+    synopsis: "都市の芸術家社会を舞台に、愛と青春と喪失を描く長編。",
+    motifs: ["芸術家", "都市", "愛", "青春", "喪失", "仮面", "喜劇"],
     chars: 229017,
     modes: { jp: "texts/comedy_masks_jp.txt", orig: "texts/comedy_masks_en.txt" }
   },
@@ -3374,6 +3722,8 @@ const WORKS = [
     year: 1899,
     tags: ["長編"],
     contentTags: ["青春", "都市", "芸術", "愛", "死"],
+    synopsis: "都市に生きる青年エイドリアン・ロームの、芸術と愛と死をめぐる長編。",
+    motifs: ["青年", "都市", "芸術", "愛", "死", "青春", "長編"],
     chars: 254847,
     modes: { jp: "texts/adrian_rome_jp.txt", orig: "texts/adrian_rome_en.txt" }
   },
@@ -3387,6 +3737,8 @@ const WORKS = [
     year: 1891,
     tags: ["短編集"],
     contentTags: ["幻想", "怪奇", "死", "神秘", "恐怖"],
+    synopsis: "ストリゲス、顔なしども、リリス、阿片の門など、二重性と怪奇をめぐる短編集。",
+    motifs: ["短編集", "二重性", "怪奇", "夢", "死", "神秘", "恐怖"],
     chars: 138937,
     modes: { jp: "texts/coeur_double_jp.txt", orig: "texts/coeur_double_fr.txt" }
   },
@@ -3400,6 +3752,8 @@ const WORKS = [
     year: 1892,
     tags: ["短編集"],
     contentTags: ["童話・伝説", "中世", "死", "幻想", "神秘"],
+    synopsis: "黄金仮面の王、防腐の女たち、話す機械など、伝説と死と幻想の短編集。",
+    motifs: ["短編集", "王", "仮面", "伝説", "死", "幻想", "中世"],
     chars: 78113,
     modes: { jp: "texts/roi_masque_or_jp.txt", orig: "texts/roi_masque_or_fr.txt" }
   },
@@ -3413,6 +3767,8 @@ const WORKS = [
     year: 1894,
     tags: ["散文詩"],
     contentTags: ["古代", "美", "欲望", "神話"],
+    synopsis: "古代ギリシアの料理人、水夫、恋する女などを短い場面で描く散文詩集。",
+    motifs: ["散文詩", "古代ギリシア", "神話", "恋", "海", "美", "欲望"],
     chars: 18441,
     modes: { jp: "texts/mimes_jp.txt", orig: "texts/mimes_fr.txt" }
   },
@@ -3426,6 +3782,8 @@ const WORKS = [
     year: 1894,
     tags: ["散文詩"],
     contentTags: ["女性", "死", "夢", "孤独", "幻想"],
+    synopsis: "死んだ少女モネルの言葉と、彼女の姉妹たちと呼ばれる女たちの物語を並べた散文詩集。",
+    motifs: ["散文詩", "少女", "死", "姉妹", "夢", "孤独", "幻想"],
     chars: 49951,
     modes: { jp: "texts/livre_monelle_jp.txt", orig: "texts/livre_monelle_fr.txt" }
   },
@@ -3439,6 +3797,8 @@ const WORKS = [
     year: 1896,
     tags: ["短編集"],
     contentTags: ["子供", "宗教", "中世", "死", "歴史"],
+    synopsis: "中世の子供十字軍を、教皇、癩病者、子供たちなど複数の語り手の物語で組み立てる。",
+    motifs: ["十字軍", "子供", "中世", "教皇", "宗教", "死", "歴史"],
     chars: 13303,
     modes: { jp: "texts/croisade_enfants_jp.txt", orig: "texts/croisade_enfants_fr.txt" }
   },
@@ -3452,6 +3812,8 @@ const WORKS = [
     year: 1896,
     tags: ["短編集"],
     contentTags: ["歴史", "犯罪者", "芸術家", "幻想", "死"],
+    synopsis: "エンペドクレス、ペトロニウス、ウッチェッロら実在の人物の生涯を、想像で書き直す短い伝記集。",
+    motifs: ["伝記", "歴史", "芸術家", "犯罪者", "想像", "死", "短編集"],
     chars: 71461,
     modes: { jp: "texts/vies_imaginaires_jp.txt", orig: "texts/vies_imaginaires_fr.txt" }
   },
@@ -3465,6 +3827,8 @@ const WORKS = [
     year: 1896,
     tags: ["評論"],
     contentTags: ["芸術", "美", "神秘", "歴史"],
+    synopsis: "芸術と美と神秘をめぐる評論を拾い集めた一冊。",
+    motifs: ["評論", "芸術", "美", "神秘", "歴史", "随筆"],
     chars: 131560,
     modes: { jp: "texts/spicilege_jp.txt", orig: "texts/spicilege_fr.txt" }
   },
@@ -3478,6 +3842,8 @@ const WORKS = [
     year: 1897,
     tags: ["短編"],
     contentTags: ["幻想", "神秘", "夢", "童話・伝説"],
+    synopsis: "木の星をめぐる、幻想と神秘と夢の短編。",
+    motifs: ["短編", "星", "木", "幻想", "神秘", "夢", "伝説"],
     chars: 11932,
     modes: { jp: "texts/etoile_bois_jp.txt", orig: "texts/etoile_bois_fr.txt" }
   },
@@ -3491,6 +3857,8 @@ const WORKS = [
     year: 1903,
     tags: ["評論"],
     contentTags: ["風刺", "ユーモア", "都市", "欲望"],
+    synopsis: "新聞記者たちを一つの種族のように観察する、ジャーナリズムについての風刺的な論考。",
+    motifs: ["新聞", "記者", "風刺", "ユーモア", "都市", "ジャーナリズム"],
     chars: 86369,
     modes: { jp: "texts/moeurs_diurnales_jp.txt", orig: "texts/moeurs_diurnales_fr.txt" }
   },
@@ -3504,6 +3872,8 @@ const WORKS = [
     year: 1912,
     tags: ["評論"],
     contentTags: ["中世", "芸術家", "犯罪者", "歴史"],
+    synopsis: "中世の詩人フランソワ・ヴィヨンの生涯と作品をめぐる研究と注釈。",
+    motifs: ["ヴィヨン", "中世", "詩人", "犯罪者", "歴史", "評論"],
     chars: 109003,
     modes: { jp: "texts/francois_villon_jp.txt", orig: "texts/francois_villon_fr.txt" }
   },
@@ -3517,6 +3887,8 @@ const WORKS = [
     year: 1882,
     tags: ["詩集"],
     contentTags: ["神話", "美", "宗教", "夢"],
+    synopsis: "神話と伝説の女たちをうたう初期詩集。エニード、メリュジーヌ、イゾルト、アンドロメダなどが並ぶ。",
+    motifs: ["詩集", "神話", "伝説", "女", "神々", "夢", "美"],
     chars: 43565,
     modes: { jp: "texts/sang_dieux_jp.txt", orig: "texts/sang_dieux_fr.txt" }
   },
@@ -3530,6 +3902,8 @@ const WORKS = [
     year: 1885,
     tags: ["詩集"],
     contentTags: ["都市", "美", "欲望", "女性"],
+    synopsis: "近代パリの女たちと都市の欲望をうたう詩集。端役女、盗人女、デビューする女などの姿が並ぶ。",
+    motifs: ["詩集", "パリ", "都市", "女", "欲望", "近代", "美"],
     chars: 25760,
     modes: { jp: "texts/modernites_jp.txt", orig: "texts/modernites_fr.txt" }
   },
@@ -3543,6 +3917,8 @@ const WORKS = [
     year: 1886,
     tags: ["短編集"],
     contentTags: ["異国", "貴族", "愛", "死"],
+    synopsis: "ロシア風の異国情緒と貴族社会をめぐる短編集。愛と死と審美性が主題に置かれる。",
+    motifs: ["短編集", "ロシア", "異国", "貴族", "愛", "死", "海辺"],
     chars: 105210,
     modes: { jp: "texts/tres_russe_jp.txt", orig: "texts/tres_russe_fr.txt" }
   },
@@ -3556,6 +3932,8 @@ const WORKS = [
     year: 1887,
     tags: ["詩集"],
     contentTags: ["夢", "欲望", "美", "官能"],
+    synopsis: "十八世紀風の優雅な宴とロカイユの装飾をうたう詩集。フラゴナール、白い孔雀、公園の一隅が現れる。",
+    motifs: ["詩集", "宴", "ロカイユ", "孔雀", "公園", "官能", "美", "夢"],
     chars: 16896,
     modes: { jp: "texts/griseries_jp.txt", orig: "texts/griseries_fr.txt" }
   },
@@ -3569,6 +3947,8 @@ const WORKS = [
     year: 1888,
     tags: ["評論"],
     contentTags: ["宗教", "美", "神秘", "芸術"],
+    synopsis: "礼拝堂と宗教的な美をめぐる散文。神秘と芸術へのまなざしが主題になる。",
+    motifs: ["礼拝堂", "宗教", "神秘", "芸術", "美", "祈り"],
     chars: 98440,
     modes: { jp: "texts/dans_oratoire_jp.txt", orig: "texts/dans_oratoire_fr.txt" }
   },
@@ -3582,6 +3962,8 @@ const WORKS = [
     year: 1893,
     tags: ["短編集"],
     contentTags: ["神秘", "怪奇", "恐怖", "夢"],
+    synopsis: "海緑色の瞳、血のグラス、蝋の頭を持つ男などを集めた怪奇短編集。夢と恐怖と神秘が交錯する。",
+    motifs: ["短編集", "怪奇", "瞳", "血", "蝋人形", "夢", "恐怖", "神秘"],
     chars: 124281,
     modes: { jp: "texts/buveurs_ames_jp.txt", orig: "texts/buveurs_ames_fr.txt" }
   },
@@ -3595,6 +3977,8 @@ const WORKS = [
     year: 1894,
     tags: ["戯曲"],
     contentTags: ["古代", "愛", "死", "神秘"],
+    synopsis: "古代を思わせる世界で愛と死と神秘を描く戯曲。",
+    motifs: ["戯曲", "古代", "愛", "死", "神秘", "女"],
     chars: 33890,
     modes: { jp: "texts/yanthis_jp.txt", orig: "texts/yanthis_fr.txt" }
   },
@@ -3608,6 +3992,8 @@ const WORKS = [
     year: 1895,
     tags: ["短編集"],
     contentTags: ["夢", "喪失", "青春", "美"],
+    synopsis: "幼年時代、青春、ヴェネツィア、エーテル飲者の物語などを集めた回想的な短編集。感覚と喪失が主題になる。",
+    motifs: ["短編集", "回想", "幼年時代", "青春", "ヴェネツィア", "エーテル", "喪失", "夢"],
     chars: 152450,
     modes: { jp: "texts/sensations_souvenirs_jp.txt", orig: "texts/sensations_souvenirs_fr.txt" }
   },
@@ -3621,6 +4007,8 @@ const WORKS = [
     year: 1895,
     tags: ["短編集"],
     contentTags: ["怪奇", "異国", "海", "狂気"],
+    synopsis: "スペインの町々と水辺の物語を集めた短編集。憑かれた者、辻馬車、ギユーリーの店などが並ぶ。",
+    motifs: ["短編集", "スペイン", "異国", "海", "水辺", "狂気", "辻馬車"],
     chars: 105474,
     modes: { jp: "texts/demoniaque_jp.txt", orig: "texts/demoniaque_fr.txt" }
   },
@@ -3634,6 +4022,8 @@ const WORKS = [
     year: 1897,
     tags: ["詩集"],
     contentTags: ["夢", "美", "死", "愛"],
+    synopsis: "月の歌と月に憑かれた者を繰り返す詩集。燃える影と緑がかった影の中で、愛と死がうたわれる。",
+    motifs: ["詩集", "月", "影", "夢", "愛", "死", "美"],
     chars: 66961,
     modes: { jp: "texts/ombre_ardente_jp.txt", orig: "texts/ombre_ardente_fr.txt" }
   },
@@ -3647,6 +4037,8 @@ const WORKS = [
     year: 1897,
     tags: ["中編"],
     contentTags: ["都市", "老い", "孤独", "異国"],
+    synopsis: "アムステルダムで出会った老いたダンディ、ブーグルロン氏の語りを聞く中編。老いと孤独と異国の都市が主題になる。",
+    motifs: ["中編", "アムステルダム", "老人", "ダンディ", "語り", "孤独", "異国", "都市"],
     chars: 56096,
     modes: { jp: "texts/bougrelon_jp.txt", orig: "texts/bougrelon_fr.txt" }
   },
@@ -3660,6 +4052,8 @@ const WORKS = [
     year: 1898,
     tags: ["短編集"],
     contentTags: ["老い", "喪失", "孤独", "夢"],
+    synopsis: "秋の魂と題して、老いゆく女たちや去りゆく女、残る女を描く短編集。兄と妹、告白、泥の魂などが並ぶ。",
+    motifs: ["短編集", "秋", "女", "老い", "孤独", "喪失", "兄妹", "告白"],
     chars: 44024,
     modes: { jp: "texts/ames_automne_jp.txt", orig: "texts/ames_automne_fr.txt" }
   },
@@ -3673,6 +4067,8 @@ const WORKS = [
     year: 1898,
     tags: ["中編"],
     contentTags: ["女性", "異国", "官能", "貴族"],
+    synopsis: "トルコの貴婦人を中心に、異国と貴族社会の官能を描く中編。オパールと船旅が添えられる。",
+    motifs: ["中編", "トルコ", "貴婦人", "異国", "貴族", "官能", "船"],
     chars: 28122,
     modes: { jp: "texts/dame_turque_jp.txt", orig: "texts/dame_turque_fr.txt" }
   },
@@ -3686,6 +4082,8 @@ const WORKS = [
     year: 1898,
     tags: ["中編"],
     contentTags: ["貴族", "女性", "異国", "愛"],
+    synopsis: "イタリアの王女を中心に、貴族社会と愛を描く中編。異国の女性像が主題になる。",
+    motifs: ["中編", "イタリア", "王女", "貴族", "女", "愛", "異国"],
     chars: 10454,
     modes: { jp: "texts/princesse_italie_jp.txt", orig: "texts/princesse_italie_fr.txt" }
   },
@@ -3699,6 +4097,8 @@ const WORKS = [
     year: 1899,
     tags: ["短編集"],
     contentTags: ["女性", "都市", "欲望", "風刺"],
+    synopsis: "サロンの婦人たちと温泉地の夕べを風刺する短編集。バランゲル夫人の日常と悩みが繰り返し現れる。",
+    motifs: ["短編集", "サロン", "婦人", "温泉地", "風刺", "都市", "女", "欲望"],
     chars: 163276,
     modes: { jp: "texts/madame_baringhel_jp.txt", orig: "texts/madame_baringhel_fr.txt" }
   },
@@ -3712,6 +4112,8 @@ const WORKS = [
     year: 1900,
     tags: ["短編集"],
     contentTags: ["怪奇", "神秘", "都市", "恐怖"],
+    synopsis: "仮面、幻燈、エーテル飲み、神経衰弱者の手稿などを集めた怪奇短編集。都市の夜と恐怖が主題になる。",
+    motifs: ["短編集", "仮面", "幻燈", "エーテル", "怪奇", "都市", "恐怖", "手稿"],
     chars: 108546,
     modes: { jp: "texts/histoires_masques_jp.txt", orig: "texts/histoires_masques_fr.txt" }
   },
@@ -3725,6 +4127,8 @@ const WORKS = [
     year: 1902,
     tags: ["長編"],
     contentTags: ["欲望", "狂気", "貴族", "官能", "病"],
+    synopsis: "貴族社会の中で欲望と病と狂気に彷徨う者を描く長編。船上と祭りの場面が置かれる。",
+    motifs: ["長編", "貴族", "欲望", "狂気", "病", "官能", "船", "祭り"],
     chars: 223183,
     modes: { jp: "texts/vice_errant_jp.txt", orig: "texts/vice_errant_fr.txt" }
   },
@@ -3738,6 +4142,8 @@ const WORKS = [
     year: 1911,
     tags: ["短編集"],
     contentTags: ["童話・伝説", "森", "ユーモア", "子供"],
+    synopsis: "猫、オウム、鵞鳥など、獣が話していた頃の物語を集めた短編集。子供と森とユーモアが主題になる。",
+    motifs: ["短編集", "動物", "猫", "オウム", "鵞鳥", "子供", "森", "童話"],
     chars: 133857,
     modes: { jp: "texts/temps_betes_jp.txt", orig: "texts/temps_betes_fr.txt" }
   },
@@ -3751,6 +4157,8 @@ const WORKS = [
     year: 1901,
     tags: ["長編"],
     contentTags: ["美", "狂気", "犯罪者", "欲望", "都市"],
+    synopsis: "緑の瞳の美に取り憑かれた貴族が、フォカスと名乗ってパリの夜をさまよう。美と狂気と欲望の長編。",
+    motifs: ["長編", "貴族", "緑の瞳", "美", "狂気", "パリ", "夜", "欲望"],
     chars: 169201,
     modes: { jp: "texts/monsieur_phocas_jp.txt", orig: "texts/monsieur_phocas_fr.txt" }
   },
@@ -3764,6 +4172,8 @@ const WORKS = [
     year: 1902,
     tags: ["日記"],
     contentTags: ["都市", "風刺", "芸術家", "女性"],
+    synopsis: "パリの社交界と芸術家と女たちを日々の塵のように拾う日記的な散文。都市への風刺が主題になる。",
+    motifs: ["日記", "パリ", "都市", "社交界", "芸術家", "女", "風刺"],
     chars: 270883,
     modes: { jp: "texts/poussieres_paris_jp.txt", orig: "texts/poussieres_paris_fr.txt" }
   },
@@ -3777,6 +4187,8 @@ const WORKS = [
     year: 1904,
     tags: ["短編集"],
     contentTags: ["田舎", "孤独", "女性", "家族"],
+    synopsis: "素朴な魂の言葉と題して、田舎と家族と孤独を描く短編集。マルセイユの春と失敗した結婚が含まれる。",
+    motifs: ["短編集", "田舎", "家族", "孤独", "女", "結婚", "マルセイユ"],
     chars: 143183,
     modes: { jp: "texts/propos_ames_jp.txt", orig: "texts/propos_ames_fr.txt" }
   },
@@ -3790,6 +4202,8 @@ const WORKS = [
     year: 1904,
     tags: ["長編"],
     contentTags: ["女性", "都市", "官能", "罪"],
+    synopsis: "都市のフィリベール館に集う女たちと客たちを描く長編。官能と罪と日常の裏側が主題になる。",
+    motifs: ["長編", "館", "女", "客", "都市", "官能", "罪"],
     chars: 201058,
     modes: { jp: "texts/maison_philibert_jp.txt", orig: "texts/maison_philibert_fr.txt" }
   },
@@ -3803,6 +4217,8 @@ const WORKS = [
     year: 1905,
     tags: ["短編集"],
     contentTags: ["女性", "老い", "風刺", "都市"],
+    synopsis: "老婦人、若い娘、夫の選択、アメリカ女などを集めた短編集。女の老いと都市の風刺が主題になる。",
+    motifs: ["短編集", "老婦人", "女", "老い", "結婚", "風刺", "都市", "温泉地"],
     chars: 111500,
     modes: { jp: "texts/ecole_vieilles_jp.txt", orig: "texts/ecole_vieilles_fr.txt" }
   },
@@ -3816,6 +4232,8 @@ const WORKS = [
     year: 1905,
     tags: ["短編集"],
     contentTags: ["犯罪者", "罪", "貴族", "欲望"],
+    synopsis: "富者と貴族の罪をめぐる短編集。公爵夫人の秘密、糸杉の別荘、スペイン宮廷などが並ぶ。",
+    motifs: ["短編集", "富者", "貴族", "罪", "公爵夫人", "別荘", "宮廷", "欲望"],
     chars: 127932,
     modes: { jp: "texts/crime_riches_jp.txt", orig: "texts/crime_riches_fr.txt" }
   },
@@ -3829,6 +4247,8 @@ const WORKS = [
     year: 1906,
     tags: ["長編"],
     contentTags: ["芸術家", "都市", "女性", "欲望"],
+    synopsis: "仮設舞台をめぐって芸術家と都市と女たちを描く長編。欲望と舞台の世界が主題になる。",
+    motifs: ["長編", "舞台", "芸術家", "都市", "女", "欲望"],
     chars: 309381,
     modes: { jp: "texts/treteau_jp.txt", orig: "texts/treteau_fr.txt" }
   },
@@ -3842,6 +4262,8 @@ const WORKS = [
     year: 1906,
     tags: ["長編"],
     contentTags: ["女性", "田舎", "風刺", "家族"],
+    synopsis: "田舎のモンパルー夫人とその家族を風刺する長編。地方社会の日常が主題になる。",
+    motifs: ["長編", "夫人", "田舎", "家族", "風刺", "女"],
     chars: 155893,
     modes: { jp: "texts/madame_monpalou_jp.txt", orig: "texts/madame_monpalou_fr.txt" }
   },
@@ -3855,6 +4277,8 @@ const WORKS = [
     year: 1906,
     tags: ["戯曲"],
     contentTags: ["芸術", "女性", "神秘", "愛"],
+    synopsis: "芸術と女性と神秘と愛をめぐる戯曲集。",
+    motifs: ["戯曲", "劇場", "芸術", "女", "神秘", "愛"],
     chars: 91476,
     modes: { jp: "texts/theatre_lorrain_jp.txt", orig: "texts/theatre_lorrain_fr.txt" }
   },
@@ -3868,6 +4292,8 @@ const WORKS = [
     year: 1907,
     tags: ["長編", "短編集"],
     contentTags: ["女性", "貴族", "愛", "官能"],
+    synopsis: "表題作に短編を添え、貴族社会の女性と愛と官能を描く一冊。大いなる結婚、罪深き聖人などが並ぶ。",
+    motifs: ["長編", "短編集", "女", "貴族", "愛", "官能", "結婚", "聖人"],
     chars: 125975,
     modes: { jp: "texts/aryenne_jp.txt", orig: "texts/aryenne_fr.txt" }
   },
@@ -3881,6 +4307,8 @@ const WORKS = [
     year: 1885,
     tags: ["長編", "短編集"],
     contentTags: ["家族", "田舎", "女性", "風刺"],
+    synopsis: "レピリエ一家を中心に、田舎の家族と女性を風刺する一冊。エルボー夫人や引っ越しの話が添えられる。",
+    motifs: ["家族", "田舎", "女", "風刺", "夫人", "引っ越し"],
     chars: 108332,
     modes: { jp: "texts/lepillier_jp.txt", orig: "texts/lepillier_fr.txt" }
   },
@@ -3894,6 +4322,8 @@ const WORKS = [
     year: 1908,
     tags: ["長編"],
     contentTags: ["女性", "都市", "孤独", "風刺"],
+    synopsis: "婦人の家を舞台に、都市に生きる女たちの孤独を風刺する長編。王妃の首飾りが章題に現れる。",
+    motifs: ["長編", "婦人", "家", "女", "都市", "孤独", "風刺", "首飾り"],
     chars: 114942,
     modes: { jp: "texts/maison_dames_jp.txt", orig: "texts/maison_dames_fr.txt" }
   },
@@ -3907,6 +4337,8 @@ const WORKS = [
     year: 1910,
     tags: ["評論", "短編集"],
     contentTags: ["欲望", "官能", "風刺", "都市"],
+    synopsis: "都市の欲望と官能を風刺する散文集。大いなる罪人と黒ミサが章題に現れる。",
+    motifs: ["散文", "都市", "欲望", "官能", "風刺", "黒ミサ", "罪人"],
     chars: 153048,
     modes: { jp: "texts/pelleastres_jp.txt", orig: "texts/pelleastres_fr.txt" }
   },
@@ -3920,6 +4352,8 @@ const WORKS = [
     year: 1911,
     tags: ["短編集"],
     contentTags: ["異国", "海", "神秘", "夢"],
+    synopsis: "黄金のジャンクと題して、異国と海と神秘をめぐる短編集。夢のような航海が主題になる。",
+    motifs: ["短編集", "ジャンク船", "海", "異国", "神秘", "夢", "航海"],
     chars: 20205,
     modes: { jp: "texts/jonque_doree_jp.txt", orig: "texts/jonque_doree_fr.txt" }
   },
@@ -3933,6 +4367,8 @@ const WORKS = [
     year: 1902,
     tags: ["短編集"],
     contentTags: ["童話・伝説", "女性", "神秘", "美", "城・館"],
+    synopsis: "象牙と陶酔の王女たちをめぐる童話的な短編集。赤い百合の王女、道の王女、魔宴の王女などが並ぶ。",
+    motifs: ["短編集", "王女", "童話", "象牙", "百合", "城", "神秘", "美"],
     chars: 126113,
     modes: { jp: "texts/princesses_ivoire_jp.txt", orig: "texts/princesses_ivoire_fr.txt" }
   },
@@ -3946,6 +4382,8 @@ const WORKS = [
     year: 1865,
     tags: ["戯曲", "詩"],
     contentTags: ["古代", "神話", "運命", "死", "家族"],
+    synopsis: "ギリシア神話のカリュドーンの猪狩りをめぐる韻文悲劇。女狩人アタランタとメレアグロス、その母アルタイアの運命が絡み合う。",
+    motifs: ["ギリシア神話", "猪狩り", "女狩人", "母と息子", "運命", "合唱", "悲劇"],
     chars: 48063,
     modes: { jp: "texts/atalanta_jp.txt", orig: "texts/atalanta_en.txt" }
   },
@@ -3959,6 +4397,8 @@ const WORKS = [
     year: 1866,
     tags: ["詩"],
     contentTags: ["愛", "欲望", "官能", "美", "死"],
+    synopsis: "愛と欲望と死を官能的に歌った初期詩集。「アナクトリア」「プロセルピナへの賛歌」など、異教の美と残酷さの詩が並ぶ。",
+    motifs: ["詩集", "官能", "異教", "愛", "死", "美女", "残酷"],
     chars: 128330,
     modes: { jp: "texts/poems_ballads1_jp.txt", orig: "texts/poems_ballads1_en.txt" }
   },
@@ -3972,6 +4412,8 @@ const WORKS = [
     year: 1860,
     tags: ["戯曲"],
     contentTags: ["歴史", "女性", "貴族", "宗教", "罪"],
+    synopsis: "フランス王太后カトリーヌ・ド・メディシスと、イングランド王の愛人ロザモンドを描く二つの歴史劇。宮廷の女たちの権力と罪。",
+    motifs: ["歴史劇", "王太后", "宮廷", "愛人", "権力", "女", "罪"],
     chars: 124344,
     modes: { jp: "texts/queen_mother_jp.txt", orig: "texts/queen_mother_en.txt" }
   },
@@ -3985,6 +4427,8 @@ const WORKS = [
     year: 1865,
     tags: ["戯曲"],
     contentTags: ["歴史", "愛", "貴族", "死", "女性"],
+    synopsis: "スコットランド女王メアリー・ステュアートに恋した詩人シャステラールの歴史劇。女王への執着が宮廷の陰謀に巻き込まれていく。",
+    motifs: ["歴史劇", "女王", "詩人", "恋", "宮廷", "スコットランド", "陰謀"],
     chars: 72237,
     modes: { jp: "texts/chastelard_jp.txt", orig: "texts/chastelard_en.txt" }
   },
@@ -3998,6 +4442,8 @@ const WORKS = [
     year: 1871,
     tags: ["詩"],
     contentTags: ["革命", "夢", "宗教", "都市", "歴史"],
+    synopsis: "イタリア統一と共和主義への賛歌を集めた詩集。自由と革命と、キリスト教への反抗を高らかに歌う。",
+    motifs: ["詩集", "イタリア", "革命", "共和主義", "自由", "反宗教", "賛歌"],
     chars: 98905,
     modes: { jp: "texts/songs_sunrise_jp.txt", orig: "texts/songs_sunrise_en.txt" }
   },
@@ -4011,6 +4457,8 @@ const WORKS = [
     year: 1874,
     tags: ["戯曲"],
     contentTags: ["歴史", "貴族", "罪", "女性", "運命"],
+    synopsis: "メアリー・ステュアート三部作の中編。女王とボスウェル伯爵をめぐる、夫殺しと権力争いの歴史劇。",
+    motifs: ["歴史劇", "女王", "伯爵", "権力争い", "陰謀", "スコットランド", "罪"],
     chars: 322908,
     modes: { jp: "texts/bothwell_jp.txt", orig: "texts/bothwell_en.txt" }
   },
@@ -4024,6 +4472,8 @@ const WORKS = [
     year: 1878,
     tags: ["詩"],
     contentTags: ["愛", "喪失", "死", "美", "海"],
+    synopsis: "愛と喪失と死、海と美を歌う詩とバラードの第二集。挽歌や追憶の詩が多く並ぶ。",
+    motifs: ["詩集", "バラード", "挽歌", "喪失", "海", "愛", "死"],
     chars: 60272,
     modes: { jp: "texts/poems_ballads2_jp.txt", orig: "texts/poems_ballads2_en.txt" }
   },
@@ -4037,6 +4487,8 @@ const WORKS = [
     year: 1876,
     tags: ["戯曲"],
     contentTags: ["古代", "神話", "戦争", "家族", "死"],
+    synopsis: "アテナイ王エレクテウスとその家族を描くギリシア悲劇風の韻文劇。都市を守るための犠牲と戦争が主題。",
+    motifs: ["ギリシア神話", "王", "アテナイ", "戦争", "犠牲", "家族", "悲劇"],
     chars: 37310,
     modes: { jp: "texts/erechtheus_jp.txt", orig: "texts/erechtheus_en.txt" }
   },
@@ -4050,6 +4502,8 @@ const WORKS = [
     year: 1875,
     tags: ["詩"],
     contentTags: ["戦争", "革命", "歴史", "異国"],
+    synopsis: "フランスとプロイセンの戦争など、二つの国民をめぐる時事的な政治詩の集。",
+    motifs: ["詩集", "戦争", "政治詩", "国民", "歴史", "革命"],
     chars: 26055,
     modes: { jp: "texts/songs_two_nations_jp.txt", orig: "texts/songs_two_nations_en.txt" }
   },
@@ -4063,6 +4517,8 @@ const WORKS = [
     year: 1875,
     tags: ["評論"],
     contentTags: ["芸術", "美", "歴史", "芸術家"],
+    synopsis: "詩人や作家たちを論じた評論・エッセイ集。文学と芸術への見解を集めた一冊。",
+    motifs: ["評論集", "文学論", "詩人", "芸術", "エッセイ"],
     chars: 277892,
     modes: { jp: "texts/essays_studies_jp.txt", orig: "texts/essays_studies_en.txt" }
   },
@@ -4076,6 +4532,8 @@ const WORKS = [
     year: 1881,
     tags: ["戯曲"],
     contentTags: ["歴史", "女性", "貴族", "宗教", "死"],
+    synopsis: "メアリー・ステュアート三部作の完結編。捕らわれた女王の最期をめぐる歴史劇。",
+    motifs: ["歴史劇", "女王", "監禁", "処刑", "宗教", "スコットランド", "貴族"],
     chars: 116886,
     modes: { jp: "texts/mary_stuart_jp.txt", orig: "texts/mary_stuart_en.txt" }
   },
@@ -4089,6 +4547,8 @@ const WORKS = [
     year: 1882,
     tags: ["詩"],
     contentTags: ["愛", "中世", "童話・伝説", "海", "死"],
+    synopsis: "トリスタンとイゾルデの伝説を長編詩に歌い直した表題作ほかの詩集。海と愛と死の物語。",
+    motifs: ["長編詩", "トリスタン", "イゾルデ", "伝説", "海", "愛", "死"],
     chars: 146520,
     modes: { jp: "texts/tristram_jp.txt", orig: "texts/tristram_en.txt" }
   },
@@ -4102,6 +4562,8 @@ const WORKS = [
     year: 1883,
     tags: ["詩"],
     contentTags: ["愛", "美", "子供", "夢"],
+    synopsis: "短い定型詩ロンデルを百編集めた詩集。愛や美、子どもや夢を軽やかな韻律で歌う。",
+    motifs: ["詩集", "ロンデル", "定型詩", "愛", "美", "子ども", "夢"],
     chars: 19497,
     modes: { jp: "texts/century_roundels_jp.txt", orig: "texts/century_roundels_en.txt" }
   },
@@ -4115,6 +4577,8 @@ const WORKS = [
     year: 1884,
     tags: ["詩"],
     contentTags: ["海", "田舎", "青春", "美", "孤独"],
+    synopsis: "海辺の夏や田舎の風景を歌う詩集。青春と孤独と自然の美が主題。",
+    motifs: ["詩集", "海", "夏", "田舎", "青春", "孤独", "自然"],
     chars: 44063,
     modes: { jp: "texts/midsummer_holiday_jp.txt", orig: "texts/midsummer_holiday_en.txt" }
   },
@@ -4128,6 +4592,8 @@ const WORKS = [
     year: 1885,
     tags: ["戯曲"],
     contentTags: ["歴史", "貴族", "都市", "罪", "死"],
+    synopsis: "ヴェネツィアのドージェ、マリーノ・ファリエーロの陰謀を描く歴史悲劇。都市の貴族政治と裏切り。",
+    motifs: ["歴史劇", "ヴェネツィア", "ドージェ", "陰謀", "貴族", "都市", "裏切り"],
     chars: 73393,
     modes: { jp: "texts/marino_faliero_jp.txt", orig: "texts/marino_faliero_en.txt" }
   },
@@ -4141,6 +4607,8 @@ const WORKS = [
     year: 1889,
     tags: ["詩"],
     contentTags: ["愛", "死", "美", "海", "喪失"],
+    synopsis: "愛と死と海、喪失と美を歌う詩とバラードの第三集。晩年の抒情詩を集める。",
+    motifs: ["詩集", "バラード", "愛", "死", "海", "喪失", "美"],
     chars: 42090,
     modes: { jp: "texts/poems_ballads3_jp.txt", orig: "texts/poems_ballads3_en.txt" }
   },
@@ -4154,6 +4622,8 @@ const WORKS = [
     year: 1880,
     tags: ["詩"],
     contentTags: ["海", "美", "芸術", "青春"],
+    synopsis: "海と春の潮を歌う詩集。芸術と青春、自然の美への賛歌が並ぶ。",
+    motifs: ["詩集", "海", "春", "潮", "芸術", "青春", "自然"],
     chars: 38139,
     modes: { jp: "texts/songs_springtides_jp.txt", orig: "texts/songs_springtides_en.txt" }
   },
@@ -4167,6 +4637,8 @@ const WORKS = [
     year: 1880,
     tags: ["詩"],
     contentTags: ["芸術", "美", "愛", "歴史"],
+    synopsis: "芸術と美、愛と歴史を歌う詩の集。歌そのものを主題にした詩も含む。",
+    motifs: ["詩集", "芸術", "美", "愛", "歴史", "歌"],
     chars: 41583,
     modes: { jp: "texts/studies_in_song_jp.txt", orig: "texts/studies_in_song_en.txt" }
   },
@@ -4180,6 +4652,8 @@ const WORKS = [
     year: 1886,
     tags: ["評論"],
     contentTags: ["芸術家", "芸術", "革命", "歴史"],
+    synopsis: "ヴィクトル・ユゴーの作品を論じた批評書。革命と歴史を歌う詩人としてのユゴー像。",
+    motifs: ["評論", "ユゴー", "詩人", "革命", "歴史", "文学論"],
     chars: 97893,
     modes: { jp: "texts/study_victor_hugo_jp.txt", orig: "texts/study_victor_hugo_en.txt" }
   },
@@ -4193,6 +4667,8 @@ const WORKS = [
     year: 1886,
     tags: ["評論"],
     contentTags: ["芸術", "美", "歴史", "風刺"],
+    synopsis: "文学と芸術をめぐるエッセイや書評を集めた雑録。風刺を交えた批評文の集。",
+    motifs: ["評論集", "エッセイ", "文学論", "芸術", "風刺", "書評"],
     chars: 295784,
     modes: { jp: "texts/miscellanies_jp.txt", orig: "texts/miscellanies_en.txt" }
   },
@@ -4206,6 +4682,8 @@ const WORKS = [
     year: 1887,
     tags: ["戯曲"],
     contentTags: ["古代", "童話・伝説", "愛", "罪", "死"],
+    synopsis: "古代ブリテンの伝説の王ロクリーヌを描く悲劇。愛と罪と家族の破滅の物語。",
+    motifs: ["悲劇", "古代ブリテン", "伝説", "王", "愛", "罪", "家族"],
     chars: 51290,
     modes: { jp: "texts/locrine_jp.txt", orig: "texts/locrine_en.txt" }
   },
@@ -4219,6 +4697,8 @@ const WORKS = [
     year: 1889,
     tags: ["評論"],
     contentTags: ["芸術家", "芸術", "歴史", "都市"],
+    synopsis: "劇作家ベン・ジョンソンの作品を論じた批評書。シェイクスピア時代の演劇への視点。",
+    motifs: ["評論", "ジョンソン", "劇作家", "演劇", "文学論", "歴史"],
     chars: 93684,
     modes: { jp: "texts/study_ben_jonson_jp.txt", orig: "texts/study_ben_jonson_en.txt" }
   },
@@ -4232,6 +4712,8 @@ const WORKS = [
     year: 1892,
     tags: ["戯曲"],
     contentTags: ["家族", "女性", "愛", "罪", "死"],
+    synopsis: "姉妹をめぐる愛と罪と死の悲劇。家族の内部で破滅が進んでいく韻文劇。",
+    motifs: ["悲劇", "姉妹", "家族", "愛", "罪", "死", "女"],
     chars: 34186,
     modes: { jp: "texts/the_sisters_jp.txt", orig: "texts/the_sisters_en.txt" }
   },
@@ -4245,6 +4727,8 @@ const WORKS = [
     year: 1894,
     tags: ["詩"],
     contentTags: ["愛", "死", "美", "田舎", "喪失"],
+    synopsis: "愛と死と喪失を歌う詩集。田舎の風景と美への追憶が並ぶ。",
+    motifs: ["詩集", "愛", "死", "喪失", "田舎", "美", "追憶"],
     chars: 61628,
     modes: { jp: "texts/astrophel_jp.txt", orig: "texts/astrophel_en.txt" }
   },
@@ -4258,6 +4742,8 @@ const WORKS = [
     year: 1894,
     tags: ["評論"],
     contentTags: ["芸術", "美", "芸術家", "歴史"],
+    synopsis: "散文と詩の作家たちを論じた批評集。文学と美への見解を集めた一冊。",
+    motifs: ["評論集", "文学論", "詩", "散文", "芸術", "美"],
     chars: 204589,
     modes: { jp: "texts/studies_prose_poetry_jp.txt", orig: "texts/studies_prose_poetry_en.txt" }
   },
@@ -4271,6 +4757,8 @@ const WORKS = [
     year: 1896,
     tags: ["詩"],
     contentTags: ["中世", "童話・伝説", "家族", "運命", "死"],
+    synopsis: "アーサー王伝説の騎士バレンと、その兄弟をめぐる運命の物語を歌った長編詩。",
+    motifs: ["長編詩", "アーサー王", "騎士", "兄弟", "伝説", "運命", "中世"],
     chars: 39624,
     modes: { jp: "texts/tale_balen_jp.txt", orig: "texts/tale_balen_en.txt" }
   },
@@ -4284,6 +4772,8 @@ const WORKS = [
     year: 1899,
     tags: ["戯曲"],
     contentTags: ["歴史", "女性", "貴族", "復讐", "死"],
+    synopsis: "ランゴバルド王妃ロザモンドの復讐を描く歴史劇。父を殺された女王と、夫である王の対立。",
+    motifs: ["歴史劇", "女王", "復讐", "王", "父の仇", "貴族", "死"],
     chars: 26608,
     modes: { jp: "texts/rosamund_lombards_jp.txt", orig: "texts/rosamund_lombards_en.txt" }
   },
@@ -4297,6 +4787,8 @@ const WORKS = [
     year: 1904,
     tags: ["詩"],
     contentTags: ["海", "旅人", "美", "孤独"],
+    synopsis: "英仏海峡の渡航を歌う表題詩ほかの詩集。海と旅と孤独と美の詩が並ぶ。",
+    motifs: ["詩集", "海峡", "海", "旅", "孤独", "美"],
     chars: 58450,
     modes: { jp: "texts/channel_passage_jp.txt", orig: "texts/channel_passage_en.txt" }
   },
@@ -4310,6 +4802,8 @@ const WORKS = [
     year: 1908,
     tags: ["戯曲"],
     contentTags: ["歴史", "貴族", "罪", "家族", "宗教"],
+    synopsis: "ルネサンス期イタリアのボルジア家をめぐる歴史劇。貴族の罪と家族の陰謀。",
+    motifs: ["歴史劇", "ボルジア家", "貴族", "陰謀", "家族", "罪", "ルネサンス"],
     chars: 11134,
     modes: { jp: "texts/duke_gandia_jp.txt", orig: "texts/duke_gandia_en.txt" }
   },
@@ -4323,6 +4817,8 @@ const WORKS = [
     year: 1880,
     tags: ["評論"],
     contentTags: ["芸術家", "芸術", "歴史", "美"],
+    synopsis: "シェイクスピアの劇作品を時代順に論じた批評書。美と歴史の観点からの作家論。",
+    motifs: ["評論", "シェイクスピア", "劇作家", "文学論", "演劇", "歴史"],
     chars: 185882,
     modes: { jp: "texts/study_shakespeare_jp.txt", orig: "texts/study_shakespeare_en.txt" }
   },
@@ -4336,6 +4832,8 @@ const WORKS = [
     year: 1868,
     tags: ["評論"],
     contentTags: ["芸術家", "芸術", "宗教", "神秘", "夢"],
+    synopsis: "詩人・画家ウィリアム・ブレイクを再評価した初期の批評書。神秘と夢と宗教の芸術家像。",
+    motifs: ["評論", "ブレイク", "詩人", "画家", "神秘", "夢", "宗教"],
     chars: 248581,
     modes: { jp: "texts/william_blake_jp.txt", orig: "texts/william_blake_en.txt" }
   },
@@ -4349,6 +4847,8 @@ const WORKS = [
     year: 1877,
     tags: ["評論"],
     contentTags: ["女性", "芸術家", "芸術", "孤独"],
+    synopsis: "シャーロット・ブロンテの小説を論じた短い批評。孤独な女性作家への評価。",
+    motifs: ["評論", "ブロンテ", "女性作家", "小説論", "孤独", "文学論"],
     chars: 33929,
     modes: { jp: "texts/note_charlotte_bronte_jp.txt", orig: "texts/note_charlotte_bronte_en.txt" }
   },
@@ -4362,6 +4862,8 @@ const WORKS = [
     year: 1875,
     tags: ["評論"],
     contentTags: ["芸術家", "芸術", "歴史", "古代"],
+    synopsis: "劇作家・翻訳家ジョージ・チャップマンを論じた批評書。古代文学の訳者としての姿も扱う。",
+    motifs: ["評論", "チャップマン", "劇作家", "翻訳家", "古代", "文学論"],
     chars: 91394,
     modes: { jp: "texts/george_chapman_jp.txt", orig: "texts/george_chapman_en.txt" }
   },
@@ -4375,6 +4877,8 @@ const WORKS = [
     year: 1908,
     tags: ["評論"],
     contentTags: ["芸術", "歴史", "芸術家", "都市"],
+    synopsis: "シェイクスピアとその時代の劇作家たちを論じた批評集。エリザベス朝演劇の概観。",
+    motifs: ["評論集", "シェイクスピア", "演劇", "劇作家", "歴史", "文学論"],
     chars: 177180,
     modes: { jp: "texts/age_shakespeare_jp.txt", orig: "texts/age_shakespeare_en.txt" }
   },
@@ -4388,6 +4892,8 @@ const WORKS = [
     year: 1905,
     tags: ["小説"],
     contentTags: ["愛", "女性", "家族", "欲望", "貴族"],
+    synopsis: "手紙のやり取りで進む書簡体小説。貴族社会の男女の愛と欲望が交錯する一年の記録。",
+    motifs: ["書簡体小説", "手紙", "愛", "貴族", "女", "欲望", "家族"],
     chars: 147605,
     modes: { jp: "texts/loves_cross_currents_jp.txt", orig: "texts/loves_cross_currents_en.txt" }
   },
@@ -4401,6 +4907,8 @@ const WORKS = [
     year: 1866,
     tags: ["評論"],
     contentTags: ["芸術", "美", "風刺", "欲望"],
+    synopsis: "自らの詩集への批判に答えた弁明の書。芸術と官能と美をめぐる論争の記録。",
+    motifs: ["評論", "弁明", "詩集", "官能", "美", "風刺", "論争"],
     chars: 15407,
     modes: { jp: "texts/notes_poems_reviews_jp.txt", orig: "texts/notes_poems_reviews_en.txt" }
   },
@@ -4414,6 +4922,8 @@ const WORKS = [
     year: 1912,
     tags: ["詩"],
     contentTags: ["童話・伝説", "愛", "死", "田舎", "戦争"],
+    synopsis: "スコットランド国境地方の伝承バラード風に書かれた詩の集。愛と死と戦いの歌。",
+    motifs: ["詩集", "バラード", "国境", "伝承", "愛", "死", "戦い"],
     chars: 17399,
     modes: { jp: "texts/border_ballads_jp.txt", orig: "texts/border_ballads_en.txt" }
   },
@@ -4427,6 +4937,8 @@ const WORKS = [
     year: 1917,
     tags: ["詩"],
     contentTags: ["愛", "死", "美", "海", "喪失"],
+    synopsis: "死後に刊行された遺稿詩集。愛と死と海、美と喪失を歌う詩が並ぶ。",
+    motifs: ["詩集", "遺稿", "愛", "死", "海", "美", "喪失"],
     chars: 77889,
     modes: { jp: "texts/posthumous_poems_jp.txt", orig: "texts/posthumous_poems_en.txt" }
   },
@@ -4440,6 +4952,8 @@ const WORKS = [
     year: 1913,
     tags: ["評論"],
     contentTags: ["芸術家", "芸術", "都市", "ユーモア"],
+    synopsis: "チャールズ・ディケンズの小説を論じた批評書。都市とユーモアの作家像。",
+    motifs: ["評論", "ディケンズ", "小説家", "都市", "ユーモア", "文学論"],
     chars: 34869,
     modes: { jp: "texts/charles_dickens_jp.txt", orig: "texts/charles_dickens_en.txt" }
   },
@@ -4453,6 +4967,8 @@ const WORKS = [
     year: 1919,
     tags: ["評論"],
     contentTags: ["芸術家", "芸術", "歴史"],
+    synopsis: "シェイクスピアの同時代の劇作家たちを論じた死後刊行の批評集。",
+    motifs: ["評論集", "シェイクスピア", "劇作家", "演劇", "歴史", "文学論"],
     chars: 202598,
     modes: { jp: "texts/contemporaries_shakespeare_jp.txt", orig: "texts/contemporaries_shakespeare_en.txt" }
   },
@@ -4466,6 +4982,8 @@ const WORKS = [
     year: 1918,
     tags: ["書簡"],
     contentTags: ["芸術", "家族", "青春", "旅人"],
+    synopsis: "スウィンバーンの書簡集第一巻。若き日の交友と芸術、家族や旅の日々が手紙に残る。",
+    motifs: ["書簡集", "手紙", "青春", "芸術", "家族", "旅", "交友"],
     chars: 168895,
     modes: { jp: "texts/letters1_jp.txt", orig: "texts/letters1_en.txt" }
   },
@@ -4479,6 +4997,8 @@ const WORKS = [
     year: 1918,
     tags: ["書簡"],
     contentTags: ["芸術", "老い", "家族", "孤独"],
+    synopsis: "スウィンバーンの書簡集第二巻。晩年に向かう日々の交友と孤独が手紙に残る。",
+    motifs: ["書簡集", "手紙", "老い", "芸術", "家族", "孤独", "交友"],
     chars: 166517,
     modes: { jp: "texts/letters2_jp.txt", orig: "texts/letters2_en.txt" }
   },
@@ -4492,6 +5012,8 @@ const WORKS = [
     year: 1876,
     tags: ["評論"],
     contentTags: ["戦争", "革命", "歴史", "異国", "宗教"],
+    synopsis: "ロシアの南下と戦争をめぐる政治パンフレット。共和主義者の立場から十字軍的な大義を批判する。",
+    motifs: ["評論", "政治", "戦争", "ロシア", "共和主義", "宗教", "歴史"],
     chars: 15028,
     modes: { jp: "texts/note_english_republican_jp.txt", orig: "texts/note_english_republican_en.txt" }
   },
@@ -4505,6 +5027,8 @@ const WORKS = [
     year: 1952,
     tags: ["小説"],
     contentTags: ["愛", "欲望", "官能", "女性", "罪"],
+    synopsis: "美しい女レズビア・ブランドンと青年をめぐる未完の小説。愛と欲望と支配の関係が描かれる。",
+    motifs: ["小説", "未完", "女", "青年", "愛", "欲望", "支配"],
     chars: 157514,
     modes: { jp: "texts/lesbia_brandon_jp.txt", orig: "texts/lesbia_brandon_en.txt" }
   },
@@ -4518,6 +5042,8 @@ const WORKS = [
     year: 1872,
     tags: ["評論"],
     contentTags: ["芸術", "風刺", "美", "欲望"],
+    synopsis: "同時代の詩への批判に反論した批評パンフレット。芸術と官能と美をめぐる論争。",
+    motifs: ["評論", "論争", "詩", "官能", "美", "風刺", "反論"],
     chars: 59808,
     modes: { jp: "texts/under_microscope_jp.txt", orig: "texts/under_microscope_en.txt" }
   },
@@ -4531,6 +5057,8 @@ const WORKS = [
     year: 1890,
     tags: ["小説"],
     contentTags: ["愛", "女性", "芸術家", "夢", "都市"],
+    synopsis: "作家ユベール・アントラグが、理想の女として思い描くシクスティーヌへの愛と、現実の彼女との隔たりに揺れる。夢と分析のあいだを往く象徴主義の恋愛小説。",
+    motifs: ["作家", "理想の女", "恋", "夢", "パリ", "分析", "象徴主義"],
     chars: 180031,
     modes: { jp: "texts/sixtine_jp.txt", orig: "texts/sixtine_fr.txt" }
   },
@@ -4544,6 +5072,8 @@ const WORKS = [
     year: 1892,
     tags: ["評論"],
     contentTags: ["宗教", "中世", "美", "芸術", "神秘"],
+    synopsis: "中世のラテン語讃歌や宗教詩を読み解き、その神秘と象徴の美を論じる評論。忘れられた中世文学への案内。",
+    motifs: ["中世", "ラテン語", "讃歌", "宗教詩", "神秘", "象徴", "評論"],
     chars: 328143,
     modes: { jp: "texts/latin_mystique_jp.txt", orig: "texts/latin_mystique_fr.txt" }
   },
@@ -4557,6 +5087,8 @@ const WORKS = [
     year: 1896,
     tags: ["評論"],
     contentTags: ["芸術", "芸術家", "美", "夢"],
+    synopsis: "象徴主義の作家や詩人たちを一人ずつ描く肖像評論集。仮面の向こうの作風と魂を短く切り取る。",
+    motifs: ["象徴主義", "作家", "詩人", "肖像", "評論", "仮面", "同時代"],
     chars: 75956,
     modes: { jp: "texts/livre_masques_jp.txt", orig: "texts/livre_masques_fr.txt" }
   },
@@ -4570,6 +5102,8 @@ const WORKS = [
     year: 1898,
     tags: ["評論"],
     contentTags: ["芸術", "芸術家", "美", "夢"],
+    synopsis: "象徴主義の作家や詩人たちを描く肖像評論の第二集。第一集に続く同時代文学の顔ぶれの標本集。",
+    motifs: ["象徴主義", "作家", "詩人", "肖像", "評論", "仮面", "第二集"],
     chars: 101447,
     modes: { jp: "texts/livre_masques2_jp.txt", orig: "texts/livre_masques2_fr.txt" }
   },
@@ -4583,6 +5117,8 @@ const WORKS = [
     year: 1894,
     tags: ["戯曲"],
     contentTags: ["女性", "貴族", "死", "運命", "古代"],
+    synopsis: "王女フェニッサを主人公とする悲劇の戯曲。貴族の女性と運命、死をめぐるグルモンの初期劇作。",
+    motifs: ["王女", "悲劇", "戯曲", "貴族", "運命", "死", "古代"],
     chars: 12871,
     modes: { jp: "texts/phenissa_jp.txt", orig: "texts/phenissa_fr.txt" }
   },
@@ -4596,6 +5132,8 @@ const WORKS = [
     year: 1900,
     tags: ["評論"],
     contentTags: ["芸術", "美", "夢", "宗教"],
+    synopsis: "観念と感情、芸術と社会をめぐる思索を集めた評論集。思考そのものを育てることについての随想。",
+    motifs: ["観念", "思索", "芸術", "社会", "評論", "随想", "感情"],
     chars: 152611,
     modes: { jp: "texts/culture_idees_jp.txt", orig: "texts/culture_idees_fr.txt" }
   },
@@ -4609,6 +5147,8 @@ const WORKS = [
     year: 1899,
     tags: ["評論"],
     contentTags: ["美", "芸術", "歴史"],
+    synopsis: "フランス語の語彙と文体の美しさ、その変遷と乱れを論じる言語評論。言葉への愛着の書。",
+    motifs: ["フランス語", "言語", "文体", "美学", "語彙", "評論", "歴史"],
     chars: 182932,
     modes: { jp: "texts/esthetique_langue_jp.txt", orig: "texts/esthetique_langue_fr.txt" }
   },
@@ -4622,6 +5162,8 @@ const WORKS = [
     year: 1894,
     tags: ["短編集"],
     contentTags: ["孤独", "死", "夢", "女性", "幻想"],
+    synopsis: "夢、死、女たち、白鳥や蓄音機などを題材にした陰鬱な短編と散文の集まり。象徴主義的な小品の標本集。",
+    motifs: ["短編", "夢", "死", "女", "白鳥", "蓄音機", "陰鬱", "散文"],
     chars: 29061,
     modes: { jp: "texts/proses_moroses_jp.txt", orig: "texts/proses_moroses_fr.txt" }
   },
@@ -4635,6 +5177,8 @@ const WORKS = [
     year: 1899,
     tags: ["小説"],
     contentTags: ["女性", "夢", "愛", "欲望"],
+    synopsis: "女の夢と愛、欲望をめぐるグルモンの小説。女性の内面を象徴主義の筆致で描く。",
+    motifs: ["女", "夢", "愛", "欲望", "小説", "内面", "象徴主義"],
     chars: 84519,
     modes: { jp: "texts/songe_femme_jp.txt", orig: "texts/songe_femme_fr.txt" }
   },
@@ -4648,6 +5192,8 @@ const WORKS = [
     year: 1902,
     tags: ["評論"],
     contentTags: ["芸術", "美", "夢", "女性"],
+    synopsis: "芸術と美、女と夢をめぐる随想を集めた評論集。天鵞絨の道をたどるような柔らかな思索。",
+    motifs: ["芸術", "美", "女", "夢", "随想", "評論", "天鵞絨"],
     chars: 150753,
     modes: { jp: "texts/chemin_velours_jp.txt", orig: "texts/chemin_velours_fr.txt" }
   },
@@ -4661,6 +5207,8 @@ const WORKS = [
     year: 1908,
     tags: ["短編集"],
     contentTags: ["美", "女性", "愛", "幻想", "官能"],
+    synopsis: "黄色、黒、白、青、赤など色ごとに一篇を置く短編集。色が女と愛と官能の場面を染め分ける。",
+    motifs: ["色", "短編集", "黄色", "黒", "青", "赤", "女", "官能"],
     chars: 67238,
     modes: { jp: "texts/couleurs_jp.txt", orig: "texts/couleurs_fr.txt" }
   },
@@ -4674,6 +5222,8 @@ const WORKS = [
     year: 1894,
     tags: ["短編集"],
     contentTags: ["幻想", "神秘", "女性", "死", "怪奇"],
+    synopsis: "白いドレス、水の瞳、ドン・ジュアンの秘密など、神秘と死と女をめぐる幻想短編集。",
+    motifs: ["幻想", "短編集", "神秘", "女", "死", "ドン・ジュアン", "水", "魔法"],
     chars: 69401,
     modes: { jp: "texts/histoires_magiques_jp.txt", orig: "texts/histoires_magiques_fr.txt" }
   },
@@ -4687,6 +5237,8 @@ const WORKS = [
     year: 1906,
     tags: ["小説"],
     contentTags: ["都市", "夢", "幻想", "女性", "孤独"],
+    synopsis: "パリのリュクサンブール公園で過ごす一夜を描く小説。都市の孤独と夢、幻想的な出会いの物語。",
+    motifs: ["パリ", "公園", "一夜", "孤独", "夢", "幻想", "都市"],
     chars: 54991,
     modes: { jp: "texts/nuit_luxembourg_jp.txt", orig: "texts/nuit_luxembourg_fr.txt" }
   },
@@ -4700,6 +5252,8 @@ const WORKS = [
     year: 1914,
     tags: ["書簡"],
     contentTags: ["女性", "愛", "芸術", "都市"],
+    synopsis: "アマゾーヌと呼ぶ女性へ宛てた手紙の集まり。愛と芸術、パリの生活をめぐる書簡。",
+    motifs: ["手紙", "女", "愛", "芸術", "パリ", "書簡", "アマゾーヌ"],
     chars: 104172,
     modes: { jp: "texts/lettres_amazone_jp.txt", orig: "texts/lettres_amazone_fr.txt" }
   },
@@ -4713,6 +5267,8 @@ const WORKS = [
     year: 1913,
     tags: ["小説"],
     contentTags: ["欲望", "女性", "官能", "風刺", "神話"],
+    synopsis: "サテュロスが現代の世相と女たちについて書き送る手紙形式の小説。欲望と風刺の書。",
+    motifs: ["サテュロス", "手紙", "欲望", "女", "風刺", "神話", "官能"],
     chars: 50343,
     modes: { jp: "texts/lettres_satyre_jp.txt", orig: "texts/lettres_satyre_fr.txt" }
   },
@@ -4726,6 +5282,8 @@ const WORKS = [
     year: 1915,
     tags: ["随筆"],
     contentTags: ["戦争", "歴史", "都市", "運命"],
+    synopsis: "第一次世界大戦のさなかに書かれた随筆集。嵐のような時代と都市、運命を見つめる記録。",
+    motifs: ["戦争", "随筆", "時代", "都市", "運命", "記録", "嵐"],
     chars: 58634,
     modes: { jp: "texts/pendant_orage_jp.txt", orig: "texts/pendant_orage_fr.txt" }
   },
@@ -4739,6 +5297,8 @@ const WORKS = [
     year: 1915,
     tags: ["評論"],
     contentTags: ["芸術", "異国", "歴史", "美"],
+    synopsis: "ベルギーの文学と作家たちを紹介する評論。異国の文壇への案内。",
+    motifs: ["ベルギー", "文学", "作家", "評論", "異国", "文壇", "案内"],
     chars: 35084,
     modes: { jp: "texts/belgique_litteraire_jp.txt", orig: "texts/belgique_litteraire_fr.txt" }
   },
@@ -4752,6 +5312,8 @@ const WORKS = [
     year: 1892,
     tags: ["戯曲"],
     contentTags: ["女性", "宗教", "神話", "欲望", "罪"],
+    synopsis: "アダムの最初の妻とされるリリスを主人公とする戯曲。宗教と神話、欲望と罪をめぐる劇。",
+    motifs: ["リリス", "アダム", "戯曲", "神話", "宗教", "欲望", "罪"],
     chars: 50166,
     modes: { jp: "texts/lilith_jp.txt", orig: "texts/lilith_fr.txt" }
   },
@@ -4765,6 +5327,8 @@ const WORKS = [
     year: 1896,
     tags: ["小説"],
     contentTags: ["孤独", "宗教", "旅人", "夢"],
+    synopsis: "沈黙を巡る孤独な旅人の姿を描くグルモンの作品。宗教と夢、内面への旅の物語。",
+    motifs: ["巡礼者", "沈黙", "孤独", "旅", "宗教", "夢", "内面"],
     chars: 71766,
     modes: { jp: "texts/pelerin_silence_jp.txt", orig: "texts/pelerin_silence_fr.txt" }
   },
@@ -4778,6 +5342,8 @@ const WORKS = [
     year: 1895,
     tags: ["短編"],
     contentTags: ["孤独", "夢", "死", "神秘"],
+    synopsis: "フォーカスを主人公とする短い物語。孤独と夢、死と神秘をめぐる象徴主義の小品。",
+    motifs: ["短編", "孤独", "夢", "死", "神秘", "象徴主義", "小品"],
     chars: 5143,
     modes: { jp: "texts/phocas_jp.txt", orig: "texts/phocas_fr.txt" }
   },
@@ -4791,6 +5357,8 @@ const WORKS = [
     year: 1886,
     tags: ["小説"],
     contentTags: ["女性", "愛", "青春", "田舎"],
+    synopsis: "若い女性メルレットと愛、青春を描く田舎を舞台にしたグルモンの初期小説。",
+    motifs: ["少女", "愛", "青春", "田舎", "小説", "女性", "初期作"],
     chars: 115432,
     modes: { jp: "texts/merlette_jp.txt", orig: "texts/merlette_fr.txt" }
   },
@@ -4804,6 +5372,8 @@ const WORKS = [
     year: 1889,
     tags: ["歴史"],
     contentTags: ["歴史", "異国", "旅人", "戦争"],
+    synopsis: "カナダとアカディアにおけるフランス人の入植と歴史をたどる史書。異国の地での戦争と暮らしの記録。",
+    motifs: ["カナダ", "アカディア", "フランス人", "歴史", "入植", "戦争", "異国"],
     chars: 107677,
     modes: { jp: "texts/francais_canada_jp.txt", orig: "texts/francais_canada_fr.txt" }
   },
@@ -4817,6 +5387,8 @@ const WORKS = [
     year: 1893,
     tags: ["歴史"],
     contentTags: ["歴史", "異国", "都市"],
+    synopsis: "フランスにおけるカナダ人の足跡をたどる歴史的随筆。異国と都市をめぐる記録。",
+    motifs: ["カナダ人", "フランス", "歴史", "異国", "都市", "随筆", "記録"],
     chars: 111154,
     modes: { jp: "texts/canadiens_france_jp.txt", orig: "texts/canadiens_france_fr.txt" }
   },
@@ -4830,6 +5402,8 @@ const WORKS = [
     year: 1897,
     tags: ["詩"],
     contentTags: ["女性", "田舎", "青春", "愛", "森"],
+    synopsis: "田舎の少女シモーヌを歌う田園詩。森と青春、愛をめぐる詩篇。",
+    motifs: ["少女", "田園", "詩", "森", "青春", "愛", "田舎"],
     chars: 4784,
     modes: { jp: "texts/simone_jp.txt", orig: "texts/simone_fr.txt" }
   },
@@ -4843,6 +5417,8 @@ const WORKS = [
     year: 1897,
     tags: ["戯曲"],
     contentTags: ["貴族", "老い", "死", "運命", "歴史"],
+    synopsis: "老いた王を主人公とする新しい悲劇の戯曲。貴族の老いと死、運命をめぐる劇。",
+    motifs: ["王", "老い", "悲劇", "戯曲", "貴族", "運命", "死"],
     chars: 17953,
     modes: { jp: "texts/vieux_roi_jp.txt", orig: "texts/vieux_roi_fr.txt" }
   },
@@ -4856,6 +5432,8 @@ const WORKS = [
     year: 1902,
     tags: ["評論"],
     contentTags: ["芸術", "美", "歴史"],
+    synopsis: "文体とは何か、作家の個性と表現の関係を論じる評論。文章の美学をめぐる思索。",
+    motifs: ["文体", "作家", "表現", "美学", "評論", "個性", "文章"],
     chars: 172521,
     modes: { jp: "texts/probleme_style_jp.txt", orig: "texts/probleme_style_fr.txt" }
   },
@@ -4869,6 +5447,8 @@ const WORKS = [
     year: 1908,
     tags: ["評論"],
     contentTags: ["愛", "女性", "中世", "芸術", "宗教"],
+    synopsis: "ダンテとベアトリーチェ、中世の恋愛詩の伝統を論じる評論。愛と宗教、詩の交わるところ。",
+    motifs: ["ダンテ", "ベアトリーチェ", "中世", "恋愛詩", "愛", "宗教", "評論"],
     chars: 38533,
     modes: { jp: "texts/dante_beatrice_jp.txt", orig: "texts/dante_beatrice_fr.txt" }
   },
@@ -4882,6 +5462,8 @@ const WORKS = [
     year: 1912,
     tags: ["詩"],
     contentTags: ["美", "夢", "女性", "青春"],
+    synopsis: "美と夢、女と青春を歌う韻文詩集。気晴らしと題された軽やかな詩篇の集まり。",
+    motifs: ["詩集", "美", "夢", "女", "青春", "韻文", "気晴らし"],
     chars: 27345,
     modes: { jp: "texts/divertissements_jp.txt", orig: "texts/divertissements_fr.txt" }
   },
@@ -4895,6 +5477,8 @@ const WORKS = [
     year: 1919,
     tags: ["随筆"],
     contentTags: ["孤独", "老い", "夢", "喪失"],
+    synopsis: "老いと孤独、夢と喪失をめぐる晩年の随想。砂の上の足跡のように消えゆく思考の記録。",
+    motifs: ["随筆", "老い", "孤独", "夢", "喪失", "砂", "足跡"],
     chars: 8126,
     modes: { jp: "texts/pas_sable_jp.txt", orig: "texts/pas_sable_fr.txt" }
   },
@@ -4908,6 +5492,8 @@ const WORKS = [
     year: 1921,
     tags: ["随筆"],
     contentTags: ["都市", "芸術家", "女性", "美"],
+    synopsis: "都市の人々や芸術家、女性たちの姿を鉛筆画のように描く短い随筆集。肖像の小品集。",
+    motifs: ["随筆", "肖像", "都市", "芸術家", "女性", "鉛筆画", "小品"],
     chars: 50878,
     modes: { jp: "texts/petits_crayons_jp.txt", orig: "texts/petits_crayons_fr.txt" }
   },
@@ -4921,6 +5507,8 @@ const WORKS = [
     year: 1913,
     tags: ["随筆"],
     contentTags: ["田舎", "孤独", "歴史", "夢"],
+    synopsis: "小さな町とその風景を描く随筆。田舎の孤独と歴史、夢想の記録。",
+    motifs: ["町", "田舎", "随筆", "風景", "孤独", "歴史", "夢想"],
     chars: 35212,
     modes: { jp: "texts/petite_ville_jp.txt", orig: "texts/petite_ville_fr.txt" }
   },
@@ -4934,6 +5522,8 @@ const WORKS = [
     year: 1916,
     tags: ["随筆"],
     contentTags: ["戦争", "歴史", "運命", "都市"],
+    synopsis: "第一次世界大戦の渦中で書かれた随筆集。戦争と都市、運命を見つめる記録。",
+    motifs: ["戦争", "随筆", "都市", "運命", "歴史", "記録", "渦中"],
     chars: 33701,
     modes: { jp: "texts/dans_tourmente_jp.txt", orig: "texts/dans_tourmente_fr.txt" }
   },
@@ -4947,6 +5537,8 @@ const WORKS = [
     year: 1917,
     tags: ["評論"],
     contentTags: ["戦争", "歴史", "運命", "宗教"],
+    synopsis: "戦争のあいだに書かれた評論と随想。時代と宗教、運命をめぐる思索。",
+    motifs: ["戦争", "評論", "随想", "時代", "宗教", "運命", "歴史"],
     chars: 116862,
     modes: { jp: "texts/pendant_guerre_jp.txt", orig: "texts/pendant_guerre_fr.txt" }
   },
@@ -4960,6 +5552,8 @@ const WORKS = [
     year: 1907,
     tags: ["小説"],
     contentTags: ["女性", "青春", "愛", "罪"],
+    synopsis: "若い女性の心と愛、青春と罪を描くグルモンの小説。女性の内面へのまなざし。",
+    motifs: ["女性", "青春", "愛", "罪", "小説", "内面", "心"],
     chars: 99332,
     modes: { jp: "texts/coeur_virginal_jp.txt", orig: "texts/coeur_virginal_fr.txt" }
   },
@@ -4973,6 +5567,8 @@ const WORKS = [
     year: 1923,
     tags: ["随筆"],
     contentTags: ["幻想", "美", "神秘", "夢"],
+    synopsis: "幻想と美、神秘と夢をめぐる随筆集。魔法の壺と題された思索の小品集。",
+    motifs: ["随筆", "幻想", "美", "神秘", "夢", "壺", "小品"],
     chars: 46053,
     modes: { jp: "texts/vase_magique_jp.txt", orig: "texts/vase_magique_fr.txt" }
   },
@@ -4986,6 +5582,8 @@ const WORKS = [
     year: 1898,
     tags: ["短編"],
     contentTags: ["異国", "旅人", "夢", "孤独"],
+    synopsis: "遠い国をめぐる短い物語。異国と旅人、夢と孤独を描く小品。",
+    motifs: ["短編", "異国", "旅人", "夢", "孤独", "遠い国", "小品"],
     chars: 104482,
     modes: { jp: "texts/pays_lointain_jp.txt", orig: "texts/pays_lointain_fr.txt" }
   },
@@ -4999,6 +5597,8 @@ const WORKS = [
     year: 1922,
     tags: ["随筆"],
     contentTags: ["宗教", "神秘", "夢", "孤独"],
+    synopsis: "真理と宗教、神秘をめぐる随筆集。井戸の底を覗くような思索の記録。",
+    motifs: ["随筆", "真理", "宗教", "神秘", "井戸", "思索", "孤独"],
     chars: 48380,
     modes: { jp: "texts/puits_verite_jp.txt", orig: "texts/puits_verite_fr.txt" }
   },
@@ -5012,6 +5612,8 @@ const WORKS = [
     year: 1891,
     tags: ["随筆"],
     contentTags: ["芸術", "美", "中世", "宗教"],
+    synopsis: "中世の想像家や図像、宗教美術をめぐる小冊子。芸術と美への案内。",
+    motifs: ["中世", "図像", "宗教美術", "芸術", "美", "小冊子", "想像家"],
     chars: 6304,
     modes: { jp: "texts/livret_imagier_jp.txt", orig: "texts/livret_imagier_fr.txt" }
   },
@@ -5025,6 +5627,8 @@ const WORKS = [
     year: 1920,
     tags: ["物語"],
     contentTags: ["女性", "中世", "童話・伝説", "愛", "貴族"],
+    synopsis: "中世の伝説に基づく、忍耐強い妻グリセルディスの物語。貴族の夫との愛と試練を描く。",
+    motifs: ["妻", "忍耐", "中世", "伝説", "貴族", "愛", "試練"],
     chars: 9369,
     modes: { jp: "texts/patience_griseledis_jp.txt", orig: "texts/patience_griseledis_fr.txt" }
   },
@@ -5038,6 +5642,8 @@ const WORKS = [
     year: 1897,
     tags: ["小説"],
     contentTags: ["愛", "女性", "欲望", "官能", "神話"],
+    synopsis: "神話の馬の名を冠し、愛と欲望、女たちをめぐるグルモンの官能的な小説。",
+    motifs: ["神話", "馬", "愛", "欲望", "女", "官能", "小説"],
     chars: 104228,
     modes: { jp: "texts/chevaux_diomede_jp.txt", orig: "texts/chevaux_diomede_fr.txt" }
   },
@@ -5051,6 +5657,8 @@ const WORKS = [
     year: 1921,
     tags: ["書簡"],
     contentTags: ["愛", "女性", "芸術家", "夢"],
+    synopsis: "シクスティーヌへ宛てた手紙の集まり。愛と芸術、夢をめぐる書簡。",
+    motifs: ["手紙", "シクスティーヌ", "愛", "芸術", "夢", "書簡", "女性"],
     chars: 51466,
     modes: { jp: "texts/lettres_sixtine_jp.txt", orig: "texts/lettres_sixtine_fr.txt" }
   },
@@ -5064,6 +5672,8 @@ const WORKS = [
     year: 1912,
     tags: ["随筆"],
     contentTags: ["孤独", "都市", "喪失", "病"],
+    synopsis: "惨めな猫を題材に、都市の孤独と喪失、病をめぐる随筆。",
+    motifs: ["猫", "随筆", "都市", "孤独", "喪失", "病", "惨め"],
     chars: 45514,
     modes: { jp: "texts/chat_misere_jp.txt", orig: "texts/chat_misere_fr.txt" }
   },
@@ -5077,6 +5687,8 @@ const WORKS = [
     year: 1903,
     tags: ["評論"],
     contentTags: ["愛", "欲望", "女性", "官能"],
+    synopsis: "動物や植物の世界における愛と性の仕組みを、博物学の目で論じる評論。生の目的と性の階梯をたどる。",
+    motifs: ["愛", "性", "動物", "植物", "博物学", "評論", "自然"],
     chars: 138319,
     modes: { jp: "texts/physique_amour_jp.txt", orig: "texts/physique_amour_fr.txt" }
   },
@@ -5090,6 +5702,8 @@ const WORKS = [
     year: 1904,
     tags: ["評論"],
     contentTags: ["芸術", "芸術家", "美", "歴史"],
+    synopsis: "文学と作家たちをめぐる評論散歩の第一集。芸術と美、文学史への案内。",
+    motifs: ["文学", "作家", "評論", "散歩", "芸術", "美", "第一集"],
     chars: 183032,
     modes: { jp: "texts/promenades_litteraires1_jp.txt", orig: "texts/promenades_litteraires1_fr.txt" }
   },
@@ -5103,6 +5717,8 @@ const WORKS = [
     year: 1906,
     tags: ["評論"],
     contentTags: ["芸術", "芸術家", "美", "歴史"],
+    synopsis: "文学と作家たちをめぐる評論散歩の第二集。芸術と美、文学史への案内。",
+    motifs: ["文学", "作家", "評論", "散歩", "芸術", "美", "第二集"],
     chars: 164556,
     modes: { jp: "texts/promenades_litteraires2_jp.txt", orig: "texts/promenades_litteraires2_fr.txt" }
   },
@@ -5116,6 +5732,8 @@ const WORKS = [
     year: 1909,
     tags: ["評論"],
     contentTags: ["芸術", "芸術家", "美", "歴史"],
+    synopsis: "文学と作家たちをめぐる評論散歩の第三集。芸術と美、文学史への案内。",
+    motifs: ["文学", "作家", "評論", "散歩", "芸術", "美", "第三集"],
     chars: 226558,
     modes: { jp: "texts/promenades_litteraires3_jp.txt", orig: "texts/promenades_litteraires3_fr.txt" }
   },
@@ -5129,6 +5747,8 @@ const WORKS = [
     year: 1912,
     tags: ["評論"],
     contentTags: ["芸術", "芸術家", "美", "歴史"],
+    synopsis: "文学と作家たちをめぐる評論散歩の第四集。芸術と美、文学史への案内。",
+    motifs: ["文学", "作家", "評論", "散歩", "芸術", "美", "第四集"],
     chars: 184015,
     modes: { jp: "texts/promenades_litteraires4_jp.txt", orig: "texts/promenades_litteraires4_fr.txt" }
   },
@@ -5142,6 +5762,8 @@ const WORKS = [
     year: 1913,
     tags: ["評論"],
     contentTags: ["芸術", "芸術家", "美", "歴史"],
+    synopsis: "文学と作家たちをめぐる評論散歩の第五集。芸術と美、文学史への案内。",
+    motifs: ["文学", "作家", "評論", "散歩", "芸術", "美", "第五集"],
     chars: 157951,
     modes: { jp: "texts/promenades_litteraires5_jp.txt", orig: "texts/promenades_litteraires5_fr.txt" }
   },
@@ -5155,6 +5777,8 @@ const WORKS = [
     year: 1905,
     tags: ["評論"],
     contentTags: ["宗教", "夢", "孤独", "美"],
+    synopsis: "宗教と夢、孤独と美をめぐる哲学散歩の第一集。思索の随想集。",
+    motifs: ["哲学", "散歩", "宗教", "夢", "孤独", "美", "第一集"],
     chars: 173586,
     modes: { jp: "texts/promenades_philosophiques1_jp.txt", orig: "texts/promenades_philosophiques1_fr.txt" }
   },
@@ -5168,6 +5792,8 @@ const WORKS = [
     year: 1908,
     tags: ["評論"],
     contentTags: ["宗教", "夢", "孤独", "美"],
+    synopsis: "宗教と夢、孤独と美をめぐる哲学散歩の第二集。思索の随想集。",
+    motifs: ["哲学", "散歩", "宗教", "夢", "孤独", "美", "第二集"],
     chars: 143394,
     modes: { jp: "texts/promenades_philosophiques2_jp.txt", orig: "texts/promenades_philosophiques2_fr.txt" }
   },
@@ -5181,6 +5807,8 @@ const WORKS = [
     year: 1909,
     tags: ["評論"],
     contentTags: ["宗教", "夢", "孤独", "美"],
+    synopsis: "宗教と夢、孤独と美をめぐる哲学散歩の第三集。思索の随想集。",
+    motifs: ["哲学", "散歩", "宗教", "夢", "孤独", "美", "第三集"],
     chars: 126770,
     modes: { jp: "texts/promenades_philosophiques3_jp.txt", orig: "texts/promenades_philosophiques3_fr.txt" }
   },
@@ -5194,6 +5822,8 @@ const WORKS = [
     year: 1903,
     tags: ["評論"],
     contentTags: ["都市", "風刺", "芸術", "歴史"],
+    synopsis: "都市と時代の出来事を風刺と批評で切り取る短い評論の第一集。",
+    motifs: ["評論", "都市", "風刺", "時代", "批評", "芸術", "第一集"],
     chars: 153943,
     modes: { jp: "texts/epilogues1_jp.txt", orig: "texts/epilogues1_fr.txt" }
   },
@@ -5207,6 +5837,8 @@ const WORKS = [
     year: 1904,
     tags: ["評論"],
     contentTags: ["都市", "風刺", "芸術", "歴史"],
+    synopsis: "都市と時代の出来事を風刺と批評で切り取る短い評論の第二集。",
+    motifs: ["評論", "都市", "風刺", "時代", "批評", "芸術", "第二集"],
     chars: 160053,
     modes: { jp: "texts/epilogues2_jp.txt", orig: "texts/epilogues2_fr.txt" }
   },
@@ -5220,6 +5852,8 @@ const WORKS = [
     year: 1905,
     tags: ["評論"],
     contentTags: ["都市", "風刺", "芸術", "歴史"],
+    synopsis: "都市と時代の出来事を風刺と批評で切り取る短い評論の第三集。",
+    motifs: ["評論", "都市", "風刺", "時代", "批評", "芸術", "第三集"],
     chars: 168673,
     modes: { jp: "texts/epilogues3_jp.txt", orig: "texts/epilogues3_fr.txt" }
   },
@@ -5233,6 +5867,8 @@ const WORKS = [
     year: 1907,
     tags: ["評論"],
     contentTags: ["都市", "風刺", "芸術", "美"],
+    synopsis: "好事家たちが時代の事柄について語り合う対話形式の評論。都市と芸術、風刺の書。",
+    motifs: ["対話", "好事家", "評論", "都市", "芸術", "風刺", "時代"],
     chars: 169515,
     modes: { jp: "texts/dialogues_amateurs_jp.txt", orig: "texts/dialogues_amateurs_fr.txt" }
   },
@@ -5246,6 +5882,8 @@ const WORKS = [
     year: 1910,
     tags: ["評論"],
     contentTags: ["都市", "風刺", "芸術", "美"],
+    synopsis: "好事家たちの対話の続編。時代の事柄をめぐる都市と芸術、風刺の評論。",
+    motifs: ["対話", "好事家", "評論", "都市", "芸術", "風刺", "続編"],
     chars: 184529,
     modes: { jp: "texts/nouveaux_dialogues_jp.txt", orig: "texts/nouveaux_dialogues_fr.txt" }
   },
@@ -5259,6 +5897,8 @@ const WORKS = [
     year: 1912,
     tags: ["評論"],
     contentTags: ["都市", "風刺", "芸術", "歴史"],
+    synopsis: "都市と時代の出来事を風刺と批評で切り取る短い評論の補巻。",
+    motifs: ["評論", "都市", "風刺", "時代", "批評", "芸術", "補巻"],
     chars: 166915,
     modes: { jp: "texts/epilogues_complement_jp.txt", orig: "texts/epilogues_complement_fr.txt" }
   },
@@ -5272,6 +5912,8 @@ const WORKS = [
     year: 1913,
     tags: ["小説"],
     contentTags: ["神話", "旅人", "古代", "欲望", "女性"],
+    synopsis: "黄金の羊毛の神話を下敷きに、旅と欲望、女をめぐるグルモンの小説。古代の物語の語り直し。",
+    motifs: ["神話", "黄金の羊毛", "旅", "欲望", "女", "古代", "小説"],
     chars: 77698,
     modes: { jp: "texts/toison_dor_jp.txt", orig: "texts/toison_dor_fr.txt" }
   },
@@ -5285,6 +5927,8 @@ const WORKS = [
     year: 1905,
     tags: ["評論"],
     contentTags: ["芸術家", "芸術", "美", "都市"],
+    synopsis: "詩人ジャン・モレアスの生涯と作品を論じる評論。象徴主義の時代の肖像。",
+    motifs: ["詩人", "モレアス", "評論", "象徴主義", "肖像", "芸術", "パリ"],
     chars: 37406,
     modes: { jp: "texts/jean_moreas_jp.txt", orig: "texts/jean_moreas_fr.txt" }
   },
@@ -5298,6 +5942,8 @@ const WORKS = [
     year: 1897,
     tags: ["評論"],
     contentTags: ["芸術", "美", "中世", "宗教", "幻想"],
+    synopsis: "中世の図像と宗教美術、幻想を集めた年鑑形式の書。想像家たちの標本集。",
+    motifs: ["年鑑", "中世", "図像", "宗教美術", "幻想", "芸術", "美"],
     chars: 8313,
     modes: { jp: "texts/almanach_ymagier_jp.txt", orig: "texts/almanach_ymagier_fr.txt" }
   },
@@ -5311,6 +5957,8 @@ const WORKS = [
     year: 1914,
     tags: ["評論"],
     contentTags: ["宗教", "古代", "神話", "美"],
+    synopsis: "古代の異教と神話、皇帝ヘリオガバルスをめぐる評論。宗教と美の思索。",
+    motifs: ["異教", "古代", "神話", "皇帝", "宗教", "美", "評論"],
     chars: 42194,
     modes: { jp: "texts/paganisme_eternel_jp.txt", orig: "texts/paganisme_eternel_fr.txt" }
   },
@@ -5324,6 +5972,8 @@ const WORKS = [
     year: 1909,
     tags: ["評論"],
     contentTags: ["女性", "美", "芸術", "古代"],
+    synopsis: "女性と美、芸術をめぐる古代の題材への序説的評論。",
+    motifs: ["女性", "美", "芸術", "古代", "評論", "序説", "ギュナイケイオン"],
     chars: 4036,
     modes: { jp: "texts/glose_gynecee_jp.txt", orig: "texts/glose_gynecee_fr.txt" }
   },
@@ -5337,6 +5987,8 @@ const WORKS = [
     year: 1886,
     tags: ["小説"],
     contentTags: ["愛", "欲望", "戦争", "孤独"],
+    synopsis: "画家志望の青年ジャン・ミンティエが、普仏戦争の混乱と、女優ジュリエットへの破滅的な恋に引き裂かれる。愛と自己嫌悪の告白小説。",
+    motifs: ["青年", "画家", "恋", "戦争", "女優", "告白", "破滅"],
     chars: 190080,
     modes: { jp: "texts/calvaire_jp.txt", orig: "texts/calvaire_fr.txt" }
   },
@@ -5350,6 +6002,8 @@ const WORKS = [
     year: 1886,
     tags: ["短編"],
     contentTags: ["田舎", "農民", "風刺", "死"],
+    synopsis: "ノルマンディーの田舎家から届く手紙の形で、農民たちの暮らしと死と滑稽さを描く短編集。村の噂と風刺が交錯する。",
+    motifs: ["田舎", "農民", "手紙", "村", "死", "風刺", "短編集"],
     chars: 134055,
     modes: { jp: "texts/lettres_chaumiere_jp.txt", orig: "texts/lettres_chaumiere_fr.txt" }
   },
@@ -5363,6 +6017,8 @@ const WORKS = [
     year: 1890,
     tags: ["小説"],
     contentTags: ["子供", "宗教", "罪", "青春", "残酷"],
+    synopsis: "ブルターニュの少年セバスティアンが、イエズス会の寄宿学校で厳格な宗教教育と大人の暴力にさらされる。純粋な青春が壊れていく物語。",
+    motifs: ["少年", "寄宿学校", "神父", "宗教", "青春", "暴力", "ブルターニュ"],
     chars: 228128,
     modes: { jp: "texts/sebastien_roch_jp.txt", orig: "texts/sebastien_roch_fr.txt" }
   },
@@ -5376,6 +6032,8 @@ const WORKS = [
     year: 1899,
     tags: ["小説"],
     contentTags: ["残酷", "官能", "異国", "死", "女性"],
+    synopsis: "中国広東の責苦の庭を案内する美しいクララに、語り手が官能と残酷の魅惑を教え込まれる。花と拷問と死の庭の記録。",
+    motifs: ["庭", "中国", "女", "拷問", "官能", "残酷", "花", "死"],
     chars: 156338,
     modes: { jp: "texts/jardin_supplices_jp.txt", orig: "texts/jardin_supplices_fr.txt" }
   },
@@ -5389,6 +6047,8 @@ const WORKS = [
     year: 1900,
     tags: ["小説"],
     contentTags: ["女性", "都市", "田舎", "罪", "風刺"],
+    synopsis: "女中セレスティーヌが、ノルマンディーのブルジョワ家庭に仕えながら日記に主人の偽善を書きつける。奉公人の目で見た階級と欲望。",
+    motifs: ["女中", "日記", "ブルジョワ", "田舎", "偽善", "階級", "風刺"],
     chars: 286410,
     modes: { jp: "texts/journal_femme_chambre_jp.txt", orig: "texts/journal_femme_chambre_fr.txt" }
   },
@@ -5402,6 +6062,8 @@ const WORKS = [
     year: 1907,
     tags: ["旅行記"],
     contentTags: ["旅人", "異国", "都市", "田舎", "ユーモア"],
+    synopsis: "自動車628-E8号でベルギー、オランダ、ドイツを走る旅の記録。風景と芸術と人々への毒舌まじりの観察が続く。",
+    motifs: ["自動車", "旅行記", "ベルギー", "オランダ", "ドイツ", "風景", "風刺"],
     chars: 293378,
     modes: { jp: "texts/la_628_e8_jp.txt", orig: "texts/la_628_e8_fr.txt" }
   },
@@ -5415,6 +6077,8 @@ const WORKS = [
     year: 1913,
     tags: ["小説"],
     contentTags: ["田舎", "老い", "孤独", "死"],
+    synopsis: "老いた作家と、野性味の強い犬ディンゴが田舎の村で暮らす。犬の自由と人間の孤独が重なる晩年の小説。",
+    motifs: ["犬", "老作家", "田舎", "村", "孤独", "自由", "老い"],
     chars: 218468,
     modes: { jp: "texts/dingo_jp.txt", orig: "texts/dingo_fr.txt" }
   },
@@ -5428,6 +6092,8 @@ const WORKS = [
     year: 1920,
     tags: ["小説"],
     contentTags: ["貴族", "都市", "風刺", "孤独"],
+    synopsis: "都市に生きる紳士の姿を通して、貴族社会の空虚と孤独を風刺する小説。",
+    motifs: ["紳士", "貴族", "都市", "風刺", "孤独", "社会"],
     chars: 126296,
     modes: { jp: "texts/un_gentilhomme_jp.txt", orig: "texts/un_gentilhomme_fr.txt" }
   },
@@ -5441,6 +6107,8 @@ const WORKS = [
     year: 1919,
     tags: ["短編集", "戯曲"],
     contentTags: ["芸術家", "芸術", "都市", "風刺"],
+    synopsis: "高名な作家への訪問を軸に、文学界の虚栄と家庭とパリの情景を笑う短編と対話の集。芸術家たちの滑稽な日常の標本。",
+    motifs: ["作家", "文学界", "パリ", "風刺", "対話", "家庭", "短編集"],
     chars: 136925,
     modes: { jp: "texts/chez_illustre_ecrivain_jp.txt", orig: "texts/chez_illustre_ecrivain_fr.txt" }
   },
@@ -5454,6 +6122,8 @@ const WORKS = [
     year: 1922,
     tags: ["批評"],
     contentTags: ["芸術", "芸術家", "美"],
+    synopsis: "印象派ら同時代の画家たちを擁護した美術批評集。芸術家の孤独と美の新しさをめぐる文章が集まる。",
+    motifs: ["美術批評", "画家", "印象派", "芸術家", "美", "展覧会"],
     chars: 146471,
     modes: { jp: "texts/des_artistes_jp.txt", orig: "texts/des_artistes_fr.txt" }
   },
@@ -5467,6 +6137,8 @@ const WORKS = [
     year: 1924,
     tags: ["批評"],
     contentTags: ["芸術", "芸術家", "都市", "風刺"],
+    synopsis: "俳優や劇作家ら演劇界の人々をめぐる批評と観察の集。舞台裏の虚栄と芸術を風刺する。",
+    motifs: ["演劇", "俳優", "劇作家", "舞台", "批評", "風刺", "パリ"],
     chars: 148727,
     modes: { jp: "texts/gens_theatre_jp.txt", orig: "texts/gens_theatre_fr.txt" }
   },
@@ -5480,6 +6152,8 @@ const WORKS = [
     year: 1923,
     tags: ["短編集"],
     contentTags: ["田舎", "農民", "死", "風刺"],
+    synopsis: "田舎家のまわりで起きる農民の死と告白と小さな事件を集めた短編集。村の裁判所や葬式や犬の死が並ぶ。",
+    motifs: ["田舎", "農民", "村", "死", "葬式", "告白", "短編集"],
     chars: 83348,
     modes: { jp: "texts/contes_chaumiere_jp.txt", orig: "texts/contes_chaumiere_fr.txt" }
   },
@@ -5493,6 +6167,8 @@ const WORKS = [
     year: 1919,
     tags: ["短編集"],
     contentTags: ["田舎", "農民", "残酷", "死"],
+    synopsis: "林檎酒の大樽をはじめ、憲兵や行商人や老婆など田舎の人々の残酷で滑稽な短編集。ノルマンディーの村の標本集。",
+    motifs: ["林檎酒", "田舎", "農民", "憲兵", "老婆", "残酷", "短編集"],
     chars: 130182,
     modes: { jp: "texts/pipe_cidre_jp.txt", orig: "texts/pipe_cidre_fr.txt" }
   },
@@ -5506,6 +6182,8 @@ const WORKS = [
     year: 1918,
     tags: ["短編集"],
     contentTags: ["田舎", "農民", "風刺", "残酷"],
+    synopsis: "まだら牛をめぐる話をはじめ、ブルターニュの素描や道の上の情景を集めた短編集。田舎と旅と病の断片が並ぶ。",
+    motifs: ["牛", "田舎", "ブルターニュ", "旅", "農民", "病", "短編集"],
     chars: 107790,
     modes: { jp: "texts/vache_tachetee_jp.txt", orig: "texts/vache_tachetee_fr.txt" }
   },
@@ -5519,6 +6197,8 @@ const WORKS = [
     year: 1897,
     tags: ["戯曲"],
     contentTags: ["革命", "残酷", "死", "罪"],
+    synopsis: "工場労働者のストライキを、資本家と労働者と群衆の衝突として描く戯曲。革命と暴力の行方を問う。",
+    motifs: ["ストライキ", "労働者", "工場", "資本家", "革命", "群衆", "戯曲"],
     chars: 80723,
     modes: { jp: "texts/mauvais_bergers_jp.txt", orig: "texts/mauvais_bergers_fr.txt" }
   },
@@ -5532,6 +6212,8 @@ const WORKS = [
     year: 1898,
     tags: ["戯曲"],
     contentTags: ["病", "都市", "風刺", "死"],
+    synopsis: "疫病の発生に慌てる町の有力者たちが、貧民街への対策をめぐって醜く争う一幕劇。公衆衛生と階級の風刺。",
+    motifs: ["疫病", "町", "貧民街", "階級", "風刺", "一幕劇", "死"],
     chars: 15909,
     modes: { jp: "texts/epidemie_jp.txt", orig: "texts/epidemie_fr.txt" }
   },
@@ -5545,6 +6227,8 @@ const WORKS = [
     year: 1903,
     tags: ["戯曲"],
     contentTags: ["家族", "欲望", "都市", "風刺"],
+    synopsis: "成り上がりの実業家ルシャが、商売の才で家族まで支配しようとする戯曲。金と結婚と虚栄の喜劇。",
+    motifs: ["実業家", "商売", "金", "家族", "結婚", "虚栄", "戯曲"],
     chars: 97716,
     modes: { jp: "texts/affaires_sont_affaires_jp.txt", orig: "texts/affaires_sont_affaires_fr.txt" }
   },
@@ -5558,6 +6242,8 @@ const WORKS = [
     year: 1902,
     tags: ["戯曲"],
     contentTags: ["都市", "風刺", "罪", "ユーモア"],
+    synopsis: "財布を拾った男が、警察の官僚的な手続きに振り回される一幕劇。善意が罪に変わる都市の風刺。",
+    motifs: ["財布", "警察", "官僚", "都市", "風刺", "一幕劇", "滑稽"],
     chars: 18738,
     modes: { jp: "texts/portefeuille_jp.txt", orig: "texts/portefeuille_fr.txt" }
   },
@@ -5571,6 +6257,8 @@ const WORKS = [
     year: 1904,
     tags: ["戯曲"],
     contentTags: ["風刺", "ユーモア", "都市", "罪"],
+    synopsis: "都市の偽善と欲望を笑う六つの一幕の笑劇と教訓劇。金と愛と権威への風刺が並ぶ。",
+    motifs: ["笑劇", "一幕劇", "風刺", "都市", "偽善", "欲望", "権威"],
     chars: 89039,
     modes: { jp: "texts/farces_moralites_jp.txt", orig: "texts/farces_moralites_fr.txt" }
   },
@@ -5584,6 +6272,8 @@ const WORKS = [
     year: 1908,
     tags: ["戯曲"],
     contentTags: ["女性", "風刺", "罪", "都市"],
+    synopsis: "少女たちのための慈善施設をめぐり、運営者たちの偽善と欲望が暴かれる戯曲。慈善と支配の裏側を描く。",
+    motifs: ["慈善施設", "少女", "偽善", "風刺", "支配", "戯曲", "都市"],
     chars: 112776,
     modes: { jp: "texts/foyer_jp.txt", orig: "texts/foyer_fr.txt" }
   },
@@ -5597,6 +6287,8 @@ const WORKS = [
     year: 1893,
     tags: ["評論"],
     contentTags: ["革命", "罪", "都市", "風刺"],
+    synopsis: "無政府主義の書物に寄せた序文で、死にゆくブルジョワ社会と権威への反逆を宣言する。革命思想への共感の記録。",
+    motifs: ["無政府主義", "序文", "革命", "社会", "権威", "反逆", "評論"],
     chars: 2561,
     modes: { jp: "texts/preface_societe_mourante_jp.txt", orig: "texts/preface_societe_mourante_fr.txt" }
   },
@@ -5610,6 +6302,8 @@ const WORKS = [
     year: 1883,
     tags: ["評論"],
     contentTags: ["芸術家", "芸術", "孤独"],
+    synopsis: "俳優という職業の社会的地位と孤独を論じる評論。舞台の栄光と世間の蔑みのあいだに生きる芸術家の姿。",
+    motifs: ["俳優", "舞台", "芸術家", "孤独", "評論", "社会"],
     chars: 9464,
     modes: { jp: "texts/comedien_jp.txt", orig: "texts/comedien_fr.txt" }
   },
@@ -5623,6 +6317,8 @@ const WORKS = [
     year: 1884,
     tags: ["長編"],
     contentTags: ["愛", "欲望", "女性", "芸術家", "官能"],
+    synopsis: "貴族の女ラウルが、花作りの青年ジャックを理想の美として囲い、男女の役割を逆転させた関係を作り上げる。芸術と欲望と支配の物語。",
+    motifs: ["貴族", "女", "青年", "花", "美", "支配", "性別逆転", "芸術"],
     chars: 109379,
     modes: { jp: "texts/monsieur_venus_jp.txt", orig: "texts/monsieur_venus_fr.txt" }
   },
@@ -5636,6 +6332,8 @@ const WORKS = [
     year: 1887,
     tags: ["長編"],
     contentTags: ["欲望", "残酷", "女性", "貴族", "官能"],
+    synopsis: "血と残酷さへの渇きに取り憑かれた侯爵夫人の生涯を描く長編。貴族社会の官能と暴力が絡み合う。",
+    motifs: ["侯爵夫人", "血", "残酷", "貴族", "欲望", "女", "官能"],
     chars: 217107,
     modes: { jp: "texts/marquise_sade_jp.txt", orig: "texts/marquise_sade_fr.txt" }
   },
@@ -5649,6 +6347,8 @@ const WORKS = [
     year: 1900,
     tags: ["長編"],
     contentTags: ["女性", "欲望", "官能", "愛", "死"],
+    synopsis: "未亡人エリアントが、若い男レオンを前に自らの欲望を曲芸のように操って見せる。愛と官能と死の影をめぐる長編。",
+    motifs: ["未亡人", "女", "青年", "欲望", "曲芸", "官能", "死"],
     chars: 152660,
     modes: { jp: "texts/jongleuse_jp.txt", orig: "texts/jongleuse_fr.txt" }
   },
@@ -5662,6 +6362,8 @@ const WORKS = [
     year: 1897,
     tags: ["長編"],
     contentTags: ["欲望", "罪", "家族", "官能", "青春"],
+    synopsis: "世間から隔てられた兄弟二人の閉じた関係と、その周囲の欲望と罪を描く長編。家族の中の倒錯した愛の物語。",
+    motifs: ["兄弟", "家族", "欲望", "罪", "青春", "閉鎖", "官能"],
     chars: 244114,
     modes: { jp: "texts/hors_nature_jp.txt", orig: "texts/hors_nature_fr.txt" }
   },
@@ -5675,6 +6377,8 @@ const WORKS = [
     year: 1905,
     tags: ["長編"],
     contentTags: ["中世", "歴史", "宗教", "欲望", "残酷"],
+    synopsis: "中世を舞台に、宗教と欲望と残酷さが絡み合う歴史長編。雌狼の導き手と呼ばれる人物をめぐる物語。",
+    motifs: ["中世", "歴史", "宗教", "欲望", "残酷", "狼"],
     chars: 182848,
     modes: { jp: "texts/meneur_louves_jp.txt", orig: "texts/meneur_louves_fr.txt" }
   },
@@ -5688,6 +6392,8 @@ const WORKS = [
     year: 1899,
     tags: ["長編"],
     contentTags: ["海", "孤独", "狂気", "愛", "死"],
+    synopsis: "ブルターニュ沖の灯台に暮らす灯台守たちが、海と孤独と狂気に取り憑かれていく。死んだ女への愛が灯台の中に残る。",
+    motifs: ["灯台", "灯台守", "海", "孤独", "狂気", "死んだ女", "愛"],
     chars: 89854,
     modes: { jp: "texts/tour_amour_jp.txt", orig: "texts/tour_amour_fr.txt" }
   },
@@ -5701,6 +6407,8 @@ const WORKS = [
     year: 1918,
     tags: ["随筆"],
     contentTags: ["家族", "青春", "田舎", "孤独"],
+    synopsis: "田舎で過ごした少女時代と家族の記憶を振り返る回想の随筆。青春と孤独の標本。",
+    motifs: ["回想", "少女時代", "田舎", "家族", "青春", "孤独", "随筆"],
     chars: 109898,
     modes: { jp: "texts/dans_puits_jp.txt", orig: "texts/dans_puits_fr.txt" }
   },
@@ -5714,6 +6422,8 @@ const WORKS = [
     year: 1922,
     tags: ["長編"],
     contentTags: ["城・館", "怪奇", "恐怖", "残酷", "欲望"],
+    synopsis: "古い宿を舞台に、怪奇と恐怖と残酷な欲望が絡む長編。城館めいた閉ざされた場所の物語。",
+    motifs: ["宿", "館", "怪奇", "恐怖", "残酷", "欲望", "閉鎖"],
     chars: 97137,
     modes: { jp: "texts/grand_veneur_jp.txt", orig: "texts/grand_veneur_fr.txt" }
   },
@@ -5727,6 +6437,8 @@ const WORKS = [
     year: 1928,
     tags: ["長編"],
     contentTags: ["愛", "欲望", "女性", "青春", "都市"],
+    synopsis: "都市に生きる女と若者たちの愛と欲望をめぐる長編。愛を作り直そうとする試みの物語。",
+    motifs: ["愛", "欲望", "女", "青春", "都市", "恋愛"],
     chars: 128607,
     modes: { jp: "texts/refaire_amour_jp.txt", orig: "texts/refaire_amour_fr.txt" }
   },
@@ -5740,6 +6452,8 @@ const WORKS = [
     year: 1888,
     tags: ["中編"],
     contentTags: ["欲望", "残酷", "田舎", "孤独"],
+    synopsis: "田舎に生きる赤毛の男をめぐる、欲望と残酷さと孤独の中編。",
+    motifs: ["赤毛", "男", "田舎", "欲望", "残酷", "孤独"],
     chars: 114014,
     modes: { jp: "texts/homme_roux_jp.txt", orig: "texts/homme_roux_fr.txt" }
   },
@@ -5753,6 +6467,8 @@ const WORKS = [
     year: 1904,
     tags: ["長編"],
     contentTags: ["女性", "欲望", "都市", "官能", "罪"],
+    synopsis: "都市の裏側に生きる女たちの欲望と罪を描く長編。官能と社会の影の物語。",
+    motifs: ["都市", "女", "欲望", "官能", "罪", "裏社会"],
     chars: 129399,
     modes: { jp: "texts/le_dessous_jp.txt", orig: "texts/le_dessous_fr.txt" }
   },
@@ -5766,6 +6482,8 @@ const WORKS = [
     year: 1888,
     tags: ["長編"],
     contentTags: ["女性", "欲望", "官能", "都市", "美"],
+    synopsis: "美と欲望をめぐり、都市の女の姿を描く長編。アドニス夫人と呼ばれる人物の物語。",
+    motifs: ["女", "美", "欲望", "官能", "都市", "夫人"],
     chars: 143006,
     modes: { jp: "texts/madame_adonis_jp.txt", orig: "texts/madame_adonis_fr.txt" }
   },
@@ -5779,6 +6497,8 @@ const WORKS = [
     year: 1885,
     tags: ["長編"],
     contentTags: ["青春", "愛", "田舎", "家族"],
+    synopsis: "田舎の若者ノノの青春と愛と家族を描く長編。",
+    motifs: ["青春", "愛", "田舎", "家族", "若者"],
     chars: 221689,
     modes: { jp: "texts/nono_jp.txt", orig: "texts/nono_fr.txt" }
   },
@@ -5792,6 +6512,8 @@ const WORKS = [
     year: 1885,
     tags: ["中編"],
     contentTags: ["海", "欲望", "女性", "幻想"],
+    synopsis: "海と女と欲望をめぐる幻想的な中編。魚の尾という題が示す異形のイメージが中心にある。",
+    motifs: ["海", "女", "欲望", "幻想", "魚", "異形"],
     chars: 14114,
     modes: { jp: "texts/queue_poisson_jp.txt", orig: "texts/queue_poisson_fr.txt" }
   },
@@ -5805,6 +6527,8 @@ const WORKS = [
     year: 1894,
     tags: ["短編集"],
     contentTags: ["怪奇", "幻想", "恐怖", "残酷", "夢"],
+    synopsis: "水晶の蜘蛛、密閉された城、歯、牝豹などを収める怪奇短編集。夢と恐怖と残酷さの標本集。",
+    motifs: ["短編集", "怪奇", "蜘蛛", "城", "歯", "牝豹", "夢", "恐怖"],
     chars: 59080,
     modes: { jp: "texts/demon_absurde_jp.txt", orig: "texts/demon_absurde_fr.txt" }
   },
@@ -5818,6 +6542,8 @@ const WORKS = [
     year: 1922,
     tags: ["長編"],
     contentTags: ["死", "病", "残酷", "欲望"],
+    synopsis: "死と病と残酷な欲望をめぐる長編。血をめぐる題名が示す不穏な人物の物語。",
+    motifs: ["血", "死", "病", "残酷", "欲望", "長編"],
     chars: 124421,
     modes: { jp: "texts/grand_saigneur_jp.txt", orig: "texts/grand_saigneur_fr.txt" }
   },
@@ -5831,6 +6557,8 @@ const WORKS = [
     year: 1887,
     tags: ["短編集"],
     contentTags: ["女性", "愛", "欲望", "都市", "ユーモア"],
+    synopsis: "鍵、割れた壺、月明かりの効果、夜の婚礼などを収める短編集。都市の女たちと愛と欲望の小さな物語。",
+    motifs: ["短編集", "女", "愛", "欲望", "都市", "月明かり", "婚礼", "ユーモア"],
     chars: 51764,
     modes: { jp: "texts/tiroir_mimi_jp.txt", orig: "texts/tiroir_mimi_fr.txt" }
   },
@@ -5844,6 +6572,8 @@ const WORKS = [
     year: 1928,
     tags: ["随筆"],
     contentTags: ["女性", "風刺", "家族"],
+    synopsis: "女性作家ラシルドが、フェミニストではない理由を自ら論じる随筆。女性と家族と社会への風刺的な視点。",
+    motifs: ["随筆", "女性", "フェミニズム", "風刺", "家族", "作家"],
     chars: 32756,
     modes: { jp: "texts/pourquoi_feministe_jp.txt", orig: "texts/pourquoi_feministe_fr.txt" }
   },
@@ -5857,6 +6587,8 @@ const WORKS = [
     year: 1907,
     tags: ["評伝", "関連"],
     contentTags: ["女性", "芸術家", "都市", "青春"],
+    synopsis: "作家ラシルドの生涯と作品を紹介する評伝。パリの文壇に生きた女性芸術家の肖像。",
+    motifs: ["評伝", "作家", "女性", "芸術家", "パリ", "文壇"],
     chars: 36232,
     modes: { jp: "texts/rachilde_gaubert_jp.txt", orig: "texts/rachilde_gaubert_fr.txt" }
   },
@@ -5870,6 +6602,8 @@ const WORKS = [
     year: 1923,
     tags: ["評伝", "関連"],
     contentTags: ["女性", "芸術家", "美", "都市"],
+    synopsis: "文人としてのラシルドとその作品を論じる評伝的著作。美と都市と女性作家の位置をめぐる。",
+    motifs: ["評伝", "作家", "女性", "芸術家", "美", "都市", "作品論"],
     chars: 50061,
     modes: { jp: "texts/rachilde_david_jp.txt", orig: "texts/rachilde_david_fr.txt" }
   },
@@ -5883,6 +6617,8 @@ const WORKS = [
     year: 1818,
     tags: ["長編"],
     contentTags: ["孤独", "死", "復讐", "怪奇", "罪"],
+    synopsis: "若い科学者ヴィクターが死体から人造の存在を生み出し、見捨てられたその存在が孤独と復讐に駆られていく。",
+    motifs: ["科学者", "人造人間", "怪物", "孤独", "復讐", "創造", "罪", "北極"],
     chars: 174862,
     modes: { jp: "texts/frankenstein_jp.txt", orig: "texts/frankenstein_en.txt" }
   },
@@ -5896,6 +6632,8 @@ const WORKS = [
     year: 1826,
     tags: ["長編"],
     contentTags: ["死", "孤独", "病", "喪失", "運命"],
+    synopsis: "疫病が人類を滅ぼしていく未来で、ライオネルが友人たちを失いながら最後の人間として残る。",
+    motifs: ["疫病", "人類滅亡", "未来", "孤独", "喪失", "友情", "旅"],
     chars: 425431,
     modes: { jp: "texts/last_man_jp.txt", orig: "texts/last_man_en.txt" }
   },
@@ -5909,6 +6647,8 @@ const WORKS = [
     year: 1817,
     tags: ["旅行記"],
     contentTags: ["旅人", "異国", "家族", "青春"],
+    synopsis: "メアリーとシェリーらがフランスからスイス、ライン川をめぐった六週間の旅の記録。",
+    motifs: ["旅行記", "フランス", "スイス", "ライン川", "夫婦", "青春", "異国"],
     chars: 45294,
     modes: { jp: "texts/six_weeks_tour_jp.txt", orig: "texts/six_weeks_tour_en.txt" }
   },
@@ -5922,6 +6662,8 @@ const WORKS = [
     year: 1823,
     tags: ["長編"],
     contentTags: ["歴史", "中世", "愛", "貴族", "戦争"],
+    synopsis: "中世イタリアの武将カストルッチョと、ヴァルペルガ城の女主人エウタナシアの愛と権力をめぐる歴史小説。",
+    motifs: ["中世", "イタリア", "城", "武将", "愛", "権力", "戦争"],
     chars: 385253,
     modes: { jp: "texts/valperga_jp.txt", orig: "texts/valperga_en.txt" }
   },
@@ -5935,6 +6677,8 @@ const WORKS = [
     year: 1830,
     tags: ["長編"],
     contentTags: ["歴史", "貴族", "運命", "戦争", "愛"],
+    synopsis: "イングランド王位を主張したパーキン・ウォーベックの生涯を描く歴史小説。",
+    motifs: ["歴史小説", "王位", "イングランド", "貴族", "運命", "戦争", "愛"],
     chars: 460998,
     modes: { jp: "texts/perkin_warbeck_jp.txt", orig: "texts/perkin_warbeck_en.txt" }
   },
@@ -5948,6 +6692,8 @@ const WORKS = [
     year: 1835,
     tags: ["長編"],
     contentTags: ["家族", "愛", "女性", "青春", "喪失"],
+    synopsis: "別居する両親のあいだで育ったエセルが、父の死後に母と再会し、愛と家族の絆を取り戻していく。",
+    motifs: ["家族", "母娘", "父", "愛", "別居", "青春", "喪失"],
     chars: 369759,
     modes: { jp: "texts/lodore_jp.txt", orig: "texts/lodore_en.txt" }
   },
@@ -5961,6 +6707,8 @@ const WORKS = [
     year: 1837,
     tags: ["長編"],
     contentTags: ["愛", "家族", "罪", "喪失", "女性"],
+    synopsis: "罪の意識を抱えるフォークナーに育てられたエリザベスが、彼の過去と自分の恋のあいだで揺れる。",
+    motifs: ["養父", "娘", "罪", "過去", "恋", "家族", "秘密"],
     chars: 390366,
     modes: { jp: "texts/falkner_jp.txt", orig: "texts/falkner_en.txt" }
   },
@@ -5974,6 +6722,8 @@ const WORKS = [
     year: 1844,
     tags: ["旅行記"],
     contentTags: ["旅人", "異国", "都市", "家族"],
+    synopsis: "ドイツとイタリアをめぐる旅の記録。都市と風景と人々への観察が綴られる。",
+    motifs: ["旅行記", "ドイツ", "イタリア", "都市", "風景", "異国"],
     chars: 313804,
     modes: { jp: "texts/rambles_jp.txt", orig: "texts/rambles_en.txt" }
   },
@@ -5988,6 +6738,8 @@ const WORKS = [
     yearLabel: "1819年執筆・没後出版",
     tags: ["中編"],
     contentTags: ["死", "孤独", "罪", "家族", "喪失"],
+    synopsis: "母を失い孤独に育ったマチルダのもとへ父が戻り、二人の関係は取り返しのつかない告白へ向かう。",
+    motifs: ["父娘", "母の死", "孤独", "告白", "罪", "喪失", "家族"],
     chars: 94480,
     modes: { jp: "texts/mathilda_jp.txt", orig: "texts/mathilda_en.txt" }
   },
@@ -6002,6 +6754,8 @@ const WORKS = [
     yearLabel: "1891年刊（没後）",
     tags: ["短編集"],
     contentTags: ["幻想", "怪奇", "愛", "死", "神秘"],
+    synopsis: "邪眼、夢、死すべき不死者、変身など、幻想と怪奇と愛をめぐる短編集。",
+    motifs: ["短編集", "幻想", "怪奇", "夢", "変身", "愛", "死"],
     chars: 305508,
     modes: { jp: "texts/tales_stories_jp.txt", orig: "texts/tales_stories_en.txt" }
   },
@@ -6016,6 +6770,8 @@ const WORKS = [
     yearLabel: "1838–1839年刊",
     tags: ["評伝"],
     contentTags: ["芸術家", "歴史", "異国", "死"],
+    synopsis: "フランスの文学者と科学者たちの生涯をまとめた評伝集。",
+    motifs: ["評伝", "フランス", "文学者", "科学者", "歴史", "伝記"],
     chars: 638806,
     modes: { jp: "texts/lives_france_jp.txt", orig: "texts/lives_france_en.txt" }
   },
@@ -6030,6 +6786,8 @@ const WORKS = [
     yearLabel: "1922年刊（没後）",
     tags: ["戯曲"],
     contentTags: ["神話", "女性", "家族", "欲望", "幻想"],
+    synopsis: "冥界へ連れ去られるプロセルピナと、触れるものが黄金になるミーダース王を描く二つの神話劇。",
+    motifs: ["神話", "戯曲", "冥界", "黄金", "母娘", "欲望", "幻想"],
     chars: 27668,
     modes: { jp: "texts/proserpine_midas_jp.txt", orig: "texts/proserpine_midas_en.txt" }
   },
@@ -6044,6 +6802,8 @@ const WORKS = [
     yearLabel: "1835年刊",
     tags: ["評伝"],
     contentTags: ["芸術家", "歴史", "異国", "死"],
+    synopsis: "イタリア、スペイン、ポルトガルの文学者と科学者たちの生涯をまとめた評伝集。",
+    motifs: ["評伝", "イタリア", "スペイン", "ポルトガル", "文学者", "歴史"],
     chars: 906457,
     modes: { jp: "texts/lives_italy_spain_portugal_jp.txt", orig: "texts/lives_italy_spain_portugal_en.txt" }
   },
@@ -6057,6 +6817,8 @@ const WORKS = [
     year: 1889,
     tags: ["評伝"],
     contentTags: ["女性", "芸術家", "家族", "愛", "喪失"],
+    synopsis: "メアリー・シェリーの生涯と書簡をたどる評伝。家族と創作と喪失の記録。",
+    motifs: ["評伝", "書簡", "女性作家", "家族", "創作", "喪失"],
     chars: 548320,
     modes: { jp: "texts/mary_shelley_marshall_jp.txt", orig: "texts/mary_shelley_marshall_en.txt" }
   },
@@ -6070,6 +6832,8 @@ const WORKS = [
     year: 1808,
     tags: ["詩"],
     contentTags: ["ユーモア", "旅人", "子供", "異国"],
+    synopsis: "フランスを旅するイギリス人が言葉の誤解を重ねる、ユーモラスな詩。",
+    motifs: ["詩", "フランス", "誤解", "旅人", "ユーモア", "子供"],
     chars: 2401,
     modes: { jp: "texts/nongtongpaw_jp.txt", orig: "texts/nongtongpaw_en.txt" }
   },
@@ -6083,6 +6847,8 @@ const WORKS = [
     year: 1824,
     tags: ["随筆"],
     contentTags: ["怪奇", "神秘", "死", "恐怖", "夢"],
+    synopsis: "幽霊を見ることの意味と、死者への思いをめぐる随筆。",
+    motifs: ["幽霊", "随筆", "死者", "夢", "神秘", "恐怖"],
     chars: 5347,
     modes: { jp: "texts/on_ghosts_jp.txt", orig: "texts/on_ghosts_en.txt" }
   },
@@ -6096,6 +6862,8 @@ const WORKS = [
     year: 1890,
     tags: ["評伝"],
     contentTags: ["女性", "芸術家", "愛", "喪失", "家族"],
+    synopsis: "シェリー夫人メアリーの生涯を描く評伝。愛と創作と喪失の軌跡をたどる。",
+    motifs: ["評伝", "女性作家", "愛", "創作", "喪失", "家族"],
     chars: 172490,
     modes: { jp: "texts/mary_shelley_rossetti_jp.txt", orig: "texts/mary_shelley_rossetti_en.txt" }
   },
@@ -6109,6 +6877,8 @@ const WORKS = [
     year: 1835,
     tags: ["長編"],
     contentTags: ["美", "愛", "欲望", "女性", "芸術"],
+    synopsis: "理想の女を探す青年ダルベールが、恋人のロゼットと、男装の美女テオドールことモーパン嬢のあいだで揺れる。美と欲望をめぐる書簡体の長編。",
+    motifs: ["男装", "理想の女", "青年", "恋", "美", "演劇", "書簡"],
     chars: 299215,
     modes: { jp: "texts/mademoiselle_maupin_jp.txt", orig: "texts/mademoiselle_maupin_fr.txt" }
   },
@@ -6122,6 +6892,8 @@ const WORKS = [
     year: 1852,
     tags: ["詩集"],
     contentTags: ["美", "芸術", "愛", "夢"],
+    synopsis: "七宝とカメオ細工のように小さく硬い詩を並べた詩集。ヴェネツィアの謝肉祭、白い女、青い瞳など、美の小品を収める。",
+    motifs: ["詩集", "カメオ", "ヴェネツィア", "謝肉祭", "美", "女", "芸術"],
     chars: 48653,
     modes: { jp: "texts/emaux_camees_jp.txt", orig: "texts/emaux_camees_fr.txt" }
   },
@@ -6135,6 +6907,8 @@ const WORKS = [
     year: 1863,
     tags: ["長編"],
     contentTags: ["愛", "青春", "貴族", "城・館", "ユーモア"],
+    synopsis: "没落した貴族シゴニャック男爵が旅回りの役者一座に加わり、フラカス隊長を演じながら女優イザベルを愛する。",
+    motifs: ["貴族", "役者一座", "旅芸人", "女優", "恋", "城", "青春"],
     chars: 449947,
     modes: { jp: "texts/capitaine_fracasse_jp.txt", orig: "texts/capitaine_fracasse_fr.txt" }
   },
@@ -6148,6 +6922,8 @@ const WORKS = [
     year: 1858,
     tags: ["長編"],
     contentTags: ["古代", "愛", "死", "歴史", "神秘"],
+    synopsis: "エジプトで発掘されたミイラから、古代の神官の娘タホセルの愛と、モーセに率いられた民の脱出の時代が蘇る。",
+    motifs: ["ミイラ", "古代エジプト", "神官の娘", "発掘", "愛", "モーセ", "歴史"],
     chars: 129256,
     modes: { jp: "texts/roman_momie_jp.txt", orig: "texts/roman_momie_fr.txt" }
   },
@@ -6161,6 +6937,8 @@ const WORKS = [
     year: 1866,
     tags: ["長編"],
     contentTags: ["愛", "死", "幻想", "神秘", "夢"],
+    synopsis: "青年ギィ・ド・マリヴェールが、生前見過ごした女ラヴィニアの霊スピリットに、夢と幻の中で愛される。",
+    motifs: ["霊", "死んだ女", "夢", "青年", "愛", "幻想", "神秘"],
     chars: 122612,
     modes: { jp: "texts/spirite_jp.txt", orig: "texts/spirite_fr.txt" }
   },
@@ -6174,6 +6952,8 @@ const WORKS = [
     year: 1863,
     tags: ["短編"],
     contentTags: ["幻想", "怪奇", "愛", "夢", "美"],
+    synopsis: "ゴーティエの小説と物語を集めた短編集。幻想と怪奇、愛と夢と美をめぐる話を収める。",
+    motifs: ["短編集", "幻想", "怪奇", "愛", "夢", "美"],
     chars: 256229,
     modes: { jp: "texts/romans_contes_jp.txt", orig: "texts/romans_contes_fr.txt" }
   },
@@ -6187,6 +6967,8 @@ const WORKS = [
     year: 1845,
     tags: ["短編"],
     contentTags: ["幻想", "怪奇", "愛", "神秘"],
+    synopsis: "ゴーティエ初期の短編集。幻想と怪奇、愛と神秘をめぐる物語を収める。",
+    motifs: ["短編集", "幻想", "怪奇", "愛", "神秘", "夢"],
     chars: 304514,
     modes: { jp: "texts/nouvelles_gautier_jp.txt", orig: "texts/nouvelles_gautier_fr.txt" }
   },
@@ -6200,6 +6982,8 @@ const WORKS = [
     year: 1833,
     tags: ["短編"],
     contentTags: ["青春", "芸術", "風刺", "ユーモア", "都市"],
+    synopsis: "パリの若きロマン派青年たちの熱狂と奇行を、風刺とユーモアで描く短編集。",
+    motifs: ["短編集", "青年", "ロマン派", "パリ", "風刺", "芸術家", "青春"],
     chars: 208184,
     modes: { jp: "texts/jeunes_france_jp.txt", orig: "texts/jeunes_france_fr.txt" }
   },
@@ -6213,6 +6997,8 @@ const WORKS = [
     year: 1852,
     tags: ["短編"],
     contentTags: ["愛", "欲望", "女性", "ユーモア"],
+    synopsis: "ゴーティエの短編。愛と欲望、女をめぐる話を収める。",
+    motifs: ["短編", "虎の皮", "愛", "欲望", "女", "ユーモア"],
     chars: 61018,
     modes: { jp: "texts/peau_tigre_jp.txt", orig: "texts/peau_tigre_fr.txt" }
   },
@@ -6226,6 +7012,8 @@ const WORKS = [
     year: 1847,
     tags: ["長編"],
     contentTags: ["愛", "異国", "女性", "青春"],
+    synopsis: "スペインを舞台に、ミリトナという女と若者たちの愛を描く長編。異国の風物の中で青春の恋が進む。",
+    motifs: ["スペイン", "女", "愛", "異国", "青春", "長編"],
     chars: 91841,
     modes: { jp: "texts/militona_jp.txt", orig: "texts/militona_fr.txt" }
   },
@@ -6239,6 +7027,8 @@ const WORKS = [
     year: 1852,
     tags: ["短編"],
     contentTags: ["愛", "女性", "青春", "ユーモア"],
+    synopsis: "愛と女と青春をめぐる三つの小説を収めた短編集。ユーモアのある恋の話が並ぶ。",
+    motifs: ["短編集", "三つの小説", "愛", "女", "青春", "ユーモア"],
     chars: 94524,
     modes: { jp: "texts/trio_romans_jp.txt", orig: "texts/trio_romans_fr.txt" }
   },
@@ -6252,6 +7042,8 @@ const WORKS = [
     year: 1855,
     tags: ["長編"],
     contentTags: ["愛", "女性", "貴族", "ユーモア"],
+    synopsis: "ゴーティエら複数の作家が手紙のやり取りの形で書き継いだ書簡体長編。貴族社会の愛と駆け引きを描く。",
+    motifs: ["書簡体", "合作", "手紙", "貴族", "愛", "女", "ユーモア"],
     chars: 257791,
     modes: { jp: "texts/croix_berny_jp.txt", orig: "texts/croix_berny_fr.txt" }
   },
@@ -6265,6 +7057,8 @@ const WORKS = [
     year: 1881,
     tags: ["短編"],
     contentTags: ["愛", "女性", "青春", "夢"],
+    synopsis: "ゴーティエの短編。ダフネ嬢をめぐる愛と青春と夢の話を収める。",
+    motifs: ["短編", "少女", "愛", "青春", "夢", "女"],
     chars: 23201,
     modes: { jp: "texts/mademoiselle_dafne_jp.txt", orig: "texts/mademoiselle_dafne_fr.txt" }
   },
@@ -6278,6 +7072,8 @@ const WORKS = [
     year: 1875,
     tags: ["詩集"],
     contentTags: ["美", "愛", "夢", "青春", "芸術"],
+    synopsis: "ゴーティエ詩集全集の第一巻。初期の瞑想や悲歌、風景や少女を歌う詩を収める。",
+    motifs: ["詩集", "瞑想", "悲歌", "風景", "少女", "青春", "夢"],
     chars: 147029,
     modes: { jp: "texts/poesies_completes_1_jp.txt", orig: "texts/poesies_completes_1_fr.txt" }
   },
@@ -6291,6 +7087,8 @@ const WORKS = [
     year: 1875,
     tags: ["詩集"],
     contentTags: ["美", "芸術", "愛", "死", "異国"],
+    synopsis: "ゴーティエ詩集全集の第二巻。『死の喜劇』をはじめ、死と生、異国と愛を歌う詩を収める。",
+    motifs: ["詩集", "死の喜劇", "死", "生", "愛", "異国", "美"],
     chars: 108848,
     modes: { jp: "texts/poesies_completes_2_jp.txt", orig: "texts/poesies_completes_2_fr.txt" }
   },
@@ -6304,6 +7102,8 @@ const WORKS = [
     year: 1872,
     tags: ["戯曲"],
     contentTags: ["愛", "ユーモア", "芸術", "女性"],
+    synopsis: "ゴーティエの戯曲集。愛とユーモア、芸術と女をめぐる舞台作品を収める。",
+    motifs: ["戯曲集", "舞台", "愛", "ユーモア", "女", "芸術"],
     chars: 127576,
     modes: { jp: "texts/theatre_gautier_jp.txt", orig: "texts/theatre_gautier_fr.txt" }
   },
@@ -6317,6 +7117,8 @@ const WORKS = [
     year: 1843,
     tags: ["紀行"],
     contentTags: ["旅人", "異国", "都市", "美", "歴史"],
+    synopsis: "ゴーティエがスペイン各地を旅し、都市と闘牛、絵画と風物を描く紀行。異国の美と歴史への眼差しが貫く。",
+    motifs: ["紀行", "スペイン", "旅人", "闘牛", "都市", "異国", "絵画"],
     chars: 292722,
     modes: { jp: "texts/voyage_espagne_jp.txt", orig: "texts/voyage_espagne_fr.txt" }
   },
@@ -6330,6 +7132,8 @@ const WORKS = [
     year: 1852,
     tags: ["紀行"],
     contentTags: ["旅人", "異国", "都市", "美", "芸術"],
+    synopsis: "ゴーティエのイタリア紀行。ヴェネツィアをはじめとする都市の美と芸術、風物を描く。",
+    motifs: ["紀行", "イタリア", "ヴェネツィア", "旅人", "都市", "芸術", "美"],
     chars: 269044,
     modes: { jp: "texts/voyage_italie_jp.txt", orig: "texts/voyage_italie_fr.txt" }
   },
@@ -6343,6 +7147,8 @@ const WORKS = [
     year: 1867,
     tags: ["紀行"],
     contentTags: ["旅人", "異国", "都市", "歴史"],
+    synopsis: "ゴーティエのロシア紀行。ペテルブルクやモスクワなど、北の帝国の都市と風物を描く。",
+    motifs: ["紀行", "ロシア", "ペテルブルク", "モスクワ", "旅人", "都市", "歴史"],
     chars: 322664,
     modes: { jp: "texts/voyage_russie_jp.txt", orig: "texts/voyage_russie_fr.txt" }
   },
@@ -6356,6 +7162,8 @@ const WORKS = [
     year: 1853,
     tags: ["紀行"],
     contentTags: ["旅人", "異国", "都市", "美", "宗教"],
+    synopsis: "ゴーティエがコンスタンティノープルに滞在し、モスクや市場、海峡と人々の暮らしを描く紀行。",
+    motifs: ["紀行", "コンスタンティノープル", "モスク", "市場", "海峡", "異国", "都市"],
     chars: 244106,
     modes: { jp: "texts/constantinople_jp.txt", orig: "texts/constantinople_fr.txt" }
   },
@@ -6369,6 +7177,8 @@ const WORKS = [
     year: 1877,
     tags: ["随筆"],
     contentTags: ["異国", "旅人", "美", "歴史", "宗教"],
+    synopsis: "ゴーティエの東方をめぐる紀行と随筆の第一巻。異国の美と歴史と宗教をめぐる文章を収める。",
+    motifs: ["随筆", "東方", "紀行", "異国", "旅人", "歴史", "宗教"],
     chars: 142970,
     modes: { jp: "texts/orient_1_jp.txt", orig: "texts/orient_1_fr.txt" }
   },
@@ -6382,6 +7192,8 @@ const WORKS = [
     year: 1877,
     tags: ["随筆"],
     contentTags: ["異国", "旅人", "美", "都市", "神秘"],
+    synopsis: "ゴーティエの東方をめぐる紀行と随筆の第二巻。異国の都市と美と神秘をめぐる文章を収める。",
+    motifs: ["随筆", "東方", "紀行", "異国", "都市", "美", "神秘"],
     chars: 150441,
     modes: { jp: "texts/orient_2_jp.txt", orig: "texts/orient_2_fr.txt" }
   },
@@ -6395,6 +7207,8 @@ const WORKS = [
     year: 1865,
     tags: ["紀行"],
     contentTags: ["旅人", "田舎", "美", "孤独"],
+    synopsis: "ゴーティエがパリを離れて旅した土地を描く紀行集。田舎と異国の美、旅人の孤独を収める。",
+    motifs: ["紀行", "旅人", "パリ", "田舎", "美", "孤独"],
     chars: 172100,
     modes: { jp: "texts/loin_paris_jp.txt", orig: "texts/loin_paris_fr.txt" }
   },
@@ -6408,6 +7222,8 @@ const WORKS = [
     year: 1865,
     tags: ["紀行"],
     contentTags: ["旅人", "異国", "ユーモア", "美"],
+    synopsis: "ゴーティエの旅行をめぐる紀行集。異国の風物と旅のユーモア、美への眼差しを収める。",
+    motifs: ["紀行", "旅人", "旅行", "異国", "ユーモア", "美"],
     chars: 166004,
     modes: { jp: "texts/quand_voyage_jp.txt", orig: "texts/quand_voyage_fr.txt" }
   },
@@ -6421,6 +7237,8 @@ const WORKS = [
     year: 1881,
     tags: ["紀行"],
     contentTags: ["旅人", "田舎", "美", "家族"],
+    synopsis: "ゴーティエの短い休暇の旅を描く紀行集。田舎の美と家族的なくつろぎを収める。",
+    motifs: ["紀行", "休暇", "旅人", "田舎", "美", "家族"],
     chars: 138623,
     modes: { jp: "texts/vacances_lundi_jp.txt", orig: "texts/vacances_lundi_fr.txt" }
   },
@@ -6434,6 +7252,8 @@ const WORKS = [
     year: 1850,
     tags: ["紀行"],
     contentTags: ["旅人", "異国", "女性", "ユーモア"],
+    synopsis: "ゴーティエがイタリア旅行の途中で会長夫人に宛てた手紙。異国の見聞をユーモアまじりに伝える。",
+    motifs: ["書簡", "イタリア", "旅人", "異国", "女", "ユーモア"],
     chars: 14086,
     modes: { jp: "texts/lettre_presidente_jp.txt", orig: "texts/lettre_presidente_fr.txt" }
   },
@@ -6447,6 +7267,8 @@ const WORKS = [
     year: 1845,
     tags: ["紀行"],
     contentTags: ["旅人", "都市", "美", "歴史", "ユーモア"],
+    synopsis: "ゴーティエが各地をジグザグに巡って描く紀行集。都市の美と歴史、旅のユーモアを収める。",
+    motifs: ["紀行", "旅人", "都市", "美", "歴史", "ユーモア"],
     chars: 127607,
     modes: { jp: "texts/zigzags_jp.txt", orig: "texts/zigzags_fr.txt" }
   },
@@ -6460,6 +7282,8 @@ const WORKS = [
     year: 1874,
     tags: ["評論"],
     contentTags: ["芸術", "青春", "歴史", "美"],
+    synopsis: "ゴーティエが若き日のロマン派の戦いと仲間たちを回想するロマン主義史。『エルナニ』の初演前夜の熱狂も描く。",
+    motifs: ["評論", "ロマン主義", "回想", "青春", "芸術", "歴史", "演劇"],
     chars: 226906,
     modes: { jp: "texts/histoire_romantisme_jp.txt", orig: "texts/histoire_romantisme_fr.txt" }
   },
@@ -6473,6 +7297,8 @@ const WORKS = [
     year: 1844,
     tags: ["評論"],
     contentTags: ["芸術", "歴史", "風刺", "ユーモア"],
+    synopsis: "ゴーティエが忘れられた昔の詩人たちを掘り起こす評論集。奇想と誇張に生きた文学者たちの肖像が並ぶ。",
+    motifs: ["評論", "詩人", "肖像", "歴史", "風刺", "芸術", "ユーモア"],
     chars: 249031,
     modes: { jp: "texts/grotesques_jp.txt", orig: "texts/grotesques_fr.txt" }
   },
@@ -6486,6 +7312,8 @@ const WORKS = [
     year: 1874,
     tags: ["評論"],
     contentTags: ["芸術", "芸術家", "歴史", "美"],
+    synopsis: "ゴーティエが同時代の作家や芸術家を描く肖像評論集。十九世紀フランスの芸術界の顔ぶれが並ぶ。",
+    motifs: ["評論", "肖像", "同時代人", "作家", "芸術家", "歴史", "美"],
     chars: 307333,
     modes: { jp: "texts/portraits_contemporains_jp.txt", orig: "texts/portraits_contemporains_fr.txt" }
   },
@@ -6499,6 +7327,8 @@ const WORKS = [
     year: 1875,
     tags: ["評論"],
     contentTags: ["芸術", "芸術家", "青春", "歴史"],
+    synopsis: "ゴーティエの文学的肖像と回想を集めた評論集。青春時代の仲間である作家や芸術家の姿を描く。",
+    motifs: ["評論", "肖像", "回想", "作家", "芸術家", "青春", "歴史"],
     chars: 99848,
     modes: { jp: "texts/portraits_souvenirs_jp.txt", orig: "texts/portraits_souvenirs_fr.txt" }
   },
@@ -6512,6 +7342,8 @@ const WORKS = [
     year: 1883,
     tags: ["評論"],
     contentTags: ["芸術", "芸術家", "美", "歴史"],
+    synopsis: "ゴーティエの演劇と芸術と批評をめぐる回想集。舞台と芸術家たちの記憶を収める。",
+    motifs: ["評論", "回想", "演劇", "芸術", "批評", "芸術家", "歴史"],
     chars: 218342,
     modes: { jp: "texts/souvenirs_theatre_jp.txt", orig: "texts/souvenirs_theatre_fr.txt" }
   },
@@ -6525,6 +7357,8 @@ const WORKS = [
     year: 1869,
     tags: ["随筆"],
     contentTags: ["家族", "ユーモア", "孤独", "美"],
+    synopsis: "ゴーティエが身近で飼う猫や犬など、家庭の動物たちとの暮らしを描く随筆。",
+    motifs: ["随筆", "猫", "犬", "動物", "家族", "家庭", "ユーモア"],
     chars: 34551,
     modes: { jp: "texts/menagerie_intime_jp.txt", orig: "texts/menagerie_intime_fr.txt" }
   },
@@ -6538,6 +7372,8 @@ const WORKS = [
     year: 1871,
     tags: ["随筆"],
     contentTags: ["戦争", "都市", "死", "歴史"],
+    synopsis: "普仏戦争で包囲されたパリの姿を、ゴーティエが日々の絵図のように描く随筆集。戦争と都市と死の記録。",
+    motifs: ["随筆", "パリ包囲", "戦争", "都市", "死", "歴史", "記録"],
     chars: 160350,
     modes: { jp: "texts/tableaux_siege_jp.txt", orig: "texts/tableaux_siege_fr.txt" }
   },
@@ -6551,6 +7387,8 @@ const WORKS = [
     year: 1880,
     tags: ["評論"],
     contentTags: ["芸術", "美", "都市", "歴史"],
+    synopsis: "ゴーティエがペンで描く絵図のような文章を集めた評論集。芸術と美と都市と歴史をめぐる。",
+    motifs: ["評論", "芸術", "美", "都市", "歴史", "随筆"],
     chars: 171644,
     modes: { jp: "texts/tableaux_plume_jp.txt", orig: "texts/tableaux_plume_fr.txt" }
   },
@@ -6564,6 +7402,8 @@ const WORKS = [
     year: 1880,
     tags: ["評論"],
     contentTags: ["芸術", "美", "芸術家", "歴史"],
+    synopsis: "ゴーティエの美術評論集。木炭画や銅版画など、芸術と美と芸術家をめぐる文章を収める。",
+    motifs: ["評論", "美術", "木炭画", "銅版画", "芸術家", "美", "歴史"],
     chars: 127717,
     modes: { jp: "texts/fusains_eaux_fortes_jp.txt", orig: "texts/fusains_eaux_fortes_fr.txt" }
   },
@@ -6577,6 +7417,8 @@ const WORKS = [
     year: 1882,
     tags: ["評論"],
     contentTags: ["芸術", "美", "歴史", "都市"],
+    synopsis: "ゴーティエがルーヴル美術館の絵画や彫刻を愛好者のために案内する美術書。",
+    motifs: ["美術案内", "ルーヴル", "絵画", "彫刻", "美", "歴史", "パリ"],
     chars: 214391,
     modes: { jp: "texts/guide_louvre_jp.txt", orig: "texts/guide_louvre_fr.txt" }
   },
@@ -6590,6 +7432,8 @@ const WORKS = [
     year: 1858,
     tags: ["評論"],
     contentTags: ["芸術", "歴史", "都市", "美"],
+    synopsis: "ゴーティエのフランス演劇批評を集めた『フランス演劇史』第一巻。舞台の芸術と歴史をめぐる。",
+    motifs: ["評論", "演劇批評", "フランス", "舞台", "芸術", "歴史", "都市"],
     chars: 325242,
     modes: { jp: "texts/histoire_art_dramatique_1_jp.txt", orig: "texts/histoire_art_dramatique_1_fr.txt" }
   },
@@ -6603,6 +7447,8 @@ const WORKS = [
     year: 1858,
     tags: ["評論"],
     contentTags: ["芸術", "歴史", "都市", "美"],
+    synopsis: "ゴーティエのフランス演劇批評を集めた『フランス演劇史』第二巻。舞台の芸術と歴史をめぐる。",
+    motifs: ["評論", "演劇批評", "フランス", "舞台", "芸術", "歴史", "都市"],
     chars: 321915,
     modes: { jp: "texts/histoire_art_dramatique_2_jp.txt", orig: "texts/histoire_art_dramatique_2_fr.txt" }
   },
@@ -6616,6 +7462,8 @@ const WORKS = [
     year: 1858,
     tags: ["評論"],
     contentTags: ["芸術", "歴史", "都市", "美"],
+    synopsis: "ゴーティエのフランス演劇批評を集めた『フランス演劇史』第三巻。舞台の芸術と歴史をめぐる。",
+    motifs: ["評論", "演劇批評", "フランス", "舞台", "芸術", "歴史", "都市"],
     chars: 307965,
     modes: { jp: "texts/histoire_art_dramatique_3_jp.txt", orig: "texts/histoire_art_dramatique_3_fr.txt" }
   },
@@ -6629,6 +7477,8 @@ const WORKS = [
     year: 1858,
     tags: ["評論"],
     contentTags: ["芸術", "歴史", "都市", "美"],
+    synopsis: "ゴーティエのフランス演劇批評を集めた『フランス演劇史』第四巻。舞台の芸術と歴史をめぐる。",
+    motifs: ["評論", "演劇批評", "フランス", "舞台", "芸術", "歴史", "都市"],
     chars: 372150,
     modes: { jp: "texts/histoire_art_dramatique_4_jp.txt", orig: "texts/histoire_art_dramatique_4_fr.txt" }
   },
@@ -6642,6 +7492,8 @@ const WORKS = [
     year: 1858,
     tags: ["評論"],
     contentTags: ["芸術", "歴史", "都市", "美"],
+    synopsis: "ゴーティエのフランス演劇批評を集めた『フランス演劇史』第五巻。舞台の芸術と歴史をめぐる。",
+    motifs: ["評論", "演劇批評", "フランス", "舞台", "芸術", "歴史", "都市"],
     chars: 287656,
     modes: { jp: "texts/histoire_art_dramatique_5_jp.txt", orig: "texts/histoire_art_dramatique_5_fr.txt" }
   },
@@ -6655,6 +7507,8 @@ const WORKS = [
     year: 1859,
     tags: ["評論"],
     contentTags: ["芸術", "歴史", "都市", "美"],
+    synopsis: "ゴーティエのフランス演劇批評を集めた『フランス演劇史』第六巻。舞台の芸術と歴史をめぐる。",
+    motifs: ["評論", "演劇批評", "フランス", "舞台", "芸術", "歴史", "都市"],
     chars: 308911,
     modes: { jp: "texts/histoire_art_dramatique_6_jp.txt", orig: "texts/histoire_art_dramatique_6_fr.txt" }
   },
@@ -6668,6 +7522,8 @@ const WORKS = [
     year: 1851,
     tags: ["小説"],
     contentTags: ["愛", "女性", "貴族", "歴史", "ユーモア"],
+    synopsis: "ゴーティエの歴史小説。貴族社会の愛と女をめぐる駆け引きをユーモアまじりに描く。",
+    motifs: ["小説", "歴史", "貴族", "愛", "女", "ユーモア"],
     chars: 153341,
     modes: { jp: "texts/partie_carree_jp.txt", orig: "texts/partie_carree_fr.txt" }
   },
@@ -6681,6 +7537,8 @@ const WORKS = [
     year: 1847,
     tags: ["小説"],
     contentTags: ["青春", "愛", "欲望", "都市", "ユーモア"],
+    synopsis: "ゴーティエの小説。パリの若い放蕩者たちの青春と愛と欲望をユーモアまじりに描く。",
+    motifs: ["小説", "放蕩者", "青年", "パリ", "愛", "欲望", "青春"],
     chars: 85222,
     modes: { jp: "texts/roues_innocents_jp.txt", orig: "texts/roues_innocents_fr.txt" }
   },
@@ -6694,6 +7552,8 @@ const WORKS = [
     year: 1839,
     tags: ["小説"],
     contentTags: ["愛", "美", "芸術", "夢", "女性"],
+    synopsis: "絵画の中の金髪の美女に取り憑かれた青年が、理想の女を探してフランドルへ旅する。美と夢と恋の物語。",
+    motifs: ["絵画", "金髪", "理想の女", "青年", "旅", "美", "夢"],
     chars: 39475,
     modes: { jp: "texts/toison_dor_gautier_jp.txt", orig: "texts/toison_dor_gautier_fr.txt" }
   },
@@ -6707,6 +7567,8 @@ const WORKS = [
     year: 1890,
     tags: ["戯曲", "詩"],
     contentTags: ["愛", "美", "芸術", "女性", "神話"],
+    synopsis: "ゴーティエの韻文による戯曲集。愛と美と神話をめぐる舞台作品を収める。",
+    motifs: ["戯曲集", "韻文", "舞台", "愛", "美", "神話", "女"],
     chars: 35265,
     modes: { jp: "texts/theatre_en_vers_jp.txt", orig: "texts/theatre_en_vers_fr.txt" }
   },
@@ -6720,6 +7582,8 @@ const WORKS = [
     year: 1847,
     tags: ["戯曲"],
     contentTags: ["愛", "女性", "ユーモア", "貴族"],
+    synopsis: "ゴーティエの喜劇。貴族社会の愛と女をめぐる駆け引きをユーモアで描く。",
+    motifs: ["戯曲", "喜劇", "貴族", "愛", "女", "ユーモア"],
     chars: 40454,
     modes: { jp: "texts/regardez_ne_touchez_jp.txt", orig: "texts/regardez_ne_touchez_fr.txt" }
   },
@@ -6733,6 +7597,8 @@ const WORKS = [
     year: 1856,
     tags: ["評論"],
     contentTags: ["芸術", "美", "芸術家", "歴史"],
+    synopsis: "ゴーティエが同時代の絵画や彫刻を論じる近代芸術評論集。美と芸術家をめぐる文章を収める。",
+    motifs: ["評論", "近代芸術", "絵画", "彫刻", "美", "芸術家", "歴史"],
     chars: 193142,
     modes: { jp: "texts/art_moderne_jp.txt", orig: "texts/art_moderne_fr.txt" }
   },
@@ -6746,6 +7612,8 @@ const WORKS = [
     year: 1855,
     tags: ["評論"],
     contentTags: ["芸術", "美", "異国", "歴史"],
+    synopsis: "ゴーティエの欧州美術をめぐる評論集第一巻。異国の芸術と美と歴史を論じる文章を収める。",
+    motifs: ["評論", "美術", "欧州", "芸術", "美", "異国", "歴史"],
     chars: 200664,
     modes: { jp: "texts/beaux_arts_europe_1_jp.txt", orig: "texts/beaux_arts_europe_1_fr.txt" }
   },
@@ -6759,6 +7627,8 @@ const WORKS = [
     year: 1856,
     tags: ["評論"],
     contentTags: ["芸術", "美", "異国", "歴史"],
+    synopsis: "ゴーティエの欧州美術をめぐる評論集第二巻。異国の芸術と美と歴史を論じる文章を収める。",
+    motifs: ["評論", "美術", "欧州", "芸術", "美", "異国", "歴史"],
     chars: 195257,
     modes: { jp: "texts/beaux_arts_europe_2_jp.txt", orig: "texts/beaux_arts_europe_2_fr.txt" }
   },
@@ -6772,6 +7642,8 @@ const WORKS = [
     year: 1861,
     tags: ["評論"],
     contentTags: ["芸術", "美", "都市", "芸術家"],
+    synopsis: "ゴーティエが1861年のパリのサロン展を、画家名のアルファベット順に案内する美術評論。",
+    motifs: ["美術評論", "サロン展", "画家", "パリ", "芸術", "美", "案内"],
     chars: 175147,
     modes: { jp: "texts/abecedaire_salon_1861_jp.txt", orig: "texts/abecedaire_salon_1861_fr.txt" }
   },
@@ -6785,6 +7657,8 @@ const WORKS = [
     year: 1847,
     tags: ["評論"],
     contentTags: ["芸術", "美", "都市", "芸術家"],
+    synopsis: "ゴーティエが1847年のパリのサロン展の出品作を論じる美術評論。",
+    motifs: ["美術評論", "サロン展", "画家", "パリ", "芸術", "美", "都市"],
     chars: 93742,
     modes: { jp: "texts/salon_1847_jp.txt", orig: "texts/salon_1847_fr.txt" }
   },
@@ -6798,6 +7672,8 @@ const WORKS = [
     year: 1859,
     tags: ["評論"],
     contentTags: ["芸術家", "芸術", "歴史", "都市"],
+    synopsis: "ゴーティエがバルザックの生涯と作品と人柄を描く評伝。パリの文学界における巨人の姿が浮かぶ。",
+    motifs: ["評伝", "バルザック", "作家", "パリ", "芸術", "歴史", "回想"],
     chars: 65420,
     modes: { jp: "texts/honore_balzac_jp.txt", orig: "texts/honore_balzac_fr.txt" }
   },
@@ -6811,6 +7687,8 @@ const WORKS = [
     year: 1902,
     tags: ["評論"],
     contentTags: ["芸術家", "芸術", "青春", "歴史"],
+    synopsis: "ゴーティエがヴィクトル・ユゴーの生涯と作品を描く評伝。ロマン派の青春と歴史を背景にする。",
+    motifs: ["評伝", "ユゴー", "詩人", "ロマン派", "青春", "芸術", "歴史"],
     chars: 118990,
     modes: { jp: "texts/victor_hugo_gautier_jp.txt", orig: "texts/victor_hugo_gautier_fr.txt" }
   },
@@ -6824,6 +7702,8 @@ const WORKS = [
     year: 1872,
     tags: ["評論"],
     contentTags: ["芸術家", "芸術", "死", "戦争"],
+    synopsis: "ゴーティエが、普仏戦争で命を落とした若い画家アンリ・レニョーを悼んで描く評伝。",
+    motifs: ["評伝", "画家", "戦争", "死", "青春", "芸術", "追悼"],
     chars: 26507,
     modes: { jp: "texts/henri_regnault_jp.txt", orig: "texts/henri_regnault_fr.txt" }
   },
@@ -6837,6 +7717,8 @@ const WORKS = [
     year: 1845,
     tags: ["評論"],
     contentTags: ["美", "女性", "芸術", "都市"],
+    synopsis: "パリ・オペラ座の舞台に立つ女たちと、その美を描くゴーティエの評論集。",
+    motifs: ["評論", "オペラ座", "舞台", "女", "美", "パリ", "芸術"],
     chars: 123719,
     modes: { jp: "texts/beautes_opera_jp.txt", orig: "texts/beautes_opera_fr.txt" }
   },
@@ -6850,6 +7732,8 @@ const WORKS = [
     year: 1867,
     tags: ["評論"],
     contentTags: ["芸術家", "狂気", "死", "夢", "青春"],
+    synopsis: "ゴーティエが親友ジェラール・ド・ネルヴァルの生涯を描く伝記。夢と狂気と死に彩られた詩人の青春。",
+    motifs: ["伝記", "ネルヴァル", "詩人", "夢", "狂気", "死", "青春"],
     chars: 21107,
     modes: { jp: "texts/notice_nerval_jp.txt", orig: "texts/notice_nerval_fr.txt" }
   },
@@ -6863,6 +7747,8 @@ const WORKS = [
     year: 1846,
     tags: ["戯曲"],
     contentTags: ["愛", "女性", "異国", "宗教", "戦争"],
+    synopsis: "ゴーティエの戯曲。コンスタンティーヌを舞台に、ユダヤ女と愛と宗教と戦争をめぐる話を収める。",
+    motifs: ["戯曲", "ユダヤ女", "異国", "愛", "宗教", "戦争", "女"],
     chars: 45210,
     modes: { jp: "texts/juive_constantine_jp.txt", orig: "texts/juive_constantine_fr.txt" }
   },
@@ -6876,6 +7762,8 @@ const WORKS = [
     year: 1843,
     tags: ["戯曲"],
     contentTags: ["旅人", "異国", "ユーモア", "愛"],
+    synopsis: "ゴーティエのヴォードヴィル。スペイン旅行と愛をユーモアで描く舞台作品。",
+    motifs: ["戯曲", "ヴォードヴィル", "スペイン", "旅行", "旅人", "愛", "ユーモア"],
     chars: 43086,
     modes: { jp: "texts/voyage_espagne_vaudeville_jp.txt", orig: "texts/voyage_espagne_vaudeville_fr.txt" }
   },
@@ -6889,6 +7777,8 @@ const WORKS = [
     year: 1873,
     tags: ["詩", "関連書"],
     contentTags: ["死", "喪失", "芸術家", "美"],
+    synopsis: "ゴーティエの死を悼み、同時代の詩人たちが寄せた追悼詩集。喪失と美と芸術家への敬意を収める。",
+    motifs: ["詩集", "追悼", "墓", "死", "喪失", "詩人", "美"],
     chars: 54510,
     modes: { jp: "texts/tombeau_gautier_jp.txt", orig: "texts/tombeau_gautier_fr.txt" }
   },
@@ -6902,6 +7792,8 @@ const WORKS = [
     year: 1874,
     tags: ["評論", "関連書"],
     contentTags: ["芸術家", "家族", "青春", "喪失"],
+    synopsis: "エルネスト・フェドーが親しい友人ゴーティエとの日々を描く回想。芸術家の家庭と青春と喪失の記録。",
+    motifs: ["回想", "ゴーティエ", "友人", "芸術家", "家庭", "青春", "喪失"],
     chars: 97616,
     modes: { jp: "texts/gautier_souvenirs_feydeau_jp.txt", orig: "texts/gautier_souvenirs_feydeau_fr.txt" }
   },
@@ -6915,6 +7807,8 @@ const WORKS = [
     year: 1879,
     tags: ["評論", "関連書"],
     contentTags: ["芸術家", "家族", "芸術", "喪失"],
+    synopsis: "娘婿エミール・ベルジュラがゴーティエの談話と回想と書簡を集めた記録。芸術家の晩年と家族の姿を伝える。",
+    motifs: ["回想", "ゴーティエ", "談話", "書簡", "芸術家", "家族", "喪失"],
     chars: 180877,
     modes: { jp: "texts/gautier_bergerat_jp.txt", orig: "texts/gautier_bergerat_fr.txt" }
   },
@@ -6928,6 +7822,8 @@ const WORKS = [
     year: 1892,
     tags: ["長編"],
     contentTags: ["死", "喪失", "都市", "愛", "宗教"],
+    synopsis: "妻を失った男が、運河の死の都ブルージュで、亡き妻そっくりの踊り子に取り憑かれる。",
+    motifs: ["妻", "そっくり", "踊り子", "運河", "死の都", "喪失", "取り憑かれる"],
     chars: 50568,
     modes: { jp: "texts/bruges_morte_jp.txt", orig: "texts/bruges_morte_fr.txt" }
   },
@@ -6941,6 +7837,8 @@ const WORKS = [
     year: 1897,
     tags: ["長編"],
     contentTags: ["愛", "都市", "宗教", "芸術家", "喪失"],
+    synopsis: "ブルージュの鐘撞き男が、鐘楼への情熱と妻と恋人の間で揺れていく長編。都市の鐘の音が生活を支配する。",
+    motifs: ["鐘楼", "鐘撞き", "ブルージュ", "妻", "恋人", "都市", "芸術家"],
     chars: 173425,
     modes: { jp: "texts/carillonneur_jp.txt", orig: "texts/carillonneur_fr.txt" }
   },
@@ -6954,6 +7852,8 @@ const WORKS = [
     year: 1898,
     tags: ["中編"],
     contentTags: ["愛", "海", "田舎", "運命"],
+    synopsis: "海辺の田舎で、樹をめぐって愛と運命が交錯する中編。",
+    motifs: ["樹", "海", "田舎", "愛", "運命", "中編"],
     chars: 31717,
     modes: { jp: "texts/arbre_jp.txt", orig: "texts/arbre_fr.txt" }
   },
@@ -6967,6 +7867,8 @@ const WORKS = [
     year: 1895,
     tags: ["中編"],
     contentTags: ["宗教", "都市", "家族", "孤独"],
+    synopsis: "宗教への召命と家族の期待の間で揺れる若者を描く中編。都市の静かな家が舞台になる。",
+    motifs: ["召命", "宗教", "家族", "青年", "孤独", "都市"],
     chars: 53948,
     modes: { jp: "texts/vocation_rodenbach_jp.txt", orig: "texts/vocation_rodenbach_fr.txt" }
   },
@@ -6980,6 +7882,8 @@ const WORKS = [
     year: 1901,
     tags: ["短編集"],
     contentTags: ["喪失", "孤独", "都市", "神秘"],
+    synopsis: "鏡の友や夕べの恋人たちや行列など、霧の都市と孤独と喪失を描く短編集。",
+    motifs: ["短編集", "霧", "都市", "鏡", "恋人", "孤独", "喪失"],
     chars: 114494,
     modes: { jp: "texts/rouet_brumes_jp.txt", orig: "texts/rouet_brumes_fr.txt" }
   },
@@ -6993,6 +7897,8 @@ const WORKS = [
     year: 1893,
     tags: ["詩集"],
     contentTags: ["夢", "美", "孤独", "神秘"],
+    synopsis: "眼の中を旅するように、夢と美と孤独を見つめる連作詩集。",
+    motifs: ["詩集", "眼", "旅", "夢", "美", "孤独"],
     chars: 9068,
     modes: { jp: "texts/voyage_yeux_jp.txt", orig: "texts/voyage_yeux_fr.txt" }
   },
@@ -7006,6 +7912,8 @@ const WORKS = [
     year: 1891,
     tags: ["詩集"],
     contentTags: ["孤独", "宗教", "死", "神秘"],
+    synopsis: "部屋の生活を連作で歌い、静寂と孤独と信仰に沈んでいく詩集。",
+    motifs: ["詩集", "部屋", "静寂", "孤独", "信仰", "死", "神秘"],
     chars: 44136,
     modes: { jp: "texts/regne_silence_jp.txt", orig: "texts/regne_silence_fr.txt" }
   },
@@ -7019,6 +7927,8 @@ const WORKS = [
     year: 1896,
     tags: ["詩集"],
     contentTags: ["孤独", "家族", "城・館", "喪失"],
+    synopsis: "心の水槽や窓ガラスの中の夕べなど、閉ざされた生と家族と喪失を歌う詩集。",
+    motifs: ["詩集", "水槽", "窓", "家族", "喪失", "孤独"],
     chars: 46242,
     modes: { jp: "texts/vies_encloses_jp.txt", orig: "texts/vies_encloses_fr.txt" }
   },
@@ -7032,6 +7942,8 @@ const WORKS = [
     year: 1886,
     tags: ["詩集"],
     contentTags: ["青春", "美", "宗教", "夢"],
+    synopsis: "幼年時代や父の家や祈りや学院など、白い青春と信仰の記憶を歌う詩集。",
+    motifs: ["詩集", "青春", "幼年時代", "父の家", "祈り", "学院", "記憶"],
     chars: 32091,
     modes: { jp: "texts/jeunesse_blanche_jp.txt", orig: "texts/jeunesse_blanche_fr.txt" }
   },
@@ -7045,6 +7957,8 @@ const WORKS = [
     year: 1879,
     tags: ["詩集"],
     contentTags: ["喪失", "孤独", "死", "愛"],
+    synopsis: "不在の者たちや忘却や夜想曲など、悲しみと愛と死を歌う初期詩集。",
+    motifs: ["詩集", "悲しみ", "不在", "忘却", "夜想曲", "愛", "死"],
     chars: 36802,
     modes: { jp: "texts/tristesses_jp.txt", orig: "texts/tristesses_fr.txt" }
   },
@@ -7058,6 +7972,8 @@ const WORKS = [
     year: 1881,
     tags: ["詩集"],
     contentTags: ["海", "美", "夢", "旅人"],
+    synopsis: "北海と浜辺と社交の女たちを、優雅な海の光の中で歌う詩集。",
+    motifs: ["詩集", "海", "北海", "浜辺", "女", "美", "夢"],
     chars: 34147,
     modes: { jp: "texts/mer_elegante_jp.txt", orig: "texts/mer_elegante_fr.txt" }
   },
@@ -7071,6 +7987,8 @@ const WORKS = [
     year: 1884,
     tags: ["詩集"],
     contentTags: ["都市", "貴族", "女性", "美"],
+    synopsis: "夜会や舞踏会や冬の庭など、社交界の冬と都市の美を歌う詩集。",
+    motifs: ["詩集", "社交界", "冬", "夜会", "舞踏会", "都市", "美"],
     chars: 24568,
     modes: { jp: "texts/hiver_mondain_jp.txt", orig: "texts/hiver_mondain_fr.txt" }
   },
@@ -7084,6 +8002,8 @@ const WORKS = [
     year: 1877,
     tags: ["詩集"],
     contentTags: ["家族", "田舎", "森", "孤独"],
+    synopsis: "炉辺と野、祖父、墓地、幼年期の思い出など、家族と田舎を歌う詩集。",
+    motifs: ["詩集", "炉辺", "野", "家族", "田舎", "祖父", "墓地"],
     chars: 28223,
     modes: { jp: "texts/foyer_champs_jp.txt", orig: "texts/foyer_champs_fr.txt" }
   },
@@ -7097,6 +8017,8 @@ const WORKS = [
     year: 1899,
     tags: ["評論"],
     contentTags: ["芸術", "芸術家", "美"],
+    synopsis: "同時代の作家や芸術家たちの肖像を描く評論集。",
+    motifs: ["評論", "作家", "芸術家", "美", "肖像", "同時代"],
     chars: 137324,
     modes: { jp: "texts/elite_rodenbach_jp.txt", orig: "texts/elite_rodenbach_fr.txt" }
   },
@@ -7110,6 +8032,8 @@ const WORKS = [
     year: 1901,
     tags: ["戯曲"],
     contentTags: ["愛", "家族", "城・館", "喪失"],
+    synopsis: "ブルージュを舞台に、亡き妻の面影に取り憑かれる男を描く戯曲。",
+    motifs: ["戯曲", "ブルージュ", "妻", "面影", "喪失", "館", "愛"],
     chars: 43062,
     modes: { jp: "texts/mirage_rodenbach_jp.txt", orig: "texts/mirage_rodenbach_fr.txt" }
   },
@@ -7123,6 +8047,8 @@ const WORKS = [
     year: 1885,
     tags: ["伝説集"],
     contentTags: ["童話・伝説", "怪奇", "愛", "宗教", "中世"],
+    synopsis: "中世の教会や城を舞台に、愛と怪奇と信仰が交錯する伝説集を中心とする作品集の第一巻。",
+    motifs: ["伝説集", "中世", "教会", "城", "愛", "怪奇", "信仰"],
     chars: 138450,
     modes: { jp: "texts/obras_becquer_1_jp.txt", orig: "texts/obras_becquer_1_es.txt" }
   },
@@ -7136,6 +8062,8 @@ const WORKS = [
     year: 1885,
     tags: ["伝説集", "書簡"],
     contentTags: ["童話・伝説", "怪奇", "旅人", "都市", "歴史"],
+    synopsis: "伝説と書簡を収め、スペインの古い町と歴史を旅する作品集の第二巻。",
+    motifs: ["伝説", "書簡", "旅", "町", "歴史", "怪奇", "作品集"],
     chars: 153488,
     modes: { jp: "texts/obras_becquer_2_jp.txt", orig: "texts/obras_becquer_2_es.txt" }
   },
@@ -7149,6 +8077,8 @@ const WORKS = [
     year: 1885,
     tags: ["詩集", "評論"],
     contentTags: ["愛", "夢", "死", "美", "孤独"],
+    synopsis: "韻律詩を中心に愛と夢と死を歌う詩と、芸術や女性への書簡を収めた作品集の第三巻。",
+    motifs: ["詩", "韻律詩", "愛", "夢", "死", "書簡", "芸術"],
     chars: 97424,
     modes: { jp: "texts/obras_becquer_3_jp.txt", orig: "texts/obras_becquer_3_es.txt" }
   },
@@ -7162,6 +8092,8 @@ const WORKS = [
     year: 1857,
     tags: ["評論"],
     contentTags: ["宗教", "歴史", "都市", "中世"],
+    synopsis: "トレドの聖堂の歴史と建築と信仰をたどる、スペイン聖堂史の一冊。",
+    motifs: ["聖堂", "トレド", "歴史", "建築", "信仰", "中世", "都市"],
     chars: 83707,
     modes: { jp: "texts/templos_toledo_jp.txt", orig: "texts/templos_toledo_es.txt" }
   },
@@ -7175,6 +8107,8 @@ const WORKS = [
     year: 1923,
     tags: ["評論"],
     contentTags: ["芸術", "都市", "歴史", "旅人"],
+    synopsis: "芸術と都市と歴史をめぐるベッケルの散文を集めた、未知のページの第一巻。",
+    motifs: ["散文", "芸術", "都市", "歴史", "旅", "評論"],
     chars: 52181,
     modes: { jp: "texts/paginas_desconocidas_1_jp.txt", orig: "texts/paginas_desconocidas_1_es.txt" }
   },
@@ -7188,6 +8122,8 @@ const WORKS = [
     year: 1924,
     tags: ["評論"],
     contentTags: ["芸術", "愛", "夢", "女性"],
+    synopsis: "芸術と愛と夢と女性をめぐるベッケルの散文を集めた、未知のページの第二巻。",
+    motifs: ["散文", "芸術", "愛", "夢", "女性", "評論"],
     chars: 96873,
     modes: { jp: "texts/paginas_desconocidas_2_jp.txt", orig: "texts/paginas_desconocidas_2_es.txt" }
   },
@@ -7201,6 +8137,8 @@ const WORKS = [
     year: 1925,
     tags: ["評論"],
     contentTags: ["歴史", "都市", "宗教", "芸術"],
+    synopsis: "歴史と都市と宗教と芸術をめぐるベッケルの散文を集めた、未知のページの第三巻。",
+    motifs: ["散文", "歴史", "都市", "宗教", "芸術", "評論"],
     chars: 75078,
     modes: { jp: "texts/paginas_desconocidas_3_jp.txt", orig: "texts/paginas_desconocidas_3_es.txt" }
   },
@@ -7214,6 +8152,8 @@ const WORKS = [
     year: 1899,
     tags: ["評論"],
     contentTags: ["芸術", "宗教", "美", "孤独"],
+    synopsis: "芸術は芸術のためにあると宣言し、裸の魂の表現を唱える若きポーランド文学の綱領的評論。美と宗教の言葉で芸術を聖化する。",
+    motifs: ["芸術論", "綱領", "魂", "美", "宗教", "ポーランド", "評論"],
     chars: 4614,
     modes: { jp: "texts/confiteor_jp.txt", orig: "texts/confiteor_pl.txt" }
   },
@@ -7227,6 +8167,8 @@ const WORKS = [
     year: 1893,
     tags: ["小説"],
     contentTags: ["死", "愛", "欲望", "狂気", "官能"],
+    synopsis: "愛と欲望と死に取り憑かれた男の内面を、意識の流れのように綴る散文。官能と狂気が渦巻く初期の小説。",
+    motifs: ["愛", "欲望", "死", "狂気", "官能", "内面", "散文"],
     chars: 28965,
     modes: { jp: "texts/totenmesse_jp.txt", orig: "texts/totenmesse_de.txt" }
   },
@@ -7240,6 +8182,8 @@ const WORKS = [
     year: 1896,
     tags: ["小説"],
     contentTags: ["愛", "欲望", "罪", "女性", "都市"],
+    synopsis: "芸術家エリク・ファルクが、愛と欲望と罪悪感のあいだで女たちとの関係に引き裂かれる。ニーチェ的な個人主義の小説。",
+    motifs: ["芸術家", "愛", "欲望", "罪", "女", "個人主義", "都市"],
     chars: 286467,
     modes: { jp: "texts/homo_sapiens_prz_jp.txt", orig: "texts/homo_sapiens_prz_de.txt" }
   },
@@ -7253,6 +8197,8 @@ const WORKS = [
     year: 1899,
     tags: ["小説"],
     contentTags: ["革命", "犯罪者", "狂気", "都市", "死"],
+    synopsis: "地方都市で無政府主義者の一団が、指導者に率いられて放火と殺人の計画に進む。革命の熱狂と狂気の小説。",
+    motifs: ["無政府主義", "革命", "都市", "放火", "殺人", "狂気", "一団"],
     chars: 121723,
     modes: { jp: "texts/dzieci_szatana_jp.txt", orig: "texts/dzieci_szatana_pl.txt" }
   },
@@ -7266,6 +8212,8 @@ const WORKS = [
     year: 1903,
     tags: ["戯曲"],
     contentTags: ["愛", "死", "女性", "孤独"],
+    synopsis: "雪の田舎屋敷で、夫婦のあいだに過去の女の影が戻り、愛と嫉妬が静かに燃え上がる戯曲。白い雪と死の気配が漂う。",
+    motifs: ["雪", "屋敷", "夫婦", "嫉妬", "過去の女", "愛", "戯曲"],
     chars: 42373,
     modes: { jp: "texts/snieg_jp.txt", orig: "texts/snieg_pl.txt" }
   },
@@ -7279,6 +8227,8 @@ const WORKS = [
     year: 1900,
     tags: ["戯曲"],
     contentTags: ["愛", "罪", "死", "女性"],
+    synopsis: "幸福を求める男女の愛と罪と死をめぐる戯曲。過去の関係が現在の幸福を脅かす。",
+    motifs: ["愛", "幸福", "罪", "死", "男女", "過去", "戯曲"],
     chars: 32248,
     modes: { jp: "texts/dla_szczescia_jp.txt", orig: "texts/dla_szczescia_pl.txt" }
   },
@@ -7292,6 +8242,8 @@ const WORKS = [
     year: 1892,
     tags: ["評論"],
     contentTags: ["芸術", "孤独", "狂気", "美"],
+    synopsis: "ショパンとニーチェを例に、天才的個人の内面と芸術の心理学を論じる評論集。孤独な創造者の魂への接近。",
+    motifs: ["心理学", "ショパン", "ニーチェ", "天才", "芸術", "孤独", "評論"],
     chars: 39693,
     modes: { jp: "texts/zur_psychologie_jp.txt", orig: "texts/zur_psychologie_de.txt" }
   },
@@ -7305,6 +8257,8 @@ const WORKS = [
     year: 1895,
     tags: ["小説"],
     contentTags: ["夢", "死", "孤独", "神秘"],
+    synopsis: "夜の通夜のように、夢と死と孤独の幻影を綴る散文詩的小説。神秘的な内面の記録。",
+    motifs: ["夜", "通夜", "夢", "死", "孤独", "神秘", "散文詩"],
     chars: 26404,
     modes: { jp: "texts/vigilien_jp.txt", orig: "texts/vigilien_de.txt" }
   },
@@ -7318,6 +8272,8 @@ const WORKS = [
     year: 1895,
     tags: ["小説"],
     contentTags: ["罪", "愛", "欲望", "家族", "狂気"],
+    synopsis: "禁じられた愛に苦しむ男が、罪と欲望と家族の絆の深淵から告白する小説。信仰の言葉と官能が交錯する。",
+    motifs: ["禁じられた愛", "罪", "欲望", "家族", "告白", "狂気", "深淵"],
     chars: 46566,
     modes: { jp: "texts/de_profundis_prz_jp.txt", orig: "texts/de_profundis_prz_de.txt" }
   },
@@ -7331,6 +8287,8 @@ const WORKS = [
     year: 1900,
     tags: ["小説"],
     contentTags: ["愛", "夢", "女性", "神秘", "死"],
+    synopsis: "理想の女への憧れと夢と死をめぐる、神秘的な愛の散文。魂の伴侶を求める内面の記録。",
+    motifs: ["理想の女", "愛", "夢", "魂", "神秘", "死", "散文"],
     chars: 21207,
     modes: { jp: "texts/epipsychidion_jp.txt", orig: "texts/epipsychidion_de.txt" }
   },
@@ -7344,6 +8302,8 @@ const WORKS = [
     year: 1900,
     tags: ["小説"],
     contentTags: ["愛", "欲望", "夢", "女性", "神秘"],
+    synopsis: "男女両性を備えた理想の存在への憧れを、夢と官能と神秘の言葉で綴る小説。完全な愛の幻影を追う。",
+    motifs: ["両性具有", "理想", "愛", "夢", "官能", "神秘", "幻影"],
     chars: 43907,
     modes: { jp: "texts/androgyne_prz_jp.txt", orig: "texts/androgyne_prz_pl.txt" }
   },
@@ -7357,6 +8317,8 @@ const WORKS = [
     year: 1918,
     tags: ["小説"],
     contentTags: ["芸術家", "狂気", "都市", "死", "恐怖"],
+    synopsis: "都市で叫びの絵を描こうとする画家が、狂気と戦争と死の幻影に取り憑かれる。芸術家の破滅の小説。",
+    motifs: ["画家", "叫び", "都市", "狂気", "戦争", "死", "芸術家"],
     chars: 77070,
     modes: { jp: "texts/der_schrei_jp.txt", orig: "texts/der_schrei_de.txt" }
   },
@@ -7370,6 +8332,8 @@ const WORKS = [
     year: 1904,
     tags: ["小説"],
     contentTags: ["田舎", "運命", "家族", "孤独"],
+    synopsis: "大地に生きる人々の運命と家族と孤独を描く小説。田舎の土地と人間の絆が主題となる。",
+    motifs: ["大地", "田舎", "家族", "運命", "孤独", "土地", "農民"],
     chars: 94415,
     modes: { jp: "texts/synowie_ziemi_jp.txt", orig: "texts/synowie_ziemi_pl.txt" }
   },
@@ -7383,6 +8347,8 @@ const WORKS = [
     year: 1916,
     tags: ["短編"],
     contentTags: ["喪失", "孤独", "運命"],
+    synopsis: "帰還をめぐる喪失と孤独の短編。戻る場所と失われた時間への思いが主題となる。",
+    motifs: ["帰還", "喪失", "孤独", "運命", "短編", "時間"],
     chars: 88362,
     modes: { jp: "texts/powrot_jp.txt", orig: "texts/powrot_pl.txt" }
   },
@@ -7396,6 +8362,8 @@ const WORKS = [
     year: 1914,
     tags: ["戯曲"],
     contentTags: ["都市", "神秘", "運命", "恐怖"],
+    synopsis: "都市そのものの神秘的な力と運命に翻弄される人々を描く戯曲。恐怖と幻影が漂う。",
+    motifs: ["都市", "神秘", "運命", "恐怖", "戯曲", "幻影"],
     chars: 65462,
     modes: { jp: "texts/miasto_jp.txt", orig: "texts/miasto_pl.txt" }
   },
@@ -7409,6 +8377,8 @@ const WORKS = [
     year: 1928,
     tags: ["評論"],
     contentTags: ["芸術家", "芸術", "青春", "都市"],
+    synopsis: "ベルリンやクラクフで出会った同時代の芸術家たちとの青春を回想する評論的回想録。若きポーランド文学の証言。",
+    motifs: ["回想録", "芸術家", "青春", "ベルリン", "クラクフ", "ポーランド", "文学"],
     chars: 360204,
     modes: { jp: "texts/moi_wspolczesni_jp.txt", orig: "texts/moi_wspolczesni_pl.txt" }
   },
@@ -7422,6 +8392,8 @@ const WORKS = [
     year: 1876,
     tags: ["小説"],
     contentTags: ["女性", "愛", "貴族", "歴史", "運命"],
+    synopsis: "十七世紀デンマークの貴族女性マリー・グルッベが、結婚と没落を繰り返す歴史小説。愛と運命が、身分の階段を下りていく。",
+    motifs: ["貴族", "女性", "結婚", "没落", "歴史", "デンマーク", "運命"],
     chars: 186927,
     modes: { jp: "texts/marie_grubbe_jp.txt", orig: "texts/marie_grubbe_da.txt" }
   },
@@ -7435,6 +8407,8 @@ const WORKS = [
     year: 1880,
     tags: ["小説"],
     contentTags: ["青春", "愛", "宗教", "死", "孤独"],
+    synopsis: "信仰を失った青年ニールス・リューネの愛と孤独を描く小説に、短編を添えた一冊。青春の夢が、死と現実に試される。",
+    motifs: ["青年", "信仰", "愛", "孤独", "青春", "死", "短編"],
     chars: 245349,
     modes: { jp: "texts/niels_lyhne_jp.txt", orig: "texts/niels_lyhne_da.txt" }
   },
@@ -7448,6 +8422,8 @@ const WORKS = [
     year: 1919,
     tags: ["詩"],
     contentTags: ["美", "夢", "愛", "孤独"],
+    synopsis: "美と夢と愛と孤独を歌う詩の選集。短い抒情の標本が、作家の感覚の輪郭を残す。",
+    motifs: ["詩", "選集", "美", "夢", "愛", "孤独"],
     chars: 17066,
     modes: { jp: "texts/udvalgte_digte_jp.txt", orig: "texts/udvalgte_digte_da.txt" }
   },
@@ -7461,6 +8437,8 @@ const WORKS = [
     year: 1893,
     tags: ["評論"],
     contentTags: ["歴史", "旅人", "運命"],
+    synopsis: "ダーウィンの生涯と進化論を解説する評論。自然観察の旅と学説が、信仰と運命の問いを揺らす。",
+    motifs: ["ダーウィン", "進化論", "評論", "自然", "旅", "学説"],
     chars: 133689,
     modes: { jp: "texts/darwin_jacobsen_jp.txt", orig: "texts/darwin_jacobsen_da.txt" }
   },
@@ -7474,6 +8452,8 @@ const WORKS = [
     year: 1889,
     tags: ["小説"],
     contentTags: ["女性", "愛", "運命", "都市", "家族"],
+    synopsis: "ハーグの上流家庭に暮らすエリーネが、愛と結婚と自らの神経の揺れに翻弄される。運命に押し流される女の物語。",
+    motifs: ["ハーグ", "女", "家族", "愛", "結婚", "運命", "神経", "都市"],
     chars: 468603,
     modes: { jp: "texts/eline_vere_jp.txt", orig: "texts/eline_vere_nl.txt" }
   },
@@ -7487,6 +8467,8 @@ const WORKS = [
     year: 1892,
     tags: ["小説"],
     contentTags: ["愛", "欲望", "女性", "夢"],
+    synopsis: "未亡人セシールと男タコが、肉体を離れた精神的な愛の恍惚を求める。欲望と夢のあいだの恋愛小説。",
+    motifs: ["未亡人", "愛", "恍惚", "精神的恋愛", "欲望", "夢", "女"],
     chars: 84017,
     modes: { jp: "texts/extaze_jp.txt", orig: "texts/extaze_nl.txt" }
   },
@@ -7500,6 +8482,8 @@ const WORKS = [
     year: 1898,
     tags: ["小説"],
     contentTags: ["幻想", "童話・伝説", "愛", "女性", "城・館"],
+    synopsis: "王女プシュケーが城を出て、愛と魂の行方を追う童話的な幻想小説。城と旅と変容の物語。",
+    motifs: ["王女", "城", "幻想", "童話", "愛", "旅", "魂"],
     chars: 79600,
     modes: { jp: "texts/psyche_couperus_jp.txt", orig: "texts/psyche_couperus_nl.txt" }
   },
@@ -7513,6 +8497,8 @@ const WORKS = [
     year: 1904,
     tags: ["小説"],
     contentTags: ["神話", "古代", "官能", "幻想"],
+    synopsis: "酒と陶酔の神ディオニューソスが地上を旅し、人々に官能と熱狂をもたらす神話的幻想小説。",
+    motifs: ["神話", "神", "古代", "陶酔", "官能", "旅", "幻想"],
     chars: 186981,
     modes: { jp: "texts/dionyzos_jp.txt", orig: "texts/dionyzos_nl.txt" }
   },
@@ -7526,6 +8512,8 @@ const WORKS = [
     year: 1900,
     tags: ["小説"],
     contentTags: ["愛", "女性", "家族", "都市", "運命"],
+    synopsis: "離婚した女コルネリーがローマで新たな愛と自立のあいだを揺れる。漸次性の線に沿って進む運命の物語。",
+    motifs: ["離婚", "女", "ローマ", "愛", "自立", "家族", "運命"],
     chars: 214594,
     modes: { jp: "texts/langs_lijnen_jp.txt", orig: "texts/langs_lijnen_nl.txt" }
   },
@@ -7539,6 +8527,8 @@ const WORKS = [
     year: 1894,
     tags: ["紀行"],
     contentTags: ["旅人", "異国", "都市", "歴史"],
+    synopsis: "旅先の都市や風景や歴史への印象を綴る紀行文集。異国を歩く旅人の眼の記録。",
+    motifs: ["紀行", "旅", "異国", "都市", "歴史", "風景"],
     chars: 56985,
     modes: { jp: "texts/reis_impressies_jp.txt", orig: "texts/reis_impressies_nl.txt" }
   },
@@ -7552,6 +8542,8 @@ const WORKS = [
     year: 1903,
     tags: ["小説"],
     contentTags: ["家族", "老い", "死", "都市", "女性"],
+    synopsis: "ハーグの大家族の老いと死と世代の交代を描く家族年代記の一冊。都市の家族の静かな崩れの物語。",
+    motifs: ["家族", "老い", "死", "都市", "世代", "年代記", "女"],
     chars: 219665,
     modes: { jp: "texts/dr_adriaan_jp.txt", orig: "texts/dr_adriaan_nl.txt" }
   },
@@ -7565,6 +8557,8 @@ const WORKS = [
     year: 1890,
     tags: ["小説"],
     contentTags: ["運命", "愛", "罪", "死"],
+    synopsis: "青年フランクとエーファの愛に旧友が割り込み、三人の運命が罪と死へ傾いていく。宿命をめぐる小説。",
+    motifs: ["運命", "愛", "友人", "罪", "死", "三角関係"],
     chars: 117775,
     modes: { jp: "texts/noodlot_jp.txt", orig: "texts/noodlot_nl.txt" }
   },
@@ -7578,6 +8572,8 @@ const WORKS = [
     year: 1911,
     tags: ["短編"],
     contentTags: ["幻想", "美", "芸術", "夢"],
+    synopsis: "幻想と美と芸術をめぐる短い散文のアラベスク集。夢のような小さな場面の標本。",
+    motifs: ["短編", "幻想", "美", "芸術", "夢", "散文"],
     chars: 18279,
     modes: { jp: "texts/korte_arabesken_jp.txt", orig: "texts/korte_arabesken_nl.txt" }
   },
@@ -7591,6 +8587,8 @@ const WORKS = [
     year: 1922,
     tags: ["小説"],
     contentTags: ["中世", "幻想", "童話・伝説", "貴族"],
+    synopsis: "アーサー王の騎士たちが、空に浮かぶチェス盤の謎を追う中世幻想譚。貴族と騎士と童話的な冒険の物語。",
+    motifs: ["中世", "騎士", "アーサー王", "チェス盤", "幻想", "冒険", "貴族"],
     chars: 181032,
     modes: { jp: "texts/zwevende_schaakbord_jp.txt", orig: "texts/zwevende_schaakbord_nl.txt" }
   },
@@ -7604,6 +8602,8 @@ const WORKS = [
     year: 1915,
     tags: ["随筆"],
     contentTags: ["旅人", "異国", "都市", "芸術", "歴史"],
+    synopsis: "フィレンツェの都市と芸術と歴史をめぐる随筆。異国を歩く旅人の印象の記録。",
+    motifs: ["随筆", "フィレンツェ", "都市", "芸術", "歴史", "旅", "異国"],
     chars: 64172,
     modes: { jp: "texts/jan_en_florence_jp.txt", orig: "texts/jan_en_florence_nl.txt" }
   },
@@ -7617,6 +8617,8 @@ const WORKS = [
     year: 1918,
     tags: ["小説"],
     contentTags: ["古代", "幻想", "愛", "欲望", "旅人"],
+    synopsis: "驢馬に姿を変えた青年が古代地中海世界を放浪し、愛と欲望と人間の愚かさを見る幻想小説。",
+    motifs: ["驢馬", "変身", "古代", "旅", "愛", "欲望", "幻想"],
     chars: 112019,
     modes: { jp: "texts/verliefde_ezel_jp.txt", orig: "texts/verliefde_ezel_nl.txt" }
   },
@@ -7630,6 +8632,8 @@ const WORKS = [
     year: 1917,
     tags: ["小説"],
     contentTags: ["古代", "芸術", "都市", "歴史", "愛"],
+    synopsis: "古代ローマの喜劇役者たちの生活と愛と芸術を描く歴史小説。都市の舞台裏の物語。",
+    motifs: ["古代ローマ", "役者", "喜劇", "芸術", "都市", "愛", "歴史"],
     chars: 263218,
     modes: { jp: "texts/komedianten_jp.txt", orig: "texts/komedianten_nl.txt" }
   },
@@ -7643,6 +8647,8 @@ const WORKS = [
     year: 1893,
     tags: ["小説"],
     contentTags: ["貴族", "城・館", "家族", "運命"],
+    synopsis: "架空の王国の王子と王位と家族の運命を描く小説。宮廷と貴族社会の物語。",
+    motifs: ["王子", "王国", "宮廷", "貴族", "家族", "運命", "城"],
     chars: 206182,
     modes: { jp: "texts/majesteit_jp.txt", orig: "texts/majesteit_nl.txt" }
   },
@@ -7656,6 +8662,8 @@ const WORKS = [
     year: 1899,
     tags: ["小説"],
     contentTags: ["童話・伝説", "幻想", "女性", "愛", "城・館"],
+    synopsis: "城に住むフィデッサをめぐる童話的な幻想小説。女と愛と魔法めいた世界の物語。",
+    motifs: ["童話", "幻想", "女", "愛", "城", "王女"],
     chars: 52954,
     modes: { jp: "texts/fidessa_jp.txt", orig: "texts/fidessa_nl.txt" }
   },
@@ -7669,6 +8677,8 @@ const WORKS = [
     year: 1906,
     tags: ["小説"],
     contentTags: ["古代", "欲望", "官能", "宗教", "歴史"],
+    synopsis: "古代ローマの皇帝ヘリオガバルスが、太陽神への信仰と官能と権力に取り憑かれる歴史小説。",
+    motifs: ["古代ローマ", "皇帝", "太陽神", "宗教", "官能", "権力", "歴史"],
     chars: 360688,
     modes: { jp: "texts/berg_van_licht_jp.txt", orig: "texts/berg_van_licht_nl.txt" }
   },
@@ -7682,6 +8692,8 @@ const WORKS = [
     year: 1895,
     tags: ["短編"],
     contentTags: ["宗教", "神秘", "童話・伝説", "愛", "死"],
+    synopsis: "十字架にまつわる三つの伝説を集めた短編。信仰と愛と死が、神秘の光の中で交錯する。",
+    motifs: ["十字架", "伝説", "信仰", "愛", "死", "神秘"],
     chars: 60195,
     modes: { jp: "texts/tri_legendy_jp.txt", orig: "texts/tri_legendy_cs.txt" }
   },
@@ -7695,6 +8707,8 @@ const WORKS = [
     year: 1897,
     tags: ["小説"],
     contentTags: ["夢", "孤独", "神秘", "都市", "芸術家"],
+    synopsis: "沈む星の名を持つ家をめぐり、夢と孤独と神秘に取り憑かれた人々を描く小説。",
+    motifs: ["家", "星", "夢", "孤独", "神秘", "都市"],
     chars: 83049,
     modes: { jp: "texts/dum_tonouci_hvezdy_jp.txt", orig: "texts/dum_tonouci_hvezdy_cs.txt" }
   },
@@ -7708,6 +8722,8 @@ const WORKS = [
     year: 1891,
     tags: ["小説"],
     contentTags: ["青春", "愛", "異国", "病", "孤独"],
+    synopsis: "チェコの青年ヤン・マリアがイタリアへ渡り、病と孤独の中で愛と芸術に触れていく小説の上巻。",
+    motifs: ["青年", "イタリア", "病", "愛", "孤独", "異国", "青春"],
     chars: 136064,
     modes: { jp: "texts/jan_maria_plojhar_1_jp.txt", orig: "texts/jan_maria_plojhar_1_cs.txt" }
   },
@@ -7721,6 +8737,8 @@ const WORKS = [
     year: 1891,
     tags: ["小説"],
     contentTags: ["愛", "死", "異国", "病", "運命"],
+    synopsis: "イタリアで病と愛に揺れる青年ヤン・マリアの運命をたどる小説の下巻。",
+    motifs: ["青年", "イタリア", "病", "愛", "死", "運命"],
     chars: 153047,
     modes: { jp: "texts/jan_maria_plojhar_2_jp.txt", orig: "texts/jan_maria_plojhar_2_cs.txt" }
   },
@@ -7734,6 +8752,8 @@ const WORKS = [
     year: 1898,
     tags: ["戯曲"],
     contentTags: ["愛", "童話・伝説", "森", "神秘", "青春"],
+    synopsis: "王子ラドゥーズと森の女王の娘マフレナの恋を描く童話劇。呪いと忘却が二人の間に入り込む。",
+    motifs: ["王子", "娘", "森", "恋", "呪い", "童話", "戯曲"],
     chars: 57300,
     modes: { jp: "texts/raduz_mahulena_jp.txt", orig: "texts/raduz_mahulena_cs.txt" }
   },
@@ -7747,6 +8767,8 @@ const WORKS = [
     year: 1880,
     tags: ["叙事詩"],
     contentTags: ["神話", "歴史", "戦争", "城・館", "運命"],
+    synopsis: "チェコの古い城ヴィシェフラトをめぐる伝説と英雄たちを歌う叙事詩。神話と歴史と戦争の記憶が重なる。",
+    motifs: ["城", "伝説", "英雄", "神話", "歴史", "戦争"],
     chars: 104893,
     modes: { jp: "texts/vysehrad_jp.txt", orig: "texts/vysehrad_cs.txt" }
   },
@@ -7760,6 +8782,8 @@ const WORKS = [
     year: 1882,
     tags: ["短編集"],
     contentTags: ["幻想", "神秘", "夢", "怪奇", "愛"],
+    synopsis: "オパールの鉢やクリスマスの物語など、夢と異界に触れる幻想短編を集めた一冊。",
+    motifs: ["幻想", "短編集", "オパール", "クリスマス", "異界", "夢", "怪奇"],
     chars: 191208,
     modes: { jp: "texts/fantasticke_povidky_jp.txt", orig: "texts/fantasticke_povidky_cs.txt" }
   },
@@ -7773,6 +8797,8 @@ const WORKS = [
     year: 1876,
     tags: ["小説"],
     contentTags: ["歴史", "貴族", "愛", "異国", "運命"],
+    synopsis: "ロシアの宮廷を舞台に、貴族オンドジェイの愛と運命を描く歴史小説。",
+    motifs: ["ロシア", "宮廷", "貴族", "愛", "歴史", "運命"],
     chars: 229875,
     modes: { jp: "texts/ondrej_cernysev_jp.txt", orig: "texts/ondrej_cernysev_cs.txt" }
   },
@@ -7786,6 +8812,8 @@ const WORKS = [
     year: 1880,
     tags: ["小説"],
     contentTags: ["愛", "中世", "宗教", "病", "童話・伝説"],
+    synopsis: "瓜二つの騎士アミスとアミルの忠実な友情を描く中世伝説の小説。病が二人の絆を試していく。",
+    motifs: ["騎士", "友情", "中世", "そっくり", "病", "犠牲", "伝説"],
     chars: 211228,
     modes: { jp: "texts/amis_amil_jp.txt", orig: "texts/amis_amil_cs.txt" }
   },
@@ -7799,6 +8827,8 @@ const WORKS = [
     year: 1884,
     tags: ["小説"],
     contentTags: ["愛", "異国", "死", "女性", "運命"],
+    synopsis: "日本を舞台に、ゴンパチとコムラサキの愛と運命を描く異国小説。",
+    motifs: ["日本", "恋人", "愛", "死", "異国", "運命"],
     chars: 90402,
     modes: { jp: "texts/gompaci_komurasaki_jp.txt", orig: "texts/gompaci_komurasaki_cs.txt" }
   },
@@ -7812,6 +8842,8 @@ const WORKS = [
     year: 1882,
     tags: ["小説"],
     contentTags: ["異国", "旅人", "愛", "神秘", "幻想"],
+    synopsis: "異国を旅するマドラーナの冒険と愛と神秘を描く小説。",
+    motifs: ["冒険", "旅", "異国", "愛", "神秘", "幻想"],
     chars: 143494,
     modes: { jp: "texts/madrana_jp.txt", orig: "texts/madrana_cs.txt" }
   },
@@ -7825,6 +8857,8 @@ const WORKS = [
     year: 1892,
     tags: ["短編集"],
     contentTags: ["古代", "愛", "美", "死", "異国"],
+    synopsis: "古代の王妃ストラトニカをはじめ、フィレンツェの雪など異国を舞台にした愛と美の短編集。",
+    motifs: ["古代", "王妃", "愛", "美", "異国", "短編集", "フィレンツェ"],
     chars: 219351,
     modes: { jp: "texts/stratonika_jp.txt", orig: "texts/stratonika_cs.txt" }
   },
@@ -7838,6 +8872,8 @@ const WORKS = [
     year: 1896,
     tags: ["短編集"],
     contentTags: ["愛", "異国", "女性", "歴史", "死"],
+    synopsis: "アンパーロ、アセナト、イシュタル、イザナギなど、世界各地の伝説と愛を集めた短編集。",
+    motifs: ["伝説", "愛", "異国", "神話", "日本", "短編集", "女性"],
     chars: 140965,
     modes: { jp: "texts/amparo_jp.txt", orig: "texts/amparo_cs.txt" }
   },
@@ -7851,6 +8887,8 @@ const WORKS = [
     year: 1896,
     tags: ["短編集"],
     contentTags: ["海", "旅人", "神話", "幻想", "童話・伝説"],
+    synopsis: "アイルランドの航海譚マエルドゥーンをはじめ、海と異界の島々を旅する物語を集めた短編集。",
+    motifs: ["航海", "海", "島", "異界", "伝説", "短編集", "旅"],
     chars: 82094,
     modes: { jp: "texts/maeldun_jp.txt", orig: "texts/maeldun_cs.txt" }
   },
@@ -7864,6 +8902,8 @@ const WORKS = [
     year: 1896,
     tags: ["短編集"],
     contentTags: ["宗教", "神秘", "女性", "死", "童話・伝説"],
+    synopsis: "聖女クリスティーナの奇跡やアレクセイ、神の人など、信仰と神秘に生きた人々の物語集。",
+    motifs: ["聖女", "奇跡", "信仰", "神秘", "死", "伝説", "短編集"],
     chars: 135668,
     modes: { jp: "texts/kristina_zazracna_jp.txt", orig: "texts/kristina_zazracna_cs.txt" }
   },
@@ -7877,6 +8917,8 @@ const WORKS = [
     year: 1894,
     tags: ["短編集"],
     contentTags: ["歴史", "愛", "異国", "美", "芸術"],
+    synopsis: "コフェートゥア王やウェルトゥムヌスとポモーナなど、古い伝説や絵画の世界を甦らせる短編集。",
+    motifs: ["絵画", "伝説", "王", "神話", "愛", "短編集", "美"],
     chars: 231603,
     modes: { jp: "texts/obnovene_obrazy_1_jp.txt", orig: "texts/obnovene_obrazy_1_cs.txt" }
   },
@@ -7890,6 +8932,8 @@ const WORKS = [
     year: 1898,
     tags: ["短編集"],
     contentTags: ["神話", "宗教", "歴史", "死", "神秘"],
+    synopsis: "神々の黄昏と騎士アルバンの伝説を収めた、神話と信仰の境目を描く短編集。",
+    motifs: ["神々", "黄昏", "騎士", "伝説", "神話", "信仰", "短編集"],
     chars: 170381,
     modes: { jp: "texts/soumraku_bohu_jp.txt", orig: "texts/soumraku_bohu_cs.txt" }
   },
@@ -7903,6 +8947,8 @@ const WORKS = [
     year: 1889,
     tags: ["短編集"],
     contentTags: ["愛", "女性", "歴史", "死", "運命"],
+    synopsis: "アジーズとアジーザなど、歴史と異国を舞台にした愛の物語を集めた短編集の第一巻。",
+    motifs: ["愛", "異国", "歴史", "短編集", "女性", "運命"],
     chars: 55473,
     modes: { jp: "texts/letopisy_lasky_1_jp.txt", orig: "texts/letopisy_lasky_1_cs.txt" }
   },
@@ -7916,6 +8962,8 @@ const WORKS = [
     year: 1889,
     tags: ["短編集"],
     contentTags: ["愛", "女性", "異国", "青春", "喪失"],
+    synopsis: "プロヴァンスからの愛の便りとジスモンダを収めた、愛の年代記の第二巻。",
+    motifs: ["愛", "手紙", "プロヴァンス", "女性", "短編集", "青春"],
     chars: 48502,
     modes: { jp: "texts/letopisy_lasky_2_jp.txt", orig: "texts/letopisy_lasky_2_cs.txt" }
   },
@@ -7929,6 +8977,8 @@ const WORKS = [
     year: 1889,
     tags: ["短編集"],
     contentTags: ["愛", "女性", "歴史", "罪", "死"],
+    synopsis: "ガブリエル・デ・エスピノサを収めた愛の年代記の第三巻。歴史の中の愛と罪と死が描かれる。",
+    motifs: ["愛", "歴史", "罪", "死", "短編集", "女性"],
     chars: 71155,
     modes: { jp: "texts/letopisy_lasky_3_jp.txt", orig: "texts/letopisy_lasky_3_cs.txt" }
   },
@@ -7942,6 +8992,8 @@ const WORKS = [
     year: 1889,
     tags: ["短編集"],
     contentTags: ["愛", "女性", "神秘", "運命", "喪失"],
+    synopsis: "ピア・デ・トロメイと遊女を収めた愛の年代記の第四巻。運命と喪失に触れる愛の物語。",
+    motifs: ["愛", "女性", "運命", "喪失", "短編集", "神秘"],
     chars: 52442,
     modes: { jp: "texts/letopisy_lasky_4_jp.txt", orig: "texts/letopisy_lasky_4_cs.txt" }
   },
@@ -7955,6 +9007,8 @@ const WORKS = [
     year: 1896,
     tags: ["叙事詩"],
     contentTags: ["中世", "戦争", "歴史", "貴族", "宗教"],
+    synopsis: "カール大帝とその騎士たちを歌う中世叙事詩の第一巻。戦争と信仰と宮廷の世界が広がる。",
+    motifs: ["カール大帝", "騎士", "中世", "戦争", "叙事詩", "宮廷", "信仰"],
     chars: 303448,
     modes: { jp: "texts/karolinska_1_jp.txt", orig: "texts/karolinska_1_cs.txt" }
   },
@@ -7968,6 +9022,8 @@ const WORKS = [
     year: 1896,
     tags: ["叙事詩"],
     contentTags: ["中世", "戦争", "歴史", "愛", "運命"],
+    synopsis: "カール大帝の騎士たちの戦いと愛と運命を歌う中世叙事詩の第二巻。",
+    motifs: ["カール大帝", "騎士", "中世", "戦争", "愛", "運命", "叙事詩"],
     chars: 111540,
     modes: { jp: "texts/karolinska_2_jp.txt", orig: "texts/karolinska_2_cs.txt" }
   },
@@ -7981,6 +9037,8 @@ const WORKS = [
     year: 1886,
     tags: ["叙事詩", "小説"],
     contentTags: ["神話", "歴史", "女性", "家族", "童話・伝説"],
+    synopsis: "チェコ人の祖チェフの到来を歌う叙事詩と、忍耐強い妻グリゼルダの物語を合わせた一冊。",
+    motifs: ["祖先", "伝説", "妻", "忍耐", "家族", "叙事詩", "神話"],
     chars: 97328,
     modes: { jp: "texts/cech_griselda_jp.txt", orig: "texts/cech_griselda_cs.txt" }
   },
@@ -7994,6 +9052,8 @@ const WORKS = [
     year: 1900,
     tags: ["詩集"],
     contentTags: ["夢", "美", "森", "愛", "孤独"],
+    synopsis: "春や山やリトアニアの歌など、夢と森と孤独を歌う晩年の詩集。",
+    motifs: ["詩集", "春", "山", "森", "夢", "孤独", "歌"],
     chars: 44909,
     modes: { jp: "texts/nove_basne_jp.txt", orig: "texts/nove_basne_cs.txt" }
   },
@@ -8007,6 +9067,8 @@ const WORKS = [
     year: 1893,
     tags: ["戯曲"],
     contentTags: ["歴史", "愛", "貴族", "運命", "死"],
+    synopsis: "歴史と貴族と愛と運命を主題とする戯曲を集めた第一巻。",
+    motifs: ["戯曲", "歴史", "貴族", "愛", "運命", "死"],
     chars: 148196,
     modes: { jp: "texts/dramaticka_1_jp.txt", orig: "texts/dramaticka_1_cs.txt" }
   },
@@ -8020,6 +9082,8 @@ const WORKS = [
     year: 1896,
     tags: ["戯曲"],
     contentTags: ["歴史", "愛", "女性", "戦争", "運命"],
+    synopsis: "歴史と戦争と女性の運命を主題とする戯曲を集めた第二巻。",
+    motifs: ["戯曲", "歴史", "戦争", "女性", "愛", "運命"],
     chars: 99907,
     modes: { jp: "texts/dramaticka_2_jp.txt", orig: "texts/dramaticka_2_cs.txt" }
   },
@@ -8033,6 +9097,8 @@ const WORKS = [
     year: 1893,
     tags: ["戯曲"],
     contentTags: ["神話", "歴史", "戦争", "女性", "復讐"],
+    synopsis: "チェコ神話の王ネクランと女王リブシェの怒りを描く戯曲。戦争と復讐が伝説の国を揺らす。",
+    motifs: ["神話", "女王", "王", "戦争", "復讐", "戯曲", "伝説"],
     chars: 111715,
     modes: { jp: "texts/neklan_libuse_jp.txt", orig: "texts/neklan_libuse_cs.txt" }
   },
@@ -8046,6 +9112,8 @@ const WORKS = [
     year: 1907,
     tags: ["伝記"],
     contentTags: ["芸術家", "青春", "孤独", "旅人", "芸術"],
+    synopsis: "チェコの詩人・小説家ユリウス・ゼイエルの生涯と旅と孤独をたどる伝記。",
+    motifs: ["伝記", "詩人", "作家", "旅", "孤独", "青春"],
     chars: 213222,
     modes: { jp: "texts/zeyer_biography_jp.txt", orig: "texts/zeyer_biography_cs.txt" }
   },
@@ -8059,6 +9127,8 @@ const WORKS = [
     year: 1901,
     tags: ["評論"],
     contentTags: ["芸術", "美", "神秘", "夢", "孤独"],
+    synopsis: "ゼイエルの作品世界を、美と神秘と夢の観点から論じる批評的研究。",
+    motifs: ["批評", "作家", "美", "神秘", "夢", "孤独"],
     chars: 83027,
     modes: { jp: "texts/zeyer_criticism_jp.txt", orig: "texts/zeyer_criticism_cs.txt" }
   },
@@ -8072,6 +9142,8 @@ const WORKS = [
     year: 1916,
     tags: ["評論"],
     contentTags: ["芸術", "美", "夢", "孤独", "神秘"],
+    synopsis: "ゼイエルの芸術と美と孤独を論じる評論。夢と神秘に満ちた作品世界への案内。",
+    motifs: ["評論", "作家", "芸術", "美", "夢", "孤独"],
     chars: 45994,
     modes: { jp: "texts/akkord_zeyer_jp.txt", orig: "texts/akkord_zeyer_cs.txt" }
   },
@@ -8085,6 +9157,8 @@ const WORKS = [
     year: 1896,
     tags: ["講演"],
     contentTags: ["旅人", "都市", "歴史", "芸術"],
+    synopsis: "チェコの旅行家で文化人のヴォイタ・ナープルステクについての講演。",
+    motifs: ["講演", "旅行家", "文化", "都市", "歴史", "伝記"],
     chars: 25903,
     modes: { jp: "texts/vojta_naprstek_jp.txt", orig: "texts/vojta_naprstek_cs.txt" }
   },
@@ -8098,6 +9172,8 @@ const WORKS = [
     year: 1911,
     tags: ["短編"],
     contentTags: ["夢", "死", "罪", "子供", "怪奇"],
+    synopsis: "夢と死と罪をめぐる短編。",
+    motifs: ["短編", "夢", "午後", "死", "罪", "怪奇", "子供"],
     chars: 73866,
     modes: { jp: "texts/delutani_alom_jp.txt", orig: "texts/delutani_alom_hu.txt" }
   },
@@ -8111,6 +9187,8 @@ const WORKS = [
     year: 1913,
     tags: ["短編"],
     contentTags: ["罪", "死", "孤独", "家族"],
+    synopsis: "菓子屋シュミットをめぐる、罪と死と孤独の短編。",
+    motifs: ["短編", "菓子屋", "罪", "死", "孤独", "家族"],
     chars: 45194,
     modes: { jp: "texts/schmith_jp.txt", orig: "texts/schmith_hu.txt" }
   },
@@ -8124,6 +9202,8 @@ const WORKS = [
     year: 1912,
     tags: ["戯曲"],
     contentTags: ["子供", "死", "家族", "罪"],
+    synopsis: "子供と家族と死をめぐる戯曲。",
+    motifs: ["戯曲", "子供", "家族", "死", "罪"],
     chars: 27315,
     modes: { jp: "texts/janika_jp.txt", orig: "texts/janika_hu.txt" }
   },
@@ -8137,6 +9217,8 @@ const WORKS = [
     year: 1911,
     tags: ["評論"],
     contentTags: ["芸術", "芸術家", "美"],
+    synopsis: "作曲家たちの肖像を描く音楽評論。",
+    motifs: ["音楽評論", "作曲家", "肖像", "芸術", "美"],
     chars: 23696,
     modes: { jp: "texts/zeneszerzo_portrek_jp.txt", orig: "texts/zeneszerzo_portrek_hu.txt" }
   },
@@ -8150,6 +9232,8 @@ const WORKS = [
     year: 1913,
     tags: ["短編"],
     contentTags: ["幻想", "怪奇", "死", "夢", "罪"],
+    synopsis: "幻想と怪奇と夢と死をめぐる短編集。",
+    motifs: ["短編集", "幻想", "怪奇", "夢", "死", "罪"],
     chars: 230427,
     modes: { jp: "texts/csath_novellai_jp.txt", orig: "texts/csath_novellai_hu.txt" }
   },
@@ -8163,6 +9247,8 @@ const WORKS = [
     year: 1914,
     tags: ["小説"],
     contentTags: ["愛", "欲望", "孤独", "芸術家", "死"],
+    synopsis: "投獄されたルシオが、友人リカルドとその妻マルタとの関係を告白する小説。愛と欲望と分身の感覚が、芸術家の孤独に絡む。",
+    motifs: ["告白", "友人", "妻", "分身", "芸術家", "欲望", "孤独"],
     chars: 72279,
     modes: { jp: "texts/confissao_lucio_jp.txt", orig: "texts/confissao_lucio_pt.txt" }
   },
@@ -8176,6 +9262,8 @@ const WORKS = [
     year: 1914,
     tags: ["詩"],
     contentTags: ["孤独", "夢", "喪失", "青春"],
+    synopsis: "自己が散り散りになる感覚を歌う詩集。夢と孤独と喪失の中で、若い詩人の影が幾つにも割れる。",
+    motifs: ["詩", "孤独", "夢", "喪失", "青春", "自己", "影"],
     chars: 6453,
     modes: { jp: "texts/dispersao_jp.txt", orig: "texts/dispersao_pt.txt" }
   },
@@ -8189,6 +9277,8 @@ const WORKS = [
     year: 1912,
     tags: ["小説"],
     contentTags: ["狂気", "愛", "罪", "死"],
+    synopsis: "狂気と愛と罪をめぐる初期小説。情念に取り憑かれた人物たちが、死の影の中で揺れる。",
+    motifs: ["狂気", "愛", "罪", "死", "情念", "小説"],
     chars: 35788,
     modes: { jp: "texts/loucura_jp.txt", orig: "texts/loucura_pt.txt" }
   },
@@ -8202,6 +9292,8 @@ const WORKS = [
     year: 1915,
     tags: ["詩", "戯曲"],
     contentTags: ["芸術", "夢", "神秘", "青春"],
+    synopsis: "ポルトガル・モダニズムの雑誌『オルフェウ』第一号。詩と戯曲が、夢と神秘と芸術の革新を掲げる。",
+    motifs: ["雑誌", "モダニズム", "詩", "戯曲", "夢", "神秘", "青春"],
     chars: 38576,
     modes: { jp: "texts/orpheu_1_jp.txt", orig: "texts/orpheu_1_pt.txt" }
   },
@@ -8215,6 +9307,8 @@ const WORKS = [
     year: 1915,
     tags: ["詩"],
     contentTags: ["芸術", "夢", "海", "青春", "神秘"],
+    synopsis: "雑誌『オルフェウ』第二号。海と夢と神秘をめぐる詩が、若い芸術家たちの実験を並べる。",
+    motifs: ["雑誌", "モダニズム", "詩", "海", "夢", "神秘", "実験"],
     chars: 41652,
     modes: { jp: "texts/orpheu_2_jp.txt", orig: "texts/orpheu_2_pt.txt" }
   },
@@ -8228,6 +9322,8 @@ const WORKS = [
     year: 1914,
     tags: ["詩"],
     contentTags: ["愛", "死", "神秘", "都市", "青春"],
+    synopsis: "愛と死、都市と青春を歌うクロアチアの詩人の詩集。神秘の影を帯びた抒情。",
+    motifs: ["詩集", "愛", "死", "都市", "青春", "神秘"],
     chars: 38687,
     modes: { jp: "texts/pjesme_matos_jp.txt", orig: "texts/pjesme_matos_hr.txt" }
   },
@@ -8241,6 +9337,8 @@ const WORKS = [
     year: 1913,
     tags: ["短編"],
     contentTags: ["風刺", "ユーモア", "都市", "戦争", "孤独"],
+    synopsis: "都市の孤独と戦争の影を、ユーモアと風刺で描く中編・短編の集。",
+    motifs: ["短編", "風刺", "ユーモア", "都市", "孤独", "戦争"],
     chars: 229707,
     modes: { jp: "texts/novele_matos_jp.txt", orig: "texts/novele_matos_hr.txt" }
   },
@@ -8254,6 +9352,8 @@ const WORKS = [
     year: 1900,
     tags: ["短編"],
     contentTags: ["孤独", "死", "風刺", "罪"],
+    synopsis: "孤独と死、罪と風刺を描くクロアチアの作家の短編集。",
+    motifs: ["短編集", "孤独", "死", "罪", "風刺", "都市"],
     chars: 278291,
     modes: { jp: "texts/pripovijetke_matos_jp.txt", orig: "texts/pripovijetke_matos_hr.txt" }
   },
@@ -8267,6 +9367,8 @@ const WORKS = [
     year: 1903,
     tags: ["詩"],
     contentTags: ["神話", "古代", "森", "死", "愛"],
+    synopsis: "フィンランドの神話と古代の英雄たちを、カレワラ風の韻律で歌うバラード詩集。森と死と愛の歌。",
+    motifs: ["詩集", "バラード", "神話", "英雄", "森", "死", "愛", "フィンランド"],
     chars: 32466,
     modes: { jp: "texts/helkavirsia_jp.txt", orig: "texts/helkavirsia_fi.txt" }
   },
@@ -8280,6 +9382,8 @@ const WORKS = [
     year: 1918,
     tags: ["詩"],
     contentTags: ["革命", "戦争", "運命", "青春"],
+    synopsis: "フィンランド独立期の自由と戦争を歌う詩集。運命と青春への呼びかけ。",
+    motifs: ["詩集", "自由", "戦争", "独立", "運命", "青春", "フィンランド"],
     chars: 50258,
     modes: { jp: "texts/vapauden_kirja_jp.txt", orig: "texts/vapauden_kirja_fi.txt" }
   },
@@ -8293,6 +9397,8 @@ const WORKS = [
     year: 1911,
     tags: ["戯曲"],
     contentTags: ["愛", "欲望", "罪", "家族", "古代"],
+    synopsis: "義理の息子への禁じられた愛に苦しむ王妃パイドラーの悲劇。古代ギリシア神話の家族の破滅。",
+    motifs: ["悲劇", "王妃", "禁じられた愛", "継母", "継息子", "古代", "罪"],
     chars: 32457,
     modes: { jp: "texts/phaidra_leino_jp.txt", orig: "texts/phaidra_leino_fi.txt" }
   },
@@ -8306,6 +9412,8 @@ const WORKS = [
     year: 1910,
     tags: ["戯曲"],
     contentTags: ["家族", "古代", "神話", "海", "運命"],
+    synopsis: "タウリス島の神殿に仕えるイフィゲネイアと、訪れた弟オレステスの再会を描く古代劇。家族と運命の物語。",
+    motifs: ["古代劇", "神殿", "姉弟", "再会", "家族", "運命", "海"],
     chars: 40314,
     modes: { jp: "texts/iphigeneia_leino_jp.txt", orig: "texts/iphigeneia_leino_fi.txt" }
   },
@@ -8319,6 +9427,8 @@ const WORKS = [
     year: 1907,
     tags: ["戯曲"],
     contentTags: ["革命", "農民", "家族", "歴史", "田舎"],
+    synopsis: "スイスの英雄ヴィルヘルム・テルの伝説劇。圧政に抗う農民たちと、息子の頭上の林檎を射る場面。",
+    motifs: ["伝説劇", "英雄", "農民", "圧政", "弓", "林檎", "家族", "革命"],
     chars: 72925,
     modes: { jp: "texts/wilhelm_tell_leino_jp.txt", orig: "texts/wilhelm_tell_leino_fi.txt" }
   },
@@ -8332,6 +9442,8 @@ const WORKS = [
     year: 1912,
     tags: ["戯曲"],
     contentTags: ["愛", "家族", "歴史", "罪", "運命"],
+    synopsis: "スペインの英雄シッドと恋人シメーヌの葛藤を描く古典劇。愛と家族の名誉のあいだで揺れる。",
+    motifs: ["古典劇", "英雄", "恋人", "名誉", "家族", "愛", "決闘"],
     chars: 44019,
     modes: { jp: "texts/cid_leino_jp.txt", orig: "texts/cid_leino_fi.txt" }
   },
@@ -8345,6 +9457,8 @@ const WORKS = [
     year: 1893,
     tags: ["詩"],
     contentTags: ["孤独", "夢", "神秘", "死", "愛"],
+    synopsis: "孤独と夢、神秘と死と愛を歌うノルウェーの象徴主義詩集。",
+    motifs: ["詩", "孤独", "夢", "神秘", "死", "愛", "ノルウェー"],
     chars: 10802,
     modes: { jp: "texts/digte_obstfelder_jp.txt", orig: "texts/digte_obstfelder_no.txt" }
   },
@@ -8358,6 +9472,8 @@ const WORKS = [
     year: 1889,
     tags: ["風刺"],
     contentTags: ["風刺", "ユーモア", "歴史", "青春"],
+    synopsis: "歴史の名を借りて、青春と世相を風刺とユーモアで描く作品。",
+    motifs: ["風刺", "ユーモア", "歴史", "青春", "世相", "ノルウェー"],
     chars: 9473,
     modes: { jp: "texts/heimskringlam_jp.txt", orig: "texts/heimskringlam_no.txt" }
   },
@@ -8371,6 +9487,8 @@ const WORKS = [
     year: 1887,
     tags: ["短編"],
     contentTags: ["愛", "欲望", "孤独", "病", "女性"],
+    synopsis: "オーラ・ハンソンの短編。愛と欲望、孤独と病に揺れる女性の姿を描く。",
+    motifs: ["短編", "愛", "欲望", "孤独", "病", "女性"],
     chars: 44705,
     modes: { jp: "texts/sensitiva_amorosa_jp.txt", orig: "texts/sensitiva_amorosa_sv.txt" }
   },
@@ -8384,6 +9502,8 @@ const WORKS = [
     year: 1884,
     tags: ["詩"],
     contentTags: ["青春", "美", "田舎", "孤独", "愛"],
+    synopsis: "オーラ・ハンソンの詩集。青春と美、田舎の風景と孤独、愛をうたう。",
+    motifs: ["詩集", "青春", "美", "田舎", "孤独", "愛"],
     chars: 16747,
     modes: { jp: "texts/dikter_hansson_jp.txt", orig: "texts/dikter_hansson_sv.txt" }
   },
@@ -8397,6 +9517,8 @@ const WORKS = [
     year: 1885,
     tags: ["詩"],
     contentTags: ["夢", "孤独", "美", "神秘", "愛"],
+    synopsis: "オーラ・ハンソンの詩集。夜の夢と孤独、美と神秘、愛をうたう。",
+    motifs: ["詩集", "夜", "夢", "孤独", "美", "神秘", "愛"],
     chars: 21023,
     modes: { jp: "texts/notturno_hansson_jp.txt", orig: "texts/notturno_hansson_sv.txt" }
   },
@@ -8410,6 +9532,8 @@ const WORKS = [
     year: 1895,
     tags: ["詩"],
     contentTags: ["田舎", "青春", "愛", "美", "孤独"],
+    synopsis: "韻文と散文で書かれたオーラ・ハンソンの詩集。田舎と青春、愛と美、孤独をうたう。",
+    motifs: ["詩集", "散文詩", "田舎", "青春", "愛", "美", "孤独"],
     chars: 32720,
     modes: { jp: "texts/dikter_vers_prosa_jp.txt", orig: "texts/dikter_vers_prosa_sv.txt" }
   },
@@ -8423,6 +9547,8 @@ const WORKS = [
     year: 1906,
     tags: ["詩"],
     contentTags: ["旅人", "異国", "都市", "家族", "風刺"],
+    synopsis: "オーラ・ハンソンの詩集。旅人と異国、都市と家族をめぐり、風刺も交えてうたう。",
+    motifs: ["詩集", "旅人", "異国", "都市", "家族", "風刺"],
     chars: 31881,
     modes: { jp: "texts/forlofvade_landet_jp.txt", orig: "texts/forlofvade_landet_sv.txt" }
   },
@@ -8436,6 +9562,8 @@ const WORKS = [
     year: 1892,
     tags: ["評論"],
     contentTags: ["芸術", "美", "夢", "神秘"],
+    synopsis: "文学における唯物論を論じるオーラ・ハンソンの評論。芸術と美、夢と神秘の立場から文学を考える。",
+    motifs: ["評論", "文学", "唯物論", "芸術", "美", "夢", "神秘"],
     chars: 26370,
     modes: { jp: "texts/materialismen_jp.txt", orig: "texts/materialismen_sv.txt" }
   },
@@ -8449,6 +9577,8 @@ const WORKS = [
     year: 1914,
     tags: ["短編"],
     contentTags: ["女性", "愛", "喪失", "家族", "孤独"],
+    synopsis: "オーラ・ハンソンの短編。時代の女性たちの愛と喪失、家族と孤独を描く。",
+    motifs: ["短編", "女性", "愛", "喪失", "家族", "孤独"],
     chars: 95023,
     modes: { jp: "texts/tidens_kvinnor_jp.txt", orig: "texts/tidens_kvinnor_sv.txt" }
   },
@@ -8462,6 +9592,8 @@ const WORKS = [
     year: 1915,
     tags: ["小説"],
     contentTags: ["青春", "家族", "田舎", "都市", "喪失"],
+    synopsis: "オーラ・ハンソンの長編『帰郷』の第一部。青春と家族、田舎と都市、喪失を描く。",
+    motifs: ["長編", "帰郷", "青春", "家族", "田舎", "都市", "喪失"],
     chars: 124157,
     modes: { jp: "texts/resan_hem_1_jp.txt", orig: "texts/resan_hem_1_sv.txt" }
   },
@@ -8475,6 +9607,8 @@ const WORKS = [
     year: 1915,
     tags: ["小説"],
     contentTags: ["家族", "喪失", "孤独", "異国", "愛"],
+    synopsis: "オーラ・ハンソンの長編『帰郷』の第二部。家族と喪失、孤独と異国、愛を描く。",
+    motifs: ["長編", "帰郷", "家族", "喪失", "孤独", "異国", "愛"],
     chars: 105213,
     modes: { jp: "texts/resan_hem_2_jp.txt", orig: "texts/resan_hem_2_sv.txt" }
   },
@@ -8488,6 +9622,8 @@ const WORKS = [
     year: 1895,
     tags: ["小説"],
     contentTags: ["青春", "愛", "欲望", "都市", "死"],
+    synopsis: "オーラ・ハンソンの小説。結婚を前にした青春と愛、欲望と都市、死を描く。",
+    motifs: ["小説", "結婚", "青春", "愛", "欲望", "都市", "死"],
     chars: 58037,
     modes: { jp: "texts/fore_giftermalet_jp.txt", orig: "texts/fore_giftermalet_sv.txt" }
   },
@@ -8501,6 +9637,8 @@ const WORKS = [
     year: 1892,
     tags: ["短編"],
     contentTags: ["愛", "死", "女性", "孤独", "家族"],
+    synopsis: "オーラ・ハンソンの短編。愛の苦境にある女性の孤独と家族、死を描く。",
+    motifs: ["短編", "愛", "死", "女性", "孤独", "家族"],
     chars: 99294,
     modes: { jp: "texts/karlekens_trangmal_jp.txt", orig: "texts/karlekens_trangmal_sv.txt" }
   },
@@ -8514,6 +9652,8 @@ const WORKS = [
     year: 1910,
     tags: ["小説"],
     contentTags: ["家族", "田舎", "農民", "老い", "喪失"],
+    synopsis: "オーラ・ハンソンの小説。田舎の農場に暮らす家族と農民、老いと喪失を描く。",
+    motifs: ["小説", "農場", "家族", "田舎", "農民", "老い", "喪失"],
     chars: 68717,
     modes: { jp: "texts/rustgarden_jp.txt", orig: "texts/rustgarden_sv.txt" }
   },
@@ -8527,6 +9667,8 @@ const WORKS = [
     year: 1903,
     tags: ["小説"],
     contentTags: ["農民", "田舎", "愛", "青春", "風刺"],
+    synopsis: "オーラ・ハンソンの小説。田舎の教育者をめぐり、農民と青春、愛を風刺を交えて描く。",
+    motifs: ["小説", "教育者", "農民", "田舎", "愛", "青春", "風刺"],
     chars: 104249,
     modes: { jp: "texts/en_uppfostrare_jp.txt", orig: "texts/en_uppfostrare_sv.txt" }
   },
@@ -8540,6 +9682,8 @@ const WORKS = [
     year: 1897,
     tags: ["随筆"],
     contentTags: ["神秘", "夢", "芸術", "幻想", "孤独"],
+    synopsis: "神秘主義をめぐるオーラ・ハンソンの随筆。夢と芸術、幻想と孤独について語る。",
+    motifs: ["随筆", "神秘主義", "夢", "芸術", "幻想", "孤独"],
     chars: 66632,
     modes: { jp: "texts/kaserier_mystik_jp.txt", orig: "texts/kaserier_mystik_sv.txt" }
   },
@@ -8553,6 +9697,8 @@ const WORKS = [
     year: 1885,
     tags: ["評論"],
     contentTags: ["芸術", "女性", "農民", "美"],
+    synopsis: "オーラ・ハンソンの文学評論。作家たちの姿を、芸術と美、女性や農民の描かれ方から論じる。",
+    motifs: ["評論", "文学", "作家", "芸術", "女性", "農民", "美"],
     chars: 64820,
     modes: { jp: "texts/literara_silhouetter_jp.txt", orig: "texts/literara_silhouetter_sv.txt" }
   },
@@ -8566,6 +9712,8 @@ const WORKS = [
     year: 1912,
     tags: ["詩"],
     contentTags: ["風刺", "都市", "戦争", "家族"],
+    synopsis: "オーラ・ハンソンの詩集。民衆の歌として、都市と戦争、家族を風刺を交えてうたう。",
+    motifs: ["詩集", "民衆", "歌", "風刺", "都市", "戦争", "家族"],
     chars: 44267,
     modes: { jp: "texts/folkens_visor_jp.txt", orig: "texts/folkens_visor_sv.txt" }
   },
@@ -8579,6 +9727,8 @@ const WORKS = [
     year: 1915,
     tags: ["詩"],
     contentTags: ["田舎", "家族", "異国", "愛", "老い"],
+    synopsis: "オーラ・ハンソンの詩集。田舎と家族、異国と愛、老いをうたう新しい歌の集まり。",
+    motifs: ["詩集", "歌", "田舎", "家族", "異国", "愛", "老い"],
     chars: 25080,
     modes: { jp: "texts/nya_visor_jp.txt", orig: "texts/nya_visor_sv.txt" }
   },
@@ -8592,6 +9742,8 @@ const WORKS = [
     year: 1894,
     tags: ["評論"],
     contentTags: ["芸術", "宗教", "狂気", "死", "神秘"],
+    synopsis: "オーラ・ハンソンの評論。芸術の解釈者と預言者をめぐり、宗教と狂気、死と神秘を論じる。",
+    motifs: ["評論", "芸術", "預言者", "宗教", "狂気", "死", "神秘"],
     chars: 133881,
     modes: { jp: "texts/tolke_seere_jp.txt", orig: "texts/tolke_seere_sv.txt" }
   },
@@ -8605,6 +9757,8 @@ const WORKS = [
     year: 1891,
     tags: ["評論"],
     contentTags: ["芸術", "青春", "宗教", "孤独"],
+    synopsis: "若きスカンディナヴィアの文学を論じるオーラ・ハンソンの評論。芸術と青春、宗教と孤独に触れる。",
+    motifs: ["評論", "スカンディナヴィア", "文学", "芸術", "青春", "宗教", "孤独"],
     chars: 85345,
     modes: { jp: "texts/junges_skandinavien_jp.txt", orig: "texts/junges_skandinavien_sv.txt" }
   },
@@ -8618,6 +9772,8 @@ const WORKS = [
     year: 1892,
     tags: ["評論"],
     contentTags: ["芸術", "狂気", "夢", "孤独", "美"],
+    synopsis: "個性の心理学を論じるオーラ・ハンソンの評論。芸術と狂気、夢と孤独、美をめぐる考察。",
+    motifs: ["評論", "心理学", "個性", "芸術", "狂気", "夢", "孤独", "美"],
     chars: 38668,
     modes: { jp: "texts/psychologie_individuum_jp.txt", orig: "texts/psychologie_individuum_sv.txt" }
   },
@@ -8631,6 +9787,8 @@ const WORKS = [
     year: 1906,
     tags: ["短編集"],
     contentTags: ["幻想", "怪奇", "神秘", "狂気", "死"],
+    synopsis: "科学実験や神秘思想の果てに、説明のつかない力が人を襲う短編集。猿の言語、奇跡、音楽の振動などが日常を裏返す。",
+    motifs: ["実験", "神秘", "怪奇", "科学", "奇跡", "狂気", "短編集"],
     chars: 109067,
     modes: { jp: "texts/fuerzas_extranas_jp.txt", orig: "texts/fuerzas_extranas_es.txt" }
   },
@@ -8644,6 +9802,8 @@ const WORKS = [
     year: 1905,
     tags: ["短編集"],
     contentTags: ["戦争", "歴史", "田舎", "死", "革命"],
+    synopsis: "独立戦争期のサルタ地方で、ガウチョたちが山野を駆けて戦う短編集。奇襲、誓い、別れが乾燥した土地の風景に刻まれる。",
+    motifs: ["ガウチョ", "独立戦争", "山野", "奇襲", "馬", "田舎", "短編集"],
     chars: 151688,
     modes: { jp: "texts/guerra_gaucha_jp.txt", orig: "texts/guerra_gaucha_es.txt" }
   },
@@ -8657,6 +9817,8 @@ const WORKS = [
     year: 1924,
     tags: ["短編集"],
     contentTags: ["運命", "幻想", "愛", "死", "古代"],
+    synopsis: "壺、女王の目、短剣など、古代や異国にまつわる品と女たちが運命を呼ぶ短編集。愛と死が宿命の形で結ばれる。",
+    motifs: ["運命", "壺", "短剣", "女王", "ドン・フアン", "愛", "短編集"],
     chars: 67615,
     modes: { jp: "texts/cuentos_fatales_jp.txt", orig: "texts/cuentos_fatales_es.txt" }
   },
@@ -8670,6 +9832,8 @@ const WORKS = [
     year: 1926,
     tags: ["長編"],
     contentTags: ["愛", "死", "神秘", "女性", "孤独"],
+    synopsis: "愛と死と神秘的な影をめぐる長編小説。孤独な人物たちの情念が、見えない存在の気配と重なっていく。",
+    motifs: ["愛", "影", "天使", "死", "神秘", "孤独", "長編"],
     chars: 119709,
     modes: { jp: "texts/angel_sombra_jp.txt", orig: "texts/angel_sombra_es.txt" }
   },
@@ -8683,6 +9847,8 @@ const WORKS = [
     year: 1909,
     tags: ["詩集"],
     contentTags: ["愛", "夢", "幻想", "美", "風刺"],
+    synopsis: "月を主役に、讃歌、セレナーデ、謝肉祭の祈りなどを並べた詩集。感傷と風刺と幻想の比喩が夜空を埋める。",
+    motifs: ["月", "詩集", "セレナーデ", "謝肉祭", "人魚", "風刺", "夜"],
     chars: 103702,
     modes: { jp: "texts/lunario_sentimental_jp.txt", orig: "texts/lunario_sentimental_es.txt" }
   },
@@ -8696,6 +9862,8 @@ const WORKS = [
     year: 1897,
     tags: ["詩集"],
     contentTags: ["美", "芸術", "神秘", "歴史", "夢"],
+    synopsis: "裸体への頌歌、星雲、カルヴァリの薔薇などを歌う初期詩集。美と神秘と歴史への憧れが壮大な言葉で膨らむ。",
+    motifs: ["詩集", "美", "神秘", "薔薇", "星雲", "頌歌", "夢"],
     chars: 29447,
     modes: { jp: "texts/montanas_oro_jp.txt", orig: "texts/montanas_oro_es.txt" }
   },
@@ -8709,6 +9877,8 @@ const WORKS = [
     year: 1912,
     tags: ["詩集"],
     contentTags: ["愛", "女性", "孤独", "美", "青春"],
+    synopsis: "若い妻への愛を、セレナーデや哀歌の連なりで歌う詩集。幸福のそばに、愛することの苦しみと孤独が残る。",
+    motifs: ["詩集", "妻", "愛", "セレナーデ", "哀歌", "星", "孤独"],
     chars: 11915,
     modes: { jp: "texts/libro_fiel_jp.txt", orig: "texts/libro_fiel_es.txt" }
   },
@@ -8722,6 +9892,8 @@ const WORKS = [
     year: 1924,
     tags: ["詩集"],
     contentTags: ["愛", "美", "女性", "異国", "孤独"],
+    synopsis: "貴婦人と騎士、娘たち、小川やテニスまでを歌う詩集。ロマンセの形式に、愛と異国情緒と日常の光景が入る。",
+    motifs: ["詩集", "騎士", "貴婦人", "娘", "小川", "愛", "ロマンセ"],
     chars: 28785,
     modes: { jp: "texts/romancero_lugones_jp.txt", orig: "texts/romancero_lugones_es.txt" }
   },
@@ -8735,6 +9907,8 @@ const WORKS = [
     year: 1916,
     tags: ["短編集"],
     contentTags: ["愛", "青春", "怪奇", "ユーモア", "田舎"],
+    synopsis: "牧童たち、蝶、チーズ、青いリンゴなどをめぐる短編集。田舎の青春とユーモアに、怪奇の影が少し混じる。",
+    motifs: ["短編集", "牧童", "蝶", "田舎", "青春", "ユーモア", "果物"],
     chars: 20302,
     modes: { jp: "texts/cuentos_lugones_jp.txt", orig: "texts/cuentos_lugones_es.txt" }
   },
@@ -8748,6 +9922,8 @@ const WORKS = [
     year: 1917,
     tags: ["詩集"],
     contentTags: ["美", "田舎", "愛", "孤独", "夢"],
+    synopsis: "春のソナタから冬の小鳥、北・東・南の方位まで、四季と土地を歌う詩集。風景の中に愛と孤独が静かに置かれる。",
+    motifs: ["詩集", "風景", "四季", "蝉", "菫", "夕映え", "田舎"],
     chars: 25694,
     modes: { jp: "texts/libro_paisajes_jp.txt", orig: "texts/libro_paisajes_es.txt" }
   },
@@ -8761,6 +9937,8 @@ const WORKS = [
     year: 1904,
     tags: ["歴史"],
     contentTags: ["宗教", "歴史", "異国", "革命", "戦争"],
+    synopsis: "南米でイエズス会が築いた布教共同体を、歴史として論じる一冊。宗教と植民地支配と先住民社会の関係が問われる。",
+    motifs: ["イエズス会", "南米", "布教", "植民地", "宗教", "歴史"],
     chars: 169302,
     modes: { jp: "texts/imperio_jesuitico_jp.txt", orig: "texts/imperio_jesuitico_es.txt" }
   },
@@ -8774,6 +9952,8 @@ const WORKS = [
     year: 1911,
     tags: ["伝記"],
     contentTags: ["歴史", "芸術", "革命", "戦争", "家族"],
+    synopsis: "アルゼンチンの政治家・教育者サルミエントの生涯を描く伝記。革命と戦争の時代に、国家と教育の理想が育つ。",
+    motifs: ["伝記", "アルゼンチン", "政治家", "教育", "革命", "歴史"],
     chars: 221854,
     modes: { jp: "texts/historia_sarmiento_jp.txt", orig: "texts/historia_sarmiento_es.txt" }
   },
@@ -8787,6 +9967,8 @@ const WORKS = [
     year: 1916,
     tags: ["評論"],
     contentTags: ["芸術", "歴史", "田舎", "美", "孤独"],
+    synopsis: "ガウチョの吟遊詩人パヤドールを論じ、『マルティン・フィエロ』を国民詩として位置づける講演・評論。草原の歌が国の起源と結ばれる。",
+    motifs: ["ガウチョ", "吟遊詩人", "草原", "国民詩", "評論", "アルゼンチン"],
     chars: 194109,
     modes: { jp: "texts/payador_jp.txt", orig: "texts/payador_es.txt" }
   },
@@ -8800,6 +9982,8 @@ const WORKS = [
     year: 1915,
     tags: ["評論"],
     contentTags: ["歴史", "芸術", "神秘", "死", "孤独"],
+    synopsis: "古生物学者フロレンティーノ・アメギーノを讃える評論。化石と人類の起源を追った学者の孤独と業績が語られる。",
+    motifs: ["古生物学", "化石", "学者", "人類の起源", "評論", "孤独"],
     chars: 76923,
     modes: { jp: "texts/elogio_ameghino_jp.txt", orig: "texts/elogio_ameghino_es.txt" }
   },
@@ -8813,6 +9997,8 @@ const WORKS = [
     year: 1917,
     tags: ["評論"],
     contentTags: ["戦争", "歴史", "革命", "都市", "異国"],
+    synopsis: "第一次世界大戦をめぐる時論集。戦争と革命の時代に、アルゼンチンからヨーロッパの行方を見つめる。",
+    motifs: ["第一次世界大戦", "戦争", "時論", "ヨーロッパ", "革命", "評論"],
     chars: 161224,
     modes: { jp: "texts/mi_beligerancia_jp.txt", orig: "texts/mi_beligerancia_es.txt" }
   },
@@ -8826,6 +10012,8 @@ const WORKS = [
     year: 1919,
     tags: ["随筆"],
     contentTags: ["古代", "美", "芸術", "都市", "歴史"],
+    synopsis: "古代アテナイの産業と都市の営みを扱う随筆。美と芸術を生んだ社会の仕組みが、歴史の光で照らされる。",
+    motifs: ["アテナイ", "古代", "産業", "都市", "芸術", "随筆"],
     chars: 41341,
     modes: { jp: "texts/industrias_atenas_jp.txt", orig: "texts/industrias_atenas_es.txt" }
   },
@@ -8839,6 +10027,8 @@ const WORKS = [
     year: 1919,
     tags: ["評論"],
     contentTags: ["芸術", "美", "死", "孤独", "異国"],
+    synopsis: "モデルニスモの詩人ルベン・ダリオを論じる評論。美と言葉の革新が、スペイン語詩の地図を書き換えた過程を追う。",
+    motifs: ["詩人", "モデルニスモ", "評論", "美", "スペイン語詩", "異国"],
     chars: 10854,
     modes: { jp: "texts/ruben_dario_lugones_jp.txt", orig: "texts/ruben_dario_lugones_es.txt" }
   },
@@ -8852,6 +10042,8 @@ const WORKS = [
     year: 1920,
     tags: ["評論"],
     contentTags: ["芸術", "死", "都市", "罪", "革命"],
+    synopsis: "自然主義の小説家エミール・ゾラを論じる評論。都市と罪と社会を描いた作家の方法と運命が検討される。",
+    motifs: ["ゾラ", "自然主義", "小説家", "都市", "評論", "社会"],
     chars: 13408,
     modes: { jp: "texts/emilio_zola_lugones_jp.txt", orig: "texts/emilio_zola_lugones_es.txt" }
   },
@@ -8865,6 +10057,8 @@ const WORKS = [
     year: 1910,
     tags: ["詩集"],
     contentTags: ["歴史", "田舎", "美", "戦争", "家族"],
+    synopsis: "アルゼンチン建国百年に、祖国、ラ・プラタ川、アンデス、ガウチョたちへ捧げる頌歌集。家畜と穀物と都市が国の姿になる。",
+    motifs: ["詩集", "祖国", "頌歌", "川", "山脈", "ガウチョ", "都市"],
     chars: 30687,
     modes: { jp: "texts/odas_seculares_jp.txt", orig: "texts/odas_seculares_es.txt" }
   },
@@ -8878,6 +10072,8 @@ const WORKS = [
     year: 1916,
     tags: ["評論"],
     contentTags: ["女性", "都市", "家族", "罪", "革命"],
+    synopsis: "女性の地位と家庭・社会のあり方を論じる評論。都市化と変革の時代に、女たちの役割が問い直される。",
+    motifs: ["女性", "評論", "家庭", "社会", "都市", "変革"],
     chars: 29241,
     modes: { jp: "texts/problema_feminista_jp.txt", orig: "texts/problema_feminista_es.txt" }
   },
@@ -8891,6 +10087,8 @@ const WORKS = [
     year: 1905,
     tags: ["詩集"],
     contentTags: ["愛", "美", "女性", "孤独", "夢"],
+    synopsis: "黒い白鳥、船、歓喜の庭、征服されたウェヌスを歌う詩集。黄昏の庭で愛と美と病的な愉悦が交わる。",
+    motifs: ["詩集", "庭", "黄昏", "白鳥", "ウェヌス", "愛", "美"],
     chars: 35872,
     modes: { jp: "texts/crepusculos_jardin_jp.txt", orig: "texts/crepusculos_jardin_es.txt" }
   },
@@ -8904,6 +10102,8 @@ const WORKS = [
     year: 1928,
     tags: ["詩集"],
     contentTags: ["田舎", "家族", "美", "孤独", "夢"],
+    synopsis: "祖先への献辞から菜園、水汲み女、農夫、犬まで、故郷の農村を歌う詩集。朝の散歩と正午の静寂が日々を形づくる。",
+    motifs: ["詩集", "故郷", "農村", "農夫", "菜園", "家族", "黄昏"],
     chars: 50272,
     modes: { jp: "texts/poemas_solariegos_jp.txt", orig: "texts/poemas_solariegos_es.txt" }
   },
@@ -8917,6 +10117,8 @@ const WORKS = [
     year: 1910,
     tags: ["評論"],
     contentTags: ["神話", "神秘", "宗教", "美", "芸術"],
+    synopsis: "神話のプロメテウスを題材に、神秘と宗教と美を論じる評論。火をもたらす者の姿が、文明と芸術の起源に重なる。",
+    motifs: ["プロメテウス", "神話", "火", "評論", "宗教", "文明"],
     chars: 267303,
     modes: { jp: "texts/prometeo_lugones_jp.txt", orig: "texts/prometeo_lugones_es.txt" }
   },
@@ -8930,6 +10132,8 @@ const WORKS = [
     year: 1800,
     tags: ["短編集"],
     contentTags: ["愛", "罪", "死", "女性", "歴史"],
+    synopsis: "小説についての考えを序論に、愛と罪と死をめぐる歴史的な短編集。ジュリエットとローネーなどが並ぶ。",
+    motifs: ["短編集", "愛", "罪", "死", "女", "歴史", "小説論"],
     chars: 463804,
     modes: { jp: "texts/crimes_amour_jp.txt", orig: "texts/crimes_amour_fr.txt" }
   },
@@ -8943,6 +10147,8 @@ const WORKS = [
     year: 1926,
     tags: ["短編集"],
     contentTags: ["愛", "ユーモア", "風刺", "女性", "罪"],
+    synopsis: "蛇、亡霊、従順な夫、哲学者家庭教師などを集めた軽妙な小話とファブリオ集。愛と風刺とユーモアが主題になる。",
+    motifs: ["短編集", "小話", "蛇", "亡霊", "夫", "家庭教師", "風刺", "ユーモア"],
     chars: 149512,
     modes: { jp: "texts/historiettes_sade_jp.txt", orig: "texts/historiettes_sade_fr.txt" }
   },
@@ -8956,6 +10162,8 @@ const WORKS = [
     year: 1881,
     tags: ["中編"],
     contentTags: ["運命", "罪", "家族", "孤独", "歴史"],
+    synopsis: "運命の奇妙さに翻弄されるドルシをめぐる中編。罪と家族と孤独が主題になる。",
+    motifs: ["中編", "運命", "罪", "家族", "孤独", "歴史"],
     chars: 22215,
     modes: { jp: "texts/dorci_jp.txt", orig: "texts/dorci_fr.txt" }
   },
@@ -8969,6 +10177,8 @@ const WORKS = [
     year: 1929,
     tags: ["書簡集"],
     contentTags: ["家族", "罪", "歴史", "革命", "孤独"],
+    synopsis: "家族や知人へ宛てた未刊の書簡を集めた一冊。革命期の歴史と孤独と罪の影が残る。",
+    motifs: ["書簡", "手紙", "家族", "革命", "歴史", "孤独", "罪"],
     chars: 466409,
     modes: { jp: "texts/correspondance_inedite_jp.txt", orig: "texts/correspondance_inedite_fr.txt" }
   },
@@ -8982,6 +10192,8 @@ const WORKS = [
     year: 1800,
     tags: ["戯曲"],
     contentTags: ["罪", "愛", "復讐", "貴族"],
+    synopsis: "放蕩の不幸と題して、貴族オクスティエルンの罪と愛と復讐を描く戯曲。",
+    motifs: ["戯曲", "貴族", "放蕩", "罪", "愛", "復讐"],
     chars: 19715,
     modes: { jp: "texts/oxtiern_jp.txt", orig: "texts/oxtiern_fr.txt" }
   },
@@ -8995,6 +10207,8 @@ const WORKS = [
     year: 1966,
     tags: ["日記", "長編"],
     contentTags: ["宗教", "罪", "愛", "歴史", "孤独"],
+    synopsis: "個人手帳と、歴史を舞台にした長編アデライード・ド・ブランズウィックを合わせた一冊。宗教と罪と愛が主題になる。",
+    motifs: ["日記", "手帳", "長編", "歴史", "宗教", "罪", "愛", "孤独"],
     chars: 188065,
     modes: { jp: "texts/cahiers_personnels_jp.txt", orig: "texts/cahiers_personnels_fr.txt" }
   },
@@ -9008,6 +10222,8 @@ const WORKS = [
     year: 1791,
     tags: ["評論"],
     contentTags: ["革命", "歴史", "宗教"],
+    synopsis: "革命期に書かれた政治文書二編。国王への訴えと、法律の裁可の方法についての考えが並ぶ。",
+    motifs: ["評論", "政治", "革命", "国王", "法律", "歴史", "宗教"],
     chars: 14166,
     modes: { jp: "texts/textes_politiques_sade_jp.txt", orig: "texts/textes_politiques_sade_fr.txt" }
   },
@@ -9021,6 +10237,8 @@ const WORKS = [
     year: 1834,
     tags: ["評伝"],
     contentTags: ["歴史", "罪", "家族"],
+    synopsis: "ジュール・ジャナンによるサド侯爵の評伝。歴史と罪と家族の影をたどる。",
+    motifs: ["評伝", "侯爵", "歴史", "罪", "家族", "伝記"],
     chars: 48649,
     modes: { jp: "texts/marquis_sade_janin_jp.txt", orig: "texts/marquis_sade_janin_fr.txt" }
   },
@@ -9034,6 +10252,8 @@ const WORKS = [
     year: 1782,
     tags: ["長編"],
     contentTags: ["愛", "罪", "女性", "貴族", "都市"],
+    synopsis: "侯爵夫人と子爵が、手紙のやり取りだけで恋愛の陰謀を仕掛け合う。修道院出の少女と貞淑な人妻が標的になる。",
+    motifs: ["手紙", "陰謀", "貴族", "修道院", "少女", "人妻", "恋愛", "復讐"],
     chars: 366616,
     modes: { jp: "texts/liaisons_dangereuses_jp.txt", orig: "texts/liaisons_dangereuses_fr.txt" }
   },
@@ -9047,6 +10267,8 @@ const WORKS = [
     year: 1783,
     tags: ["評論"],
     contentTags: ["女性", "美", "芸術", "歴史"],
+    synopsis: "女性の教育のあり方を論じる評論。美と芸術と歴史へのまなざしが含まれる。",
+    motifs: ["評論", "女性", "教育", "美", "芸術", "歴史"],
     chars: 66764,
     modes: { jp: "texts/education_femmes_jp.txt", orig: "texts/education_femmes_fr.txt" }
   },
@@ -9060,6 +10282,8 @@ const WORKS = [
     year: 1738,
     tags: ["長編"],
     contentTags: ["愛", "青春", "女性", "貴族", "都市"],
+    synopsis: "パリの貴族社会に入った青年が、年上の女と放蕩者の手ほどきで恋愛の作法を学んでいく。青春の迷いの記録。",
+    motifs: ["小説", "青年", "貴族", "パリ", "恋愛教育", "年上の女", "放蕩"],
     chars: 187965,
     modes: { jp: "texts/egarements_coeur_jp.txt", orig: "texts/egarements_coeur_fr.txt" }
   },
@@ -9073,6 +10297,8 @@ const WORKS = [
     year: 1742,
     tags: ["長編"],
     contentTags: ["愛", "官能", "風刺", "異国", "女性"],
+    synopsis: "ソファに魂を封じられた語り手が、その上で繰り広げられる男女の愛の場面を次々に目撃する。異国を舞台にした風刺的な物語。",
+    motifs: ["小説", "ソファ", "魂", "目撃", "愛", "官能", "風刺", "異国"],
     chars: 148480,
     modes: { jp: "texts/sopha_jp.txt", orig: "texts/sopha_fr.txt" }
   },
@@ -9086,6 +10312,8 @@ const WORKS = [
     year: 1755,
     tags: ["対話"],
     contentTags: ["愛", "官能", "風刺", "女性"],
+    synopsis: "一夜の寝室で交わされる男女の対話。愛の駆け引きと官能を、会話だけで描く短い対話篇。",
+    motifs: ["対話篇", "一夜", "寝室", "男女", "駆け引き", "官能", "風刺"],
     chars: 73875,
     modes: { jp: "texts/nuit_moment_jp.txt", orig: "texts/nuit_moment_fr.txt" }
   },
@@ -9099,6 +10327,8 @@ const WORKS = [
     year: 1783,
     tags: ["長編"],
     contentTags: ["愛", "老い", "女性", "都市", "家族"],
+    synopsis: "四十五歳の男の最後の恋愛をめぐる長編。老いと愛と家族と都市の物語。",
+    motifs: ["中年", "愛", "老い", "女", "都市", "家族"],
     chars: 231001,
     modes: { jp: "texts/derniere_aventure_jp.txt", orig: "texts/derniere_aventure_fr.txt" }
   },
@@ -9112,6 +10342,8 @@ const WORKS = [
     year: 1779,
     tags: ["伝記"],
     contentTags: ["家族", "田舎", "農民", "宗教", "歴史"],
+    synopsis: "ブルゴーニュの田舎で生きた農民である父の生涯を描く伝記。家族と宗教と農村生活の記録。",
+    motifs: ["伝記", "父", "農民", "田舎", "家族", "宗教", "農村"],
     chars: 186666,
     modes: { jp: "texts/vie_mon_pere_jp.txt", orig: "texts/vie_mon_pere_fr.txt" }
   },
@@ -9125,6 +10357,8 @@ const WORKS = [
     year: 1769,
     tags: ["評論"],
     contentTags: ["女性", "都市", "歴史", "風刺"],
+    synopsis: "売春を公的に管理する制度を提案する論考。都市の女たちと社会秩序をめぐる風刺的な改革案。",
+    motifs: ["論考", "売春", "制度", "都市", "女", "風刺", "改革"],
     chars: 124851,
     modes: { jp: "texts/pornographe_jp.txt", orig: "texts/pornographe_fr.txt" }
   },
@@ -9138,6 +10372,8 @@ const WORKS = [
     year: 1776,
     tags: ["長編"],
     contentTags: ["愛", "罪", "都市", "田舎", "家族"],
+    synopsis: "田舎の農民エドモンがパリへ出て、愛と罪と都市の誘惑に堕落していく書簡体長編。家族への手紙で進む物語。",
+    motifs: ["農民", "パリ", "堕落", "手紙", "家族", "愛", "罪", "都市"],
     chars: 571064,
     modes: { jp: "texts/paysan_perverti_jp.txt", orig: "texts/paysan_perverti_fr.txt" }
   },
@@ -9151,6 +10387,8 @@ const WORKS = [
     year: 1796,
     tags: ["長編"],
     contentTags: ["運命", "愛", "旅人", "風刺", "ユーモア"],
+    synopsis: "運命論者の従僕ジャックとその主人が旅をしながら、ジャックの恋の話を何度も遮られる。運命と風刺とユーモアの長編。",
+    motifs: ["長編", "従僕", "主人", "旅", "運命", "恋", "風刺", "対話"],
     chars: 362847,
     modes: { jp: "texts/jacques_fataliste_jp.txt", orig: "texts/jacques_fataliste_fr.txt" }
   },
@@ -9164,6 +10402,8 @@ const WORKS = [
     year: 1748,
     tags: ["長編"],
     contentTags: ["愛", "官能", "風刺", "女性", "異国"],
+    synopsis: "魔法の指輪を手にした王が、女たちの宝石に真実を語らせる。異国の宮廷を舞台にした愛と官能の風刺。",
+    motifs: ["長編", "宝石", "指輪", "王", "女", "宮廷", "風刺", "官能"],
     chars: 413088,
     modes: { jp: "texts/bijoux_indiscrets_jp.txt", orig: "texts/bijoux_indiscrets_fr.txt" }
   },
@@ -9177,6 +10417,8 @@ const WORKS = [
     year: 1796,
     tags: ["長編"],
     contentTags: ["女性", "宗教", "孤独", "罪", "家族"],
+    synopsis: "望まぬ修道院に入れられたシュザンヌが、脱出と裁判と告白の手紙で訴え続ける。修道院の閉鎖と権力の物語。",
+    motifs: ["修道女", "修道院", "監禁", "手紙", "裁判", "脱出", "告白"],
     chars: 453111,
     modes: { jp: "texts/religieuse_diderot_jp.txt", orig: "texts/religieuse_diderot_fr.txt" }
   },
@@ -9190,6 +10432,8 @@ const WORKS = [
     year: 1783,
     tags: ["評論"],
     contentTags: ["宗教", "官能", "風刺", "歴史", "女性"],
+    synopsis: "聖書や古代の宗教と官能の習俗を題材に、風刺と博識で論じるミラボーの評論。",
+    motifs: ["聖書", "宗教", "古代", "官能", "風刺", "評論", "歴史"],
     chars: 157455,
     modes: { jp: "texts/erotika_biblion_jp.txt", orig: "texts/erotika_biblion_fr.txt" }
   },
@@ -9203,6 +10447,8 @@ const WORKS = [
     year: 1886,
     tags: ["長編"],
     contentTags: ["女性", "都市", "罪", "神秘", "芸術"],
+    synopsis: "ジョゼファン・ペラダンの長編。都市の女性と罪、神秘と芸術を描く。",
+    motifs: ["長編", "女性", "都市", "罪", "神秘", "芸術"],
     chars: 213690,
     modes: { jp: "texts/curieuse_jp.txt", orig: "texts/curieuse_fr.txt" }
   },
@@ -9216,6 +10462,8 @@ const WORKS = [
     year: 1887,
     tags: ["長編"],
     contentTags: ["愛", "女性", "都市", "神秘", "芸術"],
+    synopsis: "ジョゼファン・ペラダンの長編。愛と女性、都市と神秘、芸術を描く。",
+    motifs: ["長編", "愛", "女性", "都市", "神秘", "芸術"],
     chars: 206224,
     modes: { jp: "texts/initiation_sentimentale_jp.txt", orig: "texts/initiation_sentimentale_fr.txt" }
   },
@@ -9229,6 +10477,8 @@ const WORKS = [
     year: 1888,
     tags: ["長編"],
     contentTags: ["愛", "女性", "神秘", "宗教", "死"],
+    synopsis: "ジョゼファン・ペラダンの長編。愛と女性、神秘と宗教、死を描く。",
+    motifs: ["長編", "愛", "女性", "神秘", "宗教", "死"],
     chars: 261409,
     modes: { jp: "texts/istar_peladan_jp.txt", orig: "texts/istar_peladan_fr.txt" }
   },
@@ -9242,6 +10492,8 @@ const WORKS = [
     year: 1894,
     tags: ["詩集"],
     contentTags: ["愛", "女性", "古代", "美", "官能"],
+    synopsis: "古代ギリシアの女詩人ビリティスの名で、牧歌の世界から愛と美を歌う散文詩集。",
+    motifs: ["古代", "女詩人", "牧歌", "愛", "美", "散文詩", "女性"],
     chars: 45480,
     modes: { jp: "texts/chansons_bilitis_jp.txt", orig: "texts/chansons_bilitis_fr.txt" }
   },
@@ -9255,6 +10507,8 @@ const WORKS = [
     year: 1896,
     tags: ["長編"],
     contentTags: ["愛", "女性", "古代", "美", "罪"],
+    synopsis: "古代アレクサンドリアで、彫刻家が遊女の美に取り憑かれていく長編。愛と罪が神殿の都を揺らす。",
+    motifs: ["アレクサンドリア", "彫刻家", "遊女", "美", "愛", "古代", "罪"],
     chars: 125777,
     modes: { jp: "texts/aphrodite_louys_jp.txt", orig: "texts/aphrodite_louys_fr.txt" }
   },
@@ -9268,6 +10522,8 @@ const WORKS = [
     year: 1913,
     tags: ["詩集"],
     contentTags: ["愛", "都市", "旅人", "孤独", "美"],
+    synopsis: "ミラボー橋やゾーンなど、パリと旅と失われた愛を歌う詩集。句読点のない自由な詩行が連なる。",
+    motifs: ["詩集", "パリ", "ミラボー橋", "愛", "旅", "孤独", "都市"],
     chars: 33989,
     modes: { jp: "texts/alcools_jp.txt", orig: "texts/alcools_fr.txt" }
   },
@@ -9281,6 +10537,8 @@ const WORKS = [
     year: 1918,
     tags: ["詩集"],
     contentTags: ["戦争", "愛", "美", "芸術", "旅人"],
+    synopsis: "第一次大戦の戦場と愛を、文字で絵を描くカリグラムの形で歌う詩集。平和と戦争の詩が並ぶ。",
+    motifs: ["詩集", "戦争", "カリグラム", "文字絵", "愛", "戦場", "平和"],
     chars: 28576,
     modes: { jp: "texts/calligrammes_jp.txt", orig: "texts/calligrammes_fr.txt" }
   },
@@ -9294,6 +10552,8 @@ const WORKS = [
     year: 1885,
     tags: ["評論"],
     contentTags: ["女性", "愛", "歴史", "美", "都市"],
+    synopsis: "歴史と都市における女性の美と愛の姿を論じる評論。「女性殿下」への賛歌の形。",
+    motifs: ["女性", "美", "愛", "歴史", "都市", "評論"],
     chars: 158209,
     modes: { jp: "texts/son_altesse_femme_jp.txt", orig: "texts/son_altesse_femme_fr.txt" }
   },
@@ -9307,6 +10567,8 @@ const WORKS = [
     year: 1759,
     tags: ["短編集"],
     contentTags: ["風刺", "宗教", "旅人", "愛", "歴史"],
+    synopsis: "『カンディード』『ザディーグ』『ミクロメガス』など、哲学的コントを集めた一冊。旅と運命と宗教への風刺。",
+    motifs: ["短編集", "哲学的コント", "風刺", "旅", "運命", "宗教", "楽天主義"],
     chars: 592154,
     modes: { jp: "texts/romans_voltaire_jp.txt", orig: "texts/romans_voltaire_fr.txt" }
   },
@@ -9320,6 +10582,8 @@ const WORKS = [
     year: 1777,
     tags: ["中編"],
     contentTags: ["愛", "官能", "女性", "貴族"],
+    synopsis: "若い男が、貞淑と評判の人妻と一夜だけの逢瀬に導かれる。明日はない、という約束のもとで進む恋の話。",
+    motifs: ["人妻", "青年", "一夜", "恋", "貴族", "逢瀬", "秘密"],
     chars: 21896,
     modes: { jp: "texts/point_lendemain_jp.txt", orig: "texts/point_lendemain_fr.txt" }
   },
@@ -9333,6 +10597,8 @@ const WORKS = [
     year: 1824,
     tags: ["評論"],
     contentTags: ["風刺", "芸術", "歴史", "女性", "孤独"],
+    synopsis: "シャンフォールの著作を集めた全集の第一巻。風刺と芸術、歴史をめぐる文章の標本集。",
+    motifs: ["全集", "風刺", "芸術", "歴史", "評論", "女性", "孤独"],
     chars: 270789,
     modes: { jp: "texts/oeuvres_chamfort_1_jp.txt", orig: "texts/oeuvres_chamfort_1_fr.txt" }
   },
@@ -9346,6 +10612,8 @@ const WORKS = [
     year: 1845,
     tags: ["中編"],
     contentTags: ["愛", "女性", "罪", "異国", "死"],
+    synopsis: "スペインの密輸団の女カルメンに、兵士ホセが破滅していく表題作ほか、考古学と情熱の短編集。",
+    motifs: ["スペイン", "女", "兵士", "密輸", "情熱", "破滅", "短編集"],
     chars: 165295,
     modes: { jp: "texts/carmen_merimee_jp.txt", orig: "texts/carmen_merimee_fr.txt" }
   },
@@ -9359,6 +10627,8 @@ const WORKS = [
     year: 1872,
     tags: ["中編"],
     contentTags: ["怪奇", "女性", "城・館", "愛", "死"],
+    synopsis: "古城に住む少女ローラのもとへ、夜に訪れる美しい女客カーミラ。夢と病と不吉な親密さが深まっていく。",
+    motifs: ["古城", "少女", "女客", "夜", "夢", "病", "親密さ", "ゴシック"],
     chars: 68234,
     modes: { jp: "texts/carmilla_jp.txt", orig: "texts/carmilla_en.txt" }
   },
@@ -9372,6 +10642,8 @@ const WORKS = [
     year: 1886,
     tags: ["中編"],
     contentTags: ["怪奇", "愛", "女性", "城・館", "死"],
+    synopsis: "古い屋敷の女主人アリスが、祖先の肖像画の男に恋し、幽霊の恋人に取り憑かれる。夫が見守る怪奇中編。",
+    motifs: ["幽霊", "恋人", "屋敷", "肖像画", "祖先", "夫", "怪奇"],
     chars: 49952,
     modes: { jp: "texts/phantom_lover_jp.txt", orig: "texts/phantom_lover_en.txt" }
   },
@@ -9385,6 +10657,8 @@ const WORKS = [
     year: 1894,
     tags: ["中編"],
     contentTags: ["怪奇", "恐怖", "女性", "神秘", "死"],
+    synopsis: "脳の手術で霊界のヴェールを開いた女の事件を、男たちが記録と証言で追う。ロンドンに現れる謎の女ヘレン。",
+    motifs: ["手術", "霊界", "ヴェール", "女", "記録", "ロンドン", "神秘", "恐怖"],
     chars: 49394,
     modes: { jp: "texts/great_god_pan_jp.txt", orig: "texts/great_god_pan_en.txt" }
   },
@@ -9398,6 +10672,8 @@ const WORKS = [
     year: 1895,
     tags: ["短編集"],
     contentTags: ["怪奇", "恐怖", "狂気", "芸術", "都市"],
+    synopsis: "禁断の戯曲『黄衣の王』を読んだ者たちが、狂気と異界の都カルコサに引き込まれる短編集。",
+    motifs: ["禁断の本", "戯曲", "狂気", "異界", "都", "仮面", "短編集"],
     chars: 176765,
     modes: { jp: "texts/king_in_yellow_jp.txt", orig: "texts/king_in_yellow_en.txt" }
   },
@@ -9411,6 +10687,8 @@ const WORKS = [
     year: 1903,
     tags: ["長編"],
     contentTags: ["宗教", "孤独", "芸術", "歴史"],
+    synopsis: "デュルタルがベネディクト会修道院のオブラートとして暮らし、典礼と中世の芸術に身を置く。",
+    motifs: ["修道院", "オブラート", "典礼", "信仰", "中世", "芸術", "孤独"],
     chars: 290871,
     modes: { jp: "texts/oblat_jp.txt", orig: "texts/oblat_fr.txt" }
   },
@@ -9424,6 +10702,8 @@ const WORKS = [
     year: 1892,
     tags: ["長編"],
     contentTags: ["愛", "罪", "女性", "家族", "死"],
+    synopsis: "妻を裏切った男が、妻の子をめぐって嫉妬と罪に取り憑かれる長編。家庭の中で、無垢な存在が憎悪の標的になる。",
+    motifs: ["夫", "妻", "嫉妬", "罪", "家庭", "子ども", "告白"],
     chars: 211236,
     modes: { jp: "texts/innocente_jp.txt", orig: "texts/innocente_it.txt" }
   },
@@ -9437,6 +10717,8 @@ const WORKS = [
     year: 1895,
     tags: ["長編"],
     contentTags: ["愛", "女性", "貴族", "美", "孤独"],
+    synopsis: "没落貴族の青年が、古い館に住む三姉妹の中から花嫁を選ぼうとする長編。美と孤独と、滅びゆく貴族の夢が漂う。",
+    motifs: ["貴族", "青年", "三姉妹", "館", "花嫁", "美", "孤独"],
     chars: 149758,
     modes: { jp: "texts/vergini_rocce_jp.txt", orig: "texts/vergini_rocce_it.txt" }
   },
@@ -9450,6 +10732,8 @@ const WORKS = [
     year: 1905,
     tags: ["随筆"],
     contentTags: ["都市", "宗教", "歴史", "神秘"],
+    synopsis: "ノートル＝ダム界隈のパリの街並みと教会と歴史をめぐる随筆。",
+    motifs: ["パリ", "ノートル＝ダム", "教会", "街並み", "歴史", "随筆"],
     chars: 6029,
     modes: { jp: "texts/quartier_notre_dame_jp.txt", orig: "texts/quartier_notre_dame_fr.txt" }
   },
@@ -9463,6 +10747,8 @@ const WORKS = [
     year: 1887,
     tags: ["評論"],
     contentTags: ["歴史", "宗教", "革命"],
+    synopsis: "歴史の出来事と人物への感覚を論じた『作品と人々』の一巻。革命と宗教の時代を読む。",
+    motifs: ["歴史", "革命", "宗教", "感覚", "評論", "人物"],
     chars: 268252,
     modes: { jp: "texts/sensations_histoire_jp.txt", orig: "texts/sensations_histoire_fr.txt" }
   },
@@ -9476,6 +10762,8 @@ const WORKS = [
     year: 1878,
     tags: ["評論"],
     contentTags: ["女性", "芸術", "歴史"],
+    synopsis: "「青靴下」と呼ばれた女性作家たちを論じた『作品と人々』の一巻。女の文筆への批評。",
+    motifs: ["女性作家", "青靴下", "女", "文筆", "評論", "歴史"],
     chars: 258080,
     modes: { jp: "texts/bas_bleus_jp.txt", orig: "texts/bas_bleus_fr.txt" }
   },
@@ -9489,6 +10777,8 @@ const WORKS = [
     year: 1888,
     tags: ["評論"],
     contentTags: ["歴史", "宗教", "革命"],
+    synopsis: "歴史家たちを論じた『作品と人々』の一巻。革命と宗教をどう書くかをめぐる批評。",
+    motifs: ["歴史家", "歴史", "革命", "宗教", "評論", "批評"],
     chars: 209635,
     modes: { jp: "texts/historiens_barbey_jp.txt", orig: "texts/historiens_barbey_fr.txt" }
   },
@@ -9502,6 +10792,8 @@ const WORKS = [
     year: 1886,
     tags: ["評論"],
     contentTags: ["芸術", "美", "歴史"],
+    synopsis: "芸術作品への感覚を論じた『作品と人々』の一巻。美と歴史の交わる場所を読む。",
+    motifs: ["芸術", "美", "感覚", "歴史", "評論", "批評"],
     chars: 190898,
     modes: { jp: "texts/sensations_art_jp.txt", orig: "texts/sensations_art_fr.txt" }
   },
@@ -9515,6 +10807,8 @@ const WORKS = [
     year: 1903,
     tags: ["評論"],
     contentTags: ["芸術", "愛", "歴史"],
+    synopsis: "昨今の小説家たちを論じた『作品と人々』の一巻。愛と歴史を描く物語への批評。",
+    motifs: ["小説家", "小説", "愛", "歴史", "評論", "批評"],
     chars: 187783,
     modes: { jp: "texts/romanciers_hier_jp.txt", orig: "texts/romanciers_hier_fr.txt" }
   },
@@ -9528,6 +10822,8 @@ const WORKS = [
     year: 1905,
     tags: ["評論"],
     contentTags: ["歴史", "宗教", "革命"],
+    synopsis: "歴史の書き方と歴史家を論じた『作品と人々』の一巻。革命と宗教の解釈をめぐる批評。",
+    motifs: ["歴史", "歴史家", "革命", "宗教", "評論", "解釈"],
     chars: 182141,
     modes: { jp: "texts/de_histoire_barbey_jp.txt", orig: "texts/de_histoire_barbey_fr.txt" }
   },
@@ -9541,6 +10837,8 @@ const WORKS = [
     year: 1884,
     tags: ["長編"],
     contentTags: ["愛", "女性", "家族", "死", "孤独"],
+    synopsis: "愛と家族と死、そして孤独をめぐる長編小説。消えない思いに取り憑かれた人々の物語。",
+    motifs: ["長編", "愛", "家族", "死", "孤独", "女"],
     chars: 261112,
     modes: { jp: "texts/ce_qui_ne_meurt_pas_jp.txt", orig: "texts/ce_qui_ne_meurt_pas_fr.txt" }
   },
@@ -9554,6 +10852,8 @@ const WORKS = [
     year: 1907,
     tags: ["書簡集"],
     contentTags: ["家族", "都市", "芸術"],
+    synopsis: "女友達に宛てた手紙を集めた書簡集。都市と芸術と日常の交わりが語られる。",
+    motifs: ["書簡", "女友達", "手紙", "都市", "芸術", "日常"],
     chars: 59942,
     modes: { jp: "texts/lettres_amie_barbey_jp.txt", orig: "texts/lettres_amie_barbey_fr.txt" }
   },
@@ -9567,6 +10867,8 @@ const WORKS = [
     year: 1864,
     tags: ["評論"],
     contentTags: ["芸術", "歴史", "風刺"],
+    synopsis: "アカデミー会員四十人の小肖像を、メダイヨンのように刻んだ評論集。風刺の効いた人物標本。",
+    motifs: ["アカデミー", "肖像", "風刺", "人物", "評論", "メダイヨン"],
     chars: 39762,
     modes: { jp: "texts/quarante_medaillons_jp.txt", orig: "texts/quarante_medaillons_fr.txt" }
   },
@@ -9580,6 +10882,8 @@ const WORKS = [
     year: 1851,
     tags: ["評論"],
     contentTags: ["宗教", "革命", "歴史"],
+    synopsis: "ド・メーストルら、革命に抗して過去の秩序を説いた思想家たちを論じる評論。宗教と王政の擁護の系譜。",
+    motifs: ["思想家", "宗教", "革命", "王政", "預言者", "評論"],
     chars: 113134,
     modes: { jp: "texts/prophetes_passe_jp.txt", orig: "texts/prophetes_passe_fr.txt" }
   },
@@ -9593,6 +10897,8 @@ const WORKS = [
     year: 1841,
     tags: ["中編"],
     contentTags: ["愛", "女性", "貴族", "死"],
+    synopsis: "叶わぬ愛を描く初期の中編と、ハンニバルの指輪をめぐる物語の合本。貴族社会の愛と死。",
+    motifs: ["中編", "愛", "指輪", "貴族", "死", "女", "初期作"],
     chars: 123884,
     modes: { jp: "texts/amour_impossible_jp.txt", orig: "texts/amour_impossible_fr.txt" }
   },
@@ -9606,6 +10912,8 @@ const WORKS = [
     year: 1897,
     tags: ["詩集"],
     contentTags: ["愛", "女性", "孤独", "死"],
+    synopsis: "太陽への憎しみ、老い、愛された瞳などを歌う詩集。塵のように散る生の標本。",
+    motifs: ["詩集", "太陽", "老い", "愛", "死", "孤独", "瞳"],
     chars: 23453,
     modes: { jp: "texts/poussieres_barbey_jp.txt", orig: "texts/poussieres_barbey_fr.txt" }
   },
@@ -9619,6 +10927,8 @@ const WORKS = [
     year: 1902,
     tags: ["評論"],
     contentTags: ["芸術", "革命", "歴史"],
+    synopsis: "ヴィクトル・ユゴーの作品と生涯を論じた評論。革命の時代の巨人への批評。",
+    motifs: ["ユゴー", "評論", "革命", "歴史", "詩人", "批評"],
     chars: 165759,
     modes: { jp: "texts/victor_hugo_barbey_jp.txt", orig: "texts/victor_hugo_barbey_fr.txt" }
   },
@@ -9632,6 +10942,8 @@ const WORKS = [
     year: 1884,
     tags: ["伝記"],
     contentTags: ["宗教", "歴史", "旅人"],
+    synopsis: "新大陸を「啓示」したコロンブスの生涯を、信仰の視点から描く伝記。",
+    motifs: ["コロンブス", "伝記", "航海", "新大陸", "信仰", "歴史"],
     chars: 222470,
     modes: { jp: "texts/revelateur_globe_jp.txt", orig: "texts/revelateur_globe_fr.txt" }
   },
@@ -9645,6 +10957,8 @@ const WORKS = [
     year: 1855,
     tags: ["短編集"],
     contentTags: ["女性", "芸術", "都市", "死"],
+    synopsis: "女優の生涯を軸に、劇場と大道芸人とマリオネット座など、舞台の裏側を描く短編集。",
+    motifs: ["女優", "劇場", "舞台", "大道芸人", "都市", "短編集", "死"],
     chars: 100948,
     modes: { jp: "texts/vie_comedienne_jp.txt", orig: "texts/vie_comedienne_fr.txt" }
   },
@@ -9658,6 +10972,8 @@ const WORKS = [
     year: 1883,
     tags: ["評論"],
     contentTags: ["芸術", "美", "都市", "歴史"],
+    synopsis: "印象派ら同時代の画家と展覧会を論じ、現代芸術の姿を問う美術評論。",
+    motifs: ["美術評論", "印象派", "画家", "展覧会", "パリ", "現代芸術"],
     chars: 142888,
     modes: { jp: "texts/art_moderne_huysmans_jp.txt", orig: "texts/art_moderne_huysmans_fr.txt" }
   },
@@ -9671,6 +10987,8 @@ const WORKS = [
     year: 1772,
     tags: ["長編"],
     contentTags: ["悪魔", "愛", "幻想", "女性"],
+    synopsis: "青年アルヴァロが、悪魔を呼び出した末に、美しい女ビオンデッタに付きまとわれる。彼女は悪魔か、ただの女か。",
+    motifs: ["悪魔", "召喚", "女", "青年", "誘惑", "ナポリ", "曖昧"],
     chars: 98482,
     modes: { jp: "texts/diable_amoureux_jp.txt", orig: "texts/diable_amoureux_fr.txt" }
   },
@@ -9684,6 +11002,8 @@ const WORKS = [
     year: 1731,
     tags: ["長編"],
     contentTags: ["愛", "女性", "貴族", "死"],
+    synopsis: "騎士デ・グリュが、美しく移り気なマノンに身を滅ぼしていく。パリからルイジアナまでの逃避行。",
+    motifs: ["恋人", "逃避行", "パリ", "賭博", "修道院", "移り気", "破滅"],
     chars: 165211,
     modes: { jp: "texts/manon_lescaut_jp.txt", orig: "texts/manon_lescaut_fr.txt" }
   },
@@ -9697,6 +11017,8 @@ const WORKS = [
     year: 1734,
     tags: ["長編"],
     contentTags: ["愛", "風刺", "幻想", "貴族"],
+    synopsis: "若い王子夫妻をめぐる、魔法と愛の幻想的な物語。貴族社会への風刺を交えたおとぎ話風の長編。",
+    motifs: ["小説", "王子", "夫妻", "魔法", "愛", "幻想", "風刺", "貴族"],
     chars: 174311,
     modes: { jp: "texts/tanzai_neadarne_jp.txt", orig: "texts/tanzai_neadarne_fr.txt" }
   },
@@ -9710,6 +11032,8 @@ const WORKS = [
     year: 1731,
     tags: ["長編"],
     contentTags: ["女性", "愛", "家族", "都市"],
+    synopsis: "孤児マリアンヌがパリで身を立てようとしながら、愛と身分の壁に触れる長編。彼女自身の回想の形で、女の生涯が語られる。",
+    motifs: ["孤児", "女性", "パリ", "愛", "身分", "回想", "長編"],
     chars: 441611,
     modes: { jp: "texts/vie_marianne_jp.txt", orig: "texts/vie_marianne_fr.txt" }
   },
@@ -9723,6 +11047,8 @@ const WORKS = [
     year: 1888,
     tags: ["短編集"],
     contentTags: ["幻想", "愛", "女性", "夢"],
+    synopsis: "花の夕べや小鳥王女、金の接吻など、幻想と愛と夢をめぐる短編集。",
+    motifs: ["青い鳥", "花", "王女", "接吻", "幻想", "愛", "夢", "短編集"],
     chars: 91152,
     modes: { jp: "texts/oiseaux_bleus_jp.txt", orig: "texts/oiseaux_bleus_fr.txt" }
   },
@@ -9736,6 +11062,8 @@ const WORKS = [
     year: 1887,
     tags: ["長編"],
     contentTags: ["宗教", "貧困", "愛", "狂気"],
+    synopsis: "貧困の中でカトリック信仰に生きる作家の姿を描く自伝的長編。パリの文壇と愛と狂気。",
+    motifs: ["長編", "貧困", "信仰", "作家", "パリ", "愛", "狂気", "自伝的"],
     chars: 248792,
     modes: { jp: "texts/desespere_jp.txt", orig: "texts/desespere_fr.txt" }
   },
@@ -9749,6 +11077,8 @@ const WORKS = [
     year: 1893,
     tags: ["詩集"],
     contentTags: ["夢", "夜", "愛", "美"],
+    synopsis: "夢と夜と愛と美を歌う象徴派の詩集。",
+    motifs: ["詩集", "夢", "夜", "愛", "美", "王女", "庭"],
     chars: 8116,
     modes: { jp: "texts/jardin_infante_jp.txt", orig: "texts/jardin_infante_fr.txt" }
   },
@@ -9762,6 +11092,8 @@ const WORKS = [
     year: 1895,
     tags: ["詩集"],
     contentTags: ["自然", "宗教", "女性", "死"],
+    synopsis: "道のほとり、フランドル女たち、修道士たちの三詩集で、自然と女と宗教、死を歌う詩集。",
+    motifs: ["詩", "道", "フランドル", "女たち", "修道士", "自然", "宗教", "死"],
     chars: 63561,
     modes: { jp: "texts/poemes_verhaeren_jp.txt", orig: "texts/poemes_verhaeren_fr.txt" }
   },
@@ -9775,6 +11107,8 @@ const WORKS = [
     year: 1915,
     tags: ["詩集"],
     contentTags: ["宗教", "孤独", "死", "美"],
+    synopsis: "ウィンチェスター、ロンドン、フランスの聖母などをうたう詩集。宗教と孤独と死と美が主題になる。",
+    motifs: ["詩集", "ロンドン", "宗教", "聖母", "孤独", "死", "美", "港"],
     chars: 142331,
     modes: { jp: "texts/poetical_johnson_jp.txt", orig: "texts/poetical_johnson_en.txt" }
   },
@@ -9788,6 +11122,8 @@ const WORKS = [
     year: 1890,
     tags: ["長編"],
     contentTags: ["愛", "狂気", "都市", "家族"],
+    synopsis: "愛と狂気に取り憑かれた男をめぐる長編。都市と家族のあいだで進む物語。",
+    motifs: ["男", "愛", "狂気", "都市", "家族", "執着"],
     chars: 152327,
     modes: { jp: "texts/possede_lemonnier_jp.txt", orig: "texts/possede_lemonnier_fr.txt" }
   },
@@ -9801,6 +11137,8 @@ const WORKS = [
     year: 1908,
     tags: ["長編"],
     contentTags: ["幻想", "孤独", "死", "夢"],
+    synopsis: "辺境の孤独な家に住む男が、豚のような怪物と宇宙的な幻視に取り憑かれる。夢と死と時空の長編。",
+    motifs: ["長編", "家", "辺境", "怪物", "幻視", "孤独", "夢", "死"],
     chars: 107582,
     modes: { jp: "texts/house_borderland_jp.txt", orig: "texts/house_borderland_en.txt" }
   },
@@ -9814,6 +11152,8 @@ const WORKS = [
     year: 1897,
     tags: ["長編"],
     contentTags: ["怪奇", "愛", "死", "旅"],
+    synopsis: "トランシルヴァニアの伯爵がロンドンへ渡り、弁護士や医師たちが手紙と日記で追跡する。書簡と記録で組み立てる怪奇長編。",
+    motifs: ["伯爵", "城", "ロンドン", "手紙", "日記", "追跡", "医師", "怪奇"],
     chars: 352449,
     modes: { jp: "texts/dracula_jp.txt", orig: "texts/dracula_en.txt" }
   },
@@ -9827,6 +11167,8 @@ const WORKS = [
     year: 1886,
     tags: ["中編"],
     contentTags: ["怪奇", "都市", "狂気", "秘密"],
+    synopsis: "立派な医師ジキルと、凶暴な小男ハイド。弁護士アタスンが二人の関係の秘密を追う。",
+    motifs: ["医師", "分身", "実験", "弁護士", "ロンドン", "秘密", "二重人格"],
     chars: 56916,
     modes: { jp: "texts/jekyll_hyde_jp.txt", orig: "texts/jekyll_hyde_en.txt" }
   },
@@ -9840,6 +11182,8 @@ const WORKS = [
     year: 1840,
     tags: ["中編"],
     contentTags: ["復讐", "家族", "女性", "島"],
+    synopsis: "コルシカ島で、妹コロンバが兄に家族の復讐を迫り続ける中編。島の名誉の掟が二人を縛る。",
+    motifs: ["コルシカ", "妹", "兄", "復讐", "家族", "島", "名誉"],
     chars: 109785,
     modes: { jp: "texts/colomba_jp.txt", orig: "texts/colomba_fr.txt" }
   },
@@ -9853,6 +11197,8 @@ const WORKS = [
     year: 1881,
     tags: ["評論"],
     contentTags: ["美", "芸術", "音楽", "宗教"],
+    synopsis: "音楽と絵画と宗教芸術の美を論じる美学随筆集。イタリアの芸術への愛が貫く。",
+    motifs: ["美学", "音楽", "絵画", "イタリア", "芸術", "随筆", "宗教"],
     chars: 193911,
     modes: { jp: "texts/belcaro_jp.txt", orig: "texts/belcaro_en.txt" }
   },
@@ -9866,6 +11212,8 @@ const WORKS = [
     year: 1864,
     tags: ["長編"],
     contentTags: ["怪奇", "家族", "秘密", "女性"],
+    synopsis: "孤児同然の少女モードが、謎めいたサイラス叔父の屋敷に引き取られ、相続と秘密の影に置かれるゴシック長編。",
+    motifs: ["少女", "叔父", "屋敷", "相続", "秘密", "家族", "ゴシック"],
     chars: 377314,
     modes: { jp: "texts/uncle_silas_jp.txt", orig: "texts/uncle_silas_en.txt" }
   },
@@ -9879,6 +11227,8 @@ const WORKS = [
     year: 1922,
     tags: ["長編"],
     contentTags: ["宗教", "少年", "幻想", "旅"],
+    synopsis: "ウェールズの少年アンブローズが、聖杯の伝説と秘められた栄光に心を奪われていく。学校と信仰、幻想の旅の長編。",
+    motifs: ["少年", "聖杯", "ウェールズ", "学校", "信仰", "幻想", "旅"],
     chars: 145654,
     modes: { jp: "texts/secret_glory_jp.txt", orig: "texts/secret_glory_en.txt" }
   },
@@ -9892,6 +11242,8 @@ const WORKS = [
     year: 1898,
     tags: ["長編"],
     contentTags: ["歴史", "愛", "戦争", "都市"],
+    synopsis: "戦争に焼かれる都市を舞台に、愛と歴史の灰の中を生きる人々の長編。",
+    motifs: ["長編", "戦争", "都市", "愛", "歴史", "灰"],
     chars: 199468,
     modes: { jp: "texts/ashes_empire_jp.txt", orig: "texts/ashes_empire_en.txt" }
   },
@@ -9905,6 +11257,8 @@ const WORKS = [
     year: 1764,
     tags: ["長編"],
     contentTags: ["怪奇", "家族", "秘密", "城"],
+    synopsis: "城主マンフレッドの息子が、空から落ちた巨大な兜に潰されて死ぬ。予言と亡霊と継承争いのゴシック小説の元祖。",
+    motifs: ["城", "予言", "亡霊", "兜", "継承", "ゴシック", "貴族"],
     chars: 94309,
     modes: { jp: "texts/castle_otranto_jp.txt", orig: "texts/castle_otranto_en.txt" }
   },
@@ -9918,6 +11272,8 @@ const WORKS = [
     year: 1721,
     tags: ["長編"],
     contentTags: ["風刺", "都市", "宗教", "女性"],
+    synopsis: "ペルシアからパリへ来た二人が、手紙でフランス社会と宗教と後宮を風刺する長編。",
+    motifs: ["ペルシア", "パリ", "手紙", "風刺", "後宮", "宗教", "社会"],
     chars: 195434,
     modes: { jp: "texts/lettres_persanes_jp.txt", orig: "texts/lettres_persanes_fr.txt" }
   },
@@ -9931,6 +11287,8 @@ const WORKS = [
     year: 1786,
     tags: ["長編"],
     contentTags: ["幻想", "宗教", "愛", "旅"],
+    synopsis: "カリフ・ヴァテックが、異教の使者ジャウールに導かれて地下の宮殿エブリスの財宝を求める旅に出る。東洋風幻想譚。",
+    motifs: ["カリフ", "宮殿", "財宝", "旅", "幻想", "東洋", "地下"],
     chars: 86714,
     modes: { jp: "texts/vathek_jp.txt", orig: "texts/vathek_en.txt" }
   },
@@ -9944,6 +11302,8 @@ const WORKS = [
     year: 1794,
     tags: ["長編"],
     contentTags: ["怪奇", "愛", "城", "女性"],
+    synopsis: "孤児エミリーが、叔母の夫モントーニの古城ユドルフォに閉じ込められる。絵画とヴェールの謎をめぐるゴシック長編。",
+    motifs: ["古城", "孤児", "少女", "監禁", "絵画", "ヴェール", "ゴシック", "叔父"],
     chars: 633691,
     modes: { jp: "texts/mysteries_udolpho_jp.txt", orig: "texts/mysteries_udolpho_en.txt" }
   },
@@ -9957,6 +11317,8 @@ const WORKS = [
     year: 1820,
     tags: ["長編"],
     contentTags: ["怪奇", "宗教", "愛", "旅"],
+    synopsis: "悪魔と契約して長寿を得た放浪者メルモスが、絶望する人々の魂を狙うゴシック長編。手記と物語の入れ子に、宗教と愛と恐怖が重なる。",
+    motifs: ["放浪者", "悪魔", "契約", "長寿", "ゴシック", "宗教", "手記"],
     chars: 539310,
     modes: { jp: "texts/melmoth_wanderer_jp.txt", orig: "texts/melmoth_wanderer_en.txt" }
   },
@@ -9970,6 +11332,8 @@ const WORKS = [
     year: 1893,
     tags: ["詩集"],
     contentTags: ["美", "夜", "愛", "夢"],
+    synopsis: "闇の中の翼、過ぎ去った夏、蔓など、美と夜と愛を歌う詩集。",
+    motifs: ["詩集", "美", "夜", "愛", "夢", "夏", "翼"],
     chars: 11966,
     modes: { jp: "texts/silverpoints_jp.txt", orig: "texts/silverpoints_en.txt" }
   },
@@ -9983,6 +11347,8 @@ const WORKS = [
     year: 1906,
     tags: ["評論"],
     contentTags: ["美", "芸術", "音楽", "舞台"],
+    synopsis: "アーサー・シモンズが絵画や彫刻、音楽や舞台など七つの芸術を論じる評論集。美と芸術をめぐる文章を収める。",
+    motifs: ["評論", "芸術", "絵画", "音楽", "舞台", "美", "彫刻"],
     chars: 162983,
     modes: { jp: "texts/studies_seven_arts_jp.txt", orig: "texts/studies_seven_arts_en.txt" }
   },
@@ -9996,6 +11362,8 @@ const WORKS = [
     year: 1910,
     tags: ["随筆"],
     contentTags: ["自然", "旅", "秋", "詩"],
+    synopsis: "十月の野山を歩く放浪者たちの随筆。秋の自然と旅と詩への愛着を綴る。",
+    motifs: ["随筆", "秋", "自然", "旅", "放浪", "詩", "十月"],
     chars: 58384,
     modes: { jp: "texts/october_vagabonds_jp.txt", orig: "texts/october_vagabonds_en.txt" }
   },
@@ -10009,6 +11377,8 @@ const WORKS = [
     year: 1904,
     tags: ["短編集"],
     contentTags: ["怪奇", "秘密", "死", "歴史"],
+    synopsis: "古文書や骨董品に触れた学者たちが、過去の呪いを呼び起こす短編集。大学と教会と古い屋敷が舞台。",
+    motifs: ["骨董", "古文書", "学者", "呪い", "教会", "屋敷", "幽霊", "短編集"],
     chars: 102723,
     modes: { jp: "texts/ghost_antiquary_jp.txt", orig: "texts/ghost_antiquary_en.txt" }
   },
@@ -10022,6 +11392,8 @@ const WORKS = [
     year: 1907,
     tags: ["中編"],
     contentTags: ["怪奇", "自然", "旅", "死"],
+    synopsis: "ドナウ川の島でキャンプする二人の男が、柳の茂みと川の音に潜む見えない存在に追い詰められる。",
+    motifs: ["ドナウ川", "島", "柳", "キャンプ", "見えない存在", "自然", "恐怖"],
     chars: 44707,
     modes: { jp: "texts/willows_jp.txt", orig: "texts/willows_en.txt" }
   },
@@ -10035,6 +11407,8 @@ const WORKS = [
     year: 1837,
     tags: ["短編集"],
     contentTags: ["怪奇", "愛", "死", "宗教"],
+    synopsis: "古代のヴィーナス像をめぐる不吉な結婚の怪奇短編と、ドン・ファンの煉獄の魂を描く短編の二編。",
+    motifs: ["ヴィーナス像", "結婚", "怪奇", "ドン・ファン", "煉獄", "魂", "短編集"],
     chars: 76040,
     modes: { jp: "texts/venus_ille_jp.txt", orig: "texts/venus_ille_fr.txt" }
   },
@@ -10048,6 +11422,8 @@ const WORKS = [
     year: 1872,
     tags: ["短編集"],
     contentTags: ["怪奇", "死", "秘密", "罪"],
+    synopsis: "医師ヘセリウスの記録として、緑茶にまつわる怪異や使い魔、判事の夢など、罪と死の短編集。",
+    motifs: ["医師", "記録", "緑茶", "使い魔", "判事", "夢", "怪奇", "短編集"],
     chars: 95322,
     modes: { jp: "texts/in_glass_darkly_jp.txt", orig: "texts/in_glass_darkly_en.txt" }
   },
@@ -10061,6 +11437,8 @@ const WORKS = [
     year: 1897,
     tags: ["短編集"],
     contentTags: ["怪奇", "愛", "自然", "死"],
+    synopsis: "紫帝、白い影、渡し守など、怪奇と愛と死をめぐる短編集。自然と異界の境目を描く。",
+    motifs: ["短編集", "怪奇", "愛", "死", "影", "自然", "異界"],
     chars: 136204,
     modes: { jp: "texts/mystery_choice_jp.txt", orig: "texts/mystery_choice_en.txt" }
   },
@@ -10074,6 +11452,8 @@ const WORKS = [
     year: 1711,
     tags: ["戯曲"],
     contentTags: ["愛", "家族", "死", "歴史"],
+    synopsis: "アルメニアの宮廷で、死んだと思われた夫ラダミストと妻ゼノビーが再会する悲劇。愛と家族と権力の物語。",
+    motifs: ["戯曲", "悲劇", "夫婦", "宮廷", "愛", "家族", "歴史", "再会"],
     chars: 107702,
     modes: { jp: "texts/rhadamiste_jp.txt", orig: "texts/rhadamiste_fr.txt" }
   },
@@ -10087,6 +11467,8 @@ const WORKS = [
     year: 1734,
     tags: ["長編"],
     contentTags: ["愛", "都市", "女性", "風刺"],
+    synopsis: "田舎からパリへ出た百姓青年ジャコブが、女たちとの縁で成り上がっていく長編。野心と恋と風刺が、都市の階段を登る。",
+    motifs: ["百姓", "青年", "パリ", "成り上がり", "女", "野心", "風刺"],
     chars: 195847,
     modes: { jp: "texts/paysan_parvenu_jp.txt", orig: "texts/paysan_parvenu_fr.txt" }
   },
@@ -10100,6 +11482,8 @@ const WORKS = [
     year: 1855,
     tags: ["中編"],
     contentTags: ["夢", "愛", "狂気", "宗教"],
+    synopsis: "夢と現実の境をさまよう語り手が、亡き恋人オーレリアへの思いと狂気の体験を綴るネルヴァルの中編。宗教的な救済への希求を描く。",
+    motifs: ["中編", "夢", "恋人", "狂気", "宗教", "愛", "幻影"],
     chars: 69332,
     modes: { jp: "texts/aurelia_jp.txt", orig: "texts/aurelia_fr.txt" }
   },
@@ -10113,6 +11497,8 @@ const WORKS = [
     year: 1898,
     tags: ["中編"],
     contentTags: ["怪奇", "子供", "秘密", "死"],
+    synopsis: "田舎の屋敷で二人の子どもの家庭教師になった女が、前任者たちの亡霊を見たと言い張る。真実か妄想か分からないまま進む。",
+    motifs: ["家庭教師", "子ども", "屋敷", "亡霊", "妄想", "田舎", "曖昧"],
     chars: 99027,
     modes: { jp: "texts/turn_screw_jp.txt", orig: "texts/turn_screw_en.txt" }
   },
@@ -10126,6 +11512,8 @@ const WORKS = [
     year: 1762,
     tags: ["対話"],
     contentTags: ["風刺", "音楽", "都市", "哲学"],
+    synopsis: "カフェでラモーの甥と哲学者が語り合う対話篇。音楽と都市社会への風刺が主題になる。",
+    motifs: ["対話", "カフェ", "音楽", "甥", "哲学者", "都市", "風刺"],
     chars: 71136,
     modes: { jp: "texts/neveu_rameau_jp.txt", orig: "texts/neveu_rameau_fr.txt" }
   },
@@ -10139,6 +11527,8 @@ const WORKS = [
     year: 1778,
     tags: ["長編"],
     contentTags: ["怪奇", "家族", "秘密", "城"],
+    synopsis: "古城に仕える青年エドマンドが、亡霊の現れる部屋と出生の秘密に直面するクララ・リーヴの長編。家族と継承をめぐるゴシック小説。",
+    motifs: ["長編", "古城", "青年", "亡霊", "出生の秘密", "家族", "継承", "ゴシック"],
     chars: 124313,
     modes: { jp: "texts/old_english_baron_jp.txt", orig: "texts/old_english_baron_en.txt" }
   },
@@ -10152,6 +11542,8 @@ const WORKS = [
     year: 1911,
     tags: ["短編集"],
     contentTags: ["怪奇", "秘密", "死", "歴史"],
+    synopsis: "学校の話、薔薇園、ルーンを投げるなどを収める幽霊話の続集。古い土地と屋敷の秘密が、学者や紳士を襲う。",
+    motifs: ["幽霊", "短編集", "学校", "薔薇園", "ルーン", "屋敷", "秘密"],
     chars: 102911,
     modes: { jp: "texts/more_ghost_antiquary_jp.txt", orig: "texts/more_ghost_antiquary_en.txt" }
   },
@@ -10165,6 +11557,8 @@ const WORKS = [
     year: 1906,
     tags: ["短編集"],
     contentTags: ["怪奇", "家", "死", "秘密"],
+    synopsis: "空き家、幽霊の島、死者の森など、家と土地に残る怪異を描く短編集。",
+    motifs: ["短編集", "空き家", "幽霊", "島", "森", "家", "秘密"],
     chars: 144064,
     modes: { jp: "texts/empty_house_jp.txt", orig: "texts/empty_house_en.txt" }
   },
@@ -10178,6 +11572,8 @@ const WORKS = [
     year: 1895,
     tags: ["長編"],
     contentTags: ["怪奇", "都市", "秘密", "死"],
+    synopsis: "ロンドンで古代の金貨を追う男たちと、次々に現れる詐欺師たちの語る怪奇な物語が絡み合う長編。",
+    motifs: ["ロンドン", "金貨", "詐欺師", "怪奇", "秘密", "物語", "都市"],
     chars: 126690,
     modes: { jp: "texts/three_impostors_jp.txt", orig: "texts/three_impostors_en.txt" }
   },
@@ -10191,6 +11587,8 @@ const WORKS = [
     year: 1896,
     tags: ["短編集"],
     contentTags: ["怪奇", "都市", "愛", "夢"],
+    synopsis: "月の作り手、黒い水、静かな土地など、怪奇と夢と愛をめぐる短編集。都市と異界が交わる。",
+    motifs: ["短編集", "怪奇", "月", "夢", "愛", "都市", "異界"],
     chars: 188036,
     modes: { jp: "texts/maker_moons_jp.txt", orig: "texts/maker_moons_en.txt" }
   },
@@ -10204,6 +11602,8 @@ const WORKS = [
     year: 1890,
     tags: ["短編集"],
     contentTags: ["怪奇", "美", "愛", "芸術"],
+    synopsis: "過去の愛や芸術に憑かれた人々を描く怪奇短編集。肖像画と庭と声の幻影が、美と死を結びつける。",
+    motifs: ["怪奇", "幽霊", "肖像画", "庭", "声", "美", "短編集"],
     chars: 131694,
     modes: { jp: "texts/hauntings_jp.txt", orig: "texts/hauntings_en.txt" }
   },
@@ -10217,6 +11617,8 @@ const WORKS = [
     year: 1863,
     tags: ["長編"],
     contentTags: ["怪奇", "愛", "秘密", "村"],
+    synopsis: "教会墓地のそばの家を中心に、アイルランドの村の愛と秘密、過去の事件が絡み合う長編。",
+    motifs: ["教会墓地", "家", "村", "愛", "秘密", "怪奇", "アイルランド"],
     chars: 327785,
     modes: { jp: "texts/house_churchyard_jp.txt", orig: "texts/house_churchyard_en.txt" }
   },
@@ -10230,6 +11632,8 @@ const WORKS = [
     year: 1897,
     tags: ["長編"],
     contentTags: ["宗教", "貧困", "女性", "都市"],
+    synopsis: "貧しい女クロティルドが、パリの底辺で信仰にすがって生きる長編。貧困と宗教と都市の物語。",
+    motifs: ["長編", "貧しい女", "貧困", "信仰", "パリ", "都市", "宗教"],
     chars: 203835,
     modes: { jp: "texts/femme_pauvre_jp.txt", orig: "texts/femme_pauvre_fr.txt" }
   },
@@ -10243,6 +11647,8 @@ const WORKS = [
     year: 1899,
     tags: ["評論"],
     contentTags: ["美", "芸術", "詩", "宗教"],
+    synopsis: "シモンズがネルヴァルからマラルメ、ヴェルレーヌやユイスマンスまで、象徴主義の作家たちを論じる評論。",
+    motifs: ["評論", "象徴主義", "詩人", "マラルメ", "ヴェルレーヌ", "美", "宗教"],
     chars: 87430,
     modes: { jp: "texts/symbolist_movement_jp.txt", orig: "texts/symbolist_movement_en.txt" }
   },
@@ -10256,6 +11662,8 @@ const WORKS = [
     year: 1869,
     tags: ["詩集"],
     contentTags: ["月光", "仮面", "恋", "憂鬱"],
+    synopsis: "月明かりの下で仮面の恋人たちが戯れる、ワトー風の艶なる宴を歌う詩集。恋と憂鬱と舟遊びの場面集。",
+    motifs: ["詩集", "月明かり", "仮面", "恋人", "宴", "憂鬱", "舟"],
     chars: 6125,
     modes: { jp: "texts/fetes_galantes_jp.txt", orig: "texts/fetes_galantes_fr.txt" }
   },
@@ -10269,6 +11677,8 @@ const WORKS = [
     year: 1870,
     tags: ["評論"],
     contentTags: ["詩論", "アフォリズム", "反逆", "善"],
+    synopsis: "ロートレアモンが先人の言葉を裏返し、善と希望を宣言するアフォリズム集。詩と反逆をめぐる断章を収める。",
+    motifs: ["アフォリズム", "詩論", "反逆", "善", "断章", "宣言", "希望"],
     chars: 25036,
     modes: { jp: "texts/poesies_lautreamont_jp.txt", orig: "texts/poesies_lautreamont_fr.txt" }
   },
@@ -10282,6 +11692,8 @@ const WORKS = [
     year: 1903,
     tags: ["長編"],
     contentTags: ["怪奇", "エジプト", "復活", "秘密"],
+    synopsis: "古代エジプトの女王の墓と七つの星の宝石をめぐり、復活の儀式が準備されていく怪奇長編。",
+    motifs: ["エジプト", "女王", "墓", "宝石", "復活", "儀式", "怪奇"],
     chars: 208194,
     modes: { jp: "texts/jewel_seven_stars_jp.txt", orig: "texts/jewel_seven_stars_en.txt" }
   },
@@ -10295,6 +11707,8 @@ const WORKS = [
     year: 1866,
     tags: ["詩集"],
     contentTags: ["憂鬱", "悪夢", "夜", "愛"],
+    synopsis: "土星に生まれた詩人の憂鬱と悪夢と愛を歌う初期詩集。夜と倦怠と夢の標本。",
+    motifs: ["詩集", "憂鬱", "悪夢", "夜", "愛", "倦怠", "夢"],
     chars: 19789,
     modes: { jp: "texts/poemes_saturniens_jp.txt", orig: "texts/poemes_saturniens_fr.txt" }
   },
@@ -10308,6 +11722,8 @@ const WORKS = [
     year: 1888,
     tags: ["中編"],
     contentTags: ["秘密", "書簡", "ヴェネツィア", "執着"],
+    synopsis: "ヴェネツィアの古い屋敷に住む老女のもとへ、亡き詩人アスパンの手紙を狙う男が下宿人として入り込む。",
+    motifs: ["手紙", "ヴェネツィア", "屋敷", "老女", "詩人", "秘密", "執着"],
     chars: 92674,
     modes: { jp: "texts/aspern_papers_jp.txt", orig: "texts/aspern_papers_en.txt" }
   },
@@ -10321,6 +11737,8 @@ const WORKS = [
     year: 1821,
     tags: ["中編"],
     contentTags: ["夢", "怪奇", "魔女", "夜"],
+    synopsis: "夜の悪魔スマラに取り憑かれる夢の物語。古代の都と魔女と悪夢が入れ子に重なる中編。",
+    motifs: ["夢", "悪夢", "悪魔", "夜", "魔女", "古代", "怪奇"],
     chars: 38039,
     modes: { jp: "texts/smarra_jp.txt", orig: "texts/smarra_fr.txt" }
   },
@@ -10334,6 +11752,8 @@ const WORKS = [
     year: 1909,
     tags: ["長編"],
     contentTags: ["怪奇", "海", "幽霊", "恐怖"],
+    synopsis: "帆船の船員たちが、霧とともに現れる幽霊海賊に脅かされる。海と恐怖の長編。",
+    motifs: ["長編", "帆船", "船員", "海賊", "幽霊", "霧", "海", "恐怖"],
     chars: 111296,
     modes: { jp: "texts/ghost_pirates_jp.txt", orig: "texts/ghost_pirates_en.txt" }
   },
@@ -10347,6 +11767,8 @@ const WORKS = [
     year: 1842,
     tags: ["散文詩"],
     contentTags: ["夜", "怪奇", "中世", "悪魔"],
+    synopsis: "中世の都や夜の幻影、悪魔の気配を散文詩で描く詩集。ハールレムや石工、チューリップ商人の小景が並ぶ。",
+    motifs: ["散文詩", "夜", "中世", "悪魔", "幻影", "都", "怪奇"],
     chars: 45530,
     modes: { jp: "texts/gaspard_nuit_jp.txt", orig: "texts/gaspard_nuit_fr.txt" }
   },
@@ -10360,6 +11782,8 @@ const WORKS = [
     year: 1919,
     tags: ["短編集"],
     contentTags: ["怪奇", "幽霊", "恐怖", "秘密"],
+    synopsis: "邸宅、日記、大聖堂の歴史などをめぐる怪奇短編集。細い幽霊の気配が、日常の記録の隙間から現れる。",
+    motifs: ["幽霊", "短編集", "邸宅", "日記", "大聖堂", "恐怖", "秘密"],
     chars: 71248,
     modes: { jp: "texts/thin_ghost_jp.txt", orig: "texts/thin_ghost_en.txt" }
   },
@@ -10373,6 +11797,8 @@ const WORKS = [
     year: 1912,
     tags: ["短編集"],
     contentTags: ["怪奇", "幽霊", "夢", "恐怖"],
+    synopsis: "塔の部屋の夢、毛虫、猫、バスの車掌などを集めた怪奇短編集。幽霊と夢と恐怖が主題になる。",
+    motifs: ["短編集", "塔", "部屋", "夢", "毛虫", "猫", "幽霊", "恐怖"],
     chars: 187049,
     modes: { jp: "texts/room_tower_jp.txt", orig: "texts/room_tower_en.txt" }
   },
@@ -10386,6 +11812,8 @@ const WORKS = [
     year: 1902,
     tags: ["随筆"],
     contentTags: ["風刺", "宗教", "都市", "ユーモア"],
+    synopsis: "「商売は商売だ」など、世間の常套句を一つずつ取り上げて辛辣に釈義する随筆集。ブルジョワ社会への風刺。",
+    motifs: ["随筆集", "常套句", "風刺", "ブルジョワ", "宗教", "お金", "格言"],
     chars: 126618,
     modes: { jp: "texts/exegese_lieux_communs_jp.txt", orig: "texts/exegese_lieux_communs_fr.txt" }
   },
@@ -10399,6 +11827,8 @@ const WORKS = [
     year: 1730,
     tags: ["短編"],
     contentTags: ["愛", "夢", "幻想", "女性", "貴族"],
+    synopsis: "貴婦人の夢に現れる風の精シルフとの対話を描く短編。愛と夢と幻想のあわい。",
+    motifs: ["短編", "風の精", "夢", "貴婦人", "愛", "幻想", "対話"],
     chars: 15017,
     modes: { jp: "texts/sylphe_jp.txt", orig: "texts/sylphe_fr.txt" }
   },
@@ -10412,6 +11842,8 @@ const WORKS = [
     year: 1897,
     tags: ["散文詩", "評論"],
     contentTags: ["芸術", "美", "神秘", "都市", "詩論"],
+    synopsis: "秋の嘆き、白い睡蓮、類推の悪魔など、散文詩と詩論を集めた一巻。芸術と美と神秘をめぐる断片集。",
+    motifs: ["散文詩", "詩論", "美", "神秘", "睡蓮", "都市", "断片"],
     chars: 157912,
     modes: { jp: "texts/divagations_jp.txt", orig: "texts/divagations_fr.txt" }
   },
@@ -10425,6 +11857,8 @@ const WORKS = [
     year: 1854,
     tags: ["短編集", "詩集"],
     contentTags: ["愛", "夢", "女性", "田舎", "神秘"],
+    synopsis: "アンジェリック、シルヴィ、オクタヴィなど、火の娘たちをめぐるネルヴァルの短編集と詩集。田舎の思い出と愛、夢と神秘を描く。",
+    motifs: ["短編集", "詩集", "女性", "田舎", "思い出", "愛", "夢", "神秘"],
     chars: 188339,
     modes: { jp: "texts/filles_feu_jp.txt", orig: "texts/filles_feu_fr.txt" }
   },
@@ -10438,6 +11872,8 @@ const WORKS = [
     year: 1884,
     tags: ["長編"],
     contentTags: ["欲望", "女性", "貴族", "神秘", "宗教"],
+    synopsis: "魔術師メロダックが退廃したパリの貴族社会を救おうとするペラダンの長編。欲望と神秘、宗教とオカルトが交錯する。",
+    motifs: ["長編", "魔術師", "パリ", "貴族", "退廃", "欲望", "神秘", "オカルト"],
     chars: 235550,
     modes: { jp: "texts/vice_supreme_jp.txt", orig: "texts/vice_supreme_fr.txt" }
   },
@@ -10451,6 +11887,8 @@ const WORKS = [
     year: 1888,
     tags: ["評論"],
     contentTags: ["芸術家", "詩", "孤独", "美"],
+    synopsis: "コルビエール、ランボーら呪われた詩人たちを紹介し、その詩を引用する評論集。孤独な芸術家たちの肖像。",
+    motifs: ["評論", "詩人", "ランボー", "孤独", "芸術家", "美", "詩"],
     chars: 39148,
     modes: { jp: "texts/poetes_maudits_jp.txt", orig: "texts/poetes_maudits_fr.txt" }
   },
@@ -10464,6 +11902,8 @@ const WORKS = [
     year: 1874,
     tags: ["詩集"],
     contentTags: ["愛", "孤独", "夢", "女性"],
+    synopsis: "忘れられた小唄とベルギーの風景を収める詩集。雨と愛と孤独と夢の音楽的な声。",
+    motifs: ["詩集", "小唄", "雨", "愛", "孤独", "夢", "風景"],
     chars: 7843,
     modes: { jp: "texts/romances_sans_paroles_jp.txt", orig: "texts/romances_sans_paroles_fr.txt" }
   },
@@ -10477,6 +11917,8 @@ const WORKS = [
     year: 1881,
     tags: ["詩集"],
     contentTags: ["宗教", "罪", "孤独", "夢"],
+    synopsis: "信仰へ立ち返った詩人が、罪と孤独と救いを歌う宗教詩集。牢獄と祈りのあいだの声。",
+    motifs: ["詩集", "宗教", "信仰", "罪", "孤独", "祈り", "救い"],
     chars: 27758,
     modes: { jp: "texts/sagesse_jp.txt", orig: "texts/sagesse_fr.txt" }
   },
@@ -10490,6 +11932,8 @@ const WORKS = [
     year: 1852,
     tags: ["評伝"],
     contentTags: ["神秘", "宗教", "狂気", "歴史"],
+    synopsis: "ビセートルの王やビュコワ神父など、神秘思想に照らされた人々を描くネルヴァルの評伝集。宗教と狂気、歴史の奇人たちをたどる。",
+    motifs: ["評伝集", "神秘", "宗教", "狂気", "歴史", "奇人", "伝記"],
     chars: 237560,
     modes: { jp: "texts/illumines_jp.txt", orig: "texts/illumines_fr.txt" }
   },
@@ -10503,6 +11947,8 @@ const WORKS = [
     year: 1873,
     tags: ["詩集"],
     contentTags: ["愛", "海", "死", "孤独"],
+    synopsis: "ブルターニュの海とパリを往く、皮肉と孤独の詩集。愛と死と自己嘲笑を荒い韻律で歌う。",
+    motifs: ["詩集", "海", "ブルターニュ", "パリ", "愛", "死", "孤独", "皮肉"],
     chars: 74791,
     modes: { jp: "texts/amours_jaunes_jp.txt", orig: "texts/amours_jaunes_fr.txt" }
   },
@@ -10516,6 +11962,8 @@ const WORKS = [
     year: 1879,
     tags: ["詩集"],
     contentTags: ["愛", "夢", "死", "美"],
+    synopsis: "夜想曲やオルガンや薔薇と鈴蘭など、愛と夢と死を歌う詩集。",
+    motifs: ["詩集", "夜想曲", "オルガン", "薔薇", "愛", "夢", "死"],
     chars: 47014,
     modes: { jp: "texts/coffret_santal_jp.txt", orig: "texts/coffret_santal_fr.txt" }
   },
@@ -10529,6 +11977,8 @@ const WORKS = [
     year: 1901,
     tags: ["詩集"],
     contentTags: ["死", "夢", "孤独", "美"],
+    synopsis: "ヴェルサイユ、悲歌、春の夕べ、港の朝など、死と夢と孤独を歌う詩集。",
+    motifs: ["詩集", "ヴェルサイユ", "悲歌", "夕べ", "春", "死", "夢"],
     chars: 26220,
     modes: { jp: "texts/chariot_or_jp.txt", orig: "texts/chariot_or_fr.txt" }
   },
@@ -10542,6 +11992,8 @@ const WORKS = [
     year: 1893,
     tags: ["詩集"],
     contentTags: ["田舎", "死", "狂気", "貧困"],
+    synopsis: "衰えゆく田園と村、狂人の歌と乞食たちを通して、貧困と死と狂気を歌う詩集。",
+    motifs: ["詩", "田園", "村", "狂人", "乞食", "貧困", "死", "平原"],
     chars: 17271,
     modes: { jp: "texts/campagnes_hallucinees_jp.txt", orig: "texts/campagnes_hallucinees_fr.txt" }
   },
@@ -10555,6 +12007,8 @@ const WORKS = [
     year: 1895,
     tags: ["詩集"],
     contentTags: ["都市", "欲望", "死", "貧困"],
+    synopsis: "平原を飲み込む触手のような都市を、港と工場、証券取引所と群衆で歌う詩集。",
+    motifs: ["詩", "都市", "平原", "港", "工場", "群衆", "欲望", "死"],
     chars: 24886,
     modes: { jp: "texts/villes_tentaculaires_jp.txt", orig: "texts/villes_tentaculaires_fr.txt" }
   },
@@ -10568,6 +12022,8 @@ const WORKS = [
     year: 1923,
     tags: ["短編集"],
     contentTags: ["怪奇", "恐怖", "神秘", "死"],
+    synopsis: "死者の声、恐怖の角峰、闇を歩むもの、交霊会などを集めた怪奇短編集。見えるものと見えざるものの境が主題になる。",
+    motifs: ["短編集", "怪奇", "死者", "闇", "交霊会", "恐怖", "神秘", "地下鉄"],
     chars: 157691,
     modes: { jp: "texts/visible_invisible_jp.txt", orig: "texts/visible_invisible_en.txt" }
   },
@@ -10581,6 +12037,8 @@ const WORKS = [
     year: 1908,
     tags: ["短編集"],
     contentTags: ["怪奇", "神秘", "恐怖", "宗教"],
+    synopsis: "心霊の侵入や古き妖術に立ち向かう医師ジョン・サイレンスの事件を描く短編集。",
+    motifs: ["医師", "心霊", "妖術", "事件", "神秘", "恐怖", "短編集"],
     chars: 249632,
     modes: { jp: "texts/john_silence_jp.txt", orig: "texts/john_silence_en.txt" }
   },
@@ -10594,6 +12052,8 @@ const WORKS = [
     year: 1913,
     tags: ["短編集"],
     contentTags: ["怪奇", "幽霊", "恐怖", "推理"],
+    synopsis: "幽霊探偵カーナッキが、怪物の門や口笛の部屋などの事件を記録する短編集。推理と恐怖が交錯する。",
+    motifs: ["短編集", "探偵", "幽霊", "怪奇", "家", "部屋", "推理", "恐怖"],
     chars: 116322,
     modes: { jp: "texts/carnacki_jp.txt", orig: "texts/carnacki_en.txt" }
   },
@@ -10607,6 +12067,8 @@ const WORKS = [
     year: 1882,
     tags: ["短編集"],
     contentTags: ["都市", "秘密", "犯罪者", "運命"],
+    synopsis: "自殺クラブやラージャのダイヤモンドなど、ロンドンとパリを舞台に秘密と冒険が連鎖する短編集。フロリゼル王子が登場する。",
+    motifs: ["ロンドン", "パリ", "秘密", "冒険", "王子", "ダイヤモンド", "短編集"],
     chars: 232301,
     modes: { jp: "texts/new_arabian_nights_jp.txt", orig: "texts/new_arabian_nights_en.txt" }
   },
@@ -10620,6 +12082,8 @@ const WORKS = [
     year: 1791,
     tags: ["長編"],
     contentTags: ["城・館", "森", "愛", "秘密"],
+    synopsis: "森の修道院跡に身を寄せた少女アドリーヌが、秘密と迫害に追われるゴシック長編。愛と出生の謎。",
+    motifs: ["ゴシック", "少女", "修道院跡", "森", "秘密", "迫害", "愛"],
     chars: 315196,
     modes: { jp: "texts/romance_forest_jp.txt", orig: "texts/romance_forest_en.txt" }
   },
@@ -10633,6 +12097,8 @@ const WORKS = [
     year: 1892,
     tags: ["短編"],
     contentTags: ["女性", "狂気", "孤独", "病"],
+    synopsis: "産後の療養で屋敷の一室に閉じ込められた女が、黄色い壁紙の模様の中に女の影を見始める。",
+    motifs: ["壁紙", "療養", "監禁", "女", "模様", "狂気", "屋敷", "夫"],
     chars: 14179,
     modes: { jp: "texts/yellow_wallpaper_jp.txt", orig: "texts/yellow_wallpaper_en.txt" }
   },
@@ -10646,6 +12112,8 @@ const WORKS = [
     year: 1925,
     tags: ["短編集"],
     contentTags: ["怪奇", "恐怖", "神秘", "死"],
+    synopsis: "憑かれたドールハウス、珍しい祈祷書、丘の宝などをめぐる怪奇短編集。好奇心が、古い呪いの守り手を呼び起こす。",
+    motifs: ["短編集", "ドールハウス", "祈祷書", "丘", "宝", "呪い", "好奇心"],
     chars: 82728,
     modes: { jp: "texts/warning_curious_jp.txt", orig: "texts/warning_curious_en.txt" }
   },
@@ -10659,6 +12127,8 @@ const WORKS = [
     year: 1923,
     tags: ["短編集"],
     contentTags: ["怪奇", "幽霊", "恐怖", "神秘"],
+    synopsis: "クロール夫人の幽霊をはじめ、白猫や妖精、幽霊の恋人たちなど、アイルランドの怪異を集めた短編集。",
+    motifs: ["幽霊", "白猫", "妖精", "恋人", "怪異", "恐怖", "短編集"],
     chars: 186109,
     modes: { jp: "texts/madam_crowl_jp.txt", orig: "texts/madam_crowl_en.txt" }
   },
@@ -10672,6 +12142,8 @@ const WORKS = [
     year: 1892,
     tags: ["短編集"],
     contentTags: ["女性", "愛", "都市", "孤独"],
+    synopsis: "社交界の女たちの愛と虚栄と孤独を描く上品な短編集。都市のサロンと結婚の駆け引きが並ぶ。",
+    motifs: ["女", "社交界", "愛", "虚栄", "結婚", "都市", "短編集"],
     chars: 133092,
     modes: { jp: "texts/vanitas_jp.txt", orig: "texts/vanitas_en.txt" }
   },
@@ -10685,6 +12157,8 @@ const WORKS = [
     year: 1895,
     tags: ["短編集"],
     contentTags: ["推理", "犯罪者", "秘密", "貴族"],
+    synopsis: "隠遁するザレスキー公爵が、持ち込まれる難事件を推理で解く短編集。貴族の秘密と犯罪の影が、安楽椅子の探偵を呼ぶ。",
+    motifs: ["公爵", "探偵", "推理", "秘密", "犯罪", "隠遁", "短編集"],
     chars: 78351,
     modes: { jp: "texts/prince_zaleski_jp.txt", orig: "texts/prince_zaleski_en.txt" }
   },
@@ -10698,6 +12172,8 @@ const WORKS = [
     year: 1879,
     tags: ["中編"],
     contentTags: ["怪奇", "死", "宗教", "都市"],
+    synopsis: "フランスの町を死者たちが占め、生きている住民が城壁の外へ追放される。市長らの証言で組み立てる怪奇中編。",
+    motifs: ["町", "死者", "追放", "城壁", "市長", "証言", "宗教", "怪奇"],
     chars: 109882,
     modes: { jp: "texts/beleaguered_city_jp.txt", orig: "texts/beleaguered_city_en.txt" }
   },
@@ -10711,6 +12187,8 @@ const WORKS = [
     year: 1824,
     tags: ["長編"],
     contentTags: ["宗教", "罪", "狂気", "家族"],
+    synopsis: "スコットランドの厳格な信仰に育ったロバートが、謎の男ギル・マーティンと結びついていく。罪と狂気と家族の告白録。",
+    motifs: ["長編", "スコットランド", "信仰", "罪", "狂気", "家族", "分身", "告白"],
     chars: 191673,
     modes: { jp: "texts/justified_sinner_jp.txt", orig: "texts/justified_sinner_en.txt" }
   },
@@ -10724,6 +12202,8 @@ const WORKS = [
     year: 1875,
     tags: ["長編"],
     contentTags: ["怪奇", "城・館", "秘密", "愛"],
+    synopsis: "幽霊が出るという無人の屋敷に弁護士の若者が泊まり込み、借家人をめぐる秘密を追う怪奇長編。",
+    motifs: ["屋敷", "幽霊", "弁護士", "秘密", "怪奇", "愛", "借家人"],
     chars: 122405,
     modes: { jp: "texts/uninhabited_house_jp.txt", orig: "texts/uninhabited_house_en.txt" }
   },
@@ -10737,6 +12217,8 @@ const WORKS = [
     year: 1904,
     tags: ["短編集"],
     contentTags: ["怪奇", "幽霊", "童話・伝説", "異国"],
+    synopsis: "耳なし芳一、雪女、むじな、ろくろ首など、日本の怪談と伝説を集めた短編集。",
+    motifs: ["怪談", "日本", "幽霊", "雪女", "伝説", "短編集", "異国"],
     chars: 80147,
     modes: { jp: "texts/kwaidan_jp.txt", orig: "texts/kwaidan_en.txt" }
   },
@@ -10750,6 +12232,8 @@ const WORKS = [
     year: 1918,
     tags: ["短編集"],
     contentTags: ["怪奇", "恐怖", "死", "夢"],
+    synopsis: "月明かりの道、モクソンの主人、幽霊の谷など、怪奇と恐怖の短編集。",
+    motifs: ["短編集", "怪奇", "恐怖", "月明かり", "幽霊", "夢", "死"],
     chars: 137063,
     modes: { jp: "texts/can_such_things_jp.txt", orig: "texts/can_such_things_en.txt" }
   },
@@ -10763,6 +12247,8 @@ const WORKS = [
     year: 1869,
     tags: ["長編"],
     contentTags: ["愛", "病", "女性", "孤独"],
+    synopsis: "将校ジョルジョが美しい人妻クララを愛する一方、病んだ女フォスカの執着に取り憑かれる長編。愛と病と孤独の物語。",
+    motifs: ["将校", "人妻", "女", "病", "執着", "愛", "孤独"],
     chars: 143654,
     modes: { jp: "texts/fosca_jp.txt", orig: "texts/fosca_it.txt" }
   },
@@ -10776,6 +12262,8 @@ const WORKS = [
     year: 1902,
     tags: ["中編"],
     contentTags: ["愛", "死", "女性", "老い"],
+    synopsis: "老いた侯爵ブラドミンがガリシアの館を訪れ、昔の恋人コンチャとの愛と死に再会する中編。秋の老いと官能の物語。",
+    motifs: ["侯爵", "館", "恋人", "愛", "死", "老い", "ガリシア", "秋"],
     chars: 49867,
     modes: { jp: "texts/sonata_otono_jp.txt", orig: "texts/sonata_otono_es.txt" }
   },
@@ -10789,6 +12277,8 @@ const WORKS = [
     year: 1890,
     tags: ["長編"],
     contentTags: ["孤独", "貧困", "狂気", "都市"],
+    synopsis: "クリスチャニアの街で飢えに苦しむ無名の作家志望の青年を描くハムスンの長編。貧困と孤独、狂気めいた自尊心を描く。",
+    motifs: ["長編", "飢え", "作家志望", "青年", "都市", "貧困", "孤独", "狂気"],
     chars: 137047,
     modes: { jp: "texts/sult_jp.txt", orig: "texts/sult_no.txt" }
   },
@@ -10802,6 +12292,8 @@ const WORKS = [
     year: 1897,
     tags: ["長編"],
     contentTags: ["狂気", "宗教", "神秘", "孤独"],
+    synopsis: "パリで錬金術と神秘主義に取り憑かれた作家が、見えない者の手に追われる日々を記録する自伝的長編。狂気と信仰の境目。",
+    motifs: ["パリ", "錬金術", "狂気", "信仰", "神秘", "日記", "孤独"],
     chars: 121503,
     modes: { jp: "texts/inferno_strindberg_jp.txt", orig: "texts/inferno_strindberg_fr.txt" }
   },
@@ -10815,6 +12307,8 @@ const WORKS = [
     year: 1822,
     tags: ["中編"],
     contentTags: ["愛", "幻想", "童話・伝説", "死"],
+    synopsis: "スコットランドの湖畔で、小妖精トリルビーが漁師の妻ジャニーに恋する。幻想と愛と死の中編。",
+    motifs: ["小妖精", "湖", "漁師", "妻", "恋", "幻想", "死", "スコットランド"],
     chars: 43525,
     modes: { jp: "texts/trilby_jp.txt", orig: "texts/trilby_fr.txt" }
   },
@@ -10828,6 +12322,8 @@ const WORKS = [
     year: 1864,
     tags: ["長編"],
     contentTags: ["愛", "家族", "秘密", "犯罪者", "城・館"],
+    synopsis: "屋敷と家族の秘密、消えた男の手紙と指輪をめぐって進む長編。",
+    motifs: ["屋敷", "家族", "秘密", "手紙", "指輪", "犯罪", "愛"],
     chars: 420567,
     modes: { jp: "texts/wylders_hand_jp.txt", orig: "texts/wylders_hand_en.txt" }
   },
@@ -10841,6 +12337,8 @@ const WORKS = [
     year: 1899,
     tags: ["中編"],
     contentTags: ["愛", "美", "芸術", "狂気", "死"],
+    synopsis: "美しい像への崇拝に取り憑かれた男を描く中編。愛と芸術と狂気と死の物語。",
+    motifs: ["中編", "像", "崇拝", "愛", "芸術", "狂気", "死"],
     chars: 43813,
     modes: { jp: "texts/worshipper_image_jp.txt", orig: "texts/worshipper_image_en.txt" }
   },
@@ -10854,6 +12352,8 @@ const WORKS = [
     year: 1911,
     tags: ["長編"],
     contentTags: ["怪奇", "女性", "城・館", "恐怖", "愛"],
+    synopsis: "イングランドの館の地下に棲む巨大な白い虫と、美しい貴婦人をめぐる怪奇長編。",
+    motifs: ["白い虫", "館", "地下", "貴婦人", "怪奇", "恐怖", "愛"],
     chars: 118962,
     modes: { jp: "texts/white_worm_jp.txt", orig: "texts/white_worm_en.txt" }
   },
@@ -10867,6 +12367,8 @@ const WORKS = [
     year: 1901,
     tags: ["長編"],
     contentTags: ["死", "孤独", "旅人", "宗教", "夢"],
+    synopsis: "毒の紫の雲が人類を滅ぼし、生き残った男が空の都をさまよう長編。孤独と宗教と夢の中で、最後の人間の旅が続く。",
+    motifs: ["毒雲", "滅亡", "孤独", "旅", "宗教", "夢", "長編"],
     chars: 213175,
     modes: { jp: "texts/purple_cloud_jp.txt", orig: "texts/purple_cloud_en.txt" }
   },
@@ -10880,6 +12382,8 @@ const WORKS = [
     year: 1887,
     tags: ["短編集"],
     contentTags: ["怪奇", "海", "罪", "宗教", "田舎"],
+    synopsis: "スコットランドの海と島を舞台に、罪と怪奇と宗教的狂熱を描く短編集。マークハイムなど代表作を含む。",
+    motifs: ["スコットランド", "海", "島", "怪奇", "罪", "宗教", "短編集"],
     chars: 180468,
     modes: { jp: "texts/merry_men_jp.txt", orig: "texts/merry_men_en.txt" }
   },
@@ -10893,6 +12397,8 @@ const WORKS = [
     year: 1790,
     tags: ["長編"],
     contentTags: ["愛", "女性", "城・館", "家族", "恐怖"],
+    synopsis: "シチリアの城に住む姉妹が、母の秘密と父の支配に翻弄されるゴシック長編。愛と恐怖と家族の物語。",
+    motifs: ["ゴシック", "シチリア", "城", "姉妹", "母", "秘密", "家族", "恐怖"],
     chars: 155601,
     modes: { jp: "texts/sicilian_romance_jp.txt", orig: "texts/sicilian_romance_en.txt" }
   },
@@ -10906,6 +12412,8 @@ const WORKS = [
     year: 1900,
     tags: ["短編集"],
     contentTags: ["怪奇", "異国", "死", "夢", "神秘"],
+    synopsis: "屏風の乙女、鮫人の感謝、蝉、夜光虫など、日本の怪異と風物をめぐる短編集と随筆。",
+    motifs: ["日本", "怪異", "屏風", "蝉", "随筆", "短編集", "夢"],
     chars: 86429,
     modes: { jp: "texts/shadowings_jp.txt", orig: "texts/shadowings_en.txt" }
   },
@@ -10919,6 +12427,8 @@ const WORKS = [
     year: 1897,
     tags: ["随筆"],
     contentTags: ["美", "歴史", "幽霊", "芸術", "異国"],
+    synopsis: "古い家やイタリアの庭園やラヴェンナの幽霊をめぐる随筆集。歴史と美と旅への思索が集まる。",
+    motifs: ["随筆", "イタリア", "庭園", "幽霊", "古い家", "旅", "美"],
     chars: 109153,
     modes: { jp: "texts/limbo_jp.txt", orig: "texts/limbo_en.txt" }
   },
@@ -10932,6 +12442,8 @@ const WORKS = [
     year: 1908,
     tags: ["詩集"],
     contentTags: ["死", "愛", "美", "風刺", "夢"],
+    synopsis: "幻視や征服者やワルツなど、死と愛と風刺を歌う遺稿詩集。",
+    motifs: ["詩集", "幻視", "征服者", "ワルツ", "死", "愛", "風刺"],
     chars: 42609,
     modes: { jp: "texts/collier_griffes_jp.txt", orig: "texts/collier_griffes_fr.txt" }
   },
@@ -10945,6 +12457,8 @@ const WORKS = [
     year: 1896,
     tags: ["詩集"],
     contentTags: ["死", "病", "都市", "孤独", "宗教"],
+    synopsis: "夕べ、崩壊、黒い松明の三詩集で、病と都市、孤独と死を歌う詩集。",
+    motifs: ["詩", "夕べ", "崩壊", "松明", "病", "都市", "孤独", "死"],
     chars: 32268,
     modes: { jp: "texts/poemes_nouvelle_serie_jp.txt", orig: "texts/poemes_nouvelle_serie_fr.txt" }
   },
@@ -10958,6 +12472,8 @@ const WORKS = [
     year: 1882,
     tags: ["中編"],
     contentTags: ["死", "家族", "罪", "田舎", "恐怖"],
+    synopsis: "田舎の家族と死者をめぐり、罪と恐怖が広がっていく中編。",
+    motifs: ["死者", "家族", "罪", "田舎", "恐怖", "中編"],
     chars: 39670,
     modes: { jp: "texts/le_mort_jp.txt", orig: "texts/le_mort_fr.txt" }
   },
@@ -10971,6 +12487,8 @@ const WORKS = [
     year: 1899,
     tags: ["戯曲"],
     contentTags: ["愛", "美", "芸術家", "女性", "死"],
+    synopsis: "彫刻家をめぐり、妻とモデルの女が愛と芸術の名で争う戯曲。美を作る手と、家庭を守る手が引き裂かれる。",
+    motifs: ["戯曲", "彫刻家", "妻", "モデル", "芸術", "愛", "美"],
     chars: 53899,
     modes: { jp: "texts/gioconda_jp.txt", orig: "texts/gioconda_it.txt" }
   },
@@ -10984,6 +12502,8 @@ const WORKS = [
     year: 1904,
     tags: ["中編"],
     contentTags: ["愛", "宗教", "女性", "官能", "異国"],
+    synopsis: "若き侯爵ブラドミンがイタリアで、宗教と官能のあいだにいる女たちと出会う中編。春の異国と愛の物語。",
+    motifs: ["侯爵", "イタリア", "愛", "宗教", "女", "官能", "異国", "春"],
     chars: 45838,
     modes: { jp: "texts/sonata_primavera_jp.txt", orig: "texts/sonata_primavera_es.txt" }
   },
@@ -10997,6 +12517,8 @@ const WORKS = [
     year: 1920,
     tags: ["戯曲"],
     contentTags: ["都市", "芸術家", "死", "風刺", "貧困"],
+    synopsis: "盲目の詩人マックスがマドリードの夜をさまよい、芸術家たちの貧困と社会の腐敗を見る戯曲。ボヘミアの光と死の物語。",
+    motifs: ["戯曲", "詩人", "盲目", "マドリード", "夜", "貧困", "風刺", "芸術家"],
     chars: 48029,
     modes: { jp: "texts/luces_bohemia_jp.txt", orig: "texts/luces_bohemia_es.txt" }
   },
@@ -11010,6 +12532,8 @@ const WORKS = [
     year: 1915,
     tags: ["短編集"],
     contentTags: ["夢", "狂気", "死", "孤独", "芸術家"],
+    synopsis: "大いなる影、夢の男、私自身・他者などを収める短編集。芸術家たちの狂気と死と孤独が、燃える空の下に並ぶ。",
+    motifs: ["短編集", "影", "夢", "分身", "狂気", "死", "芸術家"],
     chars: 133548,
     modes: { jp: "texts/ceu_em_fogo_jp.txt", orig: "texts/ceu_em_fogo_pt.txt" }
   },
@@ -11023,6 +12547,8 @@ const WORKS = [
     year: 1892,
     tags: ["長編"],
     contentTags: ["愛", "孤独", "狂気", "青春", "田舎"],
+    synopsis: "海辺の町に現れた謎の男ヨハン・ナーゲルが、町の人々と令嬢ダグニーに波紋を広げるハムスンの長編。愛と孤独、狂気と青春を描く。",
+    motifs: ["長編", "海辺の町", "謎の男", "令嬢", "愛", "孤独", "狂気", "青春"],
     chars: 237583,
     modes: { jp: "texts/mysterier_jp.txt", orig: "texts/mysterier_no.txt" }
   },
@@ -11036,6 +12562,8 @@ const WORKS = [
     year: 1907,
     tags: ["戯曲"],
     contentTags: ["死", "家族", "秘密", "罪", "病"],
+    synopsis: "立派な屋敷に集う家族と客たちの秘密が、幽霊のような人々の前で剥がれていく戯曲。罪と病と死の室内劇。",
+    motifs: ["戯曲", "屋敷", "家族", "秘密", "罪", "病", "幽霊"],
     chars: 25806,
     modes: { jp: "texts/spoksonaten_jp.txt", orig: "texts/spoksonaten_sv.txt" }
   },
@@ -11049,6 +12577,8 @@ const WORKS = [
     year: 1898,
     tags: ["戯曲"],
     contentTags: ["死", "神話", "家族", "愛", "自然"],
+    synopsis: "フィンランド神話の死の国トゥオネラと、その白鳥をめぐる劇。英雄と母と死の物語。",
+    motifs: ["劇", "神話", "死の国", "白鳥", "英雄", "母", "フィンランド"],
     chars: 10771,
     modes: { jp: "texts/tuonelan_joutsen_jp.txt", orig: "texts/tuonelan_joutsen_fi.txt" }
   },
@@ -11062,6 +12592,8 @@ const WORKS = [
     year: 1900,
     tags: ["長編"],
     contentTags: ["家族", "異国", "神秘", "都市", "死"],
+    synopsis: "ジャワの植民地官吏の家庭が、見えない力と家族の秘密で少しずつ崩れていく。継母と継息子の関係も絡む。",
+    motifs: ["ジャワ", "植民地", "官吏", "家族", "継母", "継息子", "秘密", "崩壊"],
     chars: 164045,
     modes: { jp: "texts/stille_kracht_jp.txt", orig: "texts/stille_kracht_nl.txt" }
   },
@@ -11075,6 +12607,8 @@ const WORKS = [
     year: 1912,
     tags: ["日記"],
     contentTags: ["病", "狂気", "女性", "夢", "宗教"],
+    synopsis: "精神病の女性患者の日記と手紙を、医師が症例として分析する記録。",
+    motifs: ["日記", "精神病", "女性", "医師", "症例", "妄想", "夢"],
     chars: 110821,
     modes: { jp: "texts/elmebeteg_naploja_jp.txt", orig: "texts/elmebeteg_naploja_hu.txt" }
   },
@@ -11088,6 +12622,8 @@ const WORKS = [
     year: 1914,
     tags: ["短編集"],
     contentTags: ["怪奇", "神秘", "夢", "孤独", "自然"],
+    synopsis: "再生と犠牲など、神秘と夢と孤独をめぐる怪奇短編集。",
+    motifs: ["短編集", "怪奇", "神秘", "夢", "再生", "犠牲", "孤独"],
     chars: 251234,
     modes: { jp: "texts/incredible_adventures_jp.txt", orig: "texts/incredible_adventures_en.txt" }
   },
@@ -11101,6 +12637,8 @@ const WORKS = [
     year: 1892,
     tags: ["詩集"],
     contentTags: ["都市", "夜", "愛", "憂鬱", "女性"],
+    synopsis: "シモンズの初期詩集。ディエップの海辺や夜の都市、女の瞳と憂鬱を歌う詩を収める。",
+    motifs: ["詩集", "夜", "都市", "海辺", "女", "憂鬱", "愛"],
     chars: 20024,
     modes: { jp: "texts/silhouettes_symons_jp.txt", orig: "texts/silhouettes_symons_en.txt" }
   },
@@ -11114,6 +12652,8 @@ const WORKS = [
     year: 1899,
     tags: ["短編集"],
     contentTags: ["幽霊", "異国", "宗教", "怪奇", "夢"],
+    synopsis: "振袖、香、占い、蚕など、幽霊と信仰と日本の風物をめぐる短編集と随筆。",
+    motifs: ["日本", "幽霊", "香", "占い", "信仰", "随筆", "短編集"],
     chars: 88961,
     modes: { jp: "texts/ghostly_japan_jp.txt", orig: "texts/ghostly_japan_en.txt" }
   },
@@ -11127,6 +12667,8 @@ const WORKS = [
     year: 1894,
     tags: ["短編集"],
     contentTags: ["風刺", "宗教", "罪", "都市", "残酷"],
+    synopsis: "宗教と罪と都市の醜さを描く短編集。亡霊や囚人、葬送演説など、不愉快な題材の物語が並ぶ。",
+    motifs: ["短編集", "風刺", "宗教", "罪", "都市", "亡霊", "残酷"],
     chars: 108243,
     modes: { jp: "texts/histoires_desobligeantes_jp.txt", orig: "texts/histoires_desobligeantes_fr.txt" }
   },
@@ -11140,6 +12682,8 @@ const WORKS = [
     year: 1869,
     tags: ["中編"],
     contentTags: ["怪奇", "異国", "森", "愛", "運命"],
+    synopsis: "リトアニアの森の伯爵に熊の血が流れるという噂を、言語学者が追う怪奇中編。",
+    motifs: ["リトアニア", "伯爵", "熊", "森", "言語学者", "怪奇", "結婚"],
     chars: 33452,
     modes: { jp: "texts/lokis_jp.txt", orig: "texts/lokis_fr.txt" }
   },
@@ -11153,6 +12697,8 @@ const WORKS = [
     year: 1884,
     tags: ["詩集"],
     contentTags: ["愛", "憂鬱", "芸術", "都市", "夢"],
+    synopsis: "昔と近ごろの詩を集め、ピエロや骸骨や都市の場面を歌う詩集。愛と憂鬱と芸術の標本。",
+    motifs: ["詩集", "ピエロ", "骸骨", "愛", "憂鬱", "都市", "芸術"],
     chars: 40327,
     modes: { jp: "texts/jadis_naguere_jp.txt", orig: "texts/jadis_naguere_fr.txt" }
   },
@@ -11166,6 +12712,8 @@ const WORKS = [
     year: 1888,
     tags: ["長編"],
     contentTags: ["聖職者", "家族", "欲望", "田舎", "狂気"],
+    synopsis: "田舎の神父ジュールが、信仰と肉欲と狂気のあいだで身を滅ぼしていく姿を、甥が回想する。聖職者の内面の嵐の物語。",
+    motifs: ["神父", "田舎", "信仰", "欲望", "狂気", "甥", "回想"],
     chars: 174764,
     modes: { jp: "texts/abbe_jules_jp.txt", orig: "texts/abbe_jules_fr.txt" }
   },
@@ -11179,6 +12727,8 @@ const WORKS = [
     year: 1842,
     tags: ["短編集"],
     contentTags: ["都市", "風刺", "怪奇", "孤独", "ユーモア"],
+    synopsis: "鼻をなくした役人、肖像画に取り憑かれる画家、外套を奪われる小役人などを収めるゴーゴリの短編集。ペテルブルクの都市と風刺、怪奇と孤独を描く。",
+    motifs: ["短編集", "ペテルブルク", "役人", "鼻", "肖像画", "外套", "風刺", "怪奇"],
     chars: 145769,
     modes: { jp: "texts/petersburg_tales_jp.txt", orig: "texts/petersburg_tales_ru.txt" }
   },
@@ -11192,6 +12742,8 @@ const WORKS = [
     year: 1898,
     tags: ["日記"],
     contentTags: ["宗教", "狂気", "罪", "孤独", "夢"],
+    synopsis: "『地獄』の続きとして、信仰と狂気と夢の記録を綴る日記。スヴェーデンボリ研究とパリの日々。",
+    motifs: ["日記", "信仰", "狂気", "夢", "パリ", "罪", "孤独"],
     chars: 110400,
     modes: { jp: "texts/legender_strindberg_jp.txt", orig: "texts/legender_strindberg_sv.txt" }
   },
@@ -11205,6 +12757,8 @@ const WORKS = [
     year: 1912,
     tags: ["短編集"],
     contentTags: ["自然", "怪奇", "森", "神秘", "夢"],
+    synopsis: "木々に愛された男、南風、海の発作など、自然の力と怪異を描く短編集。",
+    motifs: ["短編集", "自然", "森", "木", "海", "怪奇", "神秘"],
     chars: 310966,
     modes: { jp: "texts/pans_garden_jp.txt", orig: "texts/pans_garden_en.txt" }
   },
@@ -11218,6 +12772,8 @@ const WORKS = [
     year: 1869,
     tags: ["長編"],
     contentTags: ["推理", "秘密", "家族", "城・館", "愛"],
+    synopsis: "少女アリス・メイベルが老郷士の館グレンジに迎えられ、家族と相続の秘密に巻き込まれる長編。",
+    motifs: ["少女", "館", "老郷士", "家族", "相続", "秘密", "推理"],
     chars: 305763,
     modes: { jp: "texts/wyvern_mystery_jp.txt", orig: "texts/wyvern_mystery_en.txt" }
   },
@@ -11231,6 +12787,8 @@ const WORKS = [
     year: 1907,
     tags: ["長編"],
     contentTags: ["海", "怪奇", "旅", "恐怖", "孤独"],
+    synopsis: "難破したグレン・キャリグ号のボートで、孤独の地と海藻の海をさまよう船員たち。怪物と恐怖の航海記。",
+    motifs: ["長編", "難破", "ボート", "海", "海藻", "怪物", "孤独", "航海"],
     chars: 123387,
     modes: { jp: "texts/glen_carrig_jp.txt", orig: "texts/glen_carrig_en.txt" }
   },
@@ -11244,6 +12802,8 @@ const WORKS = [
     year: 1882,
     tags: ["短編集"],
     contentTags: ["戦争", "愛", "女性", "風刺", "死"],
+    synopsis: "占領下の館でプロイセン軍将校フィフィをめぐる表題作ほか、戦争と女と死を描く短編集。",
+    motifs: ["戦争", "将校", "館", "女", "占領", "死", "短編集"],
     chars: 80464,
     modes: { jp: "texts/mademoiselle_fifi_jp.txt", orig: "texts/mademoiselle_fifi_fr.txt" }
   },
@@ -11257,6 +12817,8 @@ const WORKS = [
     year: 1898,
     tags: ["詩集"],
     contentTags: ["都市", "夜", "憂鬱", "宗教", "夢"],
+    synopsis: "ランプの連作を中心に、故郷の空と夜と憂鬱を歌う詩集。",
+    motifs: ["詩集", "ランプ", "故郷", "空", "夜", "憂鬱", "夢"],
     chars: 30391,
     modes: { jp: "texts/miroir_ciel_natal_jp.txt", orig: "texts/miroir_ciel_natal_fr.txt" }
   },
@@ -11270,6 +12832,8 @@ const WORKS = [
     year: 1906,
     tags: ["長編"],
     contentTags: ["家族", "老い", "秘密", "罪", "喪失"],
+    synopsis: "老いた人々の過去の秘密と罪が、子孫の世代まで影を落とす家族小説。過ぎゆくものへの喪失の物語。",
+    motifs: ["家族", "老い", "秘密", "罪", "喪失", "世代", "過去"],
     chars: 212958,
     modes: { jp: "texts/oude_menschen_jp.txt", orig: "texts/oude_menschen_nl.txt" }
   },
@@ -11283,6 +12847,8 @@ const WORKS = [
     year: 1902,
     tags: ["短編集"],
     contentTags: ["田舎", "宗教", "女性", "死", "残酷"],
+    synopsis: "ペスカーラ地方の田舎で、宗教と欲望と死に生きた人々の短編集。処女オルソラをはじめ、女たちの苛烈な運命が並ぶ。",
+    motifs: ["短編集", "田舎", "宗教", "女", "処女", "死", "運命"],
     chars: 194991,
     modes: { jp: "texts/novelle_pescara_jp.txt", orig: "texts/novelle_pescara_it.txt" }
   },
@@ -11296,6 +12862,8 @@ const WORKS = [
     year: 1903,
     tags: ["短編集"],
     contentTags: ["怪奇", "田舎", "宗教", "死", "童話・伝説"],
+    synopsis: "ガリシアの田舎を舞台に、恐怖、ベアトリス、仮面の王、ロサリートなどを収める短編集。宗教と死と伝説の標本集。",
+    motifs: ["短編集", "ガリシア", "田舎", "怪奇", "宗教", "死", "伝説", "仮面"],
     chars: 73148,
     modes: { jp: "texts/jardin_umbrio_jp.txt", orig: "texts/jardin_umbrio_es.txt" }
   },
@@ -11309,6 +12877,8 @@ const WORKS = [
     year: 1902,
     tags: ["戯曲"],
     contentTags: ["家族", "女性", "罪", "愛", "死"],
+    synopsis: "母と子と愛をめぐる家族の罪と秘密を描く戯曲。過去が現在の関係を脅かす。",
+    motifs: ["母", "息子", "家族", "罪", "秘密", "愛", "戯曲"],
     chars: 38200,
     modes: { jp: "texts/matka_przybyszewski_jp.txt", orig: "texts/matka_przybyszewski_pl.txt" }
   },
@@ -11322,6 +12892,8 @@ const WORKS = [
     year: 1897,
     tags: ["短編集"],
     contentTags: ["神秘", "宗教", "童話・伝説", "夢", "芸術家"],
+    synopsis: "アイルランドの伝説と神秘の薔薇をめぐる短編集。吟遊詩人や王や聖者の幻影が、黄昏の世界に現れる。",
+    motifs: ["アイルランド", "伝説", "薔薇", "神秘", "王", "聖者", "短編集"],
     chars: 44387,
     modes: { jp: "texts/secret_rose_jp.txt", orig: "texts/secret_rose_en.txt" }
   },
@@ -11335,6 +12907,8 @@ const WORKS = [
     year: 1900,
     tags: ["中編"],
     contentTags: ["都市", "青春", "罪", "孤独", "風刺"],
+    synopsis: "決闘の掟に縛られた少尉グストゥルが、侮辱を受けた夜にウィーンをさまよう中編。彼の内心の独白だけで、名誉と臆病が暴かれる。",
+    motifs: ["少尉", "ウィーン", "決闘", "名誉", "独白", "夜", "風刺"],
     chars: 27736,
     modes: { jp: "texts/lieutenant_gustl_jp.txt", orig: "texts/lieutenant_gustl_de.txt" }
   },
@@ -11348,6 +12922,8 @@ const WORKS = [
     year: 1904,
     tags: ["中編"],
     contentTags: ["戦争", "狂気", "恐怖", "死", "病"],
+    synopsis: "戦争の手稿断片として綴られる、赤い笑いに取り憑かれた兵士とその弟の狂気の記録。",
+    motifs: ["戦争", "手稿", "兵士", "狂気", "恐怖", "死", "兄弟"],
     chars: 51976,
     modes: { jp: "texts/red_laugh_jp.txt", orig: "texts/red_laugh_ru.txt" }
   },
@@ -11361,6 +12937,8 @@ const WORKS = [
     year: 1905,
     tags: ["日記"],
     contentTags: ["都市", "孤独", "罪", "愛", "憂鬱"],
+    synopsis: "ストックホルムの医師グラースが日記に孤独と憂鬱を書き、牧師の妻への思いと罪の誘惑に揺れる。都市の夏の記録。",
+    motifs: ["医師", "日記", "ストックホルム", "孤独", "憂鬱", "牧師", "妻", "罪"],
     chars: 97753,
     modes: { jp: "texts/doktor_glas_jp.txt", orig: "texts/doktor_glas_sv.txt" }
   },
@@ -11374,6 +12952,8 @@ const WORKS = [
     year: 1904,
     tags: ["長編"],
     contentTags: ["孤独", "運命", "都市", "ユーモア", "秘密"],
+    synopsis: "死んだことにされた男マッティア・パスカルが、アドリアーノ・メイスという別人として生き直そうとするピランデッロの長編。運命と孤独、秘密とユーモアを描く。",
+    motifs: ["長編", "別人", "二重生活", "運命", "孤独", "秘密", "ユーモア", "都市"],
     chars: 201641,
     modes: { jp: "texts/mattia_pascal_jp.txt", orig: "texts/mattia_pascal_it.txt" }
   },
@@ -11387,6 +12967,8 @@ const WORKS = [
     year: 1914,
     tags: ["長編"],
     contentTags: ["孤独", "愛", "夢", "芸術家", "運命"],
+    synopsis: "霧の中をさまよう青年アウグストが恋に落ち、やがて自分が小説の登場人物ではないかと疑い始める。",
+    motifs: ["霧", "青年", "恋", "孤独", "夢", "小説家", "運命", "犬"],
     chars: 148293,
     modes: { jp: "texts/niebla_jp.txt", orig: "texts/niebla_es.txt" }
   },
@@ -11400,6 +12982,8 @@ const WORKS = [
     year: 1904,
     tags: ["詩集"],
     contentTags: ["自然", "愛", "宗教", "夢", "女性"],
+    synopsis: "楽園で目覚めるイヴの歌声をたどる詩集。自然と愛、宗教と夢のあふれる最初の朝の詩篇。",
+    motifs: ["イヴ", "楽園", "詩集", "自然", "愛", "宗教", "夢", "朝"],
     chars: 32215,
     modes: { jp: "texts/chanson_eve_jp.txt", orig: "texts/chanson_eve_fr.txt" }
   },
@@ -11413,6 +12997,8 @@ const WORKS = [
     year: 1894,
     tags: ["長編"],
     contentTags: ["家族", "罪", "孤独", "女性", "憂鬱"],
+    synopsis: "孤独な男が、結婚生活と妻の死に至る自分の内面を、遺された告白として書き残す長編。家族と罪と憂鬱の記録。",
+    motifs: ["告白", "夫婦", "妻", "結婚", "孤独", "罪", "憂鬱"],
     chars: 176365,
     modes: { jp: "texts/nagelaten_bekentenis_jp.txt", orig: "texts/nagelaten_bekentenis_nl.txt" }
   },
@@ -11426,6 +13012,8 @@ const WORKS = [
     year: 1898,
     tags: ["詩集"],
     contentTags: ["愛", "復讐", "憂鬱", "女性", "死"],
+    synopsis: "愛と復讐と憂鬱を歌う十二編の詩集。女と死への執着が連作の形で綴られる。",
+    motifs: ["詩集", "連作詩", "愛", "復讐", "憂鬱", "女", "死"],
     chars: 5685,
     modes: { jp: "texts/mstiva_kantilena_jp.txt", orig: "texts/mstiva_kantilena_cs.txt" }
   },
@@ -11439,6 +13027,8 @@ const WORKS = [
     year: 1829,
     tags: ["長編"],
     contentTags: ["歴史", "宗教", "戦争", "愛", "残酷"],
+    synopsis: "16世紀フランス、宗教対立の渦中のパリで、信仰を異にする兄弟と宮廷の恋愛が描かれる歴史長編。",
+    motifs: ["パリ", "宗教戦争", "兄弟", "ユグノー", "カトリック", "宮廷", "歴史"],
     chars: 150708,
     modes: { jp: "texts/charles9_jp.txt", orig: "texts/charles9_fr.txt" }
   },
@@ -11452,6 +13042,8 @@ const WORKS = [
     year: 1883,
     tags: ["短編集"],
     contentTags: ["田舎", "戦争", "死", "ユーモア", "残酷"],
+    synopsis: "狩りの食卓で語られる、ノルマンディーの田舎と戦争、狂女や木靴など残酷とユーモアの短編集。",
+    motifs: ["狩り", "山鴫", "ノルマンディー", "田舎", "戦争", "狂女", "短編集"],
     chars: 78639,
     modes: { jp: "texts/becasse_jp.txt", orig: "texts/becasse_fr.txt" }
   },
@@ -11466,6 +13058,8 @@ const WORKS = [
     yearLabel: "1830（執筆1773–78）",
     tags: ["評論"],
     contentTags: ["芸術", "風刺", "孤独"],
+    synopsis: "俳優は感情に溺れるのではなく、観察と技術で演じるべきだと論じる評論。芸術と孤独が主題になる。",
+    motifs: ["評論", "俳優", "演技", "芸術", "観察", "技術", "孤独"],
     chars: 48103,
     modes: { jp: "texts/paradoxe_comedien_jp.txt", orig: "texts/paradoxe_comedien_fr.txt" }
   },
@@ -11479,6 +13073,8 @@ const WORKS = [
     year: 1887,
     tags: ["短編集"],
     contentTags: ["怪奇", "異国", "愛", "死", "童話・伝説"],
+    synopsis: "大鐘の魂、磁器の神など、中国の伝説に取材した幽霊譚の短編集。",
+    motifs: ["中国", "幽霊", "伝説", "鐘", "磁器", "愛", "短編集"],
     chars: 48597,
     modes: { jp: "texts/chinese_ghosts_jp.txt", orig: "texts/chinese_ghosts_en.txt" }
   },
@@ -11492,6 +13088,8 @@ const WORKS = [
     year: 1893,
     tags: ["短編集"],
     contentTags: ["海", "異国", "怪奇", "欲望", "死"],
+    synopsis: "南太平洋の島々を舞台に、瓶の小鬼や禁忌と宣教師を描く短編集。異国の海と欲望と怪奇の物語。",
+    motifs: ["南太平洋", "島", "海", "小鬼", "宣教師", "禁忌", "短編集"],
     chars: 99572,
     modes: { jp: "texts/island_nights_jp.txt", orig: "texts/island_nights_en.txt" }
   },
@@ -11505,6 +13103,8 @@ const WORKS = [
     year: 1785,
     tags: ["短編集"],
     contentTags: ["幻想", "風刺", "ユーモア", "貴族", "神秘"],
+    synopsis: "王と三人の娘、さいころ箱、ブランデー漬けの桃など、妖精物語の形を借りた風刺と幻想の短編集。",
+    motifs: ["短編集", "妖精物語", "風刺", "幻想", "王", "娘", "貴族", "ユーモア"],
     chars: 25522,
     modes: { jp: "texts/hieroglyphic_tales_jp.txt", orig: "texts/hieroglyphic_tales_en.txt" }
   },
@@ -11518,6 +13118,8 @@ const WORKS = [
     year: 1915,
     tags: ["長編"],
     contentTags: ["女性", "異国", "家族", "愛", "風刺"],
+    synopsis: "男たちが迷い込んだ、女だけで築かれた理想の国ハーランドを描く長編。結婚と家族と社会の常識が問い直される。",
+    motifs: ["女の国", "理想郷", "男たち", "結婚", "家族", "社会", "風刺"],
     chars: 134174,
     modes: { jp: "texts/herland_jp.txt", orig: "texts/herland_en.txt" }
   },
@@ -11531,6 +13133,8 @@ const WORKS = [
     year: 1891,
     tags: ["短編集"],
     contentTags: ["戦争", "死", "恐怖", "残酷", "風刺"],
+    synopsis: "アウル・クリーク橋での出来事、チカマウガなど、南北戦争の兵士たちの死を描く短編集。",
+    motifs: ["短編集", "南北戦争", "兵士", "死", "恐怖", "橋", "風刺"],
     chars: 161495,
     modes: { jp: "texts/midst_of_life_jp.txt", orig: "texts/midst_of_life_en.txt" }
   },
@@ -11544,6 +13148,8 @@ const WORKS = [
     year: 1888,
     tags: ["長編"],
     contentTags: ["芸術家", "青春", "都市", "異国", "愛"],
+    synopsis: "パリで絵を学ぶ青年が、芸術家社会と女たち、異国の都市での青春を告白する長編。",
+    motifs: ["青年", "パリ", "画家", "芸術家", "告白", "青春", "異国", "愛"],
     chars: 138017,
     modes: { jp: "texts/confessions_young_man_jp.txt", orig: "texts/confessions_young_man_en.txt" }
   },
@@ -11557,6 +13163,8 @@ const WORKS = [
     year: 1846,
     tags: ["短編集"],
     contentTags: ["罪", "宗教", "怪奇", "田舎", "孤独"],
+    synopsis: "あざ、若きグッドマン・ブラウン、ラパッチーニの娘、天国への鉄道などを集めた短編集。罪と宗教と怪奇が主題になる。",
+    motifs: ["短編集", "牧師館", "あざ", "娘", "鉄道", "罪", "宗教", "怪奇"],
     chars: 337546,
     modes: { jp: "texts/mosses_old_manse_jp.txt", orig: "texts/mosses_old_manse_en.txt" }
   },
@@ -11570,6 +13178,8 @@ const WORKS = [
     year: 1902,
     tags: ["長編"],
     contentTags: ["海", "神秘", "愛", "探偵・推理", "歴史"],
+    synopsis: "スコットランドの海岸で、千里眼の男が海の謎と古い宝と暗号に巻き込まれる長編。",
+    motifs: ["海岸", "千里眼", "宝", "暗号", "愛", "歴史", "神秘"],
     chars: 324727,
     modes: { jp: "texts/mystery_of_sea_jp.txt", orig: "texts/mystery_of_sea_en.txt" }
   },
@@ -11583,6 +13193,8 @@ const WORKS = [
     year: 1871,
     tags: ["長編"],
     contentTags: ["犯罪者", "復讐", "城・館", "愛", "神秘"],
+    synopsis: "モートレイク・ホールを舞台に、犯罪と復讐、名前のない男の秘密をめぐる長編。",
+    motifs: ["屋敷", "犯罪", "復讐", "秘密", "男", "愛", "神秘"],
     chars: 366381,
     modes: { jp: "texts/checkmate_lefanu_jp.txt", orig: "texts/checkmate_lefanu_en.txt" }
   },
@@ -11597,6 +13209,8 @@ const WORKS = [
     yearLabel: "1896–97",
     tags: ["詩集"],
     contentTags: ["森", "孤独", "愛", "死", "神話"],
+    synopsis: "『三月の歌』など初期の詩集三冊の合本。故郷と森、愛と孤独と死を歌う若き日の詩。",
+    motifs: ["詩集", "初期詩", "故郷", "森", "愛", "孤独", "死", "神話"],
     chars: 52672,
     modes: { jp: "texts/leino_early_poems_jp.txt", orig: "texts/leino_early_poems_fi.txt" }
   },
@@ -11610,6 +13224,8 @@ const WORKS = [
     year: 1869,
     tags: ["短編集"],
     contentTags: ["愛", "芸術", "死", "病", "残酷"],
+    synopsis: "ロレンツォ・アルヴィアーティ、リッカルド・ヴァイツェン、ブーヴァールを収める短編集。芸術家たちの愛と死と病の物語。",
+    motifs: ["短編集", "芸術家", "愛", "芸術", "死", "病", "残酷"],
     chars: 71322,
     modes: { jp: "texts/amore_arte_jp.txt", orig: "texts/amore_arte_it.txt" }
   },
@@ -11623,6 +13239,8 @@ const WORKS = [
     year: 1903,
     tags: ["中編"],
     contentTags: ["女性", "罪", "家族", "田舎", "死"],
+    synopsis: "ギリシアの島の老婆が、女の子の苦しい人生を救いと信じて罪を重ねていく中編。",
+    motifs: ["島", "老婆", "少女", "罪", "家族", "田舎", "信仰"],
     chars: 75720,
     modes: { jp: "texts/fonissa_jp.txt", orig: "texts/fonissa_el.txt" }
   },
@@ -11636,6 +13254,8 @@ const WORKS = [
     year: 1872,
     tags: ["中編"],
     contentTags: ["夢", "愛", "孤独", "神秘", "青春"],
+    synopsis: "貧しい青年ディオニスが、夢の中で過去の時代へ旅し、愛する女と出会う。夢と現実と神秘が交錯する中編。",
+    motifs: ["青年", "夢", "時間旅行", "愛", "神秘", "孤独", "中編"],
     chars: 35791,
     modes: { jp: "texts/sarmanul_dionis_jp.txt", orig: "texts/sarmanul_dionis_ro.txt" }
   },
@@ -11649,6 +13269,8 @@ const WORKS = [
     year: 1934,
     tags: ["詩集"],
     contentTags: ["歴史", "海", "神話", "運命", "異国"],
+    synopsis: "ポルトガルの歴史と海の航海を、紋章と神話の形で歌う詩集。過去の英雄たちが、未来の帝国の夢に呼び戻される。",
+    motifs: ["詩集", "ポルトガル", "海", "航海", "歴史", "神話", "紋章"],
     chars: 9086,
     modes: { jp: "texts/mensagem_jp.txt", orig: "texts/mensagem_pt.txt" }
   },
@@ -11662,6 +13284,8 @@ const WORKS = [
     year: 1886,
     tags: ["長編"],
     contentTags: ["田舎", "城・館", "貴族", "僧侶・聖職者", "家族"],
+    synopsis: "ガリシアの山奥の館に赴任した若い司祭が、領主の暴力と使用人たちの支配に巻き込まれる。",
+    motifs: ["司祭", "館", "山奥", "領主", "暴力", "使用人", "ガリシア"],
     chars: 192208,
     modes: { jp: "texts/pazos_ulloa_jp.txt", orig: "texts/pazos_ulloa_es.txt" }
   },
@@ -11675,6 +13299,8 @@ const WORKS = [
     year: 1878,
     tags: ["長編"],
     contentTags: ["愛", "家族", "都市", "罪", "女性"],
+    synopsis: "リスボンの人妻ルイーザが、いとこのバジーリオと再会して関係を持つ。召使いの脅迫が家庭を締め上げていく。",
+    motifs: ["いとこ", "人妻", "リスボン", "召使い", "脅迫", "手紙", "不倫"],
     chars: 296336,
     modes: { jp: "texts/primo_basilio_jp.txt", orig: "texts/primo_basilio_pt.txt" }
   },
@@ -11689,6 +13315,8 @@ const WORKS = [
     yearLabel: "1913（執筆1911）",
     tags: ["短編"],
     contentTags: ["狂気", "残酷", "都市", "孤独", "死"],
+    synopsis: "精神病院を出た男が都市をさまよい、狂気と暴力に突き動かされていくゲオルク・ハイムの短編。孤独と死を描く表現主義の物語。",
+    motifs: ["短編", "精神病院", "狂気", "都市", "暴力", "孤独", "死", "表現主義"],
     chars: 10907,
     modes: { jp: "texts/der_irre_jp.txt", orig: "texts/der_irre_de.txt" }
   },
@@ -11703,6 +13331,8 @@ const WORKS = [
     yearLabel: "未完の断片",
     tags: ["戯曲"],
     contentTags: ["愛", "欲望", "宗教", "女性", "歴史"],
+    synopsis: "フィレンツェの商人の妻と若い公子の逢瀬を描く悲劇と、砂漠の隠者と娼婦が出会う未完の戯曲を収める。愛と欲望、宗教が交錯する二編。",
+    motifs: ["戯曲", "フィレンツェ", "商人", "妻", "公子", "隠者", "娼婦", "宗教"],
     chars: 15759,
     modes: {
       jp: "./texts/florentine_sainte_jp.txt",
@@ -11719,6 +13349,8 @@ const WORKS = [
     year: 1883,
     tags: ["戯曲"],
     contentTags: ["愛", "復讐", "貴族", "歴史", "死"],
+    synopsis: "父の復讐を誓う青年グイードが、暴君であるパドヴァ公爵の妻と恋に落ちる韻文悲劇。愛と復讐、貴族の宮廷を描く。",
+    motifs: ["戯曲", "悲劇", "公爵夫人", "復讐", "愛", "貴族", "宮廷", "イタリア"],
     chars: 57740,
     modes: {
       jp: "./texts/duchess_padua_jp.txt",
@@ -11735,6 +13367,8 @@ const WORKS = [
     year: 1880,
     tags: ["戯曲"],
     contentTags: ["革命", "愛", "女性", "歴史", "死"],
+    synopsis: "帝政ロシアの虚無主義者ヴェーラが、皇太子への愛と革命の大義のあいだで揺れる戯曲。暗殺計画と宮廷の陰謀を描く。",
+    motifs: ["戯曲", "ロシア", "虚無主義者", "革命", "皇太子", "愛", "暗殺", "宮廷"],
     chars: 48922,
     modes: {
       jp: "./texts/vera_jp.txt",
@@ -11752,6 +13386,8 @@ const WORKS = [
     yearLabel: "1881年初版",
     tags: ["詩"],
     contentTags: ["美", "青春", "愛", "夢", "宗教"],
+    synopsis: "ラヴェンナやイタリアのソネット、自由や美をうたう初期詩を中心とするワイルドの詩集。青春と愛、夢と宗教が響く。",
+    motifs: ["詩集", "ソネット", "イタリア", "美", "青春", "愛", "夢", "宗教"],
     chars: 86634,
     modes: {
       jp: "./texts/wilde_poems_jp.txt",
@@ -11768,6 +13404,8 @@ const WORKS = [
     year: 1891,
     tags: ["論文"],
     contentTags: ["革命", "美", "芸術", "孤独", "風刺"],
+    synopsis: "社会主義のもとで個人が芸術と個性を自由に開花させる未来を論じるワイルドの論文。貧困の廃止と芸術家の自立を説く。",
+    motifs: ["論文", "社会主義", "個人主義", "芸術", "個性", "貧困", "自由"],
     chars: 34526,
     modes: {
       jp: "./texts/soul_of_man_jp.txt",
@@ -11784,6 +13422,8 @@ const WORKS = [
     year: 1891,
     tags: ["評論"],
     contentTags: ["芸術", "美", "風刺", "夢", "都市"],
+    synopsis: "『嘘の衰退』『芸術家としての批評家』など四編を収めるワイルドの評論集。芸術と美、批評のあり方を対話と逆説で論じる。",
+    motifs: ["評論集", "芸術", "美", "批評", "嘘", "対話", "逆説"],
     chars: 142032,
     modes: {
       jp: "./texts/intentions_jp.txt",
@@ -11800,6 +13440,8 @@ const WORKS = [
     year: 1905,
     tags: ["書簡"],
     contentTags: ["孤独", "罪", "宗教", "愛", "喪失"],
+    synopsis: "獄中のワイルドが恋人へ宛てた長大な書簡。愛と裏切り、苦しみと宗教、芸術への思いを綴る。",
+    motifs: ["書簡", "獄中", "恋人", "苦しみ", "宗教", "芸術", "孤独", "罪"],
     chars: 75060,
     modes: {
       jp: "./texts/de_profundis_jp.txt",
@@ -11816,6 +13458,8 @@ const WORKS = [
     year: 1898,
     tags: ["詩"],
     contentTags: ["犯罪者", "死", "罪", "孤独", "愛"],
+    synopsis: "レディング牢獄で処刑を待つ囚人を見つめるワイルドの長詩。罪と愛、死刑と牢獄の夜をうたう。",
+    motifs: ["長詩", "牢獄", "囚人", "死刑", "罪", "愛", "孤独"],
     chars: 9968,
     modes: {
       jp: "./texts/reading_gaol_jp.txt",
@@ -11832,6 +13476,8 @@ const WORKS = [
     year: 1891,
     tags: ["短編集"],
     contentTags: ["運命", "犯罪者", "風刺", "ユーモア", "貴族"],
+    synopsis: "手相占いで殺人を予言された貴族の表題作ほか、カンタヴィルの幽霊や模範的百万長者を収める短編集。運命と風刺、ユーモアの物語集。",
+    motifs: ["短編集", "貴族", "手相占い", "予言", "幽霊", "百万長者", "風刺", "運命"],
     chars: 92453,
     modes: {
       jp: "./texts/savile_jp.txt",
@@ -11848,6 +13494,8 @@ const WORKS = [
     year: 1893,
     tags: ["戯曲"],
     contentTags: ["女性", "家族", "風刺", "貴族", "罪"],
+    synopsis: "社交界の青年ジェラルドの母と、過去に彼女を捨てた男イリングワース卿が再会する戯曲。貴族社会の風刺と母子の物語。",
+    motifs: ["戯曲", "社交界", "母子", "貴族", "風刺", "過去", "罪"],
     chars: 64020,
     modes: {
       jp: "./texts/woman_no_importance_jp.txt",
@@ -11864,6 +13512,8 @@ const WORKS = [
     year: 1892,
     tags: ["戯曲"],
     contentTags: ["女性", "家族", "風刺", "都市", "貴族"],
+    synopsis: "夫の浮気を疑うウィンダミア夫人の誕生パーティーに、謎の女性アーリン夫人が現れる戯曲。扇をめぐる社交界の誤解と秘密を描く。",
+    motifs: ["戯曲", "夫人", "扇", "社交界", "夫婦", "秘密", "風刺", "貴族"],
     chars: 57225,
     modes: {
       jp: "./texts/windermere_fan_jp.txt",
@@ -11880,6 +13530,8 @@ const WORKS = [
     year: 1895,
     tags: ["戯曲"],
     contentTags: ["家族", "罪", "風刺", "貴族", "女性"],
+    synopsis: "過去の不正を脅迫される政治家ロバート・チルターンと、理想の夫を信じる妻の戯曲。社交界の風刺と夫婦の危機を描く。",
+    motifs: ["戯曲", "政治家", "妻", "脅迫", "過去", "社交界", "風刺", "夫婦"],
     chars: 86466,
     modes: {
       jp: "./texts/ideal_husband_jp.txt",
@@ -11896,6 +13548,8 @@ const WORKS = [
     year: 1895,
     tags: ["戯曲"],
     contentTags: ["愛", "青春", "ユーモア", "風刺", "貴族"],
+    synopsis: "田舎と都会で二重の名前を使い分ける二人の青年が、恋と身元の取り違えに巻き込まれる喜劇。貴族社会の風刺とユーモアに満ちる。",
+    motifs: ["戯曲", "喜劇", "青年", "二重生活", "恋", "取り違え", "貴族", "風刺"],
     chars: 56740,
     modes: {
       jp: "./texts/earnest_jp.txt",
@@ -11912,6 +13566,8 @@ const WORKS = [
     year: 1893,
     tags: ["戯曲"],
     contentTags: ["女性", "欲望", "宗教", "死", "古代"],
+    synopsis: "ヘロデ王の宮廷で、王女サロメが預言者ヨカナーンに執着する一幕の悲劇。欲望と宗教、月の夜の死を描く。",
+    motifs: ["戯曲", "悲劇", "王女", "預言者", "欲望", "宮廷", "月", "古代"],
     chars: 26154,
     modes: {
       jp: "./texts/salome_jp.txt",
@@ -11928,6 +13584,8 @@ const WORKS = [
     year: 1891,
     tags: ["長編", "幻想"],
     contentTags: ["青春", "美", "欲望", "罪", "幻想"],
+    synopsis: "美貌の青年ドリアンの代わりに、肖像画だけが老いて醜くなっていく。快楽と罪の二重生活。",
+    motifs: ["肖像画", "美貌", "青年", "快楽", "罪", "二重生活", "画家"],
     chars: 190523,
     modes: {
       jp: "./texts/dorian_gray_jp.txt",
@@ -11945,6 +13603,8 @@ const WORKS = [
     yearLabel: "1839–46",
     tags: ["短編集", "推理", "恐怖"],
     contentTags: ["推理", "恐怖", "怪奇", "犯罪者", "死"],
+    synopsis: "黄金虫、盗まれた手紙、ウィリアム・ウィルソン、リジーア、落とし穴と振り子などを収める短編集。推理と分身と恐怖の標本集。",
+    motifs: ["短編集", "黄金虫", "手紙", "分身", "振り子", "推理", "恐怖", "犯罪"],
     chars: 108779,
     modes: {
       jp: "./texts/poe_tales2_jp.txt",
@@ -11961,6 +13621,8 @@ const WORKS = [
     year: 1885,
     tags: ["長編"],
     contentTags: ["青春", "欲望", "都市", "女性", "風刺"],
+    synopsis: "貧しい青年デュロワが、パリの新聞界と女たちを利用して成り上がっていく。欲望と風刺の長編。",
+    motifs: ["青年", "パリ", "新聞", "女たち", "成り上がり", "欲望", "風刺"],
     chars: 255375,
     modes: {
       jp: "./texts/bel_ami_jp.txt",
@@ -11977,6 +13639,8 @@ const WORKS = [
     year: 1864,
     tags: ["長編", "歴史"],
     contentTags: ["歴史", "革命", "貴族", "田舎", "戦争"],
+    synopsis: "ノルマンディーの老貴族たちが、革命期の王党派の騎士デ・トゥーシュの救出劇を回想する歴史長編。",
+    motifs: ["騎士", "王党派", "革命", "ノルマンディー", "貴族", "回想", "救出"],
     chars: 121796,
     modes: {
       jp: "./texts/chevalier_des_touches_jp.txt",
@@ -11993,6 +13657,8 @@ const WORKS = [
     year: 1882,
     tags: ["中編"],
     contentTags: ["罪", "宗教", "女性", "恐怖", "家族"],
+    synopsis: "ノルマンディーの厳格な母と娘ラステニーの家に修道士が滞在し、名もなき罪の疑いが広がっていく。宗教と家族の沈黙の物語。",
+    motifs: ["母娘", "修道士", "罪", "沈黙", "宗教", "家族", "ノルマンディー"],
     chars: 92309,
     modes: {
       jp: "./texts/histoire_sans_nom_jp.txt",
@@ -12009,6 +13675,8 @@ const WORKS = [
     year: 1845,
     tags: ["評論"],
     contentTags: ["美", "貴族", "都市", "孤独"],
+    synopsis: "英国のダンディ、ブランメルを軸に、装いと無関心の美学としてのダンディスムを論じる評論。",
+    motifs: ["ダンディ", "ブランメル", "装い", "美学", "貴族", "都市", "無関心"],
     chars: 66359,
     modes: {
       jp: "./texts/dandysme_jp.txt",
@@ -12025,6 +13693,8 @@ const WORKS = [
     year: 1832,
     tags: ["中編"],
     contentTags: ["愛", "病", "死", "青春", "女性"],
+    synopsis: "病弱な少女レアへの青年の恋を描く初期の中編。青春と病と死の影が重なる。",
+    motifs: ["少女", "恋", "病", "青春", "死", "初期作"],
     chars: 22964,
     modes: {
       jp: "./texts/lea_jp.txt",
@@ -12041,6 +13711,8 @@ const WORKS = [
     year: 1831,
     tags: ["短編"],
     contentTags: ["愛", "罪", "恐怖", "貴族"],
+    synopsis: "オニキスの印章をめぐる、愛と罪と恐怖の初期短編。貴族社会の秘密の物語。",
+    motifs: ["短編", "印章", "オニキス", "愛", "罪", "恐怖", "貴族"],
     chars: 17483,
     modes: {
       jp: "./texts/cachet_donyx_jp.txt",
@@ -12057,6 +13729,8 @@ const WORKS = [
     year: 1886,
     tags: ["短編"],
     contentTags: ["罪", "家族", "城・館", "歴史", "残酷"],
+    synopsis: "ノルマンディーの古城に残る兄妹の罪の記録をたどる短編。歴史の一頁に刻まれた残酷な事件。",
+    motifs: ["古城", "兄妹", "罪", "歴史", "記録", "ノルマンディー", "短編"],
     chars: 11096,
     modes: {
       jp: "./texts/page_histoire_jp.txt",
@@ -12074,6 +13748,8 @@ const WORKS = [
     yearLabel: "1836年作",
     tags: ["散文詩"],
     contentTags: ["愛", "青春", "夢", "美"],
+    synopsis: "愛と青春と夢を歌う散文詩。美しい存在への憧れの標本。",
+    motifs: ["散文詩", "愛", "青春", "夢", "美", "憧れ"],
     chars: 31628,
     modes: {
       jp: "./texts/amaidee_jp.txt",
@@ -12090,6 +13766,8 @@ const WORKS = [
     year: 1851,
     tags: ["長編"],
     contentTags: ["愛", "欲望", "女性", "官能", "貴族"],
+    synopsis: "貴族リーノが清らかな婚約者と結婚しながら、旧い愛人ヴェリーニへの欲望に引き戻されていく長編。",
+    motifs: ["愛人", "結婚", "欲望", "貴族", "女", "官能", "長編"],
     chars: 345844,
     modes: {
       jp: "./texts/vieille_maitresse_jp.txt",
@@ -12106,6 +13784,8 @@ const WORKS = [
     year: 1865,
     tags: ["長編"],
     contentTags: ["宗教", "聖職者", "罪", "家族", "怪奇"],
+    synopsis: "信仰を捨てた神父ソンブルヴァルと、父の罪を背負う娘カリストの物語。ノルマンディーの沼地に怪奇の影が差す。",
+    motifs: ["神父", "娘", "父娘", "罪", "宗教", "沼地", "怪奇"],
     chars: 337358,
     modes: {
       jp: "./texts/pretre_marie_jp.txt",
@@ -12122,6 +13802,8 @@ const WORKS = [
     year: 1825,
     tags: ["詩"],
     contentTags: ["古代", "戦争", "死", "歴史"],
+    synopsis: "古代ギリシアのテルモピュライで戦死した英雄たちを讃える初期の詩。",
+    motifs: ["詩", "古代", "英雄", "戦争", "死", "ギリシア"],
     chars: 2235,
     modes: {
       jp: "./texts/thermopyles_jp.txt",
@@ -12139,6 +13821,8 @@ const WORKS = [
     yearLabel: "1836–38年の日記",
     tags: ["日記"],
     contentTags: ["孤独", "青春", "都市", "芸術"],
+    synopsis: "青春と孤独、都市と芸術の日々を書き留めた第一の覚書。日記の形の自己記録。",
+    motifs: ["日記", "覚書", "青春", "孤独", "都市", "芸術"],
     chars: 141313,
     modes: {
       jp: "./texts/premier_memorandum_jp.txt",
@@ -12155,6 +13839,8 @@ const WORKS = [
     year: 1865,
     tags: ["評論"],
     contentTags: ["芸術", "愛", "女性"],
+    synopsis: "小説家たちを論じた『作品と人々』の一巻。愛と女を描く物語への批評集。",
+    motifs: ["小説家", "小説", "愛", "女", "評論", "批評"],
     chars: 233883,
     modes: {
       jp: "./texts/romanciers_jp.txt",
@@ -12171,6 +13857,8 @@ const WORKS = [
     year: 1862,
     tags: ["評論"],
     contentTags: ["芸術", "美", "夢"],
+    synopsis: "ゴーティエ、ミストラル、バンヴィルら詩人たちの詩集を論じた『作品と人々』の一巻。",
+    motifs: ["詩人", "詩集", "ゴーティエ", "ミストラル", "美", "評論"],
     chars: 225359,
     modes: {
       jp: "./texts/poetes_jp.txt",
@@ -12187,6 +13875,8 @@ const WORKS = [
     year: 1860,
     tags: ["評論"],
     contentTags: ["宗教", "罪", "芸術"],
+    synopsis: "哲学者と宗教作家たちを論じた『作品と人々』の一巻。信仰と罪をめぐる思想への批評。",
+    motifs: ["哲学者", "宗教作家", "信仰", "罪", "思想", "評論"],
     chars: 278895,
     modes: {
       jp: "./texts/philosophes_jp.txt",
@@ -12203,6 +13893,8 @@ const WORKS = [
     year: 1906,
     tags: ["評論"],
     contentTags: ["歴史", "革命", "貴族", "戦争"],
+    synopsis: "大歴史のかたわらにある小さな事件と人物を論じた『作品と人々』の一巻。革命と戦争の時代の余白。",
+    motifs: ["歴史", "革命", "戦争", "貴族", "人物", "評論"],
     chars: 187038,
     modes: {
       jp: "./texts/grande_histoire_jp.txt",
@@ -12219,6 +13911,8 @@ const WORKS = [
     year: 1890,
     tags: ["戯曲"],
     contentTags: ["愛", "神秘", "宗教", "城・館", "死"],
+    synopsis: "古城に隠遁するアクセルと修道女サラが、秘宝と神秘の世界に引き込まれる戯曲。愛と宗教と死が主題になる。",
+    motifs: ["戯曲", "古城", "修道女", "秘宝", "神秘", "愛", "宗教", "死"],
     chars: 103673,
     modes: {
       jp: "./texts/axel_jp.txt",
@@ -12235,6 +13929,8 @@ const WORKS = [
     year: 1862,
     tags: ["長編"],
     contentTags: ["女性", "神秘", "古代", "宗教", "異国"],
+    synopsis: "イシスの名を冠し、神秘的な女性と古代宗教をめぐる長編。異国と宗教が主題になる。",
+    motifs: ["長編", "イシス", "女", "神秘", "古代", "宗教", "異国"],
     chars: 94614,
     modes: {
       jp: "./texts/isis_jp.txt",
@@ -12251,6 +13947,8 @@ const WORKS = [
     year: 1886,
     tags: ["短編集"],
     contentTags: ["愛", "神秘", "宗教", "夢", "女性"],
+    synopsis: "至高の愛、断頭台の秘密、白象の伝説、クルックス博士の実験などを集めた短編集。愛と神秘と宗教が主題になる。",
+    motifs: ["短編集", "愛", "断頭台", "白象", "実験", "神秘", "宗教", "夢"],
     chars: 85829,
     modes: {
       jp: "./texts/amour_supreme_jp.txt",
@@ -12267,6 +13965,8 @@ const WORKS = [
     year: 1886,
     tags: ["中編"],
     contentTags: ["女性", "異国", "愛", "神秘", "死"],
+    synopsis: "異国の女性アケディッセリルを中心に、愛と神秘と死を描く中編。",
+    motifs: ["中編", "女", "異国", "愛", "神秘", "死"],
     chars: 24697,
     modes: {
       jp: "./texts/akedysseril_jp.txt",
@@ -12283,6 +13983,8 @@ const WORKS = [
     year: 1888,
     tags: ["短編集"],
     contentTags: ["怪奇", "幻想", "風刺", "神秘", "恐怖"],
+    synopsis: "雷の剽窃者、天上の冒険、幸福の家、トレドの恋人たちなどを集めた異様な物語集。怪奇と風刺が交錯する。",
+    motifs: ["短編集", "怪奇", "雷", "天上", "家", "恋人", "風刺", "幻想"],
     chars: 101892,
     modes: {
       jp: "./texts/histoires_insolites_jp.txt",
@@ -12300,6 +14002,8 @@ const WORKS = [
     yearLabel: "1865年初演",
     tags: ["戯曲"],
     contentTags: ["女性", "愛", "歴史", "貴族", "死"],
+    synopsis: "エレンという女性を中心に、歴史と貴族社会の愛と死を描く戯曲。",
+    motifs: ["戯曲", "女", "歴史", "貴族", "愛", "死"],
     chars: 38178,
     modes: {
       jp: "./texts/elen_jp.txt",
