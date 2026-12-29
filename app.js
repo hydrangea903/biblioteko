@@ -605,7 +605,7 @@
     }).join("")}</div>`;
   }
 
-  function workRowHTML(work) {
+  function workRowHTML(work, opts) {
     const author = getAuthor(work.authorId);
     const country = getCountry(work.countryId);
     const t = themeOf(work.authorId);
@@ -631,6 +631,7 @@
             <span>${author.name} · <i class="work-orig-inline">${escapeAttr(work.originalTitle)}</i></span>
             ${work.year ? `<span class="work-year">${escapeAttr(work.yearLabel || String(work.year))}年</span>` : ""}
           </p>
+          ${opts && opts.synopsis && work.synopsis ? `<p class="work-synopsis">${escapeAttr(work.synopsis)}</p>` : ""}
           <div class="work-actions">${modeButtonsHTML(work)}${minutesOf(work) ? `<span class="work-time">読了目安 ${fmtDuration(minutesOf(work))}</span>` : ""}${progNote}</div>
         </div>
         <button type="button" class="fav-btn ${isFav ? "is-fav" : ""}" data-fav="${escapeAttr(work.id)}" aria-label="お気に入り">${isFav ? "★" : "☆"}</button>
@@ -830,13 +831,13 @@ polemiques_hier: "きのうのろんそう","une_vie": "おんなのいっしょ
     const matches = getWorksData().filter((w) => {
       const author = getAuthor(w.authorId);
       const country = getCountry(w.countryId);
-      const target = [stripRuby(w.title), TITLE_YOMI[w.id] || "", w.originalTitle, author.name, author.origName, country.name, country.en, (w.tags || []).join(" "), (w.contentTags || []).join(" "), (author.movements || []).join(" "), w.yearLabel || (w.year ? String(w.year) : "")]
+      const target = [stripRuby(w.title), TITLE_YOMI[w.id] || "", w.originalTitle, author.name, author.origName, country.name, country.en, (w.tags || []).join(" "), (w.contentTags || []).join(" "), w.synopsis || "", (w.motifs || []).join(" "), (author.movements || []).join(" "), w.yearLabel || (w.year ? String(w.year) : "")]
         .join(" ").toLowerCase();
       return terms.every((t) => target.includes(t));
     });
     els.searchSection.classList.remove("hidden");
     els.searchList.innerHTML = matches.length
-      ? matches.slice(0, 120).map(workRowHTML).join("") + (matches.length > 120 ? `<p class="empty-note">ほか ${matches.length - 120} 冊あります。言葉を足して絞ってみてください。</p>` : "")
+      ? matches.slice(0, 120).map((w) => workRowHTML(w, { synopsis: true })).join("") + (matches.length > 120 ? `<p class="empty-note">ほか ${matches.length - 120} 冊あります。言葉を足して絞ってみてください。</p>` : "")
       : `<p class="empty-note">「${els.searchInput.value.trim()}」に合う標本は見つかりませんでした。</p>`;
   }
 
@@ -1590,9 +1591,9 @@ const query = q.trim().toLowerCase();
 cmdItems = [];
 getWorksData().forEach((w) => {
 const author = getAuthor(w.authorId);
-const hay = [stripRuby(w.title), TITLE_YOMI[w.id] || "", w.originalTitle, author.name, author.origName, (w.contentTags||[]).join(" "), (author.movements||[]).join(" ")].join(" ").toLowerCase();
+const hay = [stripRuby(w.title), TITLE_YOMI[w.id] || "", w.originalTitle, author.name, author.origName, (w.contentTags||[]).join(" "), w.synopsis || "", (w.motifs||[]).join(" "), (author.movements||[]).join(" ")].join(" ").toLowerCase();
 if (!query || query.split(/[\s　]+/).every((t) => hay.includes(t))) {
-cmdItems.push({ kind: "WORK", name: stripRuby(w.title), sub: `${w.originalTitle} — ${author.name}`, run: () => openReader(w.id, "jp")});
+cmdItems.push({ kind: "WORK", name: stripRuby(w.title), sub: w.synopsis ? `${author.name} — ${w.synopsis}` : `${w.originalTitle} — ${author.name}`, run: () => openReader(w.id, "jp")});
 }
 });
 getAuthorsData().forEach((a) => {
