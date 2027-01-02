@@ -1057,7 +1057,7 @@ const AUTHORS = [
     origName: "Merari Siregar",
     lifespan: "1896–1941",
     movements: ["写実主義"]
-  },,
+  },
   {"id": "egyptian_tales", "countryId": "egypt", "name": "古代エジプトの物語（編訳：W・M・フリンダーズ・ピートリー）", "origName": "Ancient Egyptian tales, edited and translated by W. M. Flinders Petrie", "lifespan": "ピートリー 1853–1942（物語自体は古代エジプト）", "movements": ["口承文学"]},
   {"id": "manfaluti", "countryId": "egypt", "name": "ムスタファー・ルトフィー・アル＝マンファルーティー", "origName": "مصطفى لطفي المنفلوطي", "lifespan": "1876–1924", "movements": ["ロマン主義"]},
   {"id": "shawqi", "countryId": "egypt", "name": "アフマド・シャウキー", "origName": "أحمد شوقي", "lifespan": "1868-1932", "movements": ["ロマン主義"]},
@@ -1077,30 +1077,7 @@ const AUTHORS = [
   {"id": "baynton", "countryId": "australia", "name": "バーバラ・ベイントン", "origName": "Barbara Baynton", "lifespan": "1857-1929", "movements": ["写実主義"]},
   {"id": "yuwaalaraay_tellers", "countryId": "australia", "name": "ヌンガブッラ（ユワラライ）の語り手たち（ピーター・ヒッピ、ヒッピタ、マタ、バラグリー、ビームニーほか）／採録・英訳：K・ラングロー・パーカー", "origName": "Noongahburrah (Yuwaalaraay) storytellers incl. Peter Hippi, Hippitha, Matah, Barahgurrie and Beemunny; collected by K. Langloh Parker", "lifespan": "1856–1940（採録者パーカー）", "movements": ["口承文学"]},
   {"id": "kalakaua", "countryId": "hawaii", "name": "デイヴィッド・カラカウア", "origName": "David Kalākaua, King of Hawaii (edited by Rollin Mallory Daggett)", "lifespan": "1836-1891", "movements": ["口承文学"]},
-  {"id": "fiji_tellers", "countryId": "fiji", "name": "フィジー・トンガの語り手たち（採録・再話：ロリマー・フィソン）", "origName": "Fijian and Tongan storytellers; recorded and retold by Lorimer Fison", "lifespan": "語り手の生没年は不詳。採録・再話者ロリマー・フィソン 1832–1907", "movements": ["口承文学"]}
-];
-
-const WORKS = [
-  {
-    id: "necklace",
-    title: "｜首飾《くびかざり》",
-    originalTitle: "La Parure",
-    authorId: "maupassant",
-    countryId: "france",
-    addedAt: "2026-05-01",
-    year: 1884,
-    tags: ["短編", "風刺", "運命"],
-    contentTags: ["女性", "運命", "都市", "欲望", "風刺"],
-    synopsis: "舞踏会のために借りた首飾をなくした夫婦が、十年かけて借金を返す。パリの小市民の虚栄と運命の皮肉。",
-    motifs: ["首飾", "舞踏会", "借金", "夫婦", "虚栄", "パリ", "運命"],
-    chars: 16026,
-    image: "./assets/necklace-vial.jpg",
-    imageAlt: "古楽譜の上に置かれた、深紅の液体の入った銀の小瓶ペンダント",
-    modes: {
-      jp: "./texts/necklace_jp.txt",
-      orig: "./texts/necklace_fr.txt"
-    }
-  },
+  {"id": "fiji_tellers", "countryId": "fiji", "name": "フィジー・トンガの語り手たち（採録・再話：ロリマー・フィソン）", "origName": "Fijian and Tongan storytellers; recorded and retold by Lorimer Fison", "lifespan": "語り手の生没年は不詳。採録・再話者ロリマー・フィソン 1832–1907", "movements": ["口承文学"]},
   {
     id: "george_moore",
     countryId: "ireland",
@@ -1164,6 +1141,29 @@ const WORKS = [
     origName: "Georg Heym",
     lifespan: "1887–1912",
     movements: ["表現主義", "デカダンス"]
+  }
+];
+
+const WORKS = [
+  {
+    id: "necklace",
+    title: "｜首飾《くびかざり》",
+    originalTitle: "La Parure",
+    authorId: "maupassant",
+    countryId: "france",
+    addedAt: "2026-05-01",
+    year: 1884,
+    tags: ["短編", "風刺", "運命"],
+    contentTags: ["女性", "運命", "都市", "欲望", "風刺"],
+    synopsis: "舞踏会のために借りた首飾をなくした夫婦が、十年かけて借金を返す。パリの小市民の虚栄と運命の皮肉。",
+    motifs: ["首飾", "舞踏会", "借金", "夫婦", "虚栄", "パリ", "運命"],
+    chars: 16026,
+    image: "./assets/necklace-vial.jpg",
+    imageAlt: "古楽譜の上に置かれた、深紅の液体の入った銀の小瓶ペンダント",
+    modes: {
+      jp: "./texts/necklace_jp.txt",
+      orig: "./texts/necklace_fr.txt"
+    }
   },
     {
     id: "raven_poems",
